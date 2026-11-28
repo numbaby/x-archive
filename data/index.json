@@ -167874,6 +167874,19 @@
       }
     ]
   },
+  "2126530174187356572": {
+    "account": "ylecun",
+    "date": "2026-11-28",
+    "file": "data/posts/2026/11/2026-11-28.jsonl",
+    "fingerprint": "341c1abf65a6051fbdb275fd0f2fbc5fec38e37ee6bac63d90a66c67a80375e4",
+    "media": [
+      {
+        "local_path": "assets/images/2026/11/28/2126530174187356572-1.jpg",
+        "sha256": "46d1185f887adeebfebc6b95fa4666fa7cf3f42eea0fd0c7d2f6ec760026cf92",
+        "source_url": "https://pbs.twimg.com/media/HYLz63rXIAArWzm.jpg?name=orig"
+      }
+    ]
+  },
   "2126535428950122702": {
     "account": "elonmusk",
     "date": "2026-11-28",
@@ -167962,6 +167975,13 @@
     "fingerprint": "af7a4ac2e34c9b1cb1c1c13e85725971dd74b93223ad75f651fd21a42179dbe3",
     "media": []
   },
+  "2126612734162677981": {
+    "account": "ylecun",
+    "date": "2026-11-28",
+    "file": "data/posts/2026/11/2026-11-28.jsonl",
+    "fingerprint": "698c8845517dc7a13b660dbcc942479f56aaf704252404dfd3b4dc53c35eb55d",
+    "media": []
+  },
   "2126627972798931289": {
     "account": "tunguz",
     "date": "2026-11-28",
@@ -168008,6 +168028,27 @@
     "date": "2026-11-28",
     "file": "data/posts/2026/11/2026-11-28.jsonl",
     "fingerprint": "bf9f9ab580078d6735e1c2bcb00c29745e6a5f6a9223f4f2d7c7bedccfa025cd",
+    "media": []
+  },
+  "2126658108357333071": {
+    "account": "tunguz",
+    "date": "2026-11-28",
+    "file": "data/posts/2026/11/2026-11-28.jsonl",
+    "fingerprint": "ad9a69c4fce5a960696823862edf2f23a6d2c45f20e67c286bf78090c636e586",
+    "media": []
+  },
+  "2126661167909425278": {
+    "account": "tunguz",
+    "date": "2026-11-28",
+    "file": "data/posts/2026/11/2026-11-28.jsonl",
+    "fingerprint": "317ba2b5b79751652ffd321fb50de6d90cd9ae04007f7d975f75d4f5ac554905",
+    "media": []
+  },
+  "2126662033680539653": {
+    "account": "tunguz",
+    "date": "2026-11-28",
+    "file": "data/posts/2026/11/2026-11-28.jsonl",
+    "fingerprint": "3ddbd6f7c1044bf6adb60c24c2a84b80fc1b1262c956bd5ef7972080151a5b75",
     "media": []
   }
 }
