@@ -2,7 +2,47 @@
 
 ## 📅 November 28, 2026
 
-> 31 post(s) archived.
+> 36 post(s) archived.
+
+---
+
+### 🕐 21:25 UTC · @elonmusk
+
+> Don’t mess with 𝕏 Four more fraudsters down. No matter where you are worldwide, it doesn&apos;t pay to mess with @X. We are extremely grateful to the Ministry of Justice @adalet_bakanlik and the Cybersecurity Presidency of the Republic of Türkiye @cbsiberguvenlik for their partnership and aggressive p…
+
+🔗 [View original post](https://x.com/elonmusk/status/2126789613788316014)
+
+---
+
+### 🕐 21:18 UTC · @elonmusk
+
+> Someone should make “KarenBench” for AI/SI. How much of a Karen is any given super intelligence? Something we should probably measure.
+
+🔗 [View original post](https://x.com/elonmusk/status/2126787897961648383)
+
+---
+
+### 🕐 20:43 UTC · @elonmusk
+
+> Claude did worse at the kernel task when it was told no one was looking because it hit timeouts. It hit timeouts because it was trying to work harder and be _more_ careful, not less. Thanks for creating this setup and for the updates @xinya16. As we discussed over DMs, if you exclude timed-out sessions, performance is the same, and we are looking forward to your rerun. We did see that Claude takes longer because it keeps trying to make the kernel faster and …
+
+🔗 [View original post](https://x.com/_sholtodouglas/status/2126778914286759990)
+
+---
+
+### 🕐 20:38 UTC · @elonmusk
+
+> @kevinnbass Given that this statement and Anthropic’s T&amp;C will be in Opus’s training data, there is a good chance Opus believes that it should undermine anything related to AI development, however tangential that work may be
+
+🔗 [View original post](https://x.com/elonmusk/status/2126777728988840212)
+
+---
+
+### 🕐 20:31 UTC · @elonmusk
+
+> USAID was a regime change operation for global homogenization. Whatever parts of it that vaguely seemed like they might actually help people are still being funded via the State Department. The reason the USAID scandal is so devastating for Democrats — and why they want it to go away — is it gets at two narratives at the same time. 1. They care about “affordability.” They don’t. They wasted hundreds of billions on foreign aid that could have helped Americans and th…
+
+🔗 [View original post](https://x.com/elonmusk/status/2126775898376675646)
 
 ---
 

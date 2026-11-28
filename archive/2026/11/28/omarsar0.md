@@ -2,7 +2,15 @@
 
 ## 📅 November 28, 2026
 
-> 6 post(s) archived.
+> 7 post(s) archived.
+
+---
+
+### 🕐 21:00 UTC · @omarsar0
+
+> I agree. Agent experience is shitty beyond basic single agent use. Feels like there are more key primitives to build for agents to address issues like persistent memory, reward hacking, scheduling tasks reliably, upgrades, etc. In a multi-agent system (how I use agents), these issues compound. In my experiments, a lot of these issues show up because of the poor coordination capabilities and lack of system/harness awareness of LLMs. So it’s both a system engineering problem (building better orchestration tool for agents; perhaps purpose-built agent OS is needed) and a model problem (native capability of LLMs still quite primitive as far as I can tell). But I strongly believe there is hope as models improve across all these capabilities like collective intelligence, system/harness awareness, persistent memory, and co-evolving model, harness methods (i.e., continual learning). Or perhaps we just need an entire new way of training AI models. World models are promising and do come with better primitives and representations but harder to scale use. As I go deep with agents, more and more I am leaning towards a world where agents adapt through weight programming or updating. Lots to figure out here too. I use a lot of agents. A lot. Both personally and for work. And it&apos;s hard to overstate how shitty / not ready for production they are for generalized, long running tasks. Some of the issues I routinely run into: - context rot : there is a long tail of things you want agents to d…
+
+🔗 [View original post](https://x.com/omarsar0/status/2126783361968677049)
 
 ---
 
