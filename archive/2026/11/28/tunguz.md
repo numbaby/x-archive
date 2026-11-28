@@ -2,7 +2,15 @@
 
 ## 📅 November 28, 2026
 
-> 18 post(s) archived.
+> 19 post(s) archived.
+
+---
+
+### 🕐 18:43 UTC · @tunguz
+
+> A lot of playbooks are getting disrupted. Annihilated even.
+
+🔗 [View original post](https://x.com/tunguz/status/2126748788379529608)
 
 ---
 

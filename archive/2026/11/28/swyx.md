@@ -2,7 +2,15 @@
 
 ## 📅 November 28, 2026
 
-> 6 post(s) archived.
+> 7 post(s) archived.
+
+---
+
+### 🕐 19:24 UTC · @swyx
+
+> gmailmcp https://x.com/thdxr/status/2126728872771072094?a=bofUxjH-lRpyHHqD3_0&amp;s=61 we are in a stupid phase where companies are trying too hard to keep you safe when using agents for example the official gmail mcp does not expose a tool to send email, only create drafts it is not their job to figure this out for me
+
+🔗 [View original post](https://x.com/swyx/status/2126759034552533027)
 
 ---
 

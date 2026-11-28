@@ -2,7 +2,7 @@
 
 ## 📅 November 28, 2026
 
-> 30 post(s) archived.
+> 31 post(s) archived.
 
 ---
 
@@ -157,6 +157,16 @@
 ![i still think about this ngl](../../../../assets/images/2026/11/28/2126502483275251954-1.jpg)
 
 🔗 [View original post](https://x.com/alpaysh/status/2126502483275251954)
+
+---
+
+### 🕐 02:21 UTC · @elonmusk
+
+> The Washington Post failed to cover the USAID file we included where USAID legal counsel told agency censorship staff they could keep privately pressuring the social media platforms after the Murthy v. Missouri injunction but “KEEP IT OUT OF THE WASHINGTON POST” The Wash Post weighs in on the USAID docs. So far the release has gotten very little attention outside X where rabid legions of trolls and bots have demonstrated support for the docs champion @MikeBenzCyber (and occasionally anti-semitism and Hitler). https://www.washingtonpost.…
+
+![The Washington Post failed to cover the USAID file we included where USAID legal counsel told agency censorship staff they could keep privately pressuring the social media platforms after the Murthy v](../../../../assets/images/2026/11/28/2126501770126045516-1.jpg)
+
+🔗 [View original post](https://x.com/MikeBenzCyber/status/2126501770126045516)
 
 ---
 
