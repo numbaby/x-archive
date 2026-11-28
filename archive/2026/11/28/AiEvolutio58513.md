@@ -2,7 +2,15 @@
 
 ## 📅 November 28, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 13:00 UTC · @AiEvolutio58513
+
+> Dario Amodei was asked about Jensen Huang&apos;s claim that he wants to control the entire AI industry: &quot;I&apos;ve never said anything like that. That&apos;s an outrageous lie. That&apos;s the most outrageous lie I&apos;ve ever heard.&quot; &quot;When you have a race to the bottom, it doesn&apos;t matter who wins, everyone loses.&quot; Interested in AI? Follow @AiEvolutio58513 and never fall behind. I track ChatGPT, Claude, and every tool quietly changing how we work and create, then hand you the tested signals. Media Elon Musk says he would slow down AI if he could, and that it gives him nightmares: &quot;If I could I would certainly slow down AI and robotics, but I can&apos;t.&quot; &quot;It&apos;s advancing at a very rapid pace. Whether I like it or not.&quot; &quot;Where do I wake up in nightmares? Oh, AI. Yeah. Actually, …
+
+🔗 [View original post](https://x.com/AiEvolutio58513/status/2126662453685887174)
 
 ---
 

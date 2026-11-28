@@ -2,7 +2,15 @@
 
 ## 📅 November 28, 2026
 
-> 7 post(s) archived.
+> 8 post(s) archived.
+
+---
+
+### 🕐 13:15 UTC · @tunguz
+
+> Imagine we figure out age reversal just at the moment when Boomers are about to start dying off, and then they end up ruling the World forever LOL.
+
+🔗 [View original post](https://x.com/tunguz/status/2126666397329584220)
 
 ---
 
