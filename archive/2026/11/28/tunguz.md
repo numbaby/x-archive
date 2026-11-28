@@ -2,7 +2,17 @@
 
 ## 📅 November 28, 2026
 
-> 19 post(s) archived.
+> 20 post(s) archived.
+
+---
+
+### 🕐 21:48 UTC · @tunguz
+
+> It’s true
+
+![It’s true](../../../../assets/images/2026/11/28/2126795416444297318-1.jpg)
+
+🔗 [View original post](https://x.com/tunguz/status/2126795416444297318)
 
 ---
 

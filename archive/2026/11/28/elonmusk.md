@@ -2,7 +2,23 @@
 
 ## 📅 November 28, 2026
 
-> 36 post(s) archived.
+> 40 post(s) archived.
+
+---
+
+### 🕐 22:20 UTC · @elonmusk
+
+> There is a purpose to hall monitors Yes, as we discussed, I think a &apos;hall monitor&apos;-type AI would be very useful in the mix to help keep track of an AI/SI swarm and to ensure it stays within bounds.
+
+🔗 [View original post](https://x.com/elonmusk/status/2126803467662426393)
+
+---
+
+### 🕐 21:29 UTC · @elonmusk
+
+> Follow the money: USAID bought thousands of journalists with your taxpayer dollars! USAID under Samantha Power financed over 6,200 journalists across 707 media outlets as well as 279 media NGOs. Here are just a few of the MSM that got USAID money: Reuters: $9m AP: $500k Politico: $32m NYT: $2.6m BBC: $3.2m Internews: $404m
+
+🔗 [View original post](https://x.com/elonmusk/status/2126790680169112061)
 
 ---
 
@@ -59,6 +75,14 @@
 > True Bumping up this article in light of today&apos;s NYT smear piece. It is rich for NYT to claim USAID cuts caused deaths in South Sudan, because South Sudan in and of itself was an USAID-aligned creation in the first place. USA spent massive amounts of money building military and gover…
 
 🔗 [View original post](https://x.com/elonmusk/status/2126714764394967153)
+
+---
+
+### 🕐 14:08 UTC · @elonmusk
+
+> 33 people have been arrested in connection with an investigation into the sexual exploitation of teenage girls in Southampton. I know Southampton, I love the people there. It&apos;s horrifying to think what has been happening. Please listen to me when I say this. These gangs are operating in almost every town and city in Britain. It is everywhere. Present tense. If you live in a city or a large town, it is almost certain that a huge number of young white girls are being systematically isolated, exploited, abused and raped. As a country, we need to ramp the pressure up again on this Labour Government to act. Not next year, not in 2029. Not when the national inquiry has finished. Now.
+
+🔗 [View original post](https://x.com/RupertLowe10/status/2126679726752231751)
 
 ---
 
@@ -207,6 +231,14 @@
 ![The Washington Post failed to cover the USAID file we included where USAID legal counsel told agency censorship staff they could keep privately pressuring the social media platforms after the Murthy v](../../../../assets/images/2026/11/28/2126501770126045516-1.jpg)
 
 🔗 [View original post](https://x.com/MikeBenzCyber/status/2126501770126045516)
+
+---
+
+### 🕐 02:04 UTC · @elonmusk
+
+> White people who apologize for the actions of their ancestors to appease the people who hate them are the biggest cowards and pussies on earth.
+
+🔗 [View original post](https://x.com/Sassygal1971/status/2126497401259086207)
 
 ---
 

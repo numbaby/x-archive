@@ -2,7 +2,23 @@
 
 ## 📅 November 28, 2026
 
-> 4 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 22:13 UTC · @emollick
+
+> Answers: Opus 5.5 was the first one (with the view of the table), it connected to ElevenLabs via API for the voices, and the rest was code. The vertical video was Astra 6.2, which connected to Runway. The final one (cartoons) was Neon, which connected to various Google tools.
+
+🔗 [View original post](https://x.com/emollick/status/2126801761520238718)
+
+---
+
+### 🕐 22:11 UTC · @emollick
+
+> Opus, Astra &amp; Neon: &quot;I want you to make a funny ad for everyone coming back from Thanksgiving dinner on why they should buy my book, Coexistence, for all the relatives they argued about AI with&quot; All one shots, guess which? If you are convinced, the book: https://co-existence.ai/ Media Media Media
+
+🔗 [View original post](https://x.com/emollick/status/2126801264889487423)
 
 ---
 
