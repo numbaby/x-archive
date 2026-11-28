@@ -168092,5 +168092,60 @@
     "file": "data/posts/2026/11/2026-11-28.jsonl",
     "fingerprint": "43710948c1724130ccc94788151c0e17c992c7b6599f437234dc4446583a176b",
     "media": []
+  },
+  "2126698847128965246": {
+    "account": "tunguz",
+    "date": "2026-11-28",
+    "file": "data/posts/2026/11/2026-11-28.jsonl",
+    "fingerprint": "71c3826543e71ad8249dce86ed16cf5fa3a6aabafe6bf6094608f4493de08037",
+    "media": []
+  },
+  "2126701452860981727": {
+    "account": "tunguz",
+    "date": "2026-11-28",
+    "file": "data/posts/2026/11/2026-11-28.jsonl",
+    "fingerprint": "8472bce7fdead9153e82224bb627cb740dd4fbe9e080355ed5cf627f20c2a50b",
+    "media": []
+  },
+  "2126701463078347225": {
+    "account": "dair_ai",
+    "date": "2026-11-28",
+    "file": "data/posts/2026/11/2026-11-28.jsonl",
+    "fingerprint": "2468330d3c063f906d56cdae41fe0213b38e3809a3fa34920b936531d6ecc3b0",
+    "media": []
+  },
+  "2126701813667910028": {
+    "account": "tunguz",
+    "date": "2026-11-28",
+    "file": "data/posts/2026/11/2026-11-28.jsonl",
+    "fingerprint": "51f42be3c4041e23cf49dfc401bf3557ddb3f5d075caefea3ed8aebd47b9286a",
+    "media": []
+  },
+  "2126703290624688519": {
+    "account": "omarsar0",
+    "date": "2026-11-28",
+    "file": "data/posts/2026/11/2026-11-28.jsonl",
+    "fingerprint": "3016871abae96e7b9e810e969d9ab13238b8a07f91f6975ad5dff2f84291b992",
+    "media": []
+  },
+  "2126704776402633041": {
+    "account": "omarsar0",
+    "date": "2026-11-28",
+    "file": "data/posts/2026/11/2026-11-28.jsonl",
+    "fingerprint": "499a3fac4825d5a6fa9ef87c3b4a4f974037a270e86283134eec9b6d02f5f694",
+    "media": [
+      {
+        "local_path": "assets/images/2026/11/28/2126704776402633041-1.jpg",
+        "sha256": "3aed8fbb02c8286aabcf203c85d22b585a3da8298bc0ecebdf4945bb3cff3797",
+        "source_url": "https://pbs.twimg.com/media/HYOSIovWIAA06-w.jpg?name=orig"
+      }
+    ]
+  },
+  "2126708896001568877": {
+    "account": "tunguz",
+    "date": "2026-11-28",
+    "file": "data/posts/2026/11/2026-11-28.jsonl",
+    "fingerprint": "6459148cc93e570cf83a310eda7e6743f336000bd7c129ff2dc774565aeda5fe",
+    "media": []
   }
 }

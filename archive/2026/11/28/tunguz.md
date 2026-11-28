@@ -2,7 +2,39 @@
 
 ## 📅 November 28, 2026
 
-> 12 post(s) archived.
+> 16 post(s) archived.
+
+---
+
+### 🕐 16:04 UTC · @tunguz
+
+> SciMetal 0.1.1 is out - even more coverage of SciPy functionality, ludicrously accelerated on Apple Silicon! SciMetal 0.1.1 is out 🚀 Median filters, rank filters and grayscale morphology now run natively on Apple Silicon: 15 more scipy.ndimage functions on Metal GPU kernels and a multithreaded CPU engine. Same SciPy API. Just upgrade. 🧵 1/9
+
+🔗 [View original post](https://x.com/tunguz/status/2126708896001568877)
+
+---
+
+### 🕐 15:36 UTC · @tunguz
+
+> AI just proved for me that p(Doom) = np(Doom) Proof has been written in Lean and verified.
+
+🔗 [View original post](https://x.com/tunguz/status/2126701813667910028)
+
+---
+
+### 🕐 15:35 UTC · @tunguz
+
+> Wow. Just wow.
+
+🔗 [View original post](https://x.com/tunguz/status/2126701452860981727)
+
+---
+
+### 🕐 15:24 UTC · @tunguz
+
+> Auto Ontology is all you need. A banger from NVIDIA! 🔥 They&apos;ve open-sourced a system that gives AI agents something traditional database schemas don&apos;t =&gt; an understanding of what the company&apos;s data actually means. It&apos;s called Auto Ontology, and the GitHub repo has already crossed 15,000 stars. Think about as…
+
+🔗 [View original post](https://x.com/tunguz/status/2126698847128965246)
 
 ---
 
