@@ -2,7 +2,23 @@
 
 ## 📅 November 28, 2026
 
-> 16 post(s) archived.
+> 18 post(s) archived.
+
+---
+
+### 🕐 18:11 UTC · @tunguz
+
+> I’ve wanted to do something like this for a while. I didn’t have the bandwidth, funding, or the stature to pull it off. I am so excited to see someone trying it out. In 1945, Friedrich Hayek argued that the knowledge needed to run an economy is inherently decentralized among millions of people. Today, most of the AI industry is betting on scaling laws and bigger models -- trained once and sold to everyone. This month my Stanford colleagues @…
+
+🔗 [View original post](https://x.com/tunguz/status/2126740710900863416)
+
+---
+
+### 🕐 18:00 UTC · @tunguz
+
+> It’s not even the worst about that platform. The worst is it has absolutely the most counterintuitive navigation I’ve ever seen at a site of its size. LInkedIn (2003-2026) murdered by AI slop
+
+🔗 [View original post](https://x.com/tunguz/status/2126737990332326059)
 
 ---
 

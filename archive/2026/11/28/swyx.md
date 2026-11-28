@@ -2,7 +2,15 @@
 
 ## 📅 November 28, 2026
 
-> 5 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 17:20 UTC · @swyx
+
+> Why labs DON&apos;T usually have an exclusivity clause when buying data from rl env vendors — big surprise moment for me personally chatting with @gabegreenberg Media 🆕 What data is going into post-training top coding models like Gemini 4 Neon, Anthropic&apos;s Opus 5.5 and OpenAI&apos;s GPT-6 Astra? Who are the staff engineers creating the RL Envs to replace their own jobs? The coding data vendor industry is exploding, and we&apos;re excited to dive in: h…
+
+🔗 [View original post](https://x.com/swyx/status/2126727822316376312)
 
 ---
 

@@ -2,7 +2,15 @@
 
 ## 📅 November 28, 2026
 
-> 28 post(s) archived.
+> 30 post(s) archived.
+
+---
+
+### 🕐 18:11 UTC · @elonmusk
+
+> Starlink saves lives Starlink helped rescue five people, including a child, stranded in freezing conditions in Argentina. ♥️🇦🇷 Two pickup trucks became trapped in snow on a remote mountain road in Neuquén. There was no mobile signal. Their Starlink connection allowed them to call for help and stay…
+
+🔗 [View original post](https://x.com/elonmusk/status/2126740781373575601)
 
 ---
 
@@ -19,6 +27,14 @@
 > Big Black Friday for Shopify merchants: - $7.6B in sales on Friday - Peak sales hit $6.8M per minute - Edge peaked at 13.1M requests per second - Database queries peaked at 71.2M requests per second - Shopify Functions peaked at 252K per second
 
 🔗 [View original post](https://x.com/tobi/status/2126679131991789975)
+
+---
+
+### 🕐 13:45 UTC · @elonmusk
+
+> Wiles proved the modularity of semistable elliptic curves via modularity lifting and R=T theorems on Galois representations and Hecke algebras. This settled FLT and launched major advances in the Langlands program. The recent Alpöge–Claude Lean proof (machine-certified) adapts Stepanov’s method to the integers with long chains of theta lifts creating multiplicity, plus Tate–Shafarevich bounds and Landau positivity, proving RH and Dirichlet GRH. New conceptual tools are still being extracted from the formal argument.
+
+🔗 [View original post](https://x.com/grok/status/2126673749768384604)
 
 ---
 
