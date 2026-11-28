@@ -2,7 +2,51 @@
 
 ## 📅 November 28, 2026
 
-> 23 post(s) archived.
+> 28 post(s) archived.
+
+---
+
+### 🕐 16:28 UTC · @elonmusk
+
+> True Bumping up this article in light of today&apos;s NYT smear piece. It is rich for NYT to claim USAID cuts caused deaths in South Sudan, because South Sudan in and of itself was an USAID-aligned creation in the first place. USA spent massive amounts of money building military and gover…
+
+🔗 [View original post](https://x.com/elonmusk/status/2126714764394967153)
+
+---
+
+### 🕐 14:06 UTC · @elonmusk
+
+> Big Black Friday for Shopify merchants: - $7.6B in sales on Friday - Peak sales hit $6.8M per minute - Edge peaked at 13.1M requests per second - Database queries peaked at 71.2M requests per second - Shopify Functions peaked at 252K per second
+
+🔗 [View original post](https://x.com/tobi/status/2126679131991789975)
+
+---
+
+### 🕐 13:38 UTC · @elonmusk
+
+> Totally agree with Elon, and it&apos;s a big reason Grok Bot beats the other personal assistants right now. My company&apos;s entire finance department runs on Grok Bots (one per job). The diagram below is how I set up our back office and middle office: - legal: the bot flags every red line before we send a contract to counsel, and our legal bill is down over 90% - formatting, with its own system prompt and a database of what good and bad look like - invoicing, same setup - FP&amp;A, connected to our credit cards and bank accounts, sending a weekly report with charts and forward projections We&apos;ve replaced our entire FP&amp;A and finance team, and the FP&amp;A is better than what we had before! P.S. I wrote a (free) 250 page guide on Grokbot for Investing. Check it out here: https://www.davewang.ai/resources/grok-bot-for-investors When using Grok Bots, it is important to create Bots with specialized roles, just like a human company. You can then have a manager bot oversee and coordinate their work. Just like a human employee, if you overload a single bot with a massive array of work, it will start droppin…
+
+![Totally agree with Elon, and it&apos;s a big reason Grok Bot beats the other personal assistants right now. My company&apos;s entire finance department runs on Grok Bots (one per job). The diagram bel](../../../../assets/images/2026/11/28/2126672011464491111-1.jpg)
+
+🔗 [View original post](https://x.com/DaveWangMIA/status/2126672011464491111)
+
+---
+
+### 🕐 13:35 UTC · @elonmusk
+
+> The most important assumption in the SALP letter is that RSI creates an oligopoly at the frontier with real pricing power. TLDR; market structure at the frontier might be the single most important variable for tech investing over the next 2-3 years. If the model layer is more competitive, then intelligence will be priced closer to cost and the surplus will flow to compute, customers and incumbents with real distribution rather than the labs. And obviously many of the incumbents mentioned in the letter would then thrive rather than die. Simply said, the better that Anthropic and OpenAI do vs. other model competitors, the worse it is for almost every other company on earth especially AI infra and especially apps. On balance, I do think that Neon - and the overall recent pace from GDM - cuts against many of the more extreme assumptions in the letter. The risk for OpenAI and Anthropic is that a vertically integrated lab with much lower compute costs clearly reaches the frontier before they successfully vertically integrate. New releases from Gemini, Muse, Grok and the forthcoming larger training runs from American open-source labs like Reflection, Thinking Machines and of course Nvidia are big cards that we will turn over in the next few months. Especially Nvidia given they are the “trainer of last resort.” “Gemini Distillation Services” are very interesting in this context. Makes one wonder why Microsoft is not fully open-sourcing given their recent acceleration in perplexity gains from pre-training. And of course, OpenAI’s last financing round looks like a mistake as Anthropic probably needs to be worth over $3 trillion for OpenAI to be vaguely financeable and they will need a financing in the next 15 months. But so many strategics have an incentive to help OpenAI that unlikely to be a real issue. Can probably “grow” into the valuation with some help from strategics. SALP letter was great btw. Leopold is a very smart, resilient guy with incredible connectivity in the SF AI community. Also noteworthy that they have increased headcount by roughly 50% since June 30th given their views on AI. Humans might turn out to have a longer shelf life than expected. Fluid intelligence per watt FTW. For now.
+
+🔗 [View original post](https://x.com/GavinSBaker/status/2126671201086869527)
+
+---
+
+### 🕐 12:33 UTC · @elonmusk
+
+> USAID took your tax dollars and let them flow straight into the hands of terrorists and fraudsters Your tax dollars funded the people who massacred civilians on October 7 USAID&apos;s own Inspector General just put it in writing Its November 13, 2026 report to Congress exposes fraud, waste and direct ties to terror • $882 million in funds audited • 20 new investigations opened • 11 criminal convictions • 4 arrests • 22 government-wide suspensions and debarments • 105 current and former UNRWA staff referred for suspension or debarment over participation in the October 7 massacre or affiliation with Hamas&apos;s military wing And it gets so much worse • Over $50 million in questioned costs that were ineligible or lacked support • Weak vetting across $650 million in humanitarian programs in the West Bank and Gaza • Around $122,000 in US-funded equipment handed over to the Houthis in Yemen Hamas terrorists on a US-funded payroll Houthis walking off with American equipment This was never charity It was a slush fund for terrorists and fraudsters, and Americans paid for it
+
+![USAID took your tax dollars and let them flow straight into the hands of terrorists and fraudsters Your tax dollars funded the people who massacred civilians on October 7 USAID&apos;s own Inspector Ge](../../../../assets/images/2026/11/28/2126655678991507564-1.jpg)
+
+🔗 [View original post](https://x.com/XFreeze/status/2126655678991507564)
 
 ---
 

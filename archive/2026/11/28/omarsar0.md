@@ -2,7 +2,15 @@
 
 ## 📅 November 28, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 17:17 UTC · @omarsar0
+
+> Do we still need task-specific RL training when we have powerful world models to leverage? Interesting read. Intriguing paper on leveraging world models to make RL unnecessary. Do agents still need RL when they can read the simulator&apos;s source code? Researchers find that, in many cases, they don&apos;t. (bookmark it) A coding agent reads the environment&apos;s source code, writes a control policy…
+
+🔗 [View original post](https://x.com/omarsar0/status/2126727100505919508)
 
 ---
 
