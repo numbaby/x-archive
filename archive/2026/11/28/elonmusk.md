@@ -2,7 +2,39 @@
 
 ## 📅 November 28, 2026
 
-> 40 post(s) archived.
+> 47 post(s) archived.
+
+---
+
+### 🕐 23:01 UTC · @elonmusk
+
+> Starlink helps connect schools BREAKING: Starlink now connects 100% of rural schools in Tamaulipas, Mexico! The state government plans to connect the remaining 700 urban schools by January 2027, bringing internet access to over 6,000 schools statewide. Starlink is bridging the digital divide for every child.
+
+🔗 [View original post](https://x.com/elonmusk/status/2126813848846123230)
+
+---
+
+### 🕐 23:00 UTC · @elonmusk
+
+> Working as intended Who’s intention? Never mind …
+
+🔗 [View original post](https://x.com/elonmusk/status/2126813465587138885)
+
+---
+
+### 🕐 22:46 UTC · @elonmusk
+
+> Exactly So LeCun is speccing radiators at 14W/kg when you can push them comfortably past 200W/kg. Solar panels at 70W/kg when you can again get above 200W/kg EOL with encapsulated HJT. 1t for a GPU rack when most of it is heavy metal with the electronics a tiny fraction of that, and you…
+
+🔗 [View original post](https://x.com/elonmusk/status/2126809937158255086)
+
+---
+
+### 🕐 22:42 UTC · @elonmusk
+
+> Philip Johnston (@PhilipJohnston), CEO of Starcloud, says @elonmusk is underselling SpaceX’s potential: “I think they might be worth more than $100 trillion in 10 years.” Media
+
+🔗 [View original post](https://x.com/MollySOShea/status/2126808856667783202)
 
 ---
 
@@ -11,6 +43,24 @@
 > There is a purpose to hall monitors Yes, as we discussed, I think a &apos;hall monitor&apos;-type AI would be very useful in the mix to help keep track of an AI/SI swarm and to ensure it stays within bounds.
 
 🔗 [View original post](https://x.com/elonmusk/status/2126803467662426393)
+
+---
+
+### 🕐 22:10 UTC · @elonmusk
+
+> The horrifying plight of actual women and girls in Afghanistan. Meanwhile &apos;UN Free and Equal&apos; is busy defending the right of Western men to identify as lesbians. @free_equal Afghan women in Balkh province, in northern Afghanistan, are facing new restrictions under the Taliban, with hospitals and clinics ordered to stop using female patients’ names in official documents, prescriptions and medical records, instead referring to them as “Bibi.” The dire…
+
+🔗 [View original post](https://x.com/jk_rowling/status/2126800908826657220)
+
+---
+
+### 🕐 21:44 UTC · @elonmusk
+
+> LinkedIn is unbearably cringe.
+
+![LinkedIn is unbearably cringe.](../../../../assets/images/2026/11/28/2126794305809645609-1.jpg)
+
+🔗 [View original post](https://x.com/cb_doge/status/2126794305809645609)
 
 ---
 
@@ -35,6 +85,16 @@
 > Someone should make “KarenBench” for AI/SI. How much of a Karen is any given super intelligence? Something we should probably measure.
 
 🔗 [View original post](https://x.com/elonmusk/status/2126787897961648383)
+
+---
+
+### 🕐 21:18 UTC · @elonmusk
+
+> “USAID? The nice sounding agency that helps people?” reality: Exactly. They caused a lot of death.
+
+![“USAID? The nice sounding agency that helps people?” reality: Exactly. They caused a lot of death.](../../../../assets/images/2026/11/28/2126787812913734029-1.jpg)
+
+🔗 [View original post](https://x.com/ArthurMacwaters/status/2126787812913734029)
 
 ---
 

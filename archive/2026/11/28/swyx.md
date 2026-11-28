@@ -2,7 +2,23 @@
 
 ## 📅 November 28, 2026
 
-> 7 post(s) archived.
+> 9 post(s) archived.
+
+---
+
+### 🕐 23:31 UTC · @swyx
+
+> feed back here https://x.com/melvinjohnsonp/status/2126809596438397006?a=Y18MPhHhrNpoJQsguHQ&amp;s=61 and his talk here https://youtu.be/fTHByDwTxGM?is=wnY6Sfh7GbRTfudX love what detail they were able to share! Loved seeing all the positive feedback on Gemini 4 Neon this week. For builders and business owners who tried Neon but are still sticking with Opus: what&apos;s the #1 thing missing that&apos;s keeping you from switching? Don&apos;t hold back.
+
+🔗 [View original post](https://x.com/swyx/status/2126821295296036897)
+
+---
+
+### 🕐 23:26 UTC · @swyx
+
+> https://x.com/thestalwart/status/2126410773920419923?a=CT9e5uh2Tz_vYYK168c&amp;s=61 I thought crypto would have some role to play in agentic commerce. But as you can see here, there&apos;s virtually nothing happening. So far on Black Friday, there&apos;s less than $200K having been spent between the two main protocols.
+
+🔗 [View original post](https://x.com/swyx/status/2126820060513919400)
 
 ---
 

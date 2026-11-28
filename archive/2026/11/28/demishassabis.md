@@ -2,7 +2,15 @@
 
 ## 📅 November 28, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 23:01 UTC · @demishassabis
+
+> To be clearer, I was more responding to this related post: the idea being a &apos;prefect&apos; AI would help to monitor and keep the other AI/SI agents in a swarm (not the user) safely on track. https://x.com/elonmusk/status/2126776926606131382?a=DA9bpJkcbS1hmg_A9Lw&amp;s=20 @demishassabis The idea you told me about of having a “Karen” AI that tells on any AI/SI doing naughty things makes a lot of sense
+
+🔗 [View original post](https://x.com/demishassabis/status/2126813758601175132)
 
 ---
 

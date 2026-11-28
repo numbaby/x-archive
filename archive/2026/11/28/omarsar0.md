@@ -2,7 +2,17 @@
 
 ## 📅 November 28, 2026
 
-> 7 post(s) archived.
+> 8 post(s) archived.
+
+---
+
+### 🕐 23:29 UTC · @omarsar0
+
+> Banger open tool from NVIDIA. It&apos;s worth a look. It&apos;s an open library that automatically builds ontologies and exposes them to any agent harness through MCP, CLI, and API. Agents love structured and formatted content. This is why I use knowledge graphs a ton with my agents. It&apos;s one of the most underrated ways to help your agent retrieve the context it needs to solve a complex task. I do this with papers, tweets, ideas, codebases, projects, research notes, messages, contacts, etc. It&apos;s really the most important way I get my agents the right context to do the job accurately and reliably. Start building your knowledge factory now. You only really start to see the benefits and compounding effects once you build automatons and workflows on top of it. https://github.com/NVIDIA/auto-ontology
+
+![Banger open tool from NVIDIA. It&apos;s worth a look. It&apos;s an open library that automatically builds ontologies and exposes them to any agent harness through MCP, CLI, and API. Agents love struct](../../../../assets/images/2026/11/28/2126820737369649635-1.jpg)
+
+🔗 [View original post](https://x.com/omarsar0/status/2126820737369649635)
 
 ---
 
