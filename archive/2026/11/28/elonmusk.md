@@ -2,7 +2,15 @@
 
 ## 📅 November 28, 2026
 
-> 20 post(s) archived.
+> 23 post(s) archived.
+
+---
+
+### 🕐 11:47 UTC · @elonmusk
+
+> Exactly. They caused a lot of death. USAID was used as a weapon for regime change. Its true purpose was to use our tax money to influence elections worldwide. Between 2020-2024 USAID spent $817.4 million on overseas programs FOR FOREIGN ELECTIONS: - $49.8M Ukraine &quot;Ukraine Responsive and Accountable Politics Progra…
+
+🔗 [View original post](https://x.com/elonmusk/status/2126644063525089628)
 
 ---
 
@@ -150,6 +158,14 @@
 
 ---
 
+### 🕐 00:57 UTC · @elonmusk
+
+> 6,000 journalists and 700 newsrooms received USAID money. Think about that. It&apos;s a wonder all of them parrot the same news. Not.
+
+🔗 [View original post](https://x.com/Milajoy/status/2126480640682111313)
+
+---
+
 ### 🕐 00:54 UTC · @elonmusk
 
 > Extremely troubling Taliban strip Afghan women of their names replacing them with &apos;granny&apos; or &apos;goat&apos; in bizarre new crackdown https://trib.al/dnEzri4
@@ -175,5 +191,13 @@
 ![My photo of Starship in @TIME 😍](../../../../assets/images/2026/11/28/2126470613418311899-1.jpg)
 
 🔗 [View original post](https://x.com/AJamesMcCarthy/status/2126470613418311899)
+
+---
+
+### 🕐 00:05 UTC · @elonmusk
+
+> It&apos;s been determined that George Soros received $260M from USAID. He didn&apos;t spend his own money to destroy the American justice system. He used ours.
+
+🔗 [View original post](https://x.com/Milajoy/status/2126467587446042955)
 
 ---

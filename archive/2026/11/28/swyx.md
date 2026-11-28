@@ -2,7 +2,17 @@
 
 ## 📅 November 28, 2026
 
-> 4 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 11:44 UTC · @swyx
+
+> theres a lot of disingenuous/wishful thinking on “open catching up to closed” and more recently have heard that a few top open models are benchmaxxed (rank much lower on any private eval) this pretrain pplx estimate probably better reflects reality at least from a pretrain perspective. the good news - open models eventually get there! only 1.5 year behind! the bad news - best model rn is opus 4.1/gemini 2.5 tier. unusable by 2027 standard posttraining is NOT to be ignored and in fact @jietang has been basically entirely investing in scaling posttraining for glm. but generally intelligent “big model smell” is probably best tracked by pplx I found a way to estimate log-perplexity/BPB for all frontier models! Introducing the Anpaure Pretrain Index. Results are shocking: Gemini 3.1 Pro was a Fable 5-level pretrain, Chinese pretrains lag behind US by around 8-12 months, and it now makes sense why Opus 5 was a flop!
+
+![theres a lot of disingenuous/wishful thinking on “open catching up to closed” and more recently have heard that a few top open models are benchmaxxed (rank much lower on any private eval) this pretrai](../../../../assets/images/2026/11/28/2126643285443919993-1.jpg)
+
+🔗 [View original post](https://x.com/swyx/status/2126643285443919993)
 
 ---
 
