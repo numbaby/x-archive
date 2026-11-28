@@ -2,7 +2,39 @@
 
 ## 📅 November 28, 2026
 
-> 8 post(s) archived.
+> 12 post(s) archived.
+
+---
+
+### 🕐 14:53 UTC · @tunguz
+
+> p = np is the new p hacking
+
+🔗 [View original post](https://x.com/tunguz/status/2126690850574905632)
+
+---
+
+### 🕐 14:51 UTC · @tunguz
+
+> This is how we now announce and present math breakthroughs and I am all for it. the Erdős–Scooba conjecture is false n = 7349018265530947712856 P(G, t) = t(t-1)(t-2)(t^7 - 12t^6 + 67t^5 - 230t^4 + 529t^3 - 814t^2 + 775t - 352) χ′_f(G) = 3 &lt; 4 = χ′(G)
+
+🔗 [View original post](https://x.com/tunguz/status/2126690565408604669)
+
+---
+
+### 🕐 14:50 UTC · @tunguz
+
+> Funding is all you need.
+
+🔗 [View original post](https://x.com/tunguz/status/2126690250214781183)
+
+---
+
+### 🕐 14:49 UTC · @tunguz
+
+> There is a very popular documentary out there about some people who tried to build a biotech startup based on the overpromise of biology being analogous to software development and ended up in jail instead. Biology isn’t software because it wasn’t engineered with explicit logic. it’s the outcome of evolution operating on continuous, stochastic physical processes we still can’t fully model or reverse-engineee. We still have an appendix. People think it has no use. If evolution had e…
+
+🔗 [View original post](https://x.com/tunguz/status/2126689825403396228)
 
 ---
 
