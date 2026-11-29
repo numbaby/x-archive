@@ -2,7 +2,47 @@
 
 ## 📅 November 29, 2026
 
-> 7 post(s) archived.
+> 12 post(s) archived.
+
+---
+
+### 🕐 20:45 UTC · @tunguz
+
+> Fun fact: Greek word for a man who cried wolf is &quot;Anthropoufónakselýkos&quot;. Anthropic is the company that cried wolf.
+
+🔗 [View original post](https://x.com/tunguz/status/2127141917582581875)
+
+---
+
+### 🕐 20:42 UTC · @tunguz
+
+> They are gonna merge next year, aren&apos;t they? BREAKING: SpaceX is now Nvidia&apos;s largest customer, per Nomura.
+
+🔗 [View original post](https://x.com/tunguz/status/2127141104692949120)
+
+---
+
+### 🕐 20:40 UTC · @tunguz
+
+> The &quot;good parts&quot; will be utterly disorienting, and the &quot;bad parts&quot; will be horribly frightening.
+
+🔗 [View original post](https://x.com/tunguz/status/2127140544812057044)
+
+---
+
+### 🕐 20:30 UTC · @tunguz
+
+> Must be true then. @franzbruckhoff I’ve heard this from a few people
+
+🔗 [View original post](https://x.com/tunguz/status/2127138242986488072)
+
+---
+
+### 🕐 20:27 UTC · @tunguz
+
+> USSR USA + RSI = ?
+
+🔗 [View original post](https://x.com/tunguz/status/2127137343064916254)
 
 ---
 

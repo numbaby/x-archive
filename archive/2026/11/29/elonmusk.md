@@ -2,7 +2,57 @@
 
 ## 📅 November 29, 2026
 
-> 50 post(s) archived.
+> 57 post(s) archived.
+
+---
+
+### 🕐 21:08 UTC · @elonmusk
+
+> What is this, Self-Awareness Day? 😂 Meet the Dirty 30—the 30 Under 30 listees who’ve been charged with crimes, from crypto cons to identity theft. Read more: https://www.forbes.com/sites/alexyork/2026/11/29/30-under-30-hall-of-shame/?utm_source=ForbesMainTwitter&amp;utm_medium=social&amp;utm_campaign=ForbesMainTwitter 📷:…
+
+🔗 [View original post](https://x.com/elonmusk/status/2127147791193342189)
+
+---
+
+### 🕐 20:41 UTC · @elonmusk
+
+> Made with Grok Imagine I wrote a song about letting AI think for us. Then I let AI make the video. OUTSOURCED THE DOUBT. Music in Suno, directed by Claude, shot with @grok Imagine, lip-sync by HeyGen. Claudia by @anabology
+
+🔗 [View original post](https://x.com/elonmusk/status/2127141042663076324)
+
+---
+
+### 🕐 20:33 UTC · @elonmusk
+
+> We are fixing a bug in the 𝕏 software that caused video dwell time on iOS to be double-counted. This should reduce the amount of video slop you see. Sorry for the inconvenience.
+
+🔗 [View original post](https://x.com/elonmusk/status/2127138886363279411)
+
+---
+
+### 🕐 20:28 UTC · @elonmusk
+
+> Even Back to the Future didn’t do this trick This video never gets old 😍😍
+
+🔗 [View original post](https://x.com/elonmusk/status/2127137766521647351)
+
+---
+
+### 🕐 20:26 UTC · @elonmusk
+
+> Nice of Bill Nix to write me this letter Elon Musk’s technical brilliance impressed the Stanford professor he once planned to work with. In 2022, Stanford professor Bill Nix wrote to Elon after hearing him discuss battery technology. He called Elon’s explanation of the problems with using silicon in lithium batteries “…
+
+🔗 [View original post](https://x.com/elonmusk/status/2127137074759217313)
+
+---
+
+### 🕐 20:24 UTC · @elonmusk
+
+> 😂 Connecting @SpaceX Colossus 2 to TVA at half a megavolt! ⚡️ This will provide almost a gigawatt of additional power.
+
+![😂 Connecting @SpaceX Colossus 2 to TVA at half a megavolt! ⚡️ This will provide almost a gigawatt of additional power.](../../../../assets/images/2026/11/29/2127136700820238827-1.jpg)
+
+🔗 [View original post](https://x.com/elonmusk/status/2127136700820238827)
 
 ---
 
@@ -51,6 +101,16 @@
 > Connecting @SpaceX Colossus 2 to TVA at half a megavolt! ⚡️ This will provide almost a gigawatt of additional power. Media
 
 🔗 [View original post](https://x.com/elonmusk/status/2127108500866126131)
+
+---
+
+### 🕐 18:15 UTC · @elonmusk
+
+> Ben Hu, the Wuhan Institute of Virology scientist US officials reportedly identified as one of the first people sick with COVID-19, was named on $44 million in grants from Fauci&apos;s NIAID and USAID, including $38 million from USAID&apos;s PREDICT program. His project: &quot;Understanding the Risk of Bat Coronavirus Emergence.&quot; The CIA, FBI, and Energy Department now say COVID-19 most likely came from a lab. USAID funded the Wuhan lab scientist studying novel bat coronaviruses, who US officials say was one of the world&apos;s first COVID-19 cases. COVID-19 killed millions, wasted trillions, and shut down the world. Obtained via FOIA by @WhiteCoatWaste (h/t @TheChiefNerd)
+
+![Ben Hu, the Wuhan Institute of Virology scientist US officials reportedly identified as one of the first people sick with COVID-19, was named on $44 million in grants from Fauci&apos;s NIAID and USAID](../../../../assets/images/2026/11/29/2127104198395445718-1.jpg)
+
+🔗 [View original post](https://x.com/KanekoaTheGreat/status/2127104198395445718)
 
 ---
 
