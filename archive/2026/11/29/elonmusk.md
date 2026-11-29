@@ -2,7 +2,123 @@
 
 ## 📅 November 29, 2026
 
-> 4 post(s) archived.
+> 21 post(s) archived.
+
+---
+
+### 🕐 08:59 UTC · @elonmusk
+
+> Give Grok @Bot your hardest jobs, as though you had hired an exceptional employee This is great, and it&apos;s what I tell people as well. We massively hobble our own AIs by not expecting enough from them. Assume it&apos;s a super-genius. It will let you down sometimes, but more often than not it will surprise you. And every month or so its capabilities will improve, s…
+
+🔗 [View original post](https://x.com/elonmusk/status/2126964230603612423)
+
+---
+
+### 🕐 08:57 UTC · @elonmusk
+
+> Cool BOOM! Grok Bot is 20% of ALL AI agentic orders for Cyberweek thus far! Beats Chat GPT for the first time! - Grok Bot 20% Averge ticket $281 - ChatGPT 18% Averge ticket $241 (Meta had bogus results because of the intergration into its own shopping system). Forter Intelligence is …
+
+🔗 [View original post](https://x.com/elonmusk/status/2126963783973077475)
+
+---
+
+### 🕐 08:45 UTC · @elonmusk
+
+> USAID was a ball of worms Elon Musk told the truth about USAID before anyone else, and exposed just how dark and corrupt it really was “As we dug into USAID, it became apparent that what we have here is not an apple with a worm in it, but we have actually just a ball of worms If you have an apple with a …
+
+🔗 [View original post](https://x.com/elonmusk/status/2126960710957814163)
+
+---
+
+### 🕐 08:40 UTC · @elonmusk
+
+> Tesla Model Y is the best-selling car on Earth Tesla Model Y is now the #2 best-selling car in Europe in 2026, competing against every gasoline, diesel, hybrid and fully electric vehicle 🇪🇺 Europe&apos;s best-selling cars from January through October 2026: • #1 Dacia Sandero - 181,080 • #2 Tesla Model Y - 175,862 • #3 Volkswage…
+
+🔗 [View original post](https://x.com/elonmusk/status/2126959524456079404)
+
+---
+
+### 🕐 08:32 UTC · @elonmusk
+
+> Yes USAID was a criminal organization that funded bioweapons, censorship &amp; global coups with your tax dollars. It was never about helping the poor. It was a viper’s nest of radical-left corruption, waste, and anti-America operations. • $53 MILLION funneled to EcoHealth Alliance for …
+
+🔗 [View original post](https://x.com/elonmusk/status/2126957524444389667)
+
+---
+
+### 🕐 08:24 UTC · @elonmusk
+
+> Yes Everything Elon warned about has come true Every single thing USAID hid behind &quot;helping children&quot; and &quot;foreign aid&quot; to run one of the biggest scams in history Elon Musk called it: &quot;Tens of billions of dollars to NGOs that are essentially scams&quot; Even after presidential executive …
+
+🔗 [View original post](https://x.com/elonmusk/status/2126955523807588700)
+
+---
+
+### 🕐 07:44 UTC · @elonmusk
+
+> True USAID money literally ended up in the hands of terrorists A White House fact sheet flagged spending connected to groups linked to designated terrorist organizations • $110,000 to a nonprofit linked to designated terrorist organizations, then another $78,000 after the inspector g…
+
+🔗 [View original post](https://x.com/elonmusk/status/2126945287792975923)
+
+---
+
+### 🕐 06:51 UTC · @elonmusk
+
+> USAID is responsible for a vast number of deaths due to their regime change operations, particularly in Ukraine USAID was used as a weapon for regime change. Its true purpose was to use our tax money to influence elections worldwide. Between 2020-2024 USAID spent $817.4 million on overseas programs FOR FOREIGN ELECTIONS: - $49.8M Ukraine &quot;Ukraine Responsive and Accountable Politics Progra…
+
+🔗 [View original post](https://x.com/elonmusk/status/2126932015484432756)
+
+---
+
+### 🕐 06:50 UTC · @elonmusk
+
+> 🎯 The branding on USAID is just brilliant. The AID stands for “Agency for International Development”,but it makes you think it’s money for actual “aid”, as if it were all just medicine &amp; food for starving peasants, when it was actually subversion, propaganda, and NGO money launder…
+
+🔗 [View original post](https://x.com/elonmusk/status/2126931738324832577)
+
+---
+
+### 🕐 06:49 UTC · @elonmusk
+
+> USAID was a scam. Anything that seemed even remotely good was transferred to the State Department. ELON MUSK: “What we found with USAID cuts, and by the way, they haven’t all been cut, the parts of USAID that we found to be even slightly useful were transferred to the State Department. So they’ve not been deleted, they’ve simply been transferred to the State Department. But m…
+
+🔗 [View original post](https://x.com/elonmusk/status/2126931585404486025)
+
+---
+
+### 🕐 06:29 UTC · @elonmusk
+
+> Throwback to 2008 ❤️ Elon Musk with his sister Tosca and two of his kids in their karate uniforms at SpaceX’s Hawthorne facility The same year SpaceX nearly ran out of money before Falcon 1 finally reached orbit on its fourth attempt
+
+![Throwback to 2008 ❤️ Elon Musk with his sister Tosca and two of his kids in their karate uniforms at SpaceX’s Hawthorne facility The same year SpaceX nearly ran out of money before Falcon 1 finally re](../../../../assets/images/2026/11/29/2126926410480841170-1.jpg)
+
+🔗 [View original post](https://x.com/XFreeze/status/2126926410480841170)
+
+---
+
+### 🕐 06:27 UTC · @elonmusk
+
+> USAID: It did a few good things to hide a whole lot of horrible things. It was a slush fund for the far left. Money-laundering
+
+🔗 [View original post](https://x.com/BasedMikeLee/status/2126925921701789953)
+
+---
+
+### 🕐 06:25 UTC · @elonmusk
+
+> You can’t hate USAID enough USAID, in conjunction with an Obama administration leftover CIA analyst, funded Trump&apos;s 2nd impeachment with YOUR taxpayer dollars through the OCCRP, whose head literally bragged about helping USAID change governments, through regime change operations in over 4 different countri…
+
+🔗 [View original post](https://x.com/BasedMikeLee/status/2126925427797320053)
+
+---
+
+### 🕐 06:23 UTC · @elonmusk
+
+> There are several cohorts in which around 1% of people do the majority of all the crimes. In Atlanta, 0.2% of the city does 40% of the crime. In New York City, 0.0064% do 44% of the shoplifting! My latest article documents that crime is done by VERY FEW people and it explains the consequences of that. Link: https://www.cremieux.xyz/p/there-arent-many-criminals
+
+![There are several cohorts in which around 1% of people do the majority of all the crimes. In Atlanta, 0.2% of the city does 40% of the crime. In New York City, 0.0064% do 44% of the shoplifting! My la](../../../../assets/images/2026/11/29/2126925103795769563-1.jpg)
+
+🔗 [View original post](https://x.com/cremieuxrecueil/status/2126925103795769563)
 
 ---
 
@@ -22,11 +138,37 @@
 
 ---
 
+### 🕐 04:38 UTC · @elonmusk
+
+> USAID was just communism. People who think communism is great still love it. Those who don&apos;t, don&apos;t. https://x.com/realJoeHoft/status/2126719025317323176?a=rLnhFu-TgHu7o2tlak8&amp;s=20 BREAKING: USAID Laundered Nearly $1 Trillion to George Soros and Related Organizations to Destroy America https://joehoft.com/breaking-usaid-laundered-nearly-1-trillion-george-soros/
+
+🔗 [View original post](https://x.com/xenocosmography/status/2126898606334750988)
+
+---
+
 ### 🕐 04:18 UTC · @elonmusk
 
 > The Russians reached orbit first, but only Americans have walked on the Moon “Americans are the indigenous people of space”
 
 🔗 [View original post](https://x.com/elonmusk/status/2126893489006797243)
+
+---
+
+### 🕐 03:39 UTC · @elonmusk
+
+> Legacy media isn&apos;t even pretending there&apos;s anything other than propaganda going on here. They&apos;re positively proud that there isn&apos;t. https://x.com/brianchau57/status/2126673662036017343?a=t3z78uSGQcwcuXxIIUc&amp;s=20 They are lying about Arday They are lying about the USAID files They are lying about Jensen The legacy media have fully discarded any pretense of due diligence.
+
+🔗 [View original post](https://x.com/xenocosmography/status/2126883787904864347)
+
+---
+
+### 🕐 01:20 UTC · @elonmusk
+
+> Obama&apos;s AG Demands A &apos;DEI-Infused Nation&apos; And Revenge On Anyone Who &apos;Bent The Knee&apos; To Trump https://www.zerohedge.com/political/obamas-ag-demands-dei-infused-nation-and-revenge-anyone-who-bent-knee-trump
+
+![Obama&apos;s AG Demands A &apos;DEI-Infused Nation&apos; And Revenge On Anyone Who &apos;Bent The Knee&apos; To Trump https://www.zerohedge.com/political/obamas-ag-demands-dei-infused-nation-and-reven](../../../../assets/images/2026/11/29/2126848729541996940-1.jpg)
+
+🔗 [View original post](https://x.com/zerohedge/status/2126848729541996940)
 
 ---
 

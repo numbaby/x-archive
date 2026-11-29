@@ -2,7 +2,17 @@
 
 ## 📅 November 29, 2026
 
-> 3 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 08:56 UTC · @swyx
+
+> design critique pls @swyx @swyx g, were the heck is dark mode on https://latent.space. Love the site, but eyes got sun burn now
+
+![design critique pls @swyx @swyx g, were the heck is dark mode on https://latent.space. Love the site, but eyes got sun burn now](../../../../assets/images/2026/11/29/2126963500304253119-1.jpg)
+
+🔗 [View original post](https://x.com/swyx/status/2126963500304253119)
 
 ---
 
