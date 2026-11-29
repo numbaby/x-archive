@@ -2,7 +2,23 @@
 
 ## 📅 November 29, 2026
 
-> 48 post(s) archived.
+> 50 post(s) archived.
+
+---
+
+### 🕐 19:47 UTC · @elonmusk
+
+> ELON MUSK: “A lot of people believe that the earth can&apos;t sustain this level of human population, which is utterly untrue. It may seem in a crowded city that there are a lot of people, but actually if you look down on an airplane and , am I over a person at any given point in time when you&apos;re on an airplane? The answer is 99.9% of the time, no. Like if you flew from LA to New York and say your job is to drop a ball on someone and hit them, you would fail. So, all of the humans on earth can fit on one floor in the city of New York. The cross-sectional area of all humans, 8 billion humans, is small. So, we have this totally wrong idea that the earth is overpopulated when in fact it is underpopulated.” Media Not accurate. You can fit all humans on Earth in the city of New York. There is plenty of room. There are vast stretches of land with amazing beaches, great weather and no people. You can just look on Google and zoom in on the coastline. What you can’t do is give everyone a beac…
+
+🔗 [View original post](https://x.com/cb_doge/status/2127127345656111212)
+
+---
+
+### 🕐 19:24 UTC · @elonmusk
+
+> USAID funded Coronavirus research that killed millions of people! @RandPaul Asks Samantha Power: &apos;Did USAID Fund Coronavirus Research In Wuhan China?&apos; &quot;Should we be funding the Academy of Military Medical Research in China? ...Some of the research proposals in 2018 were the Wuhan Insitute of Virology asking for money to create a virus with a f…
+
+🔗 [View original post](https://x.com/elonmusk/status/2127121430496108900)
 
 ---
 
