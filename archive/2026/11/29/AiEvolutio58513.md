@@ -2,7 +2,15 @@
 
 ## 📅 November 29, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 11:00 UTC · @AiEvolutio58513
+
+> Jensen Huang says everything that moves will be robotic, and soon: &quot;Everything that moves will be robotic someday and it will be soon.&quot; &quot;The idea that you&apos;ll be pushing around a lawn mower is already kind of silly.&quot; &quot;Every car is going to be robotic. Humanoid robots, the technology necessary to make it possible, is just around the corner.&quot; &quot;A future where you&apos;re just surrounded by robots is for certain.&quot; Interested in AI? Follow @AiEvolutio58513 and never fall behind. I track ChatGPT, Claude, and every tool quietly changing how we work and create, then hand you the tested signals. Media Sam Altman says OpenAI is about to create &quot;a genie that can grant any wish&quot;: &quot;In some sense we are about to create a genie that can grant any wish.&quot; &quot;I&apos;m actually not a jobs doomer at all. I think that we&apos;re going to be tons of jobs. I think we&apos;ll be busier than we want, not the…
+
+🔗 [View original post](https://x.com/AiEvolutio58513/status/2126994638842294427)
 
 ---
 
