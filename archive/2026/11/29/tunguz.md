@@ -2,7 +2,17 @@
 
 ## 📅 November 29, 2026
 
-> 12 post(s) archived.
+> 13 post(s) archived.
+
+---
+
+### 🕐 23:19 UTC · @tunguz
+
+> Makes you think. 🤔
+
+![Makes you think. 🤔](../../../../assets/images/2026/11/29/2127180737845600612-1.jpg)
+
+🔗 [View original post](https://x.com/tunguz/status/2127180737845600612)
 
 ---
 

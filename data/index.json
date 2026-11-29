@@ -168985,6 +168985,13 @@
     "fingerprint": "c6a01537be25a4b2a4e863d19ef5df59d663d8314982aadc4955c08976b309c9",
     "media": []
   },
+  "2127024407532937719": {
+    "account": "elonmusk",
+    "date": "2026-11-29",
+    "file": "data/posts/2026/11/2026-11-29.jsonl",
+    "fingerprint": "ed0f8c968da641080b64e5dd7e7285775da60eb7fc606a10f1b4e69ac4532058",
+    "media": []
+  },
   "2127025591258140817": {
     "account": "AiEvolutio58513",
     "date": "2026-11-29",
@@ -169086,6 +169093,13 @@
         "source_url": "https://pbs.twimg.com/media/HYTYEawWYAASTk9.jpg?name=orig"
       }
     ]
+  },
+  "2127065492393431175": {
+    "account": "demishassabis",
+    "date": "2026-11-29",
+    "file": "data/posts/2026/11/2026-11-29.jsonl",
+    "fingerprint": "8883cf99dea7c3b9b1d3ee7c43dd42b5cf021d1e3a4b7366492618b03b56a827",
+    "media": []
   },
   "2127071896290361738": {
     "account": "AiEvolutio58513",
@@ -169506,6 +169520,33 @@
     "date": "2026-11-29",
     "file": "data/posts/2026/11/2026-11-29.jsonl",
     "fingerprint": "4e654926e0c639e45b3087a9e03f3051a2fbd74ad1fa9de35ecfa842f248506d",
+    "media": []
+  },
+  "2127176960287944975": {
+    "account": "elonmusk",
+    "date": "2026-11-29",
+    "file": "data/posts/2026/11/2026-11-29.jsonl",
+    "fingerprint": "aa0ce925a48a59f07dc02dd270073d19ce7775a6869e9cc20ea732cc9c35790d",
+    "media": []
+  },
+  "2127180737845600612": {
+    "account": "tunguz",
+    "date": "2026-11-29",
+    "file": "data/posts/2026/11/2026-11-29.jsonl",
+    "fingerprint": "b10c069b91e8f50fd39ad6f081ca634b55689faa2e25922da58e6312417083a6",
+    "media": [
+      {
+        "local_path": "assets/images/2026/11/29/2127180737845600612-1.jpg",
+        "sha256": "03b0a5b3d1591feff9c17bcb110f51e04d244e4bca9647d6e95d75465aeef40b",
+        "source_url": "https://pbs.twimg.com/media/HYVDm5oWcAA7wcf.jpg?name=orig"
+      }
+    ]
+  },
+  "2127182335334568213": {
+    "account": "elonmusk",
+    "date": "2026-11-29",
+    "file": "data/posts/2026/11/2026-11-29.jsonl",
+    "fingerprint": "973cb880293e139efd7b0543156e7de5e8dac33ed3647d8981406dbc5538aa5b",
     "media": []
   }
 }

@@ -2,7 +2,23 @@
 
 ## 📅 November 29, 2026
 
-> 57 post(s) archived.
+> 60 post(s) archived.
+
+---
+
+### 🕐 23:26 UTC · @elonmusk
+
+> USAID funded 6,000+ journalists, 700+ media outlets, and 270+ media NGOs in 2023 ALONE. They gave: - $2.6 million to the New York Times - $500k to the Associated Press - $9 million to Reuters - $3.2 million to the BBC - $32 million to Politico I always wondered how these “news organizations” paid for staff, flights, and studios meanwhile I was sizing my backpack to avoid the extra $40 on my Spirit flight and brought my mom to film because I couldn’t afford a cameraman. These “news organizations” are government-funded propaganda machines meant to cover for government corruption and push agendas. It makes sense now why they were so upset and investigated me before any fraud in our government. This is why the media hates 𝕏 and independent journalists because it frees people from their “news.”
+
+🔗 [View original post](https://x.com/nickshirleyy/status/2127182335334568213)
+
+---
+
+### 🕐 23:04 UTC · @elonmusk
+
+> Wanna know how USAID — the biggest money laundering scam in U.S. history — worked? Tens of billions of taxpayer dollars were sent to USAID. They then contracted and subcontracted to Leftist NGOs and friends of Democrats. This is where the radical programming comes in — think Guatemalan sex changes, DEI programs around the world and Censorship operations. On top of this insanity NGO execs got rich and donated money back to Democrat politicians while taxpayers are left holding the bag. It’s infuriating, yet Democrats have said they want to supercharge this in January. The grift has to stop. No more. Media
+
+🔗 [View original post](https://x.com/Eric_Schmitt/status/2127176960287944975)
 
 ---
 
@@ -261,6 +277,14 @@
 ![INSANE 🚨 In just 4 years under Joe Biden, Democrats sent $166 BILLION to foreign countries through USAID Here are the top 10 highest paid countries USAID sent money to just from 2020-2024: - $30.8B Uk](../../../../assets/images/2026/11/29/2127039886033371175-1.jpg)
 
 🔗 [View original post](https://x.com/WallStreetApes/status/2127039886033371175)
+
+---
+
+### 🕐 12:58 UTC · @elonmusk
+
+> 🚨 BREAKING OVERNIGHT: Elon Musk is amplifying shocking video of Biden USAID chief Samantha Power admitting American tax dollars were used to VET JUDGES in Ukraine on &quot;LGBTQI+&quot; and human rights criteria ‼️ What on EARTH?! &quot;Part of what Ukraine is fighting for and part of what Russia is trying to squelch is liberalization.&quot; &quot;As we vet, as the Ukrainians vet, and we support programs to vet judges, their human rights credentials being assessed in this much more comprehensive way.&quot; 🤯 &quot;The criteria by which Ukraine is going to need to meet the roadmap and so forth is going to entail much stronger protections than have existed in the past.&quot; A U.S. foreign aid agency was helping decide who sits on another country&apos;s courts And they also got involved in regime change. ELON MUSK: &quot;USAID is responsible for a vast number of deaths due to their regime change operations, particularly in Ukraine.&quot; Glad DOGE SHUT IT DOWN. Release more files, ban it all by Congressional act! https://x.com/mazemoore/status/2126853256576209362/video/1 Media
+
+🔗 [View original post](https://x.com/EricLDaugh/status/2127024407532937719)
 
 ---
 
