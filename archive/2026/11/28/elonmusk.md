@@ -2,7 +2,7 @@
 
 ## 📅 November 28, 2026
 
-> 47 post(s) archived.
+> 48 post(s) archived.
 
 ---
 
@@ -135,6 +135,14 @@
 > True Bumping up this article in light of today&apos;s NYT smear piece. It is rich for NYT to claim USAID cuts caused deaths in South Sudan, because South Sudan in and of itself was an USAID-aligned creation in the first place. USA spent massive amounts of money building military and gover…
 
 🔗 [View original post](https://x.com/elonmusk/status/2126714764394967153)
+
+---
+
+### 🕐 15:23 UTC · @elonmusk
+
+> Listen to these statements… Who do you believe? It’s very clear Kamala has no clue what she’s talking about and Elon is cutting through the lies and is driving the propaganda Media crazy with truth. Obvious. Media
+
+🔗 [View original post](https://x.com/C_3C_3/status/2126698614755844345)
 
 ---
 

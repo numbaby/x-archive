@@ -2,7 +2,7 @@
 
 ## 📅 November 28, 2026
 
-> 3 post(s) archived.
+> 4 post(s) archived.
 
 ---
 
@@ -27,5 +27,13 @@
 > Switching from Claude Fable 5.2 and Opus 5.5 to Gemini Neon is like switching from heroin and fentanyl to the limitless pill
 
 🔗 [View original post](https://x.com/permabulla/status/2126769785354723339)
+
+---
+
+### 🕐 11:40 UTC · @demishassabis
+
+> Wow! Gemini Neon is much better at complex programming than Claude models... faster too.
+
+🔗 [View original post](https://x.com/hopsoft/status/2126642266974392495)
 
 ---

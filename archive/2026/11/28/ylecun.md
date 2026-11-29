@@ -2,7 +2,15 @@
 
 ## 📅 November 28, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 20:07 UTC · @ylecun
+
+> Yann LeCun: A 4 year old has already seen as much data as the biggest LLMs, so text alone will never get us to human level AI “A typical large language model is trained with something on the order of 20 trillion tokens.” “It would take any of us several hundred thousand years to read through that material.” “The amount of information getting to the optic nerve is about 2 megabytes per second.” “In four years, a young child has seen as much information or data as the biggest LLMs.” “We&apos;re never going to get to human-level AI by just training on text.” Media
+
+🔗 [View original post](https://x.com/vorpal_onchain/status/2126769907312566458)
 
 ---
 
