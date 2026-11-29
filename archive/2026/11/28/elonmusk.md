@@ -2,7 +2,7 @@
 
 ## 📅 November 28, 2026
 
-> 48 post(s) archived.
+> 50 post(s) archived.
 
 ---
 
@@ -198,6 +198,14 @@
 
 ---
 
+### 🕐 12:22 UTC · @elonmusk
+
+> I&apos;m wondering how long it will take for them to come round to arrest me I am a very strong critic of many Islamic practices, many of which are barbaric Surely this statement is illegal in Labour&apos;s Britain It&apos;s so obvious what this government are trying to do here. They have gone for Tommy @TRobinsonNewEra They have gone for Danny @RealDannyTommo They have gone after anyone who dares put their head above the parapet. Now they are going for Ashlea @AshleaSimonAFE. They are trying t…
+
+🔗 [View original post](https://x.com/JohnCleese/status/2126653029332189336)
+
+---
+
 ### 🕐 11:47 UTC · @elonmusk
 
 > Exactly. They caused a lot of death. USAID was used as a weapon for regime change. Its true purpose was to use our tax money to influence elections worldwide. Between 2020-2024 USAID spent $817.4 million on overseas programs FOR FOREIGN ELECTIONS: - $49.8M Ukraine &quot;Ukraine Responsive and Accountable Politics Progra…
@@ -237,6 +245,14 @@
 > Maybe there is some merit to envy minimization It took me a while to realize that for a huge number of people the primary motivator behind “tax the rich” wasn’t receiving and spending additional money. It was the taking of it.
 
 🔗 [View original post](https://x.com/elonmusk/status/2126545857373741563)
+
+---
+
+### 🕐 05:12 UTC · @elonmusk
+
+> MIKE BENZ, 2025: “The craziest part of the leaked Samantha Power call was her complaining that USAID has no transparency—utterly clueless to the irony that she&apos;s only experiencing WHAT SHE DID to everyone else… On the outside, as a civilian, there’s no way to see what the agency is actually doing.” @MikeBenzCyber ⬇️ https://x.com/MikeBenzCyber/status/1999066249737933075/video/1 Media
+
+🔗 [View original post](https://x.com/NanLee1124/status/2126544733728329786)
 
 ---
 

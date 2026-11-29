@@ -2,7 +2,17 @@
 
 ## 📅 November 28, 2026
 
-> 3 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 23:40 UTC · @ylecun
+
+> While Republicans gave large tax breaks to the wealthy, two million children lost their food stamps. https://trib.al/JNNDbWg
+
+![While Republicans gave large tax breaks to the wealthy, two million children lost their food stamps. https://trib.al/JNNDbWg](../../../../assets/images/2026/11/28/2126823526267060465-1.jpg)
+
+🔗 [View original post](https://x.com/KenRoth/status/2126823526267060465)
 
 ---
 

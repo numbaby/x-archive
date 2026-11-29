@@ -2,7 +2,17 @@
 
 ## 📅 November 29, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 06:13 UTC · @swyx
+
+> @namespacelabs @20thr @southpolesteve claude + cloudflare + namespace = &lt;3 https://claude.ai/artifact/URkd4yNLPRkL2ftnsjWxjA nice
+
+![@namespacelabs @20thr @southpolesteve claude + cloudflare + namespace = &lt;3 https://claude.ai/artifact/URkd4yNLPRkL2ftnsjWxjA nice](../../../../assets/images/2026/11/29/2126922536336425038-1.jpg)
+
+🔗 [View original post](https://x.com/swyx/status/2126922536336425038)
 
 ---
 
