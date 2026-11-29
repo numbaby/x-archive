@@ -2,7 +2,15 @@
 
 ## 📅 November 29, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 13:03 UTC · @AiEvolutio58513
+
+> Sam Altman takes a shot at AI leaders who warn there&apos;s a 25% chance AI destroys the world: &quot;A lot of people building AI, you know, have been off saying there&apos;s a 25% chance we&apos;re going to destroy the world and yet we&apos;re going to race ahead to do it because otherwise those bad guys will do it first.&quot; &quot;There&apos;s going to be 50% of the jobs are going to go away in the next year and we hope you all are okay, but seems really scary.&quot; &quot;We have not as a field done a very good job of explaining to people what the benefits are and how the downsides can be mitigated.&quot; Interested in AI? Follow @AiEvolutio58513 and never fall behind. I track ChatGPT, Claude, and every tool quietly changing how we work and create, then hand you the tested signals. Media Dario Amodei was asked about Jensen Huang&apos;s claim that he wants to control the entire AI industry: &quot;I&apos;ve never said anything like that. That&apos;s an outrageous lie. That&apos;s the most outrageous lie I&apos;ve ever heard.&quot; &quot;When you have a race to the bottom, it doesn&apos;t matter who wins, eve…
+
+🔗 [View original post](https://x.com/AiEvolutio58513/status/2127025591258140817)
 
 ---
 

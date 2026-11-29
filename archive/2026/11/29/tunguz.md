@@ -2,7 +2,23 @@
 
 ## 📅 November 29, 2026
 
-> 4 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 14:20 UTC · @tunguz
+
+> Has anyone ever tried to combine Austria, Germany, and Czechia into a single country? Y-DNA similarity between Austria and other European countries.
+
+🔗 [View original post](https://x.com/tunguz/status/2127044959153148360)
+
+---
+
+### 🕐 14:10 UTC · @tunguz
+
+> Digital assets are not worth encryption they are stored behind.
+
+🔗 [View original post](https://x.com/tunguz/status/2127042558391980043)
 
 ---
 
