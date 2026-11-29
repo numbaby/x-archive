@@ -2,7 +2,17 @@
 
 ## 📅 November 29, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 04:55 UTC · @swyx
+
+> we&apos;re growing the team at @latentspacepod! 🎙️ we&apos;re hiring a podcast &amp; video producer to own our shows end to end with @swyx + the team: finding guests worth listening to, running our sf studio, and turning good conversations into great episodes. ~3 eps a week, 500k+ subs on youtube, and lots of room to try new shows + formats 📍 sf, in person, full-time 2+ yrs producing podcasts or video and you actually enjoy deep ai convos? find out more + apply: https://latent.space/jobs/podcast-video-producer/ if you know a good producer, send them our way! feel free to reach out with any questions as well 🫡
+
+![we&apos;re growing the team at @latentspacepod! 🎙️ we&apos;re hiring a podcast &amp; video producer to own our shows end to end with @swyx + the team: finding guests worth listening to, running our sf](../../../../assets/images/2026/11/29/2126902934458020023-1.jpg)
+
+🔗 [View original post](https://x.com/adlinzainal/status/2126902934458020023)
 
 ---
 

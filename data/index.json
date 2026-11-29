@@ -168637,5 +168637,18 @@
     "file": "data/posts/2026/11/2026-11-29.jsonl",
     "fingerprint": "5ff574b3c4fba6e2b7297e5a298ba320d65d488f092a09834bdb8c38a223dc58",
     "media": []
+  },
+  "2126902934458020023": {
+    "account": "swyx",
+    "date": "2026-11-29",
+    "file": "data/posts/2026/11/2026-11-29.jsonl",
+    "fingerprint": "fc5fd7474c8b53abe5890ef8c2363aa9457296e8b7eb6966855995fa160cd5c0",
+    "media": [
+      {
+        "local_path": "assets/images/2026/11/29/2126902934458020023-1.jpg",
+        "sha256": "74797a6b1cbeb48f6111692e227892661e498d1dbfd958e9a48e21d3b87691c5",
+        "source_url": "https://pbs.twimg.com/tweet_video_thumb/HYRFGR5akAENnb-.jpg"
+      }
+    ]
   }
 }
