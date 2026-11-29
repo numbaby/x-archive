@@ -2,7 +2,39 @@
 
 ## 📅 November 29, 2026
 
-> 44 post(s) archived.
+> 48 post(s) archived.
+
+---
+
+### 🕐 19:15 UTC · @elonmusk
+
+> Yup Just a reminder of where U.S. taxpayer money was being burned overseas in the name of &quot;humanitarian aid&quot; through USAID, a bloated, scam-ridden operation, along with the State Department: • $5.5 million through USAID for LGBTQI+ programming in Uganda • $4.52 million through USAID…
+
+🔗 [View original post](https://x.com/elonmusk/status/2127119177911537985)
+
+---
+
+### 🕐 19:07 UTC · @elonmusk
+
+> Fair points AI companies are speedrunning enshittification, anticompetitive policy imposition, attempted regulatory capture for de facto cartelization, media payola, bug blowback, and political blowback. Unlike the smartphone duopoly where bad practices continued for 18 years due to aligned…
+
+🔗 [View original post](https://x.com/elonmusk/status/2127117166172377465)
+
+---
+
+### 🕐 18:33 UTC · @elonmusk
+
+> USAID funded COVID research that killed millions of people! Ben Hu, the Wuhan Institute of Virology scientist US officials reportedly identified as one of the first people sick with COVID-19, was named on $44 million in grants from Fauci&apos;s NIAID and USAID, including $38 million from USAID&apos;s PREDICT program. His project: &quot;Understanding th…
+
+🔗 [View original post](https://x.com/elonmusk/status/2127108781956087910)
+
+---
+
+### 🕐 18:32 UTC · @elonmusk
+
+> Connecting @SpaceX Colossus 2 to TVA at half a megavolt! ⚡️ This will provide almost a gigawatt of additional power. Media
+
+🔗 [View original post](https://x.com/elonmusk/status/2127108500866126131)
 
 ---
 

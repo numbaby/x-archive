@@ -2,7 +2,27 @@
 
 ## 📅 November 29, 2026
 
-> 5 post(s) archived.
+> 7 post(s) archived.
+
+---
+
+### 🕐 18:56 UTC · @emollick
+
+> Since the AI comments will all mention verification, Lean has already checked every proof in the gold part of the graph. What’s left to check is whether the AI proved the problem people actually asked, and whether someone had already solved it. Site: https://lefttosolve.com/
+
+![Since the AI comments will all mention verification, Lean has already checked every proof in the gold part of the graph. What’s left to check is whether the AI proved the problem people actually asked](../../../../assets/images/2026/11/29/2127114570179162172-1.jpg)
+
+🔗 [View original post](https://x.com/emollick/status/2127114570179162172)
+
+---
+
+### 🕐 18:47 UTC · @emollick
+
+> Number of open math problems solved since the launch of the new Left to Solve site Almost all are likely extremely minor, but illustrates a problem coming for all of academia: we have no mechanism for absorbing new knowledge (even minor work, which it won&apos;t all be) at this rate
+
+![Number of open math problems solved since the launch of the new Left to Solve site Almost all are likely extremely minor, but illustrates a problem coming for all of academia: we have no mechanism for](../../../../assets/images/2026/11/29/2127112175215136807-1.jpg)
+
+🔗 [View original post](https://x.com/emollick/status/2127112175215136807)
 
 ---
 
