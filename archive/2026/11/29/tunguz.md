@@ -2,7 +2,15 @@
 
 ## 📅 November 29, 2026
 
-> 6 post(s) archived.
+> 7 post(s) archived.
+
+---
+
+### 🕐 17:20 UTC · @tunguz
+
+> Here is my conspiracy theory: OAI also had a solution to RH, but they decided to forego announcing it because they wanted to avoid the same negative publicity they had when they announced the solution to NS, because certain someone tends to throw out all sorts of unfounded accusations.
+
+🔗 [View original post](https://x.com/tunguz/status/2127090426381222286)
 
 ---
 

@@ -2,7 +2,107 @@
 
 ## 📅 November 29, 2026
 
-> 27 post(s) archived.
+> 44 post(s) archived.
+
+---
+
+### 🕐 18:02 UTC · @elonmusk
+
+> If people can’t buy food, because their Google account randomly got suspended, it’s a four-alarm fire! Google needs to fix this ASAP. Like, engineers do not leave desk until fixed ASAP. It’s cancer for developer trust.
+
+🔗 [View original post](https://x.com/elonmusk/status/2127100782973702443)
+
+---
+
+### 🕐 17:57 UTC · @elonmusk
+
+> Very measurable The Woke Mind Virus in the New York Times &amp; Washington Post
+
+🔗 [View original post](https://x.com/elonmusk/status/2127099655733563424)
+
+---
+
+### 🕐 17:53 UTC · @elonmusk
+
+> USAID funded the coronavirus research that killed millions of people and shut down the world! USAID funneled $53 million to EcoHealth Alliance, which funded coronavirus gain-of-function research at the Wuhan Institute of Virology, in the city where COVID-19 emerged. The CIA, FBI, and Energy Department now say COVID-19 most likely came from a lab. Millions died. Trillions…
+
+🔗 [View original post](https://x.com/elonmusk/status/2127098674518040653)
+
+---
+
+### 🕐 17:52 UTC · @elonmusk
+
+> USAID is proud of their regime change machinations that have resulted in millions of deaths! In 2005, USAID published a magazine called &quot;Democracy Rising&quot; taking credit for &quot;supporting&quot; color revolutions in Ukraine, Georgia, Kyrgyzstan and Lebanon. US aid trained thousands of journalists, lawyers, judges and party leaders, and helped fund a poll that contradicted Ukrain…
+
+🔗 [View original post](https://x.com/elonmusk/status/2127098385580630403)
+
+---
+
+### 🕐 17:51 UTC · @elonmusk
+
+> It’s probably not the overall meta, but I will try Trample. Will play with an early beta version of Groktimus and livestream (this could be embarrassing btw). Groktimus uses only video inputs and keyboard/mouse outputs. Next year, Optimus will be able to play video games in real-time, while using Grok for overall character build optimization and strategy.
+
+🔗 [View original post](https://x.com/elonmusk/status/2127098052616016315)
+
+---
+
+### 🕐 17:37 UTC · @elonmusk
+
+> What is not obvious from these ludicrous projects is that they were actually very successful as money laundering operations and graft! That’s why the fraudsters are so upset about cutting seemingly nonsensical programs. USAID wasted billions on projects that barely worked, barely existed, caused more harm than good, or funded the wrong people
+
+🔗 [View original post](https://x.com/elonmusk/status/2127094606915379304)
+
+---
+
+### 🕐 17:34 UTC · @elonmusk
+
+> Seriously “I&apos;m actually very proud of the work we&apos;ve done with USAID. For example, I don&apos;t regret cutting $10 million for male circumcisions in Mozambique. “I don&apos;t know how that makes us stronger and more prosperous as a nation. “We spent $227,000 for Big Cat&apos;s YouTube channel from USAID…
+
+🔗 [View original post](https://x.com/elonmusk/status/2127093853056598064)
+
+---
+
+### 🕐 17:32 UTC · @elonmusk
+
+> Exactly 🔥 BOOM: Elon Musk just scored total vindication on DOGE dismantling USAID&apos;s fraud, and he was SPOT-ON when he destroyed this Economist interviewer for claiming &quot;people died&quot; because of it &quot;ZERO died because of DOGE. 0 POINT 0!&quot; &quot;When funding is stopped for a fraudulent organiza…
+
+🔗 [View original post](https://x.com/elonmusk/status/2127093237349482827)
+
+---
+
+### 🕐 17:30 UTC · @elonmusk
+
+> Washington Post should get a fiction award The Washington Post published an incredibly serious allegation against SpaceX despite being explicitly told by the company WEEKS AGO that the story was false The Pentagon also informed them before publication that it had no record of any CENTCOM report to the Secretary of War&apos;s …
+
+🔗 [View original post](https://x.com/elonmusk/status/2127092753850925069)
+
+---
+
+### 🕐 17:14 UTC · @elonmusk
+
+> BREAKING SpaceX has confirmed that the Washington Post’s Starlink-Iran story is fake news. The Pentagon also confirmed it has no record of the military report mentioned in the story. Share this with your friends who still trust the legacy media. They deserve to know the truth.
+
+![BREAKING SpaceX has confirmed that the Washington Post’s Starlink-Iran story is fake news. The Pentagon also confirmed it has no record of the military report mentioned in the story. Share this with y](../../../../assets/images/2026/11/29/2127088745208070301-1.jpg)
+
+🔗 [View original post](https://x.com/cb_doge/status/2127088745208070301)
+
+---
+
+### 🕐 16:54 UTC · @elonmusk
+
+> Throwback to when Elon Musk changed his 𝕏 profile to troll USAID. 🤣 He called out USAID for offering free circumcisions worldwide while charging US taxpayers ridiculously high prices. Then he renamed himself “Harry Bōlz” and changed his bio to “Circumcisions at a discount, now 50% off!” “I decided to compete for the business.” 😂
+
+![Throwback to when Elon Musk changed his 𝕏 profile to troll USAID. 🤣 He called out USAID for offering free circumcisions worldwide while charging US taxpayers ridiculously high prices. Then he renamed ](../../../../assets/images/2026/11/29/2127083851130585251-1.jpg)
+
+🔗 [View original post](https://x.com/cb_doge/status/2127083851130585251)
+
+---
+
+### 🕐 16:53 UTC · @elonmusk
+
+> This “story” is patently false. The same week Iran threatens Starlink, having previously declared SpaceX and Starlink as military targets, the Washington Post publishes this grossly inaccurate story. To be clear, we have no evidence either internally or from the Pentagon that Starlink was used by Iranian forces. Because it never happened. We told the Washington Post weeks ago that their story was false. They recklessly published this hit piece anyway. The reporters, editors and publishers at the Washington Post should be ashamed of themselves. They should retract their story and issue an apology to SpaceX, and to the American people for misleading them. The Department has no record of any Central Command report to the Office of the Secretary of War on this subject. We informed the Washington Post of this fact, but they published anyway.
+
+🔗 [View original post](https://x.com/SpaceX/status/2127083559101853960)
 
 ---
 
@@ -30,11 +130,45 @@
 
 ---
 
+### 🕐 14:16 UTC · @elonmusk
+
+> BREAKING: United Airlines now has Starlink installed on 735 aircraft! • 53% of daily flights with Starlink • 48% of its fleet equipped • Full rollout targeted by the end of 2027 SpaceX is bringing fast, reliable Wi-Fi to more passengers, making flying even better with Starlink. Media
+
+🔗 [View original post](https://x.com/cb_doge/status/2127044049941025002)
+
+---
+
 ### 🕐 14:05 UTC · @elonmusk
 
 > The Department has no record of any Central Command report to the Office of the Secretary of War on this subject. We informed the Washington Post of this fact, but they published anyway. EXCLUSIVE: Iran was able to use Starlink to help it wage attacks against U.S. troops w/ @nakashimae @AlexHortonTX and @lizzadwoskin https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/
 
 🔗 [View original post](https://x.com/SeanParnellASW/status/2127041347140112509)
+
+---
+
+### 🕐 14:00 UTC · @elonmusk
+
+> INSANE 🚨 In just 4 years under Joe Biden, Democrats sent $166 BILLION to foreign countries through USAID Here are the top 10 highest paid countries USAID sent money to just from 2020-2024: - $30.8B Ukraine - $6.4B Ethiopia - $6.0B Jordan - $4.4B Afghanistan - $4.4B Democratic Republic of the Congo - $4.2B Yemen - $3.9B South Sudan - $3.9B Nigeria - $3.8B Syria - $3.3B Somalia - $52.0 billion was also disbursed to 149 additional countries - &quot;$42.9 billion more also went to global and regional programs This is a criminal enterprise Nobody should be paying an income tax. If we have this much tax money to send to foreign countries that through the USAID agency then we are being taxed way too much
+
+![INSANE 🚨 In just 4 years under Joe Biden, Democrats sent $166 BILLION to foreign countries through USAID Here are the top 10 highest paid countries USAID sent money to just from 2020-2024: - $30.8B Uk](../../../../assets/images/2026/11/29/2127039886033371175-1.jpg)
+
+🔗 [View original post](https://x.com/WallStreetApes/status/2127039886033371175)
+
+---
+
+### 🕐 11:58 UTC · @elonmusk
+
+> ELON MUSK: &quot;Doesn&apos;t it seem weird that the legacy media all says the same thing at the same time using the same phrases. They don&apos;t even bother picking up the thesaurus.&quot; People who are not on 𝕏 have no idea what is actually happening in the world. They are living in a completely different reality. Invite your family and friends to this platform and do your part in sharing the truth. Share 𝕏 links. Media
+
+🔗 [View original post](https://x.com/cb_doge/status/2127009404805583026)
+
+---
+
+### 🕐 11:06 UTC · @elonmusk
+
+> ELON MUSK: &quot;What I&apos;ve learned is that legacy media propaganda is very effective at making you believe things that aren&apos;t true.&quot; Send your friends links to 𝕏 so that they know what’s really going on. Media
+
+🔗 [View original post](https://x.com/cb_doge/status/2126996159411736633)
 
 ---
 
@@ -217,6 +351,14 @@
 ![Obama&apos;s AG Demands A &apos;DEI-Infused Nation&apos; And Revenge On Anyone Who &apos;Bent The Knee&apos; To Trump https://www.zerohedge.com/political/obamas-ag-demands-dei-infused-nation-and-reven](../../../../assets/images/2026/11/29/2126848729541996940-1.jpg)
 
 🔗 [View original post](https://x.com/zerohedge/status/2126848729541996940)
+
+---
+
+### 🕐 00:40 UTC · @elonmusk
+
+> After Elon exposed USAID his Media coverage was 96% negative. We now know why… USAID paid the Media $270 million. 6,200 Journalists 710 Media Outlets 280 Media NGOs All paid by USAID with American taxpayer dollars to push propaganda on American taxpayers. Insanely corrupt.
+
+🔗 [View original post](https://x.com/C_3C_3/status/2126838673547153704)
 
 ---
 

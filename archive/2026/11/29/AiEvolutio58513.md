@@ -2,7 +2,27 @@
 
 ## 📅 November 29, 2026
 
-> 4 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 17:33 UTC · @AiEvolutio58513
+
+> 30 prompts worth saving. One tip that makes all of them better: before you paste a prompt, give ChatGPT 3 lines of context first. Who you are, who it&apos;s for, and what a great result looks like. Same prompt, way less editing. 30 ChatGPT Prompts To Help You Research, Write, Sell, and Grow:
+
+![30 prompts worth saving. One tip that makes all of them better: before you paste a prompt, give ChatGPT 3 lines of context first. Who you are, who it&apos;s for, and what a great result looks like. Sa](../../../../assets/images/2026/11/29/2127093660747751777-1.jpg)
+
+🔗 [View original post](https://x.com/AiEvolutio58513/status/2127093660747751777)
+
+---
+
+### 🕐 17:23 UTC · @AiEvolutio58513
+
+> 30 ChatGPT Prompts To Help You Research, Write, Sell, and Grow:
+
+![30 ChatGPT Prompts To Help You Research, Write, Sell, and Grow:](../../../../assets/images/2026/11/29/2127091129292304655-1.jpg)
+
+🔗 [View original post](https://x.com/ecomchasedimond/status/2127091129292304655)
 
 ---
 
