@@ -168555,5 +168555,19 @@
     "file": "data/posts/2026/11/2026-11-28.jsonl",
     "fingerprint": "4233533905ee370f46bcc74e4b31d10ca1b63d1cfd5d9f534537a89a0e3386ae",
     "media": []
+  },
+  "2126853663989887400": {
+    "account": "simonw",
+    "date": "2026-11-29",
+    "file": "data/posts/2026/11/2026-11-29.jsonl",
+    "fingerprint": "4d17073364ceefa3a46625405730751b0c75c32bd47d4941ce9a697f6239ee9a",
+    "media": []
+  },
+  "2126866304342864292": {
+    "account": "tunguz",
+    "date": "2026-11-29",
+    "file": "data/posts/2026/11/2026-11-29.jsonl",
+    "fingerprint": "e6e6cfeadfa65bd2cbfccbcb3229594fe0ab8448e7eb56f2722d782348adc8bf",
+    "media": []
   }
 }
