@@ -2,7 +2,15 @@
 
 ## 📅 November 29, 2026
 
-> 3 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 13:55 UTC · @tunguz
+
+> It&apos;s happening. Cryptography Incident Review Group https://cirg.org/
+
+🔗 [View original post](https://x.com/tunguz/status/2127038774731559188)
 
 ---
 

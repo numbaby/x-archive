@@ -168936,5 +168936,25 @@
     "file": "data/posts/2026/11/2026-11-29.jsonl",
     "fingerprint": "3381f2bdce97bbc894db174c09cb68167b5da2f44f73c26c027050bf1db332b8",
     "media": []
+  },
+  "2127031686697570590": {
+    "account": "Letstalk246",
+    "date": "2026-11-29",
+    "file": "data/posts/2026/11/2026-11-29.jsonl",
+    "fingerprint": "2c4a95593de12bc5c7026cac47d41a1769184d9fe7f87ac21bc302721dd718fa",
+    "media": [
+      {
+        "local_path": "assets/images/2026/11/29/2127031686697570590-1.jpg",
+        "sha256": "967850578027b2bdb8e892e6934173263c478c6318182383ac9a3b8c2f43ccff",
+        "source_url": "https://pbs.twimg.com/media/HYS8CtXWsAArCOH.jpg?name=orig"
+      }
+    ]
+  },
+  "2127038774731559188": {
+    "account": "tunguz",
+    "date": "2026-11-29",
+    "file": "data/posts/2026/11/2026-11-29.jsonl",
+    "fingerprint": "79f0f702b075707295309e9681fbb6abe614629a5431b8d9815b981564085405",
+    "media": []
   }
 }
