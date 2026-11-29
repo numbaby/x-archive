@@ -169067,6 +169067,13 @@
     "fingerprint": "3aede24bf59c8f2c807ca9ad16afe517ecc0cf42ff4d042935215974bf9c3d50",
     "media": []
   },
+  "2127059693357166704": {
+    "account": "ylecun",
+    "date": "2026-11-29",
+    "file": "data/posts/2026/11/2026-11-29.jsonl",
+    "fingerprint": "f22b1132b66bb9341ece2f34a5d2e79b6db223fd1081da6d11e93e8723e51d2b",
+    "media": []
+  },
   "2127062503507062902": {
     "account": "Letstalk246",
     "date": "2026-11-29",
@@ -169146,6 +169153,13 @@
     "date": "2026-11-29",
     "file": "data/posts/2026/11/2026-11-29.jsonl",
     "fingerprint": "ec49747466f46f7198d28254434baa2c82b132cfc593ce725d2780dc183cfc55",
+    "media": []
+  },
+  "2127083741252030524": {
+    "account": "ylecun",
+    "date": "2026-11-29",
+    "file": "data/posts/2026/11/2026-11-29.jsonl",
+    "fingerprint": "38d6027b7a2edcd1041e024a44640cd42cdeda1df86e04263100f5ac70b4f216",
     "media": []
   },
   "2127083851130585251": {
@@ -169452,6 +169466,46 @@
     "date": "2026-11-29",
     "file": "data/posts/2026/11/2026-11-29.jsonl",
     "fingerprint": "de373522d78ece489ac9507d9aabb7548c74d421235be2874d2ba348b476ab74",
+    "media": []
+  },
+  "2127156067075608708": {
+    "account": "emollick",
+    "date": "2026-11-29",
+    "file": "data/posts/2026/11/2026-11-29.jsonl",
+    "fingerprint": "f682f6581987497a3fd8e5e680ec726bea80c1c40627b8f333272d4f7298f4ea",
+    "media": []
+  },
+  "2127158075937468476": {
+    "account": "Letstalk246",
+    "date": "2026-11-29",
+    "file": "data/posts/2026/11/2026-11-29.jsonl",
+    "fingerprint": "7ae702902ee24251bb973152fdf87dccc6ac83fc7dbf715f0ffa67209e570b69",
+    "media": [
+      {
+        "local_path": "assets/images/2026/11/29/2127158075937468476-1.jpg",
+        "sha256": "37d18f89f5808f4de64610c2dfef6a7162698ed1505fe5e6f8acbcfc9e315de4",
+        "source_url": "https://pbs.twimg.com/media/HYUu_ZVWUAA0wVn.jpg?name=orig"
+      }
+    ]
+  },
+  "2127160325669621890": {
+    "account": "emollick",
+    "date": "2026-11-29",
+    "file": "data/posts/2026/11/2026-11-29.jsonl",
+    "fingerprint": "b5e140d299d688ab47b58a49b2fa38d46be64610d823d88ba2f2ab5ea32c0c51",
+    "media": [
+      {
+        "local_path": "assets/images/2026/11/29/2127160325669621890-1.png",
+        "sha256": "34a9d7e75fd925db4088a73206965be85d9d25dfab16469ad5cc017bf2b54c71",
+        "source_url": "https://pbs.twimg.com/media/HYUw6uSWAAAvQrj.png?name=orig"
+      }
+    ]
+  },
+  "2127160858908217393": {
+    "account": "emollick",
+    "date": "2026-11-29",
+    "file": "data/posts/2026/11/2026-11-29.jsonl",
+    "fingerprint": "4e654926e0c639e45b3087a9e03f3051a2fbd74ad1fa9de35ecfa842f248506d",
     "media": []
   }
 }

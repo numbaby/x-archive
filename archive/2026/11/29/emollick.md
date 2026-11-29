@@ -2,7 +2,33 @@
 
 ## 📅 November 29, 2026
 
-> 7 post(s) archived.
+> 10 post(s) archived.
+
+---
+
+### 🕐 22:00 UTC · @emollick
+
+> To be clear, no one knows whether this will have a practical implication for current security practices, but it likely raises the odds that findings with practical implications may be forthcoming.
+
+🔗 [View original post](https://x.com/emollick/status/2127160858908217393)
+
+---
+
+### 🕐 21:58 UTC · @emollick
+
+> Two years ago.
+
+![Two years ago.](../../../../assets/images/2026/11/29/2127160325669621890-1.png)
+
+🔗 [View original post](https://x.com/emollick/status/2127160325669621890)
+
+---
+
+### 🕐 21:41 UTC · @emollick
+
+> Something like this is what we have been expecting. Anthropic has made a major breakthrough in theoretical cryptanalysis. The results were presented less than two weeks ago, on November 17th, at an invitation-only gathering called the Lattice Frontier Workshop - convened behind closed doors at MIT CSAIL, with NIST’s post-quantum …
+
+🔗 [View original post](https://x.com/emollick/status/2127156067075608708)
 
 ---
 
