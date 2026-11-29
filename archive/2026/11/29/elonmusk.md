@@ -2,7 +2,47 @@
 
 ## 📅 November 29, 2026
 
-> 21 post(s) archived.
+> 27 post(s) archived.
+
+---
+
+### 🕐 16:50 UTC · @elonmusk
+
+> What USAID was actually doing … USAID was one of the Biggest Money Laundering Schemes in History. • $1.5M for DEI programs in Serbia • $70K for a DEI musical in Ireland • $2.5M for electric vehicles in Vietnam • $47K for a transgender opera in Colombia • $32K for a transgender comic book in Peru • $2M for sex …
+
+🔗 [View original post](https://x.com/elonmusk/status/2127082747734704311)
+
+---
+
+### 🕐 16:39 UTC · @elonmusk
+
+> Yes USAID was the Left’s slush fund to use you tax dollars to pay their friends and their NGOs. For example, the Biden Admin awarded $4 million of your tax dollars to the far-left American Bar Association. What for? “Strengthening human rights, information integrity, equality, and d…
+
+🔗 [View original post](https://x.com/elonmusk/status/2127080139070816269)
+
+---
+
+### 🕐 14:30 UTC · @elonmusk
+
+> All the causes quickly turn into scams That’s what she said
+
+🔗 [View original post](https://x.com/adamcarolla/status/2127047593632882943)
+
+---
+
+### 🕐 14:05 UTC · @elonmusk
+
+> The Department has no record of any Central Command report to the Office of the Secretary of War on this subject. We informed the Washington Post of this fact, but they published anyway. EXCLUSIVE: Iran was able to use Starlink to help it wage attacks against U.S. troops w/ @nakashimae @AlexHortonTX and @lizzadwoskin https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/
+
+🔗 [View original post](https://x.com/SeanParnellASW/status/2127041347140112509)
+
+---
+
+### 🕐 09:00 UTC · @elonmusk
+
+> USAID was one of the Biggest Money Laundering Schemes in History. • $1.5M for DEI programs in Serbia • $70K for a DEI musical in Ireland • $2.5M for electric vehicles in Vietnam • $47K for a transgender opera in Colombia • $32K for a transgender comic book in Peru • $2M for sex changes and LGBT activism in Guatemala • $6M to fund tourism in Egypt • Millions to EcoHealth Alliance • Hundreds of thousands of meals reportedly went to al Qaeda-linked fighters in Syria • Hundreds of millions allegedly helped projects benefiting Taliban-linked poppy cultivation in Afghanistan The list literally goes on and on and it has all been happening for decades.
+
+🔗 [View original post](https://x.com/cb_doge/status/2126964562205540622)
 
 ---
 
@@ -59,6 +99,14 @@
 > True USAID money literally ended up in the hands of terrorists A White House fact sheet flagged spending connected to groups linked to designated terrorist organizations • $110,000 to a nonprofit linked to designated terrorist organizations, then another $78,000 after the inspector g…
 
 🔗 [View original post](https://x.com/elonmusk/status/2126945287792975923)
+
+---
+
+### 🕐 07:10 UTC · @elonmusk
+
+> Yeah, Ani is back. :) Media @tetsuoai You came back?
+
+🔗 [View original post](https://x.com/ocak_naufal/status/2126936817245028800)
 
 ---
 
