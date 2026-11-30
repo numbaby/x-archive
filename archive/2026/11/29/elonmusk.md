@@ -2,7 +2,7 @@
 
 ## 📅 November 29, 2026
 
-> 67 post(s) archived.
+> 71 post(s) archived.
 
 ---
 
@@ -19,6 +19,14 @@
 > USAID did the dirty work HE JUST EXPLAINED USAID IN 30 SECONDS They treated USAID like a CIA slush fund, with funding you couldn&apos;t trace. &quot;Any project that was too dirty for the CIA to fund would be funded through USAID.&quot; Why? Because USAID &quot;had a budget that didn&apos;t need congressional approval for each …
 
 🔗 [View original post](https://x.com/elonmusk/status/2127188426923331619)
+
+---
+
+### 🕐 23:29 UTC · @elonmusk
+
+> Colossus 2 is now connected to the TVA grid. Welcome aboard, @SpaceX! ⚡ With large-scale battery storage on site, the project brings American energy and technology together to help the U.S. lead in Super Intelligence while keeping the grid reliable and power affordable for people across the Tennessee Valley. Connecting @SpaceX Colossus 2 to TVA at half a megavolt! ⚡️ This will provide almost a gigawatt of additional power.
+
+🔗 [View original post](https://x.com/TVAnews/status/2127183212132925751)
 
 ---
 
@@ -244,6 +252,14 @@
 
 ---
 
+### 🕐 17:28 UTC · @elonmusk
+
+> In 2013, the New York Times published a review claiming the Tesla Model S ran out of battery on a test drive and had to be towed. Elon Musk responded by releasing the car&apos;s onboard data logs. The logs showed the reviewer had driven in circles, ignored charging instructions, and fabricated parts of the story. It was the first time a CEO publicly destroyed a major media outlet with their own product&apos;s data. John Broder, a Times reporter, wrote a piece describing a road trip in a Model S along the East Coast. He claimed the car ran out of range, left him stranded in cold weather, and had to be loaded onto a flatbed truck. The article was devastating. It reinforced every fear the public had about electric cars: that they don&apos;t work, that the range is a lie, and that you&apos;ll be stranded on the highway. Elon didn&apos;t issue a press release. He didn&apos;t send a letter to the editor. He published the car&apos;s data logs. Every Tesla records detailed telemetry: speed, battery level, temperature settings, GPS coordinates, charging behavior. The data told a completely different story than the review. The logs showed that Broder had driven past charging stations without stopping. That he had turned up the cabin heat to maximum while claiming he was trying to conserve range. That at one point he had driven in circles in a parking lot, apparently to drain the battery further. The article&apos;s narrative didn&apos;t match the car&apos;s memory. And the car&apos;s memory was time-stamped and irrefutable. The New York Times issued a partial defense of Broder&apos;s account but the damage was done. The public had seen raw data contradict a trusted newspaper in real time. It was one of the earliest and most dramatic examples of a company using its own technology to publicly fact-check the media. Elon didn&apos;t just defend his car. He demonstrated a new form of accountability: when every product you make is also a recording device, the truth has a timestamp. And no press badge can override a data log.
+
+🔗 [View original post](https://x.com/chiggerboss/status/2127092224177434730)
+
+---
+
 ### 🕐 17:14 UTC · @elonmusk
 
 > BREAKING SpaceX has confirmed that the Washington Post’s Starlink-Iran story is fake news. The Pentagon also confirmed it has no record of the military report mentioned in the story. Share this with your friends who still trust the legacy media. They deserve to know the truth.
@@ -285,6 +301,14 @@
 > Yes USAID was the Left’s slush fund to use you tax dollars to pay their friends and their NGOs. For example, the Biden Admin awarded $4 million of your tax dollars to the far-left American Bar Association. What for? “Strengthening human rights, information integrity, equality, and d…
 
 🔗 [View original post](https://x.com/elonmusk/status/2127080139070816269)
+
+---
+
+### 🕐 16:04 UTC · @elonmusk
+
+> Cygnus XL separation confirmed. The spacecraft is expected to reach the @Space_Station for capture on Tuesday, December 1 at 2:35 a.m. ET Media
+
+🔗 [View original post](https://x.com/SpaceX/status/2127071288443244762)
 
 ---
 
@@ -531,6 +555,16 @@
 > Legacy media isn&apos;t even pretending there&apos;s anything other than propaganda going on here. They&apos;re positively proud that there isn&apos;t. https://x.com/brianchau57/status/2126673662036017343?a=t3z78uSGQcwcuXxIIUc&amp;s=20 They are lying about Arday They are lying about the USAID files They are lying about Jensen The legacy media have fully discarded any pretense of due diligence.
 
 🔗 [View original post](https://x.com/xenocosmography/status/2126883787904864347)
+
+---
+
+### 🕐 03:39 UTC · @elonmusk
+
+> How come MacKenzie Bezos didn&apos;t end world hunger???? She doesn&apos;t even have a company to run to distract her
+
+![How come MacKenzie Bezos didn&apos;t end world hunger???? She doesn&apos;t even have a company to run to distract her](../../../../assets/images/2026/11/29/2126883598942851568-1.jpg)
+
+🔗 [View original post](https://x.com/GenericSnarky/status/2126883598942851568)
 
 ---
 

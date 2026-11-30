@@ -2,7 +2,23 @@
 
 ## 📅 November 30, 2026
 
-> 3 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 04:58 UTC · @elonmusk
+
+> A classic 😂 Fun fact, Chris Farley intentionally did not tell the other actors that the table was breakable. So those were their true reactions.
+
+🔗 [View original post](https://x.com/elonmusk/status/2127266074580426900)
+
+---
+
+### 🕐 04:32 UTC · @elonmusk
+
+> Falcon 9’s first stage lands on the Of Course I Still Love You droneship Media
+
+🔗 [View original post](https://x.com/SpaceX/status/2127259535353995654)
 
 ---
 
