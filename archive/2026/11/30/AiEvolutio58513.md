@@ -2,7 +2,15 @@
 
 ## 📅 November 30, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 11:00 UTC · @AiEvolutio58513
+
+> Elon Musk says the most ironic outcome is usually the most likely one, then points at the names of AI companies: &quot;How often is the most ironic outcome the most likely? Now look at the names of AI companies.&quot; &quot;Midjourney is not mid. Stability AI is unstable. OpenAI is closed. Anthropic? Misanthropic.&quot; Interested in AI? Follow @AiEvolutio58513 and never fall behind. I track ChatGPT, Claude, and every tool quietly changing how we work and create, then hand you the tested signals. Media Jensen Huang says everything that moves will be robotic, and soon: &quot;Everything that moves will be robotic someday and it will be soon.&quot; &quot;The idea that you&apos;ll be pushing around a lawn mower is already kind of silly.&quot; &quot;Every car is going to be robotic. Humanoid robots, the technol…
+
+🔗 [View original post](https://x.com/AiEvolutio58513/status/2127357083020599540)
 
 ---
 
