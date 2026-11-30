@@ -2,7 +2,17 @@
 
 ## 📅 November 30, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 13:00 UTC · @ylecun
+
+> As grievous as the Trump admin’s policies have been in Iran and Ukraine, it likely does not compare to the death toll that has resulted from the thoughtless cuts to USAID. Please read this powerful piece by @NickKristof if you want to see the terrible damage that has been done to tens of thousands of people around the world. For pennies a day, money from American foreign aid kept children alive in the poorest places on the planet. https://www.nytimes.com/2026/11/28/opinion/elon-musk-usaid-south-sudan.html?unlocked_article_code=1.UVE.v7VR.Sfr8MNJt1_Km&amp;smid=tw-share
+
+![As grievous as the Trump admin’s policies have been in Iran and Ukraine, it likely does not compare to the death toll that has resulted from the thoughtless cuts to USAID. Please read this powerful pi](../../../../assets/images/2026/11/30/2127387307460165853-1.jpg)
+
+🔗 [View original post](https://x.com/stengel/status/2127387307460165853)
 
 ---
 

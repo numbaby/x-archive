@@ -2,7 +2,15 @@
 
 ## 📅 November 30, 2026
 
-> 4 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 20:49 UTC · @swyx
+
+> People gave coding agents the wiring diagram of a fruit fly. Then came Minecraft, Beat Saber, and Bitcoin demos. The map itself took about a decade to build. It covers 166,700 neurons, 125 million synaptic connections, and 11,710 neuron types across one male fruit fly’s brain and nerve cord. 🔬 New Latent Space AI for Science with Viren Jain, who leads connectomics at Google Research. We get into: • How AI and human proofreaders turn electron microscope images into a wiring diagram • Why one reconstruction error can fuse two separate neurons • How a fly figures out which way it’s moving when its head points somewhere else • A Neuroglancer walkthrough of a 3D brain scan • How physically expanding brain tissue lets you see finer details with light • ZAPBench, a forecasting benchmark built from two hours of activity across roughly 70,000 neurons in a larval zebrafish • Whether knowing how neurons are wired helps you predict what fires next • What a mouse brain map could reveal about the appetite circuits that respond to GLP-1 drugs like Ozempic • What a working brain simulation would need to reproduce, and how you’d know it works Watch the full episode on YouTube: https://www.youtube.com/watch?v=wxGF8K5Yk-0 Media
+
+🔗 [View original post](https://x.com/latentspacepod/status/2127505335799910801)
 
 ---
 

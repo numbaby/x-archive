@@ -2,7 +2,15 @@
 
 ## 📅 November 30, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 20:31 UTC · @dair_ai
+
+> Great paper on how test-time compute scales better with agent teams. If you are looking to understand how you can better scale with agent swarms, I think this is a great paper on the topic. It argues that test-time compute scales better with parallel agents, which, imo, is still largely underexplored. There is also a lot of debate about whether t…
+
+🔗 [View original post](https://x.com/dair_ai/status/2127500899421655428)
 
 ---
 
