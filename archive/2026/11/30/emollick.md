@@ -2,7 +2,23 @@
 
 ## 📅 November 30, 2026
 
-> 1 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 17:25 UTC · @emollick
+
+> Really fun time for now, however.
+
+🔗 [View original post](https://x.com/emollick/status/2127453860646330555)
+
+---
+
+### 🕐 17:24 UTC · @emollick
+
+> We are at a point in AI where it can&apos;t spontaneously do interesting work in many fields but where it is very capable of profoundly interesting work in many fields if directed by a human with a good taste &amp; deep knowledge for what is interesting Unclear how long this period lasts
+
+🔗 [View original post](https://x.com/emollick/status/2127453677564633090)
 
 ---
 

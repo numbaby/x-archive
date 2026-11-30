@@ -2,7 +2,33 @@
 
 ## 📅 November 30, 2026
 
-> 7 post(s) archived.
+> 10 post(s) archived.
+
+---
+
+### 🕐 18:00 UTC · @_akhaliq
+
+> Truffle¹: A computer shaped by you It connects to everything you use, and every night it dreams, training its own model on your day. Order now at https://truffle.net Media
+
+🔗 [View original post](https://x.com/itsalltruffles/status/2127462674107859063)
+
+---
+
+### 🕐 17:33 UTC · @_akhaliq
+
+> NVIDIA just released CodonFM on Hugging Face A 5B RNA foundation model that reads mRNA at codon resolution, capturing signals most protein models discard. https://huggingface.co/nvidia/CodonFM-Encodon-5B-v1
+
+![NVIDIA just released CodonFM on Hugging Face A 5B RNA foundation model that reads mRNA at codon resolution, capturing signals most protein models discard. https://huggingface.co/nvidia/CodonFM-Encodon](../../../../assets/images/2026/11/30/2127455876663382224-1.jpg)
+
+🔗 [View original post](https://x.com/HuggingPapers/status/2127455876663382224)
+
+---
+
+### 🕐 17:28 UTC · @_akhaliq
+
+> Thrilled to announce Cortex, our first model at @EmboAI! 🧠🚀 Cortex is the world&apos;s largest humanoid brain. It controls humanoids to perform long-horizon tasks through motor actions. Media
+
+🔗 [View original post](https://x.com/danijar/status/2127454824325410938)
 
 ---
 

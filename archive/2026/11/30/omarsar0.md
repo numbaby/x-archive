@@ -2,7 +2,31 @@
 
 ## 📅 November 30, 2026
 
-> 3 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 18:04 UTC · @omarsar0
+
+> I like this direction as it focuses heavily on reliability and monitoring. As coding agents use more developer tools, teams need to know where they get stuck. @lightsagehq says agents failed in 44% of 71,746 runs. It helps teams find those failures and get specific fixes. Your next user isn&apos;t human. We ran coding agents on developer tools 71,746 times. They failed 44% of the time. Today we&apos;re launching @lightsagehq: see where agents fail on your product, and get the exact fix.
+
+🔗 [View original post](https://x.com/omarsar0/status/2127463815587492328)
+
+---
+
+### 🕐 17:20 UTC · @omarsar0
+
+> Nobody wants a stranger piloting a robot inside their mom&apos;s house. Care at home is the most important problem home robots can solve, but it only works with autonomy people can trust. Rhem is building Rhosie around that idea. I think it&apos;s the right bet. Companies are selling human labor disguised as robots. Meet Rhosie, the world&apos;s first autonomous care robot. If a human ever pilots Rhosie, she&apos;s yours for free.
+
+🔗 [View original post](https://x.com/omarsar0/status/2127452615319445765)
+
+---
+
+### 🕐 16:59 UTC · @omarsar0
+
+> Verification is all you need! I find it refreshing to see more focus on software robustness through formal verification. In the age of agents, it makes sense that many codebases are porting to Rust. But the language shouldn&apos;t matter; a lot needs rewriting now. In between meals and football games, I found time for a personal project this Thanksgiving - a programming language designed for agent-written software, named Truss https://github.com/finiteloop/truss. Traditional programming languages were designed for the ergonomics of human a…
+
+🔗 [View original post](https://x.com/omarsar0/status/2127447408451965369)
 
 ---
 
