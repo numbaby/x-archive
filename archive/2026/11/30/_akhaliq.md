@@ -2,7 +2,25 @@
 
 ## 📅 November 30, 2026
 
-> 5 post(s) archived.
+> 7 post(s) archived.
+
+---
+
+### 🕐 14:32 UTC · @_akhaliq
+
+> Mistral just released a high-resolution fine-grained classification benchmark on Hugging Face It tests whether vision models can resolve tiny details in large images, not just broad scene semantics.
+
+![Mistral just released a high-resolution fine-grained classification benchmark on Hugging Face It tests whether vision models can resolve tiny details in large images, not just broad scene semantics.](../../../../assets/images/2026/11/30/2127410523138314732-1.jpg)
+
+🔗 [View original post](https://x.com/HuggingPapers/status/2127410523138314732)
+
+---
+
+### 🕐 14:03 UTC · @_akhaliq
+
+> Four years ago today, ChatGPT launched, and AI started reading everything we type. Today we’re releasing Bel-0, a research preview of the first end-to-end encrypted LLM. Your prompt and the answer stay encrypted the entire time, even while the model works on them. Nobody but you can read them. Not us, not the cloud. Try it in your browser: http://bel.belfortlabs.com Media
+
+🔗 [View original post](https://x.com/laurensdp/status/2127403163921899857)
 
 ---
 
