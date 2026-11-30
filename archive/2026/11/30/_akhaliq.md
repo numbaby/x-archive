@@ -2,7 +2,17 @@
 
 ## 📅 November 30, 2026
 
-> 13 post(s) archived.
+> 14 post(s) archived.
+
+---
+
+### 🕐 21:21 UTC · @_akhaliq
+
+> Thanks @_akhaliq for sharing! 🌐 https://nvlabs.github.io/LongLive/Agentic-LongLive/ 💻 https://github.com/NVlabs/LongLive/tree/main/Agentic-LongLive Agentic LongLive Asynchronous Agentic Memory for Long Video Generation paper: https://huggingface.co/papers/2611.34907
+
+![Thanks @_akhaliq for sharing! 🌐 https://nvlabs.github.io/LongLive/Agentic-LongLive/ 💻 https://github.com/NVlabs/LongLive/tree/main/Agentic-LongLive Agentic LongLive Asynchronous Agentic Memory for Lon](../../../../assets/images/2026/11/30/2127513448775041278-1.jpg)
+
+🔗 [View original post](https://x.com/ShaotengLiu/status/2127513448775041278)
 
 ---
 

@@ -2,7 +2,17 @@
 
 ## 📅 November 30, 2026
 
-> 3 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 22:21 UTC · @emollick
+
+> I wrote about the biggest gap in using AI in firms: it is primarily a single-player experience in a world of organizations that are built around groups of people working together. There are a few ways to solve the problem of multiplayer, with pros &amp; cons. https://www.oneusefulthing.org/p/the-organizational-ai-gap
+
+![I wrote about the biggest gap in using AI in firms: it is primarily a single-player experience in a world of organizations that are built around groups of people working together. There are a few ways](../../../../assets/images/2026/11/30/2127528579454107995-1.jpg)
+
+🔗 [View original post](https://x.com/emollick/status/2127528579454107995)
 
 ---
 
