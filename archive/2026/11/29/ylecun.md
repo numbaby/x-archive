@@ -2,7 +2,17 @@
 
 ## 📅 November 29, 2026
 
-> 6 post(s) archived.
+> 7 post(s) archived.
+
+---
+
+### 🕐 23:48 UTC · @ylecun
+
+> I&apos;m baffled by @elonmusk&apos;s insistence that no one died because of his aid cuts. One more study just released shows that aid cuts increased deaths of people on ARV&apos;s by 26% in just the first year: https://www.nber.org/papers/w36054 Mountains of evidence like that. Elon Musk insists that no one died after he slashed humanitarian aid. So I went to the field in South Sudan -- where the cuts left one clinic I visited with no antibiotics, no running water, no aspirin, no hand sanitizer -- and found the graveyards filling because of his reckles…
+
+![I&apos;m baffled by @elonmusk&apos;s insistence that no one died because of his aid cuts. One more study just released shows that aid cuts increased deaths of people on ARV&apos;s by 26% in just the f](../../../../assets/images/2026/11/29/2127187929751843126-1.jpg)
+
+🔗 [View original post](https://x.com/NickKristof/status/2127187929751843126)
 
 ---
 
