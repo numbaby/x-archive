@@ -2,7 +2,17 @@
 
 ## 📅 November 29, 2026
 
-> 13 post(s) archived.
+> 14 post(s) archived.
+
+---
+
+### 🕐 23:55 UTC · @tunguz
+
+> College Majors Hardness vs. Their Career Payout
+
+![College Majors Hardness vs. Their Career Payout](../../../../assets/images/2026/11/29/2127189854001758633-1.jpg)
+
+🔗 [View original post](https://x.com/tunguz/status/2127189854001758633)
 
 ---
 

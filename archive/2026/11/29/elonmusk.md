@@ -2,7 +2,23 @@
 
 ## 📅 November 29, 2026
 
-> 60 post(s) archived.
+> 67 post(s) archived.
+
+---
+
+### 🕐 23:54 UTC · @elonmusk
+
+> True The haters will deny it, and the media will ignore it, but this is 100% true. The original sin experiment that kicked it all off was the 2015 collaboration between the Wuhan lab and Ralph Baric, in which they engineered a SARS coronavirus to make it capable of infecting humans. …
+
+🔗 [View original post](https://x.com/elonmusk/status/2127189476095262942)
+
+---
+
+### 🕐 23:50 UTC · @elonmusk
+
+> USAID did the dirty work HE JUST EXPLAINED USAID IN 30 SECONDS They treated USAID like a CIA slush fund, with funding you couldn&apos;t trace. &quot;Any project that was too dirty for the CIA to fund would be funded through USAID.&quot; Why? Because USAID &quot;had a budget that didn&apos;t need congressional approval for each …
+
+🔗 [View original post](https://x.com/elonmusk/status/2127188426923331619)
 
 ---
 
@@ -19,6 +35,14 @@
 > Wanna know how USAID — the biggest money laundering scam in U.S. history — worked? Tens of billions of taxpayer dollars were sent to USAID. They then contracted and subcontracted to Leftist NGOs and friends of Democrats. This is where the radical programming comes in — think Guatemalan sex changes, DEI programs around the world and Censorship operations. On top of this insanity NGO execs got rich and donated money back to Democrat politicians while taxpayers are left holding the bag. It’s infuriating, yet Democrats have said they want to supercharge this in January. The grift has to stop. No more. Media
 
 🔗 [View original post](https://x.com/Eric_Schmitt/status/2127176960287944975)
+
+---
+
+### 🕐 22:37 UTC · @elonmusk
+
+> This project has also made me realize how astronomers are so not nearly pumped about Starship enough. We’re going to the most insane fucking telescopes soon! Imagine giant constellations of mirrors. I’m so excited. Read in Scientific American about @joshuawolk @LukeFarritor and I’s potential discovery of a new dwarf planet in our solar system!
+
+🔗 [View original post](https://x.com/willdepue/status/2127170096758206829)
 
 ---
 
@@ -69,6 +93,14 @@
 ![😂 Connecting @SpaceX Colossus 2 to TVA at half a megavolt! ⚡️ This will provide almost a gigawatt of additional power.](../../../../assets/images/2026/11/29/2127136700820238827-1.jpg)
 
 🔗 [View original post](https://x.com/elonmusk/status/2127136700820238827)
+
+---
+
+### 🕐 20:20 UTC · @elonmusk
+
+> Media
+
+🔗 [View original post](https://x.com/alananewhouse/status/2127135695940509738)
 
 ---
 
@@ -127,6 +159,16 @@
 ![Ben Hu, the Wuhan Institute of Virology scientist US officials reportedly identified as one of the first people sick with COVID-19, was named on $44 million in grants from Fauci&apos;s NIAID and USAID](../../../../assets/images/2026/11/29/2127104198395445718-1.jpg)
 
 🔗 [View original post](https://x.com/KanekoaTheGreat/status/2127104198395445718)
+
+---
+
+### 🕐 18:13 UTC · @elonmusk
+
+> Falcon 9 launches its fifth @northropgrumman Cygnus cargo mission to the @Space_Station
+
+![Falcon 9 launches its fifth @northropgrumman Cygnus cargo mission to the @Space_Station](../../../../assets/images/2026/11/29/2127103736019566868-1.jpg)
+
+🔗 [View original post](https://x.com/SpaceX/status/2127103736019566868)
 
 ---
 
@@ -243,6 +285,22 @@
 > Yes USAID was the Left’s slush fund to use you tax dollars to pay their friends and their NGOs. For example, the Biden Admin awarded $4 million of your tax dollars to the far-left American Bar Association. What for? “Strengthening human rights, information integrity, equality, and d…
 
 🔗 [View original post](https://x.com/elonmusk/status/2127080139070816269)
+
+---
+
+### 🕐 15:55 UTC · @elonmusk
+
+> Falcon 9’s first stage lands at LZ-40 Media
+
+🔗 [View original post](https://x.com/SpaceX/status/2127069024223703375)
+
+---
+
+### 🕐 14:47 UTC · @elonmusk
+
+> Joe Rogan just DESTROYED Bono, the Gates-funded salesman for USAID. Bono, crying for USAID: &quot;300,000 people have already died&quot; from the cuts. In the same breath he admits &quot;it&apos;s not proven.&quot; Rogan: &quot;For sure, it was a money laundering operation. For sure there was no oversight, for sure billions of dollars are missing.&quot; Here&apos;s the bomb. Bono&apos;s ONE campaign is bankrolled by Bill and Melinda Gates. ONE&apos;s own 2020 report brags that it pushed Congress and Biden into &quot;the largest 12-month increase in foreign aid spending,&quot; $11.5 billion. It flooded USAID officials with 700+ letters. And Bono&apos;s friend of 20 years, Gayle Smith, ran the agency. Gates money funds the lobby. The lobby pushes your tax dollars into USAID. Bono sells it on stage. The media calls him a humanitarian. Rogan called it what it was. Once awake, always awake. Media
+
+🔗 [View original post](https://x.com/thewakeninq/status/2127051949916704831)
 
 ---
 

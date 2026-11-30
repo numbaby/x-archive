@@ -2,7 +2,15 @@
 
 ## 📅 November 29, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 23:30 UTC · @simonw
+
+> &quot;These tools are giving me jetpacks. You’d have thought they’d be making my work easier. I’m finding the exact opposite. I&apos;ve never felt so challenged intellectually, and I am working so much harder now. Just everything is difficult. And I realized it&apos;s because all of the easy stuff is done. To use a term that LLMs love, all of the decisions I make are now load-bearing decisions. All that is left is the hard stuff. It’s exhausting.&quot; @simonw Media Simon Willison (@simonw) has been a software engineer for 27 years. In the last 6 months, 98% of his code was written by AI. Yet he’s never worked harder—or felt more intellectually exhausted. In his second visit to the podcast, we discuss: 🔸 &quot;Deep Blue&quot;: the existential angst …
+
+🔗 [View original post](https://x.com/lennysan/status/2127183361907245554)
 
 ---
 
