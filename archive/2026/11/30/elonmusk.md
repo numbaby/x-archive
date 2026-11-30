@@ -2,7 +2,39 @@
 
 ## 📅 November 30, 2026
 
-> 6 post(s) archived.
+> 11 post(s) archived.
+
+---
+
+### 🕐 07:34 UTC · @elonmusk
+
+> BREAKING: Air New Zealand just posted this video to announce FREE Starlink Wi-Fi across its entire jet fleet! 🇳🇿 Domestic rollout starts early 2027, international jets follow mid-2027, with all jets connected by the end of 2028. Another big win for Starlink. Media
+
+🔗 [View original post](https://x.com/cb_doge/status/2127305184238096428)
+
+---
+
+### 🕐 07:24 UTC · @elonmusk
+
+> My kid suddenly asked, “What’s viral today on X?” In that instant, the Twitter I knew felt prehistoric. For this generation, X isn’t just another app. It is the era of the singularity.
+
+🔗 [View original post](https://x.com/yunta_tsai/status/2127302681614327843)
+
+---
+
+### 🕐 06:52 UTC · @elonmusk
+
+> Hire Grok @Bot Since I’ve been using agents for past few months, specifically @bot, I essentially stopped checking my Gmail (I used to check it hourly). I have agents set to flag and alert me to important things and mark as read and file unimportant things (&gt;95% of email). I have it give me su…
+
+🔗 [View original post](https://x.com/elonmusk/status/2127294666638839825)
+
+---
+
+### 🕐 05:57 UTC · @elonmusk
+
+> My Optimus dream. A single drone shot. Over a seemingly real neighborhood. Looks like mine and yours, but might be on the back lot at Universal Studios. It ducks into a kid&apos;s bedroom where he is playing an Optimus. Ducks out of bedroom and heads into kitchen, where one is making dinner. And into garage where it is helping someone rebuild an old Harley. Out into the street where one is playing football with his other son. Down the street and you see one collecting fruit off of one of the trees. And another is using a leaf blower to collect leaves into a pile. Continuing down the street, it sees one hop out of a Cybercab and deliver a package. Across the street another Cybercab is delivering dinner. And through the window of another house, where a team is cleaning up the bedroom. In the dining room several are serving a party. One is making exotic drinks for guests, like we saw at WeRobot two years ago. A dance team is entertaining a crowd out back. Drone shot continues over the houses into a commercial zone, where it dives into a martial arts studio where a team of them are teaching kids how to perform a judo throw. Out the front door and into another, a music store, where Optimus is playing guitar and drums urging you to come in and add your skill. After a few seconds of that, the drone continues down the street to a factory, where it flies through a door and reveals a whole factory of Optimus helping a team of humans build transformers for datacenters. Or something similarly complex to build. Then the dream ends and the screen says &quot;$100 an hour starting in late 2027.&quot; Then I realize that the cost of a $30,000 robot is only a couple of dollars per hour. So the dream gets bigger. Hey @elonmusk I bet you have Neuralink hooked up in your dreams. Like thinking &quot;I&apos;d like to have a Diet Coke&quot; and an Optimus brings one over. Worth $10 an hour? It certainly would be to show off to my family for a few hours a week. Hey @Bot can you burn some tokens and make this movie for me? It’s probably not the overall meta, but I will try Trample. Will play with an early beta version of Groktimus and livestream (this could be embarrassing btw). Groktimus uses only video inputs and keyboard/mouse outputs. Next year, Optimus will be able to play video games in real…
+
+🔗 [View original post](https://x.com/Scobleizer/status/2127280735530975305)
 
 ---
 
@@ -19,6 +51,16 @@
 > Falcon 9’s first stage lands on the Of Course I Still Love You droneship Media
 
 🔗 [View original post](https://x.com/SpaceX/status/2127259535353995654)
+
+---
+
+### 🕐 04:28 UTC · @elonmusk
+
+> Starlink already connects 100% of rural schools in Mexico’s Tamaulipas state, while the ~700 schools still waiting for internet are ALL in urban areas 🇲🇽 Here&apos;s where the state&apos;s school internet rollout stands: • Rural schools — 100% connected through Starlink across all 43 municipalities • February 2024 — Program launched to connect 1,365 rural schools across 40 municipalities • Urban schools still waiting — Around 700 • January 2027 — Target for 100% statewide school connectivity • 3,000 tablets to be rotated among schools for online math and reading The remote rural classrooms that are usually the last to get internet already have high-speed access, while hundreds of city schools are still waiting Starlink has eliminated the geographical disadvantage for rural schools across an entire Mexican state, bringing students online without having to wait for traditional internet infrastructure to reach them
+
+![Starlink already connects 100% of rural schools in Mexico’s Tamaulipas state, while the ~700 schools still waiting for internet are ALL in urban areas 🇲🇽 Here&apos;s where the state&apos;s school inte](../../../../assets/images/2026/11/30/2127258488296571318-1.jpg)
+
+🔗 [View original post](https://x.com/XFreeze/status/2127258488296571318)
 
 ---
 

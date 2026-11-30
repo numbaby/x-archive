@@ -2,7 +2,23 @@
 
 ## 📅 November 30, 2026
 
-> 1 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 06:01 UTC · @swyx
+
+> ii dont have to establish my pro ai credentials here, AND i know “the street” is too bearish, but it is their job to do the math. “past predicts future” charts are childish, ignorant and you can do/deserve better https://en.wikipedia.org/wiki/Minsky_moment talk to a finance guy for 2 seconds
+
+🔗 [View original post](https://x.com/swyx/status/2127281826184265814)
+
+---
+
+### 🕐 04:47 UTC · @swyx
+
+> wild As of yesterday, Google seems to have the largest share of spend on OpenRouter. This is the third frontier lab leadership change since the summer, and a really impressive come-from-behind on @GoogleDeepMind&apos;s part.
+
+🔗 [View original post](https://x.com/swyx/status/2127263202841182681)
 
 ---
 
