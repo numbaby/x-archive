@@ -2,7 +2,25 @@
 
 ## 📅 November 30, 2026
 
-> 1 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 01:42 UTC · @elonmusk
+
+> Grok Bot likes every story and post it sees on Facebook, Instagram, and LinkedIn on my behalf. Now I can delete those apps from my phone and stop them from tracking me. All my friends and I are happy and satisfied.
+
+🔗 [View original post](https://x.com/satofishi/status/2127216632137470384)
+
+---
+
+### 🕐 01:20 UTC · @elonmusk
+
+> There are 125,361 emails between USAID and EcoHealth Alliance. Does Congress really want the White House to post every single one?
+
+![There are 125,361 emails between USAID and EcoHealth Alliance. Does Congress really want the White House to post every single one?](../../../../assets/images/2026/11/30/2127211063334584644-1.jpg)
+
+🔗 [View original post](https://x.com/MikeBenzCyber/status/2127211063334584644)
 
 ---
 
