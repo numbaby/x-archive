@@ -2,7 +2,15 @@
 
 ## 📅 November 30, 2026
 
-> 13 post(s) archived.
+> 14 post(s) archived.
+
+---
+
+### 🕐 21:47 UTC · @tunguz
+
+> Awesome! It’s a very early prototype, but I have the Apple Neural Engine running on bare metal - no macOS, no Linux, just ARM64 assembly code. Many interesting experiments still in progress but I wanted to get this live for others to experiment with. https://github.com/joshuaswarren/ane-…
+
+🔗 [View original post](https://x.com/tunguz/status/2127519795663065148)
 
 ---
 
