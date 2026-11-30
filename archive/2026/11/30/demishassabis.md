@@ -2,7 +2,17 @@
 
 ## 📅 November 30, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 16:37 UTC · @demishassabis
+
+> Yesterday, OpenRouter users spent more on models from Google than from Anthropic for the first time in 2026. Google was also the top model maker by total spend across the platform. If you&apos;d like to try Gemini 4 Neon, you can get started here: https://openrouter.ai/google/gemini-4-neon
+
+![Yesterday, OpenRouter users spent more on models from Google than from Anthropic for the first time in 2026. Google was also the top model maker by total spend across the platform. If you&apos;d like ](../../../../assets/images/2026/11/30/2127441848339988867-1.png)
+
+🔗 [View original post](https://x.com/OpenRouter/status/2127441848339988867)
 
 ---
 

@@ -2,7 +2,15 @@
 
 ## 📅 November 30, 2026
 
-> 3 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 19:22 UTC · @sama
+
+> It&apos;s been 4 years since the most ridiculous night of my life. Happy birthday @ChatGPT ! A year ago today, I signed up to be on call for this low key research preview that we were demoing to the world. We built and shipped the product in about 8 days. Nobody, and I mean nobody could have predicted how the world was going to change. Here are some screenshots from a c…
+
+🔗 [View original post](https://x.com/arunv30/status/2127483430384583143)
 
 ---
 
@@ -29,5 +37,13 @@
 ![We need limits on how smart superintelligence can get relative to people; these limits can increase over time as confidence in safety measures increases and as human capabilities grow. We need this be](../../../../assets/images/2026/11/30/2127475421830852976-1.jpg)
 
 🔗 [View original post](https://x.com/sama/status/2127475421830852976)
+
+---
+
+### 🕐 05:36 UTC · @sama
+
+> there are so many mundane moments of profound joy while raising a child. the first time our baby walked independently around the local grocery store the ladies who work there clapped for her and shed some tears with us you make a new person and so many people join you in fiercely loving them. just another everyday moment that will stay with me for the rest of my life
+
+🔗 [View original post](https://x.com/michpokrass/status/2127275605356126252)
 
 ---

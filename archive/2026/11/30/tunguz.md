@@ -2,7 +2,15 @@
 
 ## 📅 November 30, 2026
 
-> 12 post(s) archived.
+> 13 post(s) archived.
+
+---
+
+### 🕐 20:17 UTC · @tunguz
+
+> All Scotsmen look the same. 🇬🇧 In 2015, a Scottish man named Neil Douglas boarded a flight to Ireland and found a stranger sitting in his assigned seat. When the man looked up, Neil couldn’t believe his eyes. The man who was sitting in his seat was almost the exact mirror image of himself. Both men had t…
+
+🔗 [View original post](https://x.com/tunguz/status/2127497377263370263)
 
 ---
 

@@ -2,7 +2,33 @@
 
 ## 📅 November 30, 2026
 
-> 10 post(s) archived.
+> 13 post(s) archived.
+
+---
+
+### 🕐 19:59 UTC · @_akhaliq
+
+> Agentic LongLive Asynchronous Agentic Memory for Long Video Generation paper: https://huggingface.co/papers/2611.34907 Media
+
+🔗 [View original post](https://x.com/_akhaliq/status/2127492766620139744)
+
+---
+
+### 🕐 19:54 UTC · @_akhaliq
+
+> Replay, Don&apos;t Resample Off-Policy Consolidation of Long-Horizon RL Experts paper: https://huggingface.co/papers/2611.24059
+
+![Replay, Don&apos;t Resample Off-Policy Consolidation of Long-Horizon RL Experts paper: https://huggingface.co/papers/2611.24059](../../../../assets/images/2026/11/30/2127491410987499589-1.png)
+
+🔗 [View original post](https://x.com/_akhaliq/status/2127491410987499589)
+
+---
+
+### 🕐 19:51 UTC · @_akhaliq
+
+> VideoCoS When Do Executable World States Help Video Reasoning and Generation? paper: https://huggingface.co/papers/2611.35375 Media
+
+🔗 [View original post](https://x.com/_akhaliq/status/2127490797729980637)
 
 ---
 
