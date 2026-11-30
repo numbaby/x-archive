@@ -2,7 +2,23 @@
 
 ## 📅 November 30, 2026
 
-> 11 post(s) archived.
+> 13 post(s) archived.
+
+---
+
+### 🕐 15:43 UTC · @elonmusk
+
+> Starlink saves lives Starlink helped rescue a couple stranded at sea after their yacht’s engine failed. ♥️ Fred, 67, and Caroline, 65, were aboard Mustang Sally when engine trouble left them drifting between Venezuela and Trinidad and Tobago, struggling to reach safety. There was no mobile signal. U…
+
+🔗 [View original post](https://x.com/elonmusk/status/2127428344585114036)
+
+---
+
+### 🕐 15:40 UTC · @elonmusk
+
+> USAID caused great harm in Africa Everyone is finally following the USAID money. Africans have been asking where it goes for decades. In 2014 I was part of Poverty, Inc. (@PovertyINC), a documentary about what aid actually does on the ground, and it holds up even better today. Billions in aid never made it to th…
+
+🔗 [View original post](https://x.com/elonmusk/status/2127427450988892245)
 
 ---
 

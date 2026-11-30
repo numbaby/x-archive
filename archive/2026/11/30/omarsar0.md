@@ -2,7 +2,15 @@
 
 ## 📅 November 30, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 15:49 UTC · @omarsar0
+
+> What does an AI agent actually do when you give it a research problem, a working solution, and up to 12 hours to experiment? REE is a benchmark that lets you follow those decisions. On one time-series task, GPT-6.1 Sol beat the expert method within an hour. Its biggest gain came hours later, when it noticed that some values kept repeating. Comparing the jumps between those values helped lift its score on unseen data from 35.8 to 54.6. Can AI agents already beat human expert methods on real research problems?​ Today we’re releasing REE, a Scientific Research Entrance Exam for AI Agents. It covers 100 open-ended problems across 23 scientific domains. Agents start with a working solution and have up to 12 hours …
+
+🔗 [View original post](https://x.com/omarsar0/status/2127429725228241114)
 
 ---
 

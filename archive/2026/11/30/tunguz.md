@@ -2,7 +2,41 @@
 
 ## 📅 November 30, 2026
 
-> 5 post(s) archived.
+> 9 post(s) archived.
+
+---
+
+### 🕐 15:40 UTC · @tunguz
+
+> RIP Internet. The Internet is officially dead, killed by AI.
+
+🔗 [View original post](https://x.com/tunguz/status/2127427654743921106)
+
+---
+
+### 🕐 15:35 UTC · @tunguz
+
+> Nope, they have not learned anything. Burn it all down and start over. Jesus Christ.
+
+🔗 [View original post](https://x.com/tunguz/status/2127426238067441844)
+
+---
+
+### 🕐 15:28 UTC · @tunguz
+
+> 😭😭😭
+
+![😭😭😭](../../../../assets/images/2026/11/30/2127424541672767963-1.jpg)
+
+🔗 [View original post](https://x.com/tunguz/status/2127424541672767963)
+
+---
+
+### 🕐 14:23 UTC · @tunguz
+
+> INT8 is all you need. 1/ Emulating double-precision matrix multiplication on an NVIDIA B300 runs 83x faster than running it natively. The gap is mostly silicon: native FP64 throughput on B300 was cut to 1.4 TFLOP/s, while low precision hits 15 PFLOP/s. 🧵
+
+🔗 [View original post](https://x.com/tunguz/status/2127408101015842900)
 
 ---
 
