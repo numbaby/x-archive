@@ -2,7 +2,23 @@
 
 ## 📅 November 30, 2026
 
-> 2 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 13:03 UTC · @AiEvolutio58513
+
+> Elon Musk explains why he sets deadlines he knows he&apos;ll miss half the time: &quot;I generally actually try to aim for a deadline that I at least think is at the 50th percentile.&quot; &quot;So it&apos;s not like an impossible deadline, but it&apos;s the most aggressive deadline I can think of that could be achieved with 50% probability, which means that it&apos;ll be late half the time.&quot; &quot;If you said we&apos;re going to do something in like five years, which to me is like infinity time, it will expand to fully available schedule and it&apos;ll take five years.&quot; Interested in AI? Follow @AiEvolutio58513 and never fall behind. I track ChatGPT, Claude, and every tool quietly changing how we work and create, then hand you the tested signals. Media
+
+🔗 [View original post](https://x.com/AiEvolutio58513/status/2127388088242786548)
+
+---
+
+### 🕐 13:01 UTC · @AiEvolutio58513
+
+> Mark Zuckerberg says the idea that AI will replace people&apos;s jobs is &quot;the wrong mental model&quot;: &quot;There&apos;s the version of this where like everyone at your company just gets a ton more leverage.&quot; &quot;Maybe now if you could have a voice AI that could answer 90% of people&apos;s questions... maybe now it makes sense to go hire the people to go answer the other 10% of questions that the AI can&apos;t.&quot; &quot;You&apos;re just getting this like 10x leverage and it&apos;s just super super powerful.&quot; Interested in AI? Follow @AiEvolutio58513 and never fall behind. I track ChatGPT, Claude, and every tool quietly changing how we work and create, then hand you the tested signals. Media Sam Altman takes a shot at AI leaders who warn there&apos;s a 25% chance AI destroys the world: &quot;A lot of people building AI, you know, have been off saying there&apos;s a 25% chance we&apos;re going to destroy the world and yet we&apos;re going to race ahead to do it because otherwise those bad gu…
+
+🔗 [View original post](https://x.com/AiEvolutio58513/status/2127387502613008565)
 
 ---
 

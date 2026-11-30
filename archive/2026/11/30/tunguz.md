@@ -2,7 +2,15 @@
 
 ## 📅 November 30, 2026
 
-> 4 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 13:40 UTC · @tunguz
+
+> We just launched Metal Arrow - our most ambitious project to date. We are going to accelerate the living daylights out of DataFrame libraries on Apple Silicon! A two-column pandas sort went from 8.74 seconds to 129 milliseconds. On that same M4 Max, with 16.8 million rows, a left join ran 14.1× as fast as stock pandas, and counting rows per customer ran 8.9× as fast. 2/4
+
+🔗 [View original post](https://x.com/tunguz/status/2127397483768680951)
 
 ---
 
