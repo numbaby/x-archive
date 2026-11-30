@@ -2,7 +2,23 @@
 
 ## 📅 November 30, 2026
 
-> 13 post(s) archived.
+> 17 post(s) archived.
+
+---
+
+### 🕐 16:56 UTC · @elonmusk
+
+> True, we were offered eminent domain and declined to use it or apply pressure tactics to homeowners to sell SpaceX bought an entire village in south Texas to build a spaceport. They offered every resident a buyout. Most people took the money and left. A few refused. And the way Elon handled the holdouts says something about him that most people wouldn&apos;t expect. Boca Chica Village was …
+
+🔗 [View original post](https://x.com/elonmusk/status/2127446558535028880)
+
+---
+
+### 🕐 16:51 UTC · @elonmusk
+
+> USAID sent $2.5B of your money to the Taliban WOW 🚨 After the Taliban took over Afghanistan in August 2021, USAID kept the money flowing. USAID sent $2.5 BILLION of our tax money from 2022-2024 to the Taliban USAID actually sent MORE to Taliban-run Afghanistan in 2023 ($1.09 billion) than in 2021, the year before the takeo…
+
+🔗 [View original post](https://x.com/elonmusk/status/2127445477880979782)
 
 ---
 
@@ -19,6 +35,26 @@
 > USAID caused great harm in Africa Everyone is finally following the USAID money. Africans have been asking where it goes for decades. In 2014 I was part of Poverty, Inc. (@PovertyINC), a documentary about what aid actually does on the ground, and it holds up even better today. Billions in aid never made it to th…
 
 🔗 [View original post](https://x.com/elonmusk/status/2127427450988892245)
+
+---
+
+### 🕐 15:07 UTC · @elonmusk
+
+> USAID literally funneled American taxpayer money into coronavirus research at the Wuhan Institute of Virology right before COVID-19 shut down the entire planet In its own May 6, 2021 letter, USAID admitted $1.1 million of your money flowed through EcoHealth Alliance straight into the Wuhan lab between 2009 and 2019 A federal investigation then exposed massive oversight failures around EcoHealth Alliance Today, the FBI, the Department of Energy, and the CIA all assess a lab-related origin for COVID-19, a pandemic that has killed over 7.1 million people worldwide American taxpayers were forced to bankroll coronavirus research at a Chinese lab with broken oversight, millions died, and anyone who asked questions was smeared as a conspiracy theorist USAID hid behind &quot;humanitarian aid&quot; while funding this. Shutting it down was the bare minimum
+
+![USAID literally funneled American taxpayer money into coronavirus research at the Wuhan Institute of Virology right before COVID-19 shut down the entire planet In its own May 6, 2021 letter, USAID adm](../../../../assets/images/2026/11/30/2127419252504510921-1.jpg)
+
+🔗 [View original post](https://x.com/XFreeze/status/2127419252504510921)
+
+---
+
+### 🕐 13:55 UTC · @elonmusk
+
+> Tesla continues to dominate Spain&apos;s fully electric car rankings, securing both the #1 and #2 spots in 2026 🇪🇸 Spain&apos;s best-selling EVs from January 1 through November 26, including their starting prices: • #1 Tesla Model 3 — 11,664 | €36,990 • #2 Tesla Model Y — 6,073 | €40,990 • #3 BYD Dolphin Surf — 5,181 | ~€20,000 Year-over-year registration growth: • Tesla Model 3 — +32.9% • Tesla Model Y — +18.4% Despite costing nearly twice as much as the BYD Dolphin Surf, the Tesla Model 3 has recorded more than twice as many registrations Tesla is also Spain&apos;s #1 EV brand for November so far, with 2,822 registrations, while the Model 3 leads the monthly model rankings with 2,038 registrations The Model 3 and Model Y alone account for over 13% of all fully electric passenger-car registrations in Spain in 2026
+
+![Tesla continues to dominate Spain&apos;s fully electric car rankings, securing both the #1 and #2 spots in 2026 🇪🇸 Spain&apos;s best-selling EVs from January 1 through November 26, including their sta](../../../../assets/images/2026/11/30/2127401253772951800-1.jpg)
+
+🔗 [View original post](https://x.com/XFreeze/status/2127401253772951800)
 
 ---
 

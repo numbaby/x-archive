@@ -2,7 +2,37 @@
 
 ## 📅 November 30, 2026
 
-> 9 post(s) archived.
+> 12 post(s) archived.
+
+---
+
+### 🕐 17:08 UTC · @tunguz
+
+> Dodged a big one
+
+![Dodged a big one](../../../../assets/images/2026/11/30/2127449823494447557-1.jpg)
+
+🔗 [View original post](https://x.com/tunguz/status/2127449823494447557)
+
+---
+
+### 🕐 16:43 UTC · @tunguz
+
+> I literally had this experience at one of the startups I worked at. I begged them and pleaded to get me a bigger workstation, but they refused.
+
+![I literally had this experience at one of the startups I worked at. I begged them and pleaded to get me a bigger workstation, but they refused.](../../../../assets/images/2026/11/30/2127443371983831158-1.jpg)
+
+🔗 [View original post](https://x.com/tunguz/status/2127443371983831158)
+
+---
+
+### 🕐 16:16 UTC · @tunguz
+
+> A friendly reminder to my American friends that the US has some of the most permissive laws in the world for building ham radio antenna towers. You might want to start building one in your backyard soon.
+
+![A friendly reminder to my American friends that the US has some of the most permissive laws in the world for building ham radio antenna towers. You might want to start building one in your backyard so](../../../../assets/images/2026/11/30/2127436526971769302-1.jpg)
+
+🔗 [View original post](https://x.com/tunguz/status/2127436526971769302)
 
 ---
 

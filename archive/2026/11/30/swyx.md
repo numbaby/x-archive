@@ -2,7 +2,17 @@
 
 ## 📅 November 30, 2026
 
-> 3 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 15:33 UTC · @swyx
+
+> It&apos;s been fascinating watching how established companies adapt to the AI era. @swyx has been tweeting about how certain SaaS companies are &quot;refounding&quot; (e.g. Zapier, HubSpot), but @canva had the resources to build their own models — not so much a refounding as a recentering perhaps. It&apos;ll be interesting to see if that helps Canva gain momentum again. As I note in this piece, I&apos;m one of many former Canva users who now relies on tools like Claude Design for most of my graphics work. But I like this direction for Canva; even tho they&apos;re middling at the moment in image model benchmarks, they have the user data and evals to quickly become a leader. Check out my post, incl interview with Canva&apos;s head of AI research. https://latent.space/p/canva/
+
+![It&apos;s been fascinating watching how established companies adapt to the AI era. @swyx has been tweeting about how certain SaaS companies are &quot;refounding&quot; (e.g. Zapier, HubSpot), but @canv](../../../../assets/images/2026/11/30/2127425821895700536-1.jpg)
+
+🔗 [View original post](https://x.com/ricmac/status/2127425821895700536)
 
 ---
 
