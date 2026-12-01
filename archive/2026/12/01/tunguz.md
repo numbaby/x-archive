@@ -2,7 +2,15 @@
 
 ## 📅 December 01, 2026
 
-> 4 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 15:21 UTC · @tunguz
+
+> This is true, but it will be ironic when AI actually enables *human* intelligence to be utilized far more efficiently. This will happen by obliterating many of our current institutional gatekeeping mechanisms and giving us way better incentive mechanisms. Human intelligence is probably the most underrated and underutilized resource in the world
+
+🔗 [View original post](https://x.com/tunguz/status/2127785287950672381)
 
 ---
 
