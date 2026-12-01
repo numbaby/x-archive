@@ -2,7 +2,31 @@
 
 ## 📅 December 01, 2026
 
-> 2 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 03:31 UTC · @emollick
+
+> This was not a serious comment about AI, I was just re-reading Call of Cthulhu and found this in the intro and thought it was amusing. (Still: Ph’nglui mglw’nafh Cthulhu R’lyeh wgah’nagl fhtagn.)
+
+🔗 [View original post](https://x.com/emollick/status/2127606496938922398)
+
+---
+
+### 🕐 03:25 UTC · @emollick
+
+> Shoggoths, but literally.
+
+🔗 [View original post](https://x.com/emollick/status/2127605056035836095)
+
+---
+
+### 🕐 03:24 UTC · @emollick
+
+> You: &quot;AI&apos;s greatest ability is bridging across different scientific literatures, what wonders will we discover!&quot; HP Lovecraft in Call of Cthulhu: &quot;The sciences, each straining in its own direction, have hitherto harmed us little; but some day the piecing together of dissociated knowledge will open up such terrifying vistas of reality, and of our frightful position therein, that we shall either go mad from the revelation or flee from the deadly light into the peace and safety of a new dark age.&quot;
+
+🔗 [View original post](https://x.com/emollick/status/2127604739336462664)
 
 ---
 
