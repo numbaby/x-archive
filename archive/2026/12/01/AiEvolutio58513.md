@@ -2,7 +2,15 @@
 
 ## 📅 December 01, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 13:04 UTC · @AiEvolutio58513
+
+> Jensen Huang says some AI will become superhuman in the next decade, and his advice is to get an AI tutor right away: &quot;The next decade intelligence, not for everything but for some things, would basically become superhuman.&quot; &quot;If there&apos;s one thing that I would encourage everybody to do is to go get yourself an AI tutor right away.&quot; &quot;We&apos;re going to become super humans not because we have super, we&apos;re going to become super humans because we have super AIs.&quot; Interested in AI? Follow @AiEvolutio58513 and never fall behind. I track ChatGPT, Claude, and every tool quietly changing how we work and create, then hand you the tested signals. Media Mark Zuckerberg says the idea that AI will replace people&apos;s jobs is &quot;the wrong mental model&quot;: &quot;There&apos;s the version of this where like everyone at your company just gets a ton more leverage.&quot; &quot;Maybe now if you could have a voice AI that could answer 90% of people&apos;s questions... m…
+
+🔗 [View original post](https://x.com/AiEvolutio58513/status/2127750602600149152)
 
 ---
 

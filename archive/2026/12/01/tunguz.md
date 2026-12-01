@@ -2,7 +2,15 @@
 
 ## 📅 December 01, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 12:54 UTC · @tunguz
+
+> We are so back. Global reset tomorrow around 4pm PST. We&apos;re so back
+
+🔗 [View original post](https://x.com/tunguz/status/2127748255861641574)
 
 ---
 
