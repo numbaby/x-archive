@@ -2,7 +2,17 @@
 
 ## 📅 December 01, 2026
 
-> 8 post(s) archived.
+> 9 post(s) archived.
+
+---
+
+### 🕐 20:30 UTC · @tunguz
+
+> mlx-learn 0.1.8 is out. Some minor improvements in terms of new options for OMeans and EMeans. python -m pip install --upgrade mlx-learn==0.1.8 https://github.com/tabulai/mlx-learn mlx-learn 0.1.8 is out! Across 5 embedding datasets with 16,384 centroids on an M4 Max, revival=&quot;cost&quot; lowered held-out MSE in 45/45 EMeans and 55/60 OMeans comparisons at matched epoch counts. python -m pip install --upgrade mlx-learn==0.1.8 https://github.com/tabulai/mlx-learn
+
+![mlx-learn 0.1.8 is out. Some minor improvements in terms of new options for OMeans and EMeans. python -m pip install --upgrade mlx-learn==0.1.8 https://github.com/tabulai/mlx-learn mlx-learn 0.1.8 is ](../../../../assets/images/2026/12/01/2127862996483690909-1.jpg)
+
+🔗 [View original post](https://x.com/tunguz/status/2127862996483690909)
 
 ---
 

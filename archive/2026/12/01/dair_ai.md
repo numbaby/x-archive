@@ -2,7 +2,17 @@
 
 ## 📅 December 01, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 22:01 UTC · @dair_ai
+
+> Super interesting paper showing that LLMs can rewrite their own weights. (bookmark it) You might have heard of weight-space programming, where a frontier model can edit the weights of a much smaller one. In this work, the LLM edits itself. They call it self-rewriting. This is promising, as I feel like this way of learning is more natural for continual learning or RSI loops. But that remains to be tested. They show that a 27B language model edited its own weights and became 6.6 points more accurate on 490 problems it had never seen. The model gets its weights, graded answers, and the ability to run itself. It finds the cause of a failure and edits the weights behind it, with no gradients and no training run. It submits an edit only when its own tests support it. Over its first eight sessions, accuracy only went up. The gain stays in the weights, so it adds no cost per answer, and the setup needs one GPU for a few hours. It also repaired a damaged copy of itself. Working only from text math problems, it found the corrupted matrix and rewrote it, lifting six image benchmarks from 7% to 70% without reading the undamaged weights. The ability depends on scale. The 2B model made no edits, and the 4B and 9B models broke themselves. The 27B model compared its hidden states on answers that finished against answers that ran out of tokens, then weakened the direction that separated them. https://arxiv.org/abs/2611.21885 Chat with Paper: https://academy.dair.ai/papers/language-models-can-rewrite-their-own-weights-2611.21885
+
+![Super interesting paper showing that LLMs can rewrite their own weights. (bookmark it) You might have heard of weight-space programming, where a frontier model can edit the weights of a much smaller o](../../../../assets/images/2026/12/01/2127885729447706962-1.png)
+
+🔗 [View original post](https://x.com/omarsar0/status/2127885729447706962)
 
 ---
 

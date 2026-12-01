@@ -2,7 +2,33 @@
 
 ## 📅 December 01, 2026
 
-> 1 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 21:22 UTC · @ylecun
+
+> Across NYU, hundreds of faculty are engaged in AI research across various disciplines. The new Artificial Intelligence Institute will integrate researchers across NYU’s global structure to support rigorous inquiry across disciplines and viewpoints.
+
+![Across NYU, hundreds of faculty are engaged in AI research across various disciplines. The new Artificial Intelligence Institute will integrate researchers across NYU’s global structure to support rig](../../../../assets/images/2026/12/01/2127876017184260567-1.png)
+
+🔗 [View original post](https://x.com/NYU_Courant/status/2127876017184260567)
+
+---
+
+### 🕐 21:22 UTC · @ylecun
+
+> The Institute will be co-led by Carlos Fernandez-Granda, associate prof. of math &amp; data science at @NYU_Courant, who will serve as director, &amp; @ylecun, a Jacob T. Schwarz Prof. of CS, Data Science, Electrical Engineering, &amp; Neuroscience, who will serve as scientific director.
+
+🔗 [View original post](https://x.com/NYU_Courant/status/2127876019117855153)
+
+---
+
+### 🕐 19:35 UTC · @ylecun
+
+> @gralston there&apos;s no safe concentrated closed-source future for AI. Either you decentralize it, distribute it, fight the asymmetry of power &amp; capabilities, make everything more transparent and open or you&apos;ll create massive new risks!
+
+🔗 [View original post](https://x.com/ClementDelangue/status/2127849003173970060)
 
 ---
 

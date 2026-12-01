@@ -2,7 +2,33 @@
 
 ## 📅 December 01, 2026
 
-> 22 post(s) archived.
+> 27 post(s) archived.
+
+---
+
+### 🕐 21:10 UTC · @elonmusk
+
+> 🛰 Kyber Galaxy — when SpaceX &amp; NVIDIA engineers collaborate The NVL72 space edition: • Cut size and weight 3x • Highest performance GPUs (specs to come) • Radiation-hardened with auto recovery from soft errors • 72 GPUs and 36 CPUs fully connected without cables • Integrated liquid cooling loops that connect to the double-sided radiative heat fin First launch in 2027. Delivering the dream: &quot;The most economically compelling place to put compute will be space. Unlocking full rocket reuse with Starship will make it possible to deliver SpaceX’s Starmind satellites with super-compute to orbit at a scale that was once unimaginable.&quot; — @elonmusk &quot;Demand for accelerated computing in space is growing as agents on Earth use more tokens and satellites collect more data than they can analyze onboard. Orbital data centers can use abundant solar power and radiative cooling in space to take on inference workloads from Earth and process Earth observation data closer to its source.&quot; — @NVIDIA
+
+![🛰 Kyber Galaxy — when SpaceX &amp; NVIDIA engineers collaborate The NVL72 space edition: • Cut size and weight 3x • Highest performance GPUs (specs to come) • Radiation-hardened with auto recovery fro](../../../../assets/images/2026/12/01/2127873079305277699-1.jpg)
+
+🔗 [View original post](https://x.com/FutureJurvetson/status/2127873079305277699)
+
+---
+
+### 🕐 20:17 UTC · @elonmusk
+
+> BREAKING: NVIDIA VP Ian Buck unveils Kyber Galaxy, an AI supercomputer built in partnership with SpaceX for data centers in space. • Connects 72 Rubin GPUs and 36 Vera CPUs in a system one-third the size of its Earth-based counterpart. • Features 18 redesigned compute trays and new power distribution. • Replaces heavy cable assemblies with a compact circuit board. • Uses radiation-tolerant materials and protective coatings for space. • Runs on solar power, with radiators releasing heat into space. Media
+
+🔗 [View original post](https://x.com/cb_doge/status/2127859649085104336)
+
+---
+
+### 🕐 18:13 UTC · @elonmusk
+
+> 🔊 Big announcement: Claudia, the AI popstar, is now a voice on @Grok! Grok Voice is a top tier voice model, try it out on web or mobile! Media
+
+🔗 [View original post](https://x.com/anabology/status/2127828355005219316)
 
 ---
 
@@ -19,6 +45,14 @@
 > The New York Times is pure propaganda The New York Times built an entire column on a funding decision Elon never made. Nicholas Kristof&apos;s November 28 column says Elon &quot;slashed humanitarian aid&quot; and that he found &quot;the graveyards filling because of his recklessness.&quot; The heart of the piece is a maternity clinic in Hal…
 
 🔗 [View original post](https://x.com/elonmusk/status/2127825665865191718)
+
+---
+
+### 🕐 18:01 UTC · @elonmusk
+
+> Grok Bot now acts as soon as an event happens. A prospect replies, an invoice gets paid, a teammate Slacks you, and Bot starts work right away instead of checking your apps on a schedule. Media
+
+🔗 [View original post](https://x.com/bot/status/2127825509849743636)
 
 ---
 
@@ -77,6 +111,14 @@
 > Funny 😂 Bro just roasted the entire AI industry.
 
 🔗 [View original post](https://x.com/elonmusk/status/2127765018171298023)
+
+---
+
+### 🕐 13:46 UTC · @elonmusk
+
+> Everyone is asking what artificial intelligence will become. But what about us? In the premiere of God Coded, @liel sits down with @elonmusk to discuss faith, technology, and what humanity stands to gain—or lose. Full episode out now. Watch: Media
+
+🔗 [View original post](https://x.com/tabletmag/status/2127761344137232463)
 
 ---
 
