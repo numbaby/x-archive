@@ -2,7 +2,17 @@
 
 ## 📅 November 30, 2026
 
-> 2 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 20:35 UTC · @ylecun
+
+> Elon Musk is spreading lies about his work destroying the U.S. Agency for International Development in an obvious attempt to avoid culpability for the numerous deaths and suffering his cuts directly caused. https://mrf.lu/29wPn
+
+![Elon Musk is spreading lies about his work destroying the U.S. Agency for International Development in an obvious attempt to avoid culpability for the numerous deaths and suffering his cuts directly c](../../../../assets/images/2026/11/30/2127501866078482666-1.jpg)
+
+🔗 [View original post](https://x.com/newrepublic/status/2127501866078482666)
 
 ---
 
@@ -13,6 +23,14 @@
 ![As grievous as the Trump admin’s policies have been in Iran and Ukraine, it likely does not compare to the death toll that has resulted from the thoughtless cuts to USAID. Please read this powerful pi](../../../../assets/images/2026/11/30/2127387307460165853-1.jpg)
 
 🔗 [View original post](https://x.com/stengel/status/2127387307460165853)
+
+---
+
+### 🕐 12:29 UTC · @ylecun
+
+> USAID wasted money on some stupid stuff USAID saved lives funding essential programmes USAID was used to extend US influence through &quot;soft power&quot; All these things are true None of them justify decimating it the way Elon Musk did
+
+🔗 [View original post](https://x.com/DrNeilStone/status/2127379524774203444)
 
 ---
 

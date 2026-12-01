@@ -2,7 +2,7 @@
 
 ## 📅 November 30, 2026
 
-> 18 post(s) archived.
+> 22 post(s) archived.
 
 ---
 
@@ -11,6 +11,30 @@
 > Banger 😂 Honey, what are the kids&apos; social security numbers? An African prince wants to give them money. No, it&apos;s real. He made a fortune in America. Tons of stuff. Banking. Rockets. Flying cars. I promise. It&apos;s real. The President set it up for our kids.
 
 🔗 [View original post](https://x.com/elonmusk/status/2127541454490730841)
+
+---
+
+### 🕐 22:31 UTC · @elonmusk
+
+> 🚨 KIMBAL MUSK: “It is an interesting life having Elon as my brother. He is my best friend. He is honestly the funniest person I know. His humour is thoughtful, it is almost kind in the way he is funny and laughs with people. I think if you follow him on X, you will see a lot of that in his post, but that is not what people talk about. They will talk about his approach to business or whatever. I think the most, just laughing with him is one of my favourite parts of my life. When we are together, we do not talk about business because we have enough of that. We spend time with our kids and we just laugh.” Media
+
+🔗 [View original post](https://x.com/cb_doge/status/2127530969746055596)
+
+---
+
+### 🕐 20:11 UTC · @elonmusk
+
+> BREAKING: Jason Calacanis announced a new conference powered entirely by Grok Bot, with a $10 MILLION revenue goal. • Built the conference website simply by describing what he wanted, with multiple designs to choose from. • Had Grok Bot check that the signup form worked, researched venues for 3,000 people, including costs and floor plans. • Turned research tasks that normally took his team a week into minutes. • Flagged a potential $1 million food bill and suggested another venue with food trucks. • Is creating an event planner bot to email venues and negotiate. • Plans an invitation bot to bring builders to the conference. • Used Grok Bot to brainstorm potential sponsors and organize sponsorship tracking. • Says Grok Bot made him willing to attempt the conference himself, a project he would otherwise need to hire three people to organize. Media
+
+🔗 [View original post](https://x.com/cb_doge/status/2127495775026565176)
+
+---
+
+### 🕐 18:30 UTC · @elonmusk
+
+> Today, Cursor becomes Grok Build. We also rewrote it from scratch. It’s 3-10x faster and uses less memory. Media
+
+🔗 [View original post](https://x.com/build/status/2127470300136964424)
 
 ---
 
@@ -27,6 +51,16 @@
 > USAID sent $2.5B of your money to the Taliban WOW 🚨 After the Taliban took over Afghanistan in August 2021, USAID kept the money flowing. USAID sent $2.5 BILLION of our tax money from 2022-2024 to the Taliban USAID actually sent MORE to Taliban-run Afghanistan in 2023 ($1.09 billion) than in 2021, the year before the takeo…
 
 🔗 [View original post](https://x.com/elonmusk/status/2127445477880979782)
+
+---
+
+### 🕐 16:08 UTC · @elonmusk
+
+> USAID wasn&apos;t just lighting your tax dollars on fire. Its own watchdog just revealed how rotten its &quot;humanitarian aid&quot; pipeline really was Under a USAID-funded agreement in Colombia, the nonprofit FUVADIS was run by founder Luis Meneses, who USAID&apos;s own Inspector General says allegedly traded sexual favors with vulnerable aid recipients in exchange for benefits He also stole free donated HIV medications meant for sick patients and sold them to line his own pockets At least six organizations had already cut ties with FUVADIS because of the flood of complaints, and USAID still kept the pipeline open until September 22, 2026, when it finally hit FUVADIS, Luis Meneses, and his brother Leonardo with five-year federal bans They screamed &quot;you&apos;re killing people&quot; when DOGE shut USAID down. Meanwhile USAID&apos;s own watchdog was documenting sexual exploitation and stolen HIV drugs inside a USAID-funded operation
+
+![USAID wasn&apos;t just lighting your tax dollars on fire. Its own watchdog just revealed how rotten its &quot;humanitarian aid&quot; pipeline really was Under a USAID-funded agreement in Colombia, the](../../../../assets/images/2026/11/30/2127434700344180801-1.jpg)
+
+🔗 [View original post](https://x.com/XFreeze/status/2127434700344180801)
 
 ---
 
