@@ -2,7 +2,23 @@
 
 ## 📅 December 01, 2026
 
-> 4 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 18:06 UTC · @AiEvolutio58513
+
+> Awesome new AI tool I ran this on Allbirds. Took about 4 minutes, 12 calls, and cost me $0.023. It pulled the latest 200 Trustpilot reviews. 115 were rated 1–2 stars. Here&apos;s what kept coming up: → 73 complaints about customer support not responding → 60 about returns being refused → 39 about orders…
+
+🔗 [View original post](https://x.com/AiEvolutio58513/status/2127826668530327733)
+
+---
+
+### 🕐 17:29 UTC · @AiEvolutio58513
+
+> Spent years apologising for CRM records that called the same firm three different things; with GTM One the agents get one tidy version, sourced and kept current without me lifting a finger. Less apologising all round, I&apos;m told. In 20 years of building @ZoomInfo, this is the biggest bet we&apos;ve EVER made. For years we&apos;ve been told AI would revolutionize sales. It didn&apos;t. Personalized AI emails all looked the same. AI SDRs never booked a meeting. And the hottest tool in GTM AI handed you a spreadsheet. Buy…
+
+🔗 [View original post](https://x.com/ecomchasedimond/status/2127817429200085266)
 
 ---
 

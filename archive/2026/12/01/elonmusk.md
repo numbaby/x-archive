@@ -2,7 +2,25 @@
 
 ## 📅 December 01, 2026
 
-> 18 post(s) archived.
+> 21 post(s) archived.
+
+---
+
+### 🕐 18:02 UTC · @elonmusk
+
+> The New York Times is pure propaganda The New York Times built an entire column on a funding decision Elon never made. Nicholas Kristof&apos;s November 28 column says Elon &quot;slashed humanitarian aid&quot; and that he found &quot;the graveyards filling because of his recklessness.&quot; The heart of the piece is a maternity clinic in Hal…
+
+🔗 [View original post](https://x.com/elonmusk/status/2127825665865191718)
+
+---
+
+### 🕐 17:57 UTC · @elonmusk
+
+> Construction update for @Tesla’s new $10 billion solar manufacturing plant in Texas. Tesla also plans to build a $3 billion polysilicon refinery nearby, which will help the company build a vertically integrated solar manufacturing supply chain in America. Pretty amazing how many huge projects Tesla and SpaceX have underway in Texas right now. TESLA CRYSTAL SUN: Fort Bend County, TX - November 28th, 2026 It was a beautiful windy day at Tesla&apos;s $10.1 billion Project Crystal Sun solar-cell and panel factory in Fort Bend County, Texas. Earthworks continue as the main clearings expand and become leveled for future foundat…
+
+![Construction update for @Tesla’s new $10 billion solar manufacturing plant in Texas. Tesla also plans to build a $3 billion polysilicon refinery nearby, which will help the company build a vertically ](../../../../assets/images/2026/12/01/2127824424908865788-1.jpg)
+
+🔗 [View original post](https://x.com/SawyerMerritt/status/2127824424908865788)
 
 ---
 
@@ -85,6 +103,16 @@
 ![My brother at midnight 😂 @elonmusk @bot](../../../../assets/images/2026/12/01/2127751085339119859-1.jpg)
 
 🔗 [View original post](https://x.com/farzyness/status/2127751085339119859)
+
+---
+
+### 🕐 12:46 UTC · @elonmusk
+
+> do NOT ask Gemini 4 Neon to rate your intelligence based on your past chats. this model has zero chill 😭
+
+![do NOT ask Gemini 4 Neon to rate your intelligence based on your past chats. this model has zero chill 😭](../../../../assets/images/2026/12/01/2127746263752081758-1.png)
+
+🔗 [View original post](https://x.com/SahilPanhotra/status/2127746263752081758)
 
 ---
 
