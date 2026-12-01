@@ -2,7 +2,23 @@
 
 ## 📅 December 01, 2026
 
-> 5 post(s) archived.
+> 7 post(s) archived.
+
+---
+
+### 🕐 05:43 UTC · @emollick
+
+> Portals: https://x.com/emollick/status/2119918307457577163?a=TCxDXpoQq8L49K3BGGg&amp;s=20 In one of my favorite experiments, I told Fable 5.2 to build an endless, hands-off journey through 3D worlds linked by portals. 25,000 agents created over 450 worlds inspired by books, art, places, all in code. Play: https://portals-endless-worlds.netlify.app/ Github: https://gi…
+
+🔗 [View original post](https://x.com/emollick/status/2127639775385690445)
+
+---
+
+### 🕐 05:43 UTC · @emollick
+
+> This should never have been called Projects (especially because there are already Projects in Claude) but it is my favorite way of getting complex work done inside Claude. All of my recent giant Claude work, like Portals (which involved 25,000 agents) was done using Projects. Projects are now in beta on Team and Enterprise plans. Give Claude a large job, like answering an RFP or a code migration, and it splits the work into threads and runs them in parallel.
+
+🔗 [View original post](https://x.com/emollick/status/2127639667273244939)
 
 ---
 
