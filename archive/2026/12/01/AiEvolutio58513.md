@@ -2,7 +2,15 @@
 
 ## 📅 December 01, 2026
 
-> 3 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 16:28 UTC · @AiEvolutio58513
+
+> I ran this on Allbirds. Took about 4 minutes, 12 calls, and cost me $0.023. It pulled the latest 200 Trustpilot reviews. 115 were rated 1–2 stars. Here&apos;s what kept coming up: → 73 complaints about customer support not responding → 60 about returns being refused → 39 about orders never arriving I honestly expected more complaints about the shoes themselves. But most of the frustration was happening after people placed their orders. Think about that. If you&apos;re competing with Allbirds, you now have a pretty good idea of what customers wish another brand would do better. Allbirds spent millions on marketing. I got a pretty useful look at what their customers think for $0.023. Glasser just launched this. Go to their launch post, grab the prompt from the website, and try it on one of your own competitors. Curious what you&apos;ll find. Your competitors already paid for your next big insight. → Keywords that pay their bills → Ads they keep scaling → Customers they keep disappointing → Why AI recommends them over you They spent $2M figuring it out. You get it all for $3. One prompt. Your competitors live in a gl…
+
+🔗 [View original post](https://x.com/ecomchasedimond/status/2127802049618440298)
 
 ---
 

@@ -2,7 +2,23 @@
 
 ## 📅 December 01, 2026
 
-> 15 post(s) archived.
+> 18 post(s) archived.
+
+---
+
+### 🕐 17:24 UTC · @elonmusk
+
+> TESLA CRYSTAL SUN: Fort Bend County, TX - November 28th, 2026 It was a beautiful windy day at Tesla&apos;s $10.1 billion Project Crystal Sun solar-cell and panel factory in Fort Bend County, Texas. Earthworks continue as the main clearings expand and become leveled for future foundation work. Of note, last week news dropped that Tesla has proposed a $3.1 billion polysilicon plant in Nueces County near Robstown, TX. This is right down the highway from the Tesla Lithium Refinery. Polysilicon is the ultra-high-purity silicon used to make solar cells and is the &quot;upstream component&quot; of Tesla’s domestic solar manufacturing. Vertical Integration! Please subscribe here and to my YouTube channel to support the content. Thank you and enjoy! Media
+
+🔗 [View original post](https://x.com/SERobinsonJr/status/2127816117729083658)
+
+---
+
+### 🕐 16:35 UTC · @elonmusk
+
+> Elon Musk explains how Rome forgot how to build aqueducts, how Asimov&apos;s Foundation inspired him to preserve humanity&apos;s knowledge in space, how Constantinople&apos;s scrolls sparked the Renaissance, and why we must reach the stars before the next dark age: &quot;Right now, we&apos;re at peak civilization, at least from a technological standpoint... But there&apos;s always some chance of a major natural disaster or a world war... or some superintelligence goes wrong and destroys us all. It&apos;s not 0% probability.&quot; &quot;At one point Rome could build these incredible structures, aqueducts... and then they forgot how to do all these things. We had 500 years there of floundering in mud. That&apos;s a long time.&quot; &quot;If you knew there&apos;s going to be a dark age, what actions could you take to shorten the dark age?... That&apos;s why I think we probably want to take... all the knowledge of Earth and preserve it in some way on the Moon, on Mars, and in deep space.&quot; &quot;With the fall of Constantinople... a whole bunch of scholars came to Western Europe and brought a bunch of scrolls with them. That&apos;s part of what ushered in the Renaissance.&quot; &quot;We need to maximize the future light cone of consciousness on this upcycle. Not have to wait for some potential future upcycle, which may or may not happen. I think we need to strike while the iron&apos;s hot.&quot; Full interview: https://x.com/tabletmag/status/2127761344137232463 Media Everyone is asking what artificial intelligence will become. But what about us? In the premiere of God Coded, @liel sits down with @elonmusk to discuss faith, technology, and what humanity stands to gain—or lose. Full episode out now. Watch:
+
+🔗 [View original post](https://x.com/KanekoaTheGreat/status/2127803701922529577)
 
 ---
 
@@ -59,6 +75,16 @@
 > Even the Mainstream Media is now confirming USAID was one of the largest money laundering options in history and was used to fund Covid 19 “We just got our hands on the USAID files — Senators are calling this the biggest money laundering scam perpetrated on the American taxpayer in US history” “The Democrats and the media told us killing USAID would kill millions. You&apos;re not going to believe this, or maybe you will, but since USAID ended, Humans are living longer and are less hungry. That&apos;s according to the World Health Organization. Sex changes are down, but life expectancy is up. Turns out the money being used to save lives was just being laundered to the left. You know, NGOs, activists, the EcoHealth Alliance. Remember them? The Fauci cutout that funded the lab in Wuhan? USAID gave EcoHealth Alliance $50 million. Patient zero, the first guy to ever get COVID, Wuhan&apos;s top scientist, got millions from us. No wonder they covered it up” - USAID funded EcoHealth - EcoHealth funded the COVID 19 lab in Wuhan - EcoHealth CEO had ties to the CIA - CIA confirmed Covid 19 came from the Wuhan lab but analysts were paid to lie - CIA likely buried Covid 19 origins because USAID paid for Covid 19 Where is the accountability Media
 
 🔗 [View original post](https://x.com/WallStreetApes/status/2127757107625865243)
+
+---
+
+### 🕐 13:06 UTC · @elonmusk
+
+> My brother at midnight 😂 @elonmusk @bot
+
+![My brother at midnight 😂 @elonmusk @bot](../../../../assets/images/2026/12/01/2127751085339119859-1.jpg)
+
+🔗 [View original post](https://x.com/farzyness/status/2127751085339119859)
 
 ---
 

@@ -2,7 +2,17 @@
 
 ## 📅 December 01, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 16:55 UTC · @rasbt
+
+> Nice! A new suite of fully open models (275M to 2.7B). Basically a Pythia for 2026. Architecture-wise, it&apos;s a nice data point for the hybrid trend: - 4 Gated DeltaNet layers per full-attention layer (up from 3:1 in Olmo Hybrid) - No positional encodings at all, since the recurrent layers already process tokens in order - So extending the context to 64k needs no RoPE rescaling; the architecture stays the same across all training stages Small enough to run real pretraining and RL experiments on modest hardware. We need more of this. Today we’re releasing Olmicro: five fully open small language models (275M–2.7B) with checkpoints from across training, designed to make research into modern language models more accessible at modest compute budgets. 🧵 https://github.com/allenai/olmicro
+
+![Nice! A new suite of fully open models (275M to 2.7B). Basically a Pythia for 2026. Architecture-wise, it&apos;s a nice data point for the hybrid trend: - 4 Gated DeltaNet layers per full-attention la](../../../../assets/images/2026/12/01/2127808898597900493-1.jpg)
+
+🔗 [View original post](https://x.com/rasbt/status/2127808898597900493)
 
 ---
 

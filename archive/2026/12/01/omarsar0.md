@@ -2,7 +2,39 @@
 
 ## 📅 December 01, 2026
 
-> 4 post(s) archived.
+> 8 post(s) archived.
+
+---
+
+### 🕐 17:32 UTC · @omarsar0
+
+> Build for agents, folks! Kylon just open-sourced their self-driving CRM. Real judgment calls still reach a person. It learns from each correction. Four weeks ago, their team had to step in on 69% of its decisions. Last week, only 40 of 305. Introducing the self-driving CRM: open source, run by AI agents. It runs your pipeline, never misses a follow-up, and learns how your team decides. Nothing goes out until you tap Send. Four weeks ago, we stepped in on 69% of decisions. Last week, 13%. https://kylon.link/sdcrm
+
+🔗 [View original post](https://x.com/omarsar0/status/2127818181599457741)
+
+---
+
+### 🕐 17:15 UTC · @omarsar0
+
+> The Halo post-training competition just got a lot bigger. @whitecircle tripled compute to $5M and increased the prize pool to $400K in cash and credits. Several thousand participants are in. OpenAI, Google DeepMind, Mistral, Thinking Machines, and NVIDIA are among the 14 partners. Late registrations are still open for a few more days. We’ve tripled compute to $5 million, increased the prize pool to $400k in cash and credits, and accepting several thousand participants from all over the world into the largest post-training competition ever. We’re running it together with 14 leading AI companies, including @Ope…
+
+🔗 [View original post](https://x.com/omarsar0/status/2127813787533136012)
+
+---
+
+### 🕐 17:00 UTC · @omarsar0
+
+> Software engineering is changing fast in the age of agents. Writing tickets for agents is becoming a bottleneck. In my multi-agent setups, I spend more time specifying the work than the agents do. @obvious is betting that engineers will stop writing tickets altogether. They back the agents&apos; code with up to $1M in liability insurance. introducing @obvious: software engineering on autopilot, backed by up to $1m in liability insurance the first generation of software factories made it possible to throw Jira tickets at agents. but I refuse to believe the future of software engineering is humans writing tickets a…
+
+🔗 [View original post](https://x.com/omarsar0/status/2127809984176025712)
+
+---
+
+### 🕐 16:29 UTC · @omarsar0
+
+> Remarkable tech and story. It looks and sounds weird, but I think silent speech could be a big deal for how we communicate with AI. @TacitAI&apos;s headphones read speech movements and turn them into text, agent commands, or synthesized voice. It&apos;s just the start. Keyboard. Voice. Now, silent speech. Meet @TacitAI: the speed of voice, the privacy of typing. Wear our headphones and lip sync. No sound needed. Radio sensors read your lips, tongue and jaw to turn silent speech into text, AI prompts or voice. We’ve raised $93.5M from @khoslave…
+
+🔗 [View original post](https://x.com/omarsar0/status/2127802362475778274)
 
 ---
 
