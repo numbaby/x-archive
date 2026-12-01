@@ -2,7 +2,39 @@
 
 ## 📅 December 01, 2026
 
-> 7 post(s) archived.
+> 11 post(s) archived.
+
+---
+
+### 🕐 21:00 UTC · @emollick
+
+> Feed any old paper into an LLM and you are going to find that it is full of very human faults and issues (and some will be dodgy, but many will be the best someone could do at the time). The empiricists will come to envy the theorists.
+
+🔗 [View original post](https://x.com/emollick/status/2127870396347130204)
+
+---
+
+### 🕐 20:56 UTC · @emollick
+
+> In a lot of fields, there is a line between research before sophisticated statistical methods (say, pre-1990s) and after. Earlier work is interesting, but you accept flaws - they did the best they could! I that is how we are soon going to feel about everything pre-2026. Be kind.
+
+🔗 [View original post](https://x.com/emollick/status/2127869508924637337)
+
+---
+
+### 🕐 20:44 UTC · @emollick
+
+> Kimi K3 from July for comparison. Media
+
+🔗 [View original post](https://x.com/emollick/status/2127866543023571064)
+
+---
+
+### 🕐 20:43 UTC · @emollick
+
+> Amazon Ergo Max on my shader test: &quot;create a visually interesting shader that can run in twigl-dot-app make it like an infinite city of neo-gothic towers partially drowned in a stormy ocean with large waves.&quot; &quot;Make it better&quot; Media The same prompts for a drowned neo-gothic city shader, less than a year later on GPT-6.2 Astra. This is all procedural (Interestingly, in a very Astra move, the first version it made had deterministic elements to make the experience more impressive, no other model has done that)
+
+🔗 [View original post](https://x.com/emollick/status/2127866255113703520)
 
 ---
 

@@ -2,7 +2,15 @@
 
 ## 📅 December 01, 2026
 
-> 21 post(s) archived.
+> 22 post(s) archived.
+
+---
+
+### 🕐 18:12 UTC · @elonmusk
+
+> Ergo is a new open model from Amazon. 1.1 trillion parameter mixture-of-experts model, 55 billion active parameters per token. Fine-tune it, modify it, and build it into your commercial products. Run it on your hardware or on Bedrock. (1 of 4)
+
+🔗 [View original post](https://x.com/JeffBezos/status/2127828099622695164)
 
 ---
 

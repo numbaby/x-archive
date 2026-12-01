@@ -2,7 +2,17 @@
 
 ## 📅 December 01, 2026
 
-> 11 post(s) archived.
+> 13 post(s) archived.
+
+---
+
+### 🕐 18:37 UTC · @_akhaliq
+
+> Amazon is joining the open-source AI game with Ergo, at the frontier for software engineering and agentic workflow no less. Let&apos;s go! 🔥🔥🔥 Open weights on HF: https://huggingface.co/Amazon-FMR/Ergo
+
+![Amazon is joining the open-source AI game with Ergo, at the frontier for software engineering and agentic workflow no less. Let&apos;s go! 🔥🔥🔥 Open weights on HF: https://huggingface.co/Amazon-FMR/Erg](../../../../assets/images/2026/12/01/2127834493067333995-1.jpg)
+
+🔗 [View original post](https://x.com/ClementDelangue/status/2127834493067333995)
 
 ---
 
@@ -11,6 +21,14 @@
 > Real2Worlds2Real Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation paper: https://huggingface.co/papers/2611.31098 Media
 
 🔗 [View original post](https://x.com/_akhaliq/status/2127819625094434998)
+
+---
+
+### 🕐 17:00 UTC · @_akhaliq
+
+> Physical intelligence requires an “Aristotelian” grounding in observable consequences, not just “Platonic” abstract representations. Today, we&apos;re releasing the PAN 2 research paper. 📄 We explored what it takes to build a world model that enables agents to imagine, reason and learn before acting: • Physical intelligence: 84.5% across six dimensions (6D-PI), matching or outperforming leading open-weight and proprietary models. • Simulative reasoning: The highest full-plan completion rate (34.0%), with 75.1% step completion. • GLP architecture: Combines an LLM for conceptual reasoning and a diffusion model for perceptual reasoning. Remove either, and full-plan completion drops to 0%. • Beyond training data: Simulates unseen conditions to enable counterfactual reasoning and agent learning. Read the paper to explore a path toward general-purpose world simulators grounded in observable, verifiable and actionable predictions. 📄 https://arxiv.org/abs/2611.38268 Media
+
+🔗 [View original post](https://x.com/IFM_AI/status/2127809955415703735)
 
 ---
 

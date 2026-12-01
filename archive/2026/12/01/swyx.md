@@ -2,7 +2,15 @@
 
 ## 📅 December 01, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 20:45 UTC · @swyx
+
+> anyway here&apos;s GDM on Gemini 4 posttraining https://x.com/latentspacepod/status/2127866374819332408 podcast plug! 🆕 Post-Training for Gemini 4: Neon, Hydrogen, Carbon, Decisions! @melvinjohnsonp (VP Post-Training for Gemini) and @osanseviero (DX Lead) from @GoogleDeepMind join us to explain how they locked in to make Gemini 4 the best frontier model GDM has ever produced: • Why turning up …
+
+🔗 [View original post](https://x.com/swyx/status/2127866793515688334)
 
 ---
 
