@@ -2,7 +2,17 @@
 
 ## 📅 December 01, 2026
 
-> 13 post(s) archived.
+> 14 post(s) archived.
+
+---
+
+### 🕐 21:52 UTC · @_akhaliq
+
+> Sampler Replay Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards paper: https://huggingface.co/papers/2611.41862
+
+![Sampler Replay Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards paper: https://huggingface.co/papers/2611.41862](../../../../assets/images/2026/12/01/2127883551928615123-1.jpg)
+
+🔗 [View original post](https://x.com/_akhaliq/status/2127883551928615123)
 
 ---
 

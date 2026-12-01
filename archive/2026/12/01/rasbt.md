@@ -2,7 +2,17 @@
 
 ## 📅 December 01, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 23:16 UTC · @rasbt
+
+> Monday: essays on pacing the frontier. 🐢 Tuesday: a frontier open-weight model drops. 🚀 What a week 🤯 Ergo is a new open model from Amazon. 1.1 trillion parameter mixture-of-experts model, 55 billion active parameters per token. Fine-tune it, modify it, and build it into your commercial products. Run it on your hardware or on Bedrock. (1 of 4)
+
+![Monday: essays on pacing the frontier. 🐢 Tuesday: a frontier open-weight model drops. 🚀 What a week 🤯 Ergo is a new open model from Amazon. 1.1 trillion parameter mixture-of-experts model, 55 billion ](../../../../assets/images/2026/12/01/2127904666168246741-1.jpg)
+
+🔗 [View original post](https://x.com/rasbt/status/2127904666168246741)
 
 ---
 

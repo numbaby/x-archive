@@ -2,7 +2,15 @@
 
 ## 📅 December 01, 2026
 
-> 9 post(s) archived.
+> 10 post(s) archived.
+
+---
+
+### 🕐 23:41 UTC · @tunguz
+
+> Nvidia is a predominantly remote-first company. in-office companies are greatly out-performing remote-first companies data from public S&amp;P stocks, last 6 years
+
+🔗 [View original post](https://x.com/tunguz/status/2127911112796684331)
 
 ---
 
