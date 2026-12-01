@@ -170806,5 +170806,19 @@
     "file": "data/posts/2026/12/2026-12-01.jsonl",
     "fingerprint": "abb837112756e938016325bd5d6a0b090c9431c3312ed51a7742ceb8b55a0b61",
     "media": []
+  },
+  "2127757279869145592": {
+    "account": "tunguz",
+    "date": "2026-12-01",
+    "file": "data/posts/2026/12/2026-12-01.jsonl",
+    "fingerprint": "2d6f93473bf8dc5ba81c68995987094044611eec53bb90c1ffb0d871c2500c30",
+    "media": []
+  },
+  "2127765018171298023": {
+    "account": "elonmusk",
+    "date": "2026-12-01",
+    "file": "data/posts/2026/12/2026-12-01.jsonl",
+    "fingerprint": "62d7f0de87ba74d8b70325e08bfdbc805db5a56197e16204e2513f14631ae7de",
+    "media": []
   }
 }
