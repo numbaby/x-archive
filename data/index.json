@@ -170441,6 +170441,13 @@
       }
     ]
   },
+  "2127503541178900762": {
+    "account": "omarsar0",
+    "date": "2026-11-30",
+    "file": "data/posts/2026/11/2026-11-30.jsonl",
+    "fingerprint": "0a1abd5c6d8c7b5e613f986af19105d9018c13fe370c8daa959ba055f659927e",
+    "media": []
+  },
   "2127505335799910801": {
     "account": "swyx",
     "date": "2026-11-30",
@@ -170560,6 +170567,27 @@
     "date": "2026-12-01",
     "file": "data/posts/2026/12/2026-12-01.jsonl",
     "fingerprint": "07100be93f44d92a6f28b9aeda5bc31e5b48a1a896cade55d3ec8c5c1d137061",
+    "media": []
+  },
+  "2127575258395725898": {
+    "account": "omarsar0",
+    "date": "2026-12-01",
+    "file": "data/posts/2026/12/2026-12-01.jsonl",
+    "fingerprint": "167298e185d30464769fa24cfd35725affbc27206aa1228e738f51e93fbe7b64",
+    "media": []
+  },
+  "2127575261176861076": {
+    "account": "omarsar0",
+    "date": "2026-12-01",
+    "file": "data/posts/2026/12/2026-12-01.jsonl",
+    "fingerprint": "6708690842c30aac3bdf1af0e13247ea34386fc51b8dbc691b6aa5585ee9d322",
+    "media": []
+  },
+  "2127584156095742218": {
+    "account": "tunguz",
+    "date": "2026-12-01",
+    "file": "data/posts/2026/12/2026-12-01.jsonl",
+    "fingerprint": "ab9d1d50219be78674f7d057c4c8bb8d00e2104ba09cd731ae0393a75d208c40",
     "media": []
   }
 }

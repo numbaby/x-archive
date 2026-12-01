@@ -2,7 +2,7 @@
 
 ## 📅 November 30, 2026
 
-> 10 post(s) archived.
+> 11 post(s) archived.
 
 ---
 
@@ -19,6 +19,14 @@
 > @martin_casado This one is probably relevant to the cost of agent swarm posts you&apos;ve been sharing. - Coordination slows swarms down. Smaller agent teams do tend to keep coordination cheap. - The most efficient swarms behave like Monte Carlo search over the solution space. Well, at least from the research and public material I&apos;ve seen - Cost grows faster than linearly, and it&apos;s unclear whether swarms are Pareto optimal. I think a lot of what you said here is spot on: https://x.com/martin_casado/status/2126908201111334948?s=20 OK, so my tl;dr on this discussion thread. The literature is actually pretty mixed on the results. However: - if you need to optimize along a single dimension (e.g. wall clock time, or cost) it&apos;s a useful tool - cost is nearly always super linear - wall clock time speedup is gen…
 
 🔗 [View original post](https://x.com/omarsar0/status/2127511178033471848)
+
+---
+
+### 🕐 20:42 UTC · @omarsar0
+
+> Pro-tip for our friends at @AnthropicAI .@travisk talked about this on the podcast. He described the difference between being &quot;so competitive&quot; and being &quot;anti-competitive&quot; A few quotes: “Sometimes the monopoly emerges because the company is so competitive. Sometimes the monopoly emerges because the company is anti-com…
+
+🔗 [View original post](https://x.com/travisk/status/2127503541178900762)
 
 ---
 
