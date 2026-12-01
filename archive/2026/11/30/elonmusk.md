@@ -2,7 +2,7 @@
 
 ## 📅 November 30, 2026
 
-> 23 post(s) archived.
+> 28 post(s) archived.
 
 ---
 
@@ -38,11 +38,47 @@
 
 ---
 
+### 🕐 19:34 UTC · @elonmusk
+
+> BREAKING: Jason Calacanis says he moved his entire company from Claude to Grok Bot. After trying competing AI agents, he says none worked as well as Grok Bot: “I moved everybody in the company from Claude to Grok Bot.” Media
+
+🔗 [View original post](https://x.com/cb_doge/status/2127486546794500101)
+
+---
+
 ### 🕐 18:30 UTC · @elonmusk
 
 > Today, Cursor becomes Grok Build. We also rewrote it from scratch. It’s 3-10x faster and uses less memory. Media
 
 🔗 [View original post](https://x.com/build/status/2127470300136964424)
+
+---
+
+### 🕐 18:25 UTC · @elonmusk
+
+> Biden’s USAID shoveled more than $3 billion into Somalia. Nearly three-quarters of the implementing partners were blacked out on the public database. A UN investigation examined 55 IDP camps and found “widespread and systemic” post-delivery diversion at every single one. Gatekeepers were shaking down desperate families for up to half the cash aid meant to keep them alive. GAO later reported that USAID never completed a proper fraud-risk assessment for Somalia and that the mission wasn’t even doing basic financial reviews. Their answer to systemic fraud was to just give MORE of YOUR money away. Transparency International has ranked the country the most corrupt on earth for years. American taxpayers funded a black-box transfer system in one of the world’s most lawless places, and the only people who seem to have gotten richer are the warlords in Somalia and the left-wing NGOs. Enough.
+
+![Biden’s USAID shoveled more than $3 billion into Somalia. Nearly three-quarters of the implementing partners were blacked out on the public database. A UN investigation examined 55 IDP camps and found](../../../../assets/images/2026/11/30/2127469113010221471-1.jpg)
+
+🔗 [View original post](https://x.com/Eric_Schmitt/status/2127469113010221471)
+
+---
+
+### 🕐 17:55 UTC · @elonmusk
+
+> According to @Tesla’s latest safety data, cars driving on Full Self-Driving (Supervised) go about 6 million miles between major collisions (the kind where the airbags go off). The average American car goes about 660,000. That&apos;s nine times as far, or about 89% fewer major crashes per mile. The average American drives about 13,700 miles a year, so they can expect an airbag-level crash roughly once every 48 years. On FSD, Tesla&apos;s numbers work out to once every 437 years. Even compared with Teslas driven manually, with all their safety features on, FSD has about a third as many major crashes. Tesla drivers have now logged more than 18 billion miles on it. Every time you take the wheel yourself, you triple your odds of a serious crash. You&apos;d never drive your kids around without a car seat. If you have a Tesla, turn on FSD. If you don&apos;t, you should buy one!
+
+🔗 [View original post](https://x.com/PeterJennings88/status/2127461490450170041)
+
+---
+
+### 🕐 17:36 UTC · @elonmusk
+
+> USAID was supposed to help Haiti after the 2010 earthquake. Instead, a 2018 analysis of federal spending data shows most of the money never left the United States. Since 2010, USAID disbursed at least $2.13 billion in contracts and grants for Haiti. Of that total: • Only 2.2% went to Haiti. • Nearly 57% went to contractors based inside the DC Beltway (Washington DC, Maryland, and Virginia)
+
+![USAID was supposed to help Haiti after the 2010 earthquake. Instead, a 2018 analysis of federal spending data shows most of the money never left the United States. Since 2010, USAID disbursed at least](../../../../assets/images/2026/11/30/2127456729663422501-1.jpg)
+
+🔗 [View original post](https://x.com/cb_doge/status/2127456729663422501)
 
 ---
 
@@ -105,6 +141,16 @@
 ![Tesla continues to dominate Spain&apos;s fully electric car rankings, securing both the #1 and #2 spots in 2026 🇪🇸 Spain&apos;s best-selling EVs from January 1 through November 26, including their sta](../../../../assets/images/2026/11/30/2127401253772951800-1.jpg)
 
 🔗 [View original post](https://x.com/XFreeze/status/2127401253772951800)
+
+---
+
+### 🕐 07:34 UTC · @elonmusk
+
+> Elon Musk has sat for more than 300 long-form interviews across his career. From his first PayPal and SpaceX days in the early 2000s to today, while building Tesla, SpaceX, Neuralink, xAI and X. And he never cared how big the mic was. Giants: 60 Minutes, CNBC, Bloomberg, The Economist, BBC, CCTV, Fox, the New York Times DealBook stage, Davos. Independents, big and small: Joe Rogan four times, All-In, Lex Fridman, Dwarkesh Patel, Peter Diamandis, Walter Isaacson, Nikhil Kamath, and Tesla owners from Silicon Valley. Legacy media says he hides from hard questions. For over two decades he&apos;s been sitting for hours, live and unedited, with anyone who asks real ones. The full archive: http://elonmuskarchive.org/all-interviews @Mottel @liel Very enjoyable conversation
+
+![Elon Musk has sat for more than 300 long-form interviews across his career. From his first PayPal and SpaceX days in the early 2000s to today, while building Tesla, SpaceX, Neuralink, xAI and X. And h](../../../../assets/images/2026/11/30/2127305226386276603-1.jpg)
+
+🔗 [View original post](https://x.com/TheCaptainEli/status/2127305226386276603)
 
 ---
 
