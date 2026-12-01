@@ -2,7 +2,15 @@
 
 ## 📅 December 01, 2026
 
-> 3 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 15:03 UTC · @tunguz
+
+> Here we go - the first (relatively minor) of my research results in math over the past few months is out! Many more to come. @WKCosmo @p_rabtsevich 9/13: @tunguz disproves a conjecture about algebraic structures called skew braces. His counterexample has just 96 elements, and every numbered result in the paper has been formally verified in Lean.
+
+🔗 [View original post](https://x.com/tunguz/status/2127780556817805443)
 
 ---
 

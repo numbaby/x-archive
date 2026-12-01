@@ -2,7 +2,25 @@
 
 ## 📅 December 01, 2026
 
-> 2 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 14:35 UTC · @omarsar0
+
+> Most production LLM calls are simple jobs. Classify this ticket. Extract these fields. Pick the right tool. You don&apos;t need a frontier model for any of that. ScaleDown trains one model per task, and each model can only return answers that the task allows. They report 99.9% consistent output at up to 467x lower cost than frontier LLMs. Every model is free for all of December. We&apos;re giving everyone free AI for all of December to celebrate our $5M pre-seed led by @MenloVentures Every ScaleDown Constrained Decoding Model (CDM) is built specifically for one task, with outputs constrained to the input context If you&apos;re using LLMs today, you can now: • cut…
+
+🔗 [View original post](https://x.com/omarsar0/status/2127773627076497751)
+
+---
+
+### 🕐 13:40 UTC · @omarsar0
+
+> Agents need their own browser to scale securely. If an agent is going to book a flight for you, it has to log in as you and pay at checkout. The model shouldn&apos;t see your password at any point. Kernel is building that browser layer. And they just raised a $60M Series B led by Lightspeed. Thrilled to share that @usekernel has raised a $60M Series B led by @lightspeedvp at a $600M valuation, with participation from @Accel @ycombinator http://refract.vc, relational capital, @jeffzwang @lennysan @jgreze @calvinfo @stephenhaney. 🚀 Last year, @rfgarcia and I started …
+
+![Agents need their own browser to scale securely. If an agent is going to book a flight for you, it has to log in as you and pay at checkout. The model shouldn&apos;t see your password at any point. Ke](../../../../assets/images/2026/12/01/2127759737055768771-1.jpg)
+
+🔗 [View original post](https://x.com/omarsar0/status/2127759737055768771)
 
 ---
 
