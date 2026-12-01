@@ -2,7 +2,15 @@
 
 ## 📅 December 01, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 06:19 UTC · @demishassabis
+
+> Resetting Gemini quota on AGY for all users 🚀 Some of the models like Gemini 3.8 Flash and Argon are leaving AGY. This allows us to simplify the options we provide in the model selector and consolidate capacity around the models you love like Neon. Keep swarming with Neon 🐝
+
+🔗 [View original post](https://x.com/_mohansolo/status/2127648858826223888)
 
 ---
 
