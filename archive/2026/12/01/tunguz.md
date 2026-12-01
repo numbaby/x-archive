@@ -2,7 +2,33 @@
 
 ## 📅 December 01, 2026
 
-> 5 post(s) archived.
+> 8 post(s) archived.
+
+---
+
+### 🕐 19:27 UTC · @tunguz
+
+> Checks out.
+
+![Checks out.](../../../../assets/images/2026/12/01/2127847010082656379-1.jpg)
+
+🔗 [View original post](https://x.com/tunguz/status/2127847010082656379)
+
+---
+
+### 🕐 18:56 UTC · @tunguz
+
+> Amazon, Ergo sum. Ergo is a new open model from Amazon. 1.1 trillion parameter mixture-of-experts model, 55 billion active parameters per token. Fine-tune it, modify it, and build it into your commercial products. Run it on your hardware or on Bedrock. (1 of 4)
+
+🔗 [View original post](https://x.com/tunguz/status/2127839236820816264)
+
+---
+
+### 🕐 18:00 UTC · @tunguz
+
+> What if we kissed under the convex hull?
+
+🔗 [View original post](https://x.com/tunguz/status/2127825125131055562)
 
 ---
 

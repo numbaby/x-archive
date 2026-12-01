@@ -2,7 +2,43 @@
 
 ## 📅 December 01, 2026
 
-> 8 post(s) archived.
+> 12 post(s) archived.
+
+---
+
+### 🕐 19:08 UTC · @omarsar0
+
+> https://huggingface.co/Amazon-FMR/Ergo
+
+![https://huggingface.co/Amazon-FMR/Ergo](../../../../assets/images/2026/12/01/2127842199664824416-1.jpg)
+
+🔗 [View original post](https://x.com/omarsar0/status/2127842199664824416)
+
+---
+
+### 🕐 19:07 UTC · @omarsar0
+
+> Very nice to see this open-weight model, Ergo, from Amazon. 2.2K output tokens per second are possible with the Turbo model. Wow! It looks strong on software engineering tasks and is trained to work well as a coding agent. Ergo is a new open model from Amazon. 1.1 trillion parameter mixture-of-experts model, 55 billion active parameters per token. Fine-tune it, modify it, and build it into your commercial products. Run it on your hardware or on Bedrock. (1 of 4)
+
+![Very nice to see this open-weight model, Ergo, from Amazon. 2.2K output tokens per second are possible with the Turbo model. Wow! It looks strong on software engineering tasks and is trained to work w](../../../../assets/images/2026/12/01/2127842061751845031-1.jpg)
+
+🔗 [View original post](https://x.com/omarsar0/status/2127842061751845031)
+
+---
+
+### 🕐 18:25 UTC · @omarsar0
+
+> https://bit.ly/buildwithaxe
+
+🔗 [View original post](https://x.com/omarsar0/status/2127831537140072647)
+
+---
+
+### 🕐 18:25 UTC · @omarsar0
+
+> Compute access is one of the biggest bottlenecks for AI teams right now. Axe Build lets any AI company bring its own spec and site. Axe co-engineers the cluster, builds it, owns it, and runs it. Delivery comes on a committed date, backed by delivery credits. The companies leading the AI race get exactly the infrastructure they want. Axe Build gives every AI company the same: you tell us your spec and your site, and we co-engineer the cluster, build it, own it and run it. Delivery comes on a committed date, backed by delivery credits…
+
+🔗 [View original post](https://x.com/omarsar0/status/2127831534375956849)
 
 ---
 
