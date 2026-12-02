@@ -2,7 +2,23 @@
 
 ## 📅 December 02, 2026
 
-> 4 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 20:58 UTC · @AiEvolutio58513
+
+> my kid asked the voice app for help spelling a word, then spent ten minutes making a game boss insult her. same app. that&apos;s what Inworld means by learning to play, and they put a date on it, Dec 2. We build AI for people, and it&apos;s working. Within a month of launching Inworld Inference, we hit over 1 trillion tokens a day, 99.5% of them from consumer apps. Tens of thousands of hours of spoken conversation with AI run on Inworld every day. And the growth rate is accelerating…
+
+🔗 [View original post](https://x.com/ecomchasedimond/status/2128232453349507210)
+
+---
+
+### 🕐 19:42 UTC · @AiEvolutio58513
+
+> Introducing our biggest update yet @getallanai. Allan is like ads manager for email marketing, building 1:1 personalized emails in your ESP. Today, Allan can build a landing page for each email, predict customer lifetime contribution margin to inform content selection &amp; more! Media
+
+🔗 [View original post](https://x.com/LiamVeregin/status/2128213221899456777)
 
 ---
 

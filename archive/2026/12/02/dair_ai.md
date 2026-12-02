@@ -2,7 +2,15 @@
 
 ## 📅 December 02, 2026
 
-> 3 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 21:11 UTC · @dair_ai
+
+> Highly recommended read. You might want to pay close attention to agent management as a scaling axis for agent teams and swarms. I have been exploring the same in my own work on collective intelligence and agent swarms. From a collaboration and organization point of view, it turns out agents might come with the same limitations as humans (e.g., finite attention); coordination can be expensive at scale; and judgments can be noisy and compound on every interaction. Great work shedding light on some interesting questions I have been exploring myself. I also think agents are an interesting abstraction to test out cheaply how to build and test new org structures that could be impactful in the agentic era in collaboration with human expertise. We found that human management science can multiply the performance of AI agents too. Example: simple changes to how agents are organized more than doubled a GPT-6.1 Sol swarm&apos;s solve rate on frontier math problems. 35% → 78%. Introducing Agent Management Science 🧵
+
+🔗 [View original post](https://x.com/omarsar0/status/2128235639829045605)
 
 ---
 

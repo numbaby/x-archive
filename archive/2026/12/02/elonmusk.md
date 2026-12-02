@@ -2,7 +2,15 @@
 
 ## 📅 December 02, 2026
 
-> 16 post(s) archived.
+> 17 post(s) archived.
+
+---
+
+### 🕐 19:18 UTC · @elonmusk
+
+> What blew me away about conversation between @elonmusk &amp; @liel was seamless way they moved between German philosophy, SciFi, movies, Engineering, Science, Math, Hitchhiker&apos;s Guide to the Galaxy, Animal Farm, Judaism, Christianity and God. Episode should be called Polymaths in search of God! Everyone is asking what artificial intelligence will become. But what about us? In the premiere of God Coded, @liel sits down with @elonmusk to discuss faith, technology, and what humanity stands to gain—or lose. Full episode out now. Watch:
+
+🔗 [View original post](https://x.com/mikeeisenberg/status/2128207069610406025)
 
 ---
 

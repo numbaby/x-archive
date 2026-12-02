@@ -172179,6 +172179,13 @@
     "fingerprint": "97f8f47e06c3ce4950cb5d1a91c4a0eac28bae36a205c8c43fe028fa406df25a",
     "media": []
   },
+  "2128207069610406025": {
+    "account": "elonmusk",
+    "date": "2026-12-02",
+    "file": "data/posts/2026/12/2026-12-02.jsonl",
+    "fingerprint": "cea4422120e51687bf21f2b93cd408c60e2003c88c073dbfd4710236c5b1dd3d",
+    "media": []
+  },
   "2128207080553123941": {
     "account": "tunguz",
     "date": "2026-12-02",
@@ -172186,11 +172193,25 @@
     "fingerprint": "f8dc66a462e222f0a1333b95f207decfef94c41947e1753a478e5426f06b0820",
     "media": []
   },
+  "2128213221899456777": {
+    "account": "AiEvolutio58513",
+    "date": "2026-12-02",
+    "file": "data/posts/2026/12/2026-12-02.jsonl",
+    "fingerprint": "32e04e007b99219fc276d81bd4ecd9a60e942db17ed33d2b80e9d0b8b36f6598",
+    "media": []
+  },
   "2128218717779902605": {
     "account": "_akhaliq",
     "date": "2026-12-02",
     "file": "data/posts/2026/12/2026-12-02.jsonl",
     "fingerprint": "282738689c8c33024cf3f67911f4bddfc95b975500be0ec1ac8cbd884456bb50",
+    "media": []
+  },
+  "2128232453349507210": {
+    "account": "AiEvolutio58513",
+    "date": "2026-12-02",
+    "file": "data/posts/2026/12/2026-12-02.jsonl",
+    "fingerprint": "5aea9f09064f1d79033261ef729434e0c32e8d0489ba542c9c6d93cc0daf0c77",
     "media": []
   },
   "2128233841693503762": {
@@ -172205,5 +172226,26 @@
         "source_url": "https://pbs.twimg.com/media/HYkBX-7agAA6mXr.jpg?name=orig"
       }
     ]
+  },
+  "2128235639829045605": {
+    "account": "dair_ai",
+    "date": "2026-12-02",
+    "file": "data/posts/2026/12/2026-12-02.jsonl",
+    "fingerprint": "f5267949096b9f70f16632c00befc8b0406b35ee8e7cc6575eb743dec57baaf5",
+    "media": []
+  },
+  "2128236481210933689": {
+    "account": "omarsar0",
+    "date": "2026-12-02",
+    "file": "data/posts/2026/12/2026-12-02.jsonl",
+    "fingerprint": "19f7886533e4f2570c8a249ab1cd063bb951f792d46df7af543f964245226aff",
+    "media": []
+  },
+  "2128248766792618217": {
+    "account": "sama",
+    "date": "2026-12-02",
+    "file": "data/posts/2026/12/2026-12-02.jsonl",
+    "fingerprint": "7eb7ac11c00dd2f3cf6a34ee10b2fe1fb3c23b01b709ffb6c4f5db7d6a9614ff",
+    "media": []
   }
 }
