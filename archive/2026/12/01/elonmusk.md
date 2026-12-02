@@ -2,7 +2,7 @@
 
 ## 📅 December 01, 2026
 
-> 29 post(s) archived.
+> 31 post(s) archived.
 
 ---
 
@@ -11,6 +11,14 @@
 > Qualcomm CEO Cristiano Amon on partnership with @SpaceX “I&apos;m super excited about this partnership. I love this partnership with SpaceX. I think it&apos;s a visionary team that is going to drive a lot of innovation and connectivity. It is a large-scale nationwide terrestrial network. We provide the silicon for all the radio units. We provide the accelerator cards in the digital units.” Media
 
 🔗 [View original post](https://x.com/cb_doge/status/2127906144786292975)
+
+---
+
+### 🕐 21:55 UTC · @elonmusk
+
+> Megapack 3 is rolling off the line at our newest Megafactory in Brookshire, Texas The facility is designed to produce up to 200 Megapack 3 units per week - equivalent to approximately 50 GWh annually - and will be Tesla’s largest Megapack manufacturing facility Media
+
+🔗 [View original post](https://x.com/Tesla_Megapack/status/2127884262154383590)
 
 ---
 
@@ -235,6 +243,14 @@
 > Nicholas Kristof is indeed a propagandist clown. By his own math, he murders hundreds of children per day by not sending his daily income to Africa! He is also an incredibly racist, patronizing, disgusting jackass, who thinks people in Africa are too stupid to save themselves without the help of White men like himself. Nicholas Kristof of The New York Times is now accusing @elonmusk of killing nearly a million children a year. Because he is a propagandist idiot.
 
 🔗 [View original post](https://x.com/elonmusk/status/2127646745031053696)
+
+---
+
+### 🕐 03:30 UTC · @elonmusk
+
+> I’ve worked in Microsoft, Amazon, Toyota and Tesla. I have never observed a more ethical company inside than Tesla. SpaceX bought an entire village in south Texas to build a spaceport. They offered every resident a buyout. Most people took the money and left. A few refused. And the way Elon handled the holdouts says something about him that most people wouldn&apos;t expect. Boca Chica Village was …
+
+🔗 [View original post](https://x.com/JoeJustice/status/2127606191304102000)
 
 ---
 

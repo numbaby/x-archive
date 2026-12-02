@@ -2,7 +2,7 @@
 
 ## 📅 December 01, 2026
 
-> 12 post(s) archived.
+> 13 post(s) archived.
 
 ---
 
@@ -79,6 +79,16 @@
 > Most production LLM calls are simple jobs. Classify this ticket. Extract these fields. Pick the right tool. You don&apos;t need a frontier model for any of that. ScaleDown trains one model per task, and each model can only return answers that the task allows. They report 99.9% consistent output at up to 467x lower cost than frontier LLMs. Every model is free for all of December. We&apos;re giving everyone free AI for all of December to celebrate our $5M pre-seed led by @MenloVentures Every ScaleDown Constrained Decoding Model (CDM) is built specifically for one task, with outputs constrained to the input context If you&apos;re using LLMs today, you can now: • cut…
 
 🔗 [View original post](https://x.com/omarsar0/status/2127773627076497751)
+
+---
+
+### 🕐 14:14 UTC · @omarsar0
+
+> Don&apos;t underestimate the power of a simple ReAct agentic loop. This work finds that a plain ReAct agent is enough for prompt optimization. The whole point is that as models grow in capabilities, prompt optimization may not need elaborate search protocols. Agentic simplicity might be enough. They propose ReAPO, which gives a ReAct agent tools to evaluate a prompt and reflect on its errors. It analyzes failures, revises the prompt, and validates the change against the objective. There is no population, mutation schedule, or search tree. They test it on multi-hop QA, math, fact verification, instruction following, and privacy-conscious delegation, plus real enterprise agent tasks, with lower API cost on the public benchmarks. They report confidence intervals over several runs and show that single-run comparisons on small benchmarks can rank optimizers in the wrong order, because run-to-run LLM variance is larger than the differences being measured. It might be a good idea to start with an agent loop before adopting an optimization framework, and run each optimizer several times before trusting a gap. Paper: https://arxiv.org/abs/2611.36061 Chat with Paper: https://academy.dair.ai/papers/simplicity-is-enough-react-agents-for-prompt-optimization-2611.36061
+
+![Don&apos;t underestimate the power of a simple ReAct agentic loop. This work finds that a plain ReAct agent is enough for prompt optimization. The whole point is that as models grow in capabilities, p](../../../../assets/images/2026/12/01/2127768186099810470-1.jpg)
+
+🔗 [View original post](https://x.com/omarsar0/status/2127768186099810470)
 
 ---
 

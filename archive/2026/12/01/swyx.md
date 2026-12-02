@@ -2,7 +2,7 @@
 
 ## 📅 December 01, 2026
 
-> 4 post(s) archived.
+> 5 post(s) archived.
 
 ---
 
@@ -19,6 +19,14 @@
 > anyway here&apos;s GDM on Gemini 4 posttraining https://x.com/latentspacepod/status/2127866374819332408 podcast plug! 🆕 Post-Training for Gemini 4: Neon, Hydrogen, Carbon, Decisions! @melvinjohnsonp (VP Post-Training for Gemini) and @osanseviero (DX Lead) from @GoogleDeepMind join us to explain how they locked in to make Gemini 4 the best frontier model GDM has ever produced: • Why turning up …
 
 🔗 [View original post](https://x.com/swyx/status/2127866793515688334)
+
+---
+
+### 🕐 20:44 UTC · @swyx
+
+> 🆕 Post-Training for Gemini 4: Neon, Hydrogen, Carbon, Decisions! @melvinjohnsonp (VP Post-Training for Gemini) and @osanseviero (DX Lead) from @GoogleDeepMind join us to explain how they locked in to make Gemini 4 the best frontier model GDM has ever produced: • Why turning up model effort can lower the score • How DeepMind grades multi-day tasks like a code reviewer • What feedback from 100,000+ internal Antigravity users changes • Where Carbon and Hydrogen fit, plus a look at Neon in Blender Full episode ↓ https://youtu.be/RxhG9QCs7bI with @vibhusapra! Media
+
+🔗 [View original post](https://x.com/latentspacepod/status/2127866374819332408)
 
 ---
 
