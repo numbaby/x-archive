@@ -2,7 +2,15 @@
 
 ## 📅 December 02, 2026
 
-> 11 post(s) archived.
+> 12 post(s) archived.
+
+---
+
+### 🕐 19:18 UTC · @tunguz
+
+> My goal is to give every child in America his or her own XGBoost model.
+
+🔗 [View original post](https://x.com/tunguz/status/2128207080553123941)
 
 ---
 
