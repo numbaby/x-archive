@@ -2,7 +2,15 @@
 
 ## 📅 December 02, 2026
 
-> 6 post(s) archived.
+> 7 post(s) archived.
+
+---
+
+### 🕐 15:20 UTC · @tunguz
+
+> Never mind, we are still deeply in the convex hull. How it started vs how it&apos;s going
+
+🔗 [View original post](https://x.com/tunguz/status/2128147174513066392)
 
 ---
 
