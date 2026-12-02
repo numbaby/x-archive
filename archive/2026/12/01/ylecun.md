@@ -2,7 +2,7 @@
 
 ## 📅 December 01, 2026
 
-> 4 post(s) archived.
+> 5 post(s) archived.
 
 ---
 
@@ -37,5 +37,15 @@
 > AI models dazzle us with predictions: physics simulations, brain signals, weather... What if we could go deeper and access the knowledge behind them? Platonic Reasoning lets you talk to any frozen model, even when it never saw text and no paired text data exists w/ @ylecun 🧵 Media
 
 🔗 [View original post](https://x.com/randall_balestr/status/2127816712791695421)
+
+---
+
+### 🕐 12:30 UTC · @ylecun
+
+> it&apos;s happening nvidia going full throttle on open models https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries
+
+![it&apos;s happening nvidia going full throttle on open models https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries](../../../../assets/images/2026/12/01/2127742129300795488-1.jpg)
+
+🔗 [View original post](https://x.com/zoedotai/status/2127742129300795488)
 
 ---

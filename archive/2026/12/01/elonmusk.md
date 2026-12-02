@@ -2,7 +2,15 @@
 
 ## 📅 December 01, 2026
 
-> 27 post(s) archived.
+> 28 post(s) archived.
+
+---
+
+### 🕐 23:22 UTC · @elonmusk
+
+> Qualcomm CEO Cristiano Amon on partnership with @SpaceX “I&apos;m super excited about this partnership. I love this partnership with SpaceX. I think it&apos;s a visionary team that is going to drive a lot of innovation and connectivity. It is a large-scale nationwide terrestrial network. We provide the silicon for all the radio units. We provide the accelerator cards in the digital units.” Media
+
+🔗 [View original post](https://x.com/cb_doge/status/2127906144786292975)
 
 ---
 

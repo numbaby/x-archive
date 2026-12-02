@@ -2,7 +2,7 @@
 
 ## 📅 December 01, 2026
 
-> 14 post(s) archived.
+> 15 post(s) archived.
 
 ---
 
@@ -23,6 +23,16 @@
 ![Amazon is joining the open-source AI game with Ergo, at the frontier for software engineering and agentic workflow no less. Let&apos;s go! 🔥🔥🔥 Open weights on HF: https://huggingface.co/Amazon-FMR/Erg](../../../../assets/images/2026/12/01/2127834493067333995-1.jpg)
 
 🔗 [View original post](https://x.com/ClementDelangue/status/2127834493067333995)
+
+---
+
+### 🕐 17:52 UTC · @_akhaliq
+
+> A lot of great insights in our team&apos;s latest State of Open Source AI article 👀 A few nuggets: • At NeurIPS, ICLR and ICML, 3x as many papers used only open models as used only closed ones • ~1 in 7 new repos in September came from agent-tagged clients • 81% of dataset uploads come from individual accounts • Robotics datasets grew 15x in a year. Thousands of people are recording their own robots and sharing the data • Thinking Machines released Inkling-2-Mini and it picked up almost 7k likes on the Hub in 13 days. • Unsloth’s GGUFs already have 4.5M downloads. More insights in the linked article 🔥
+
+![A lot of great insights in our team&apos;s latest State of Open Source AI article 👀 A few nuggets: • At NeurIPS, ICLR and ICML, 3x as many papers used only open models as used only closed ones • ~1 in](../../../../assets/images/2026/12/01/2127823110258688085-1.jpg)
+
+🔗 [View original post](https://x.com/julien_c/status/2127823110258688085)
 
 ---
 
