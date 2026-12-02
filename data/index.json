@@ -172227,6 +172227,19 @@
       }
     ]
   },
+  "2128234360528834636": {
+    "account": "_akhaliq",
+    "date": "2026-12-02",
+    "file": "data/posts/2026/12/2026-12-02.jsonl",
+    "fingerprint": "07961d03f4e7abe6d75aa24ece24368d3ede1c0c75695913167fe54732e01142",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/02/2128234360528834636-1.jpg",
+        "sha256": "802ad807bab9470ecf817cb864ac480d13547718e90c95f43c98faba7d0e222d",
+        "source_url": "https://pbs.twimg.com/card_img/2128234355734855680/cwV2cG-k?format=jpg&name=800x419"
+      }
+    ]
+  },
   "2128235639829045605": {
     "account": "dair_ai",
     "date": "2026-12-02",
@@ -172246,6 +172259,20 @@
     "date": "2026-12-02",
     "file": "data/posts/2026/12/2026-12-02.jsonl",
     "fingerprint": "7eb7ac11c00dd2f3cf6a34ee10b2fe1fb3c23b01b709ffb6c4f5db7d6a9614ff",
+    "media": []
+  },
+  "2128251980074410019": {
+    "account": "omarsar0",
+    "date": "2026-12-02",
+    "file": "data/posts/2026/12/2026-12-02.jsonl",
+    "fingerprint": "126c83cd89da4ae19cf9eee6fbd072b9ecc0123be37131dfbfec06eaff051d22",
+    "media": []
+  },
+  "2128252093400236223": {
+    "account": "rasbt",
+    "date": "2026-12-02",
+    "file": "data/posts/2026/12/2026-12-02.jsonl",
+    "fingerprint": "ce59301e3895fc1e6e27a12e388829102caab78d5f9ba773bf427144ed0fbcf5",
     "media": []
   }
 }

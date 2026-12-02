@@ -2,7 +2,17 @@
 
 ## 📅 December 02, 2026
 
-> 9 post(s) archived.
+> 10 post(s) archived.
+
+---
+
+### 🕐 21:06 UTC · @_akhaliq
+
+> https://huggingface.co/collections/facebook/mobilellm-r2
+
+![https://huggingface.co/collections/facebook/mobilellm-r2](../../../../assets/images/2026/12/02/2128234360528834636-1.jpg)
+
+🔗 [View original post](https://x.com/_akhaliq/status/2128234360528834636)
 
 ---
 

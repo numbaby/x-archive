@@ -2,7 +2,15 @@
 
 ## 📅 December 02, 2026
 
-> 7 post(s) archived.
+> 8 post(s) archived.
+
+---
+
+### 🕐 22:16 UTC · @omarsar0
+
+> Post-training is underrated in consumer AI. @inworld just shared that one personal agent swapped their post-trained model for a cheaper stock one. First-day conversion dropped 13%! This matters because consumers can feel model quality. Lots of other great insights in this one. We build AI for people, and it&apos;s working. Within a month of launching Inworld Inference, we hit over 1 trillion tokens a day, 99.5% of them from consumer apps. Tens of thousands of hours of spoken conversation with AI run on Inworld every day. And the growth rate is accelerating…
+
+🔗 [View original post](https://x.com/omarsar0/status/2128251980074410019)
 
 ---
 
