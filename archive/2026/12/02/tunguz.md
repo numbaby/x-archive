@@ -2,7 +2,23 @@
 
 ## 📅 December 02, 2026
 
-> 4 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 12:09 UTC · @tunguz
+
+> Nice rack The secret to obtaining followers is showing pictures of your rack… And shit posting nonstop
+
+🔗 [View original post](https://x.com/tunguz/status/2128099188105716008)
+
+---
+
+### 🕐 11:49 UTC · @tunguz
+
+> It’s over. 🚫 @gdb is no longer following @tszzl
+
+🔗 [View original post](https://x.com/tunguz/status/2128094111467016377)
 
 ---
 

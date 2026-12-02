@@ -171787,5 +171787,19 @@
         "source_url": "https://pbs.twimg.com/media/HYh2EhzaYAAFKlM.jpg?name=orig"
       }
     ]
+  },
+  "2128094111467016377": {
+    "account": "tunguz",
+    "date": "2026-12-02",
+    "file": "data/posts/2026/12/2026-12-02.jsonl",
+    "fingerprint": "947237338e3d31a4773dd20d5cf70d3004c04b71c7bbd31ce26d7dae5394794b",
+    "media": []
+  },
+  "2128099188105716008": {
+    "account": "tunguz",
+    "date": "2026-12-02",
+    "file": "data/posts/2026/12/2026-12-02.jsonl",
+    "fingerprint": "c86d3da6a2b61ece92e2d6e5224227817a2c37d6498679c4d1bb8a498c327de9",
+    "media": []
   }
 }
