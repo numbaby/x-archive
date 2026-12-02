@@ -2,7 +2,17 @@
 
 ## 📅 December 02, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 13:56 UTC · @swyx
+
+> once again we have built the Torment Nexus from the hit tv show, Don’t Build the Torment Nexus GTA VI got some people banned over nudity on stream. With our decision models like d1.2 or d1.2-ultra, you could run a NSFW check on every image before it goes to the stream, for about $1 an hour with our API, in real time. Just as a family-friendly example, here I use one d1.2 …
+
+![once again we have built the Torment Nexus from the hit tv show, Don’t Build the Torment Nexus GTA VI got some people banned over nudity on stream. With our decision models like d1.2 or d1.2-ultra, yo](../../../../assets/images/2026/12/02/2128126172194373954-1.jpg)
+
+🔗 [View original post](https://x.com/swyx/status/2128126172194373954)
 
 ---
 

@@ -171814,5 +171814,25 @@
         "source_url": "https://pbs.twimg.com/media/HYiUi79W0AAHbJ6.jpg?name=orig"
       }
     ]
+  },
+  "2128123540956483684": {
+    "account": "ylecun",
+    "date": "2026-12-02",
+    "file": "data/posts/2026/12/2026-12-02.jsonl",
+    "fingerprint": "43327f7ab6f6b1c29144857867595064b85866ebe36ee921f1348e3165734a34",
+    "media": []
+  },
+  "2128126172194373954": {
+    "account": "swyx",
+    "date": "2026-12-02",
+    "file": "data/posts/2026/12/2026-12-02.jsonl",
+    "fingerprint": "69b65693e4203cf1a6ee710d0e287c29a390320d113b0cc718e9416cb987242f",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/02/2128126172194373954-1.jpg",
+        "sha256": "72ea6c502c7e16762ad6e279f3e5f985a04d481fe0adc1d435bc7e47717e1ce0",
+        "source_url": "https://pbs.twimg.com/media/HYifcn_a4AABbjY.jpg?name=orig"
+      }
+    ]
   }
 }
