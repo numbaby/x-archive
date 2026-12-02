@@ -2,7 +2,15 @@
 
 ## 📅 December 02, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 03:54 UTC · @elonmusk
+
+> Can you dig it? TBC is hiring exceptional construction and operations leaders to build Vegas Loop and Music City Loop. If interested, please email 3 bullet points demonstrating evidence of exceptional ability and your resume to construction@boringcompany.com
+
+🔗 [View original post](https://x.com/elonmusk/status/2127974776421716386)
 
 ---
 
