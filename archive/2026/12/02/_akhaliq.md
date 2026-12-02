@@ -2,7 +2,25 @@
 
 ## 📅 December 02, 2026
 
-> 7 post(s) archived.
+> 9 post(s) archived.
+
+---
+
+### 🕐 21:04 UTC · @_akhaliq
+
+> Meta just released MobileLLM-R2 Advancing On-Device Language Models from Reasoning to Agents paper: https://huggingface.co/papers/2611.39870
+
+![Meta just released MobileLLM-R2 Advancing On-Device Language Models from Reasoning to Agents paper: https://huggingface.co/papers/2611.39870](../../../../assets/images/2026/12/02/2128233841693503762-1.jpg)
+
+🔗 [View original post](https://x.com/_akhaliq/status/2128233841693503762)
+
+---
+
+### 🕐 20:04 UTC · @_akhaliq
+
+> WeGen2 Native Pixel-Space Modeling for Unified Multimodal Creation paper: https://huggingface.co/papers/2612.01618 model: https://huggingface.co/GrayShine/WeGen2 Media
+
+🔗 [View original post](https://x.com/_akhaliq/status/2128218717779902605)
 
 ---
 
