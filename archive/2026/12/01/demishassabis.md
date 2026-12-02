@@ -2,7 +2,25 @@
 
 ## 📅 December 01, 2026
 
-> 2 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 17:02 UTC · @demishassabis
+
+> Exciting milestone for AI in biology! Our new open foundation model CellGemma predicts how human cells react to medicines to help accelerate cancer research. Working with our academic partners, we ran 1M+ simulations across nearly 20k human genes + 15k small molecules to prioritize candidate drugs that boost key target surface proteins. Tested in the lab, those drugs worked, enabling solid-tumor CAR T therapy to eliminate resistant human thyroid cancer cells. Built on Gemma 4 E4B, CellGemma can run locally on a single workstation GPU for virtual screens. Open weights under an Apache 2.0 license are live today for researchers everywhere. Media
+
+🔗 [View original post](https://x.com/sundarpichai/status/2127810568619012413)
+
+---
+
+### 🕐 17:01 UTC · @demishassabis
+
+> We’re releasing CellGemma, a new open model that predicts how human cells react to medicines. 🧬 Built on Gemma 4, it helps scientists screen thousands of treatments virtually before heading into the wet lab.
+
+![We’re releasing CellGemma, a new open model that predicts how human cells react to medicines. 🧬 Built on Gemma 4, it helps scientists screen thousands of treatments virtually before heading into the w](../../../../assets/images/2026/12/01/2127810443485851867-1.jpg)
+
+🔗 [View original post](https://x.com/GoogleDeepMind/status/2127810443485851867)
 
 ---
 

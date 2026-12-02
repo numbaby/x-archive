@@ -2,7 +2,7 @@
 
 ## 📅 December 01, 2026
 
-> 28 post(s) archived.
+> 29 post(s) archived.
 
 ---
 
@@ -71,6 +71,14 @@
 ![Construction update for @Tesla’s new $10 billion solar manufacturing plant in Texas. Tesla also plans to build a $3 billion polysilicon refinery nearby, which will help the company build a vertically ](../../../../assets/images/2026/12/01/2127824424908865788-1.jpg)
 
 🔗 [View original post](https://x.com/SawyerMerritt/status/2127824424908865788)
+
+---
+
+### 🕐 17:45 UTC · @elonmusk
+
+> Apply to lead the manufacturing team as we scale production to serve &gt;10,000 people on our waiting list and many millions with Telepathy and Blindsight. Will be a fun next few years. Role is Austin, TX based. https://neuralink.com/careers/apply/?gh_jid=8220055003&amp;gh_src=c356a2533us Media
+
+🔗 [View original post](https://x.com/djseo/status/2127821311150010473)
 
 ---
 

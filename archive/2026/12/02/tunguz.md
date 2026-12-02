@@ -2,7 +2,15 @@
 
 ## 📅 December 02, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 01:50 UTC · @tunguz
+
+> two hours later and still waiting ... another rug pull it seems ... :/
+
+🔗 [View original post](https://x.com/tunguz/status/2127943494132236505)
 
 ---
 
