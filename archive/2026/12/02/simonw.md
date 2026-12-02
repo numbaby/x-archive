@@ -2,7 +2,23 @@
 
 ## 📅 December 02, 2026
 
-> 3 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 18:08 UTC · @simonw
+
+> Lenny and his team ar so great at finding good snippets to clip &quot;It doesn&apos;t get easier. You just get faster.&quot;
+
+🔗 [View original post](https://x.com/simonw/status/2128189454158582210)
+
+---
+
+### 🕐 17:17 UTC · @simonw
+
+> The emerging problem @simonw keeps hearing from the people who create benchmarks: &quot;It&apos;s really hard to find things the models can&apos;t something. That used to be super easy.&quot; Media Simon Willison (@simonw) has been a software engineer for 27 years. In the last 6 months, 98% of his code was written by AI. Yet he’s never worked harder—or felt more intellectually exhausted. In his second visit to the podcast, we discuss: 🔸 &quot;Deep Blue&quot;: the existential angst …
+
+🔗 [View original post](https://x.com/lennysan/status/2128176713356169676)
 
 ---
 

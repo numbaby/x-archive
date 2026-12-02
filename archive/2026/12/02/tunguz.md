@@ -2,7 +2,15 @@
 
 ## 📅 December 02, 2026
 
-> 10 post(s) archived.
+> 11 post(s) archived.
+
+---
+
+### 🕐 17:29 UTC · @tunguz
+
+> Convex hull is all you need.
+
+🔗 [View original post](https://x.com/tunguz/status/2128179866143223995)
 
 ---
 

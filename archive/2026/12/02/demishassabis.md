@@ -2,7 +2,17 @@
 
 ## 📅 December 02, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 17:19 UTC · @demishassabis
+
+> Gemini 4 Live and Gemini 4 Live Translate are here!! A huge step towards real-time conversational AI, with 2,000 preset voices, 3x faster time to first audio, custom voice replication, proactive video, faster translation, and more! Available in the Gemini API right now.
+
+![Gemini 4 Live and Gemini 4 Live Translate are here!! A huge step towards real-time conversational AI, with 2,000 preset voices, 3x faster time to first audio, custom voice replication, proactive video](../../../../assets/images/2026/12/02/2128177250336166383-1.jpg)
+
+🔗 [View original post](https://x.com/OfficialLoganK/status/2128177250336166383)
 
 ---
 

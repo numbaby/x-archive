@@ -2,7 +2,25 @@
 
 ## 📅 December 02, 2026
 
-> 2 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 18:19 UTC · @AiEvolutio58513
+
+> Awesome way to acquire clients with Landbase plus AI Which ecommerce brands should my agency actually reach out to? Before pitching anyone, I want to understand who already handles email and retention. So I connected Landbase to ChatGPT and tested this question: &quot;Which Shopify businesses have large marketing teams but few identifi…
+
+🔗 [View original post](https://x.com/AiEvolutio58513/status/2128192406134866301)
+
+---
+
+### 🕐 18:16 UTC · @AiEvolutio58513
+
+> Which ecommerce brands should my agency actually reach out to? Before pitching anyone, I want to understand who already handles email and retention. So I connected Landbase to ChatGPT and tested this question: &quot;Which Shopify businesses have large marketing teams but few identifiable email, lifecycle, CRM, or retention specialists?&quot; The search returned six companies to review, with marketing-profile counts and matching specialist titles for each. One result had 57 marketing profiles, with four matching those specialist roles. That gives me something specific to investigate. I&apos;d look into who owns email, review the brand&apos;s emails, and see whether there&apos;s a problem my team could help solve. Someone might run email without having it in their title. These are the profiles Landbase found, so I&apos;d verify the team before reaching out. @landbasedata brings people and company data into ChatGPT, Claude, and Codex, beyond what they can pull from web search. That&apos;s the kind of context I want before deciding who to pitch. New users get a free trial with 1,000 credits. Try Landbase: https://www.landbase.com/referral?ref=chase-dimond&amp;utm_source=chase-dimond&amp;utm_medium=influencer&amp;utm_campaign=referral-1000-credits @danielsaks #LandbasePartner
+
+![Which ecommerce brands should my agency actually reach out to? Before pitching anyone, I want to understand who already handles email and retention. So I connected Landbase to ChatGPT and tested this ](../../../../assets/images/2026/12/02/2128191618209706016-1.jpg)
+
+🔗 [View original post](https://x.com/ecomchasedimond/status/2128191618209706016)
 
 ---
 

@@ -2,7 +2,15 @@
 
 ## 📅 December 02, 2026
 
-> 5 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 18:00 UTC · @omarsar0
+
+> Ask Grok which employers grew their clinical operations team fastest this year, and you get a few articles and some guesses. That answer isn&apos;t written on any page. It has to be computed across millions of companies. Today Landbase is live inside your agent. It connects Grok and any MCP agent to 800M+ people, 40M+ companies and your own data, then hands back a ranked list you can act on. Start with 1,000 free credits: http://landbase.com/?utm_source=x&amp;utm_medium=social&amp;utm_campaign=ask_harder_questions&amp;utm_content=dan_launch_post Thank you to the investors who backed us: @sound_ventures_,@aplusk,@guyoseary,@epsteineffie,@8vc,@JTLonsdale,@AlexKolicich,@A_StarVC,@kevinhartz,@BennettSiegel @generalcatalyst ,@htaneja ,@firstminutecap,@brenthoberman,@spencer_crawley ,@inovia,@chrisarsenault,@tm22039,@thegp,@akline_SF ,@picuscap Plus @andrewcboos, @johnelton and @shanesabine_ And to our partners and friends @fivosaresti, @samfjacobs, @thejaredrobin, @itsericlay, @TonyBrophy4, @claylyn_tirrell, and @markmacleod_. Built for Grok. @elonmusk Media
+
+🔗 [View original post](https://x.com/danielsaks/status/2128187460878569839)
 
 ---
 
