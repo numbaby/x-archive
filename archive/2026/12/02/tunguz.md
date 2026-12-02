@@ -2,7 +2,15 @@
 
 ## 📅 December 02, 2026
 
-> 3 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 03:11 UTC · @tunguz
+
+> Not your model, not your reset.
+
+🔗 [View original post](https://x.com/tunguz/status/2127963887983300935)
 
 ---
 
