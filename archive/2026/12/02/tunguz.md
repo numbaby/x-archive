@@ -2,7 +2,35 @@
 
 ## 📅 December 02, 2026
 
-> 7 post(s) archived.
+> 10 post(s) archived.
+
+---
+
+### 🕐 16:19 UTC · @tunguz
+
+> OK, Neon is good for big-picture math thinking, checking overall research progress, and coming up with new research ideas. Still not that good at reliably implementing them for which I use Astra. Astra&apos;s problem is that it gets off the track easily and keeps working on inconsequential crap. Two of them seem to be working well together.
+
+🔗 [View original post](https://x.com/tunguz/status/2128162215240794516)
+
+---
+
+### 🕐 16:00 UTC · @tunguz
+
+> Si
+
+![Si](../../../../assets/images/2026/12/02/2128157474096099657-1.jpg)
+
+🔗 [View original post](https://x.com/tunguz/status/2128157474096099657)
+
+---
+
+### 🕐 16:00 UTC · @tunguz
+
+> He was the GOAT. 😢
+
+![He was the GOAT. 😢](../../../../assets/images/2026/12/02/2128157429468746086-1.jpg)
+
+🔗 [View original post](https://x.com/tunguz/status/2128157429468746086)
 
 ---
 

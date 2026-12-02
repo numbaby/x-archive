@@ -2,7 +2,31 @@
 
 ## 📅 December 02, 2026
 
-> 1 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 16:34 UTC · @omarsar0
+
+> Long context is a real problem for agent swarms. Can&apos;t wait to stop compacting context. I like that Subquadratic is tackling this problem aggressively. They built a new sparse attention mechanism and report 256x less compute than Transformers at 4M tokens. Introducing SubQ Savant, a big leap toward replacing Transformer-based LLMs. It&apos;s 20x cheaper than Sonnet and has a 4M-token context window. It sets a new Pareto frontier across cost, intelligence, latency, context, and reasoning length. - $.10 in / $.50 out, no long context pre…
+
+🔗 [View original post](https://x.com/omarsar0/status/2128165991280791628)
+
+---
+
+### 🕐 16:24 UTC · @omarsar0
+
+> The implications of interactive video models are massive. @Philo_AGI just introduced Gleam 1.0 and Halo 1.0, a lightweight and a full-capability real-time interactive video model. This is a hard technical problem, but I&apos;m excited about this direction. Characters that keep memory and personality across a session make video usable for tutoring, games, interactive stories, and more. For a long time, digital life has belonged to science fiction. Today, we see a clear technical path to making it real. That conviction comes from our work on real-time interactive video models. It also comes from the curiosity that brought our team together: a desire to tackle h…
+
+🔗 [View original post](https://x.com/omarsar0/status/2128163382297756101)
+
+---
+
+### 🕐 15:59 UTC · @omarsar0
+
+> The bitter lesson comes to agent harnesses? Interesting paper from Microsoft. Intriguing paper from Microsoft. (bookmark it) They look closely at how much an agent harness should decide on the model&apos;s behalf. With frontier models, the answer is very little. Don&apos;t underestimate the power of a minimal agent harness. Freehand gives the model a shell, its own…
+
+🔗 [View original post](https://x.com/omarsar0/status/2128157052258107624)
 
 ---
 
