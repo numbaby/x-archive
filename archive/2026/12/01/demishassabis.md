@@ -2,7 +2,17 @@
 
 ## 📅 December 01, 2026
 
-> 4 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 18:06 UTC · @demishassabis
+
+> Our team @GoogleDeepMind has been incredibly happy with how scientists across the world are using our new Gemini models and Antigravity for Science harness. To make these tools even more effective, we are launching skills in Antigravity to help scientists curate data and perform verification of scientific citations. Read more at : https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/
+
+![Our team @GoogleDeepMind has been incredibly happy with how scientists across the world are using our new Gemini models and Antigravity for Science harness. To make these tools even more effective, we](../../../../assets/images/2026/12/01/2127826656031027439-1.jpg)
+
+🔗 [View original post](https://x.com/pushmeet/status/2127826656031027439)
 
 ---
 

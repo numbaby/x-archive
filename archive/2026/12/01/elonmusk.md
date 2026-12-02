@@ -2,7 +2,7 @@
 
 ## 📅 December 01, 2026
 
-> 31 post(s) archived.
+> 33 post(s) archived.
 
 ---
 
@@ -11,6 +11,14 @@
 > Qualcomm CEO Cristiano Amon on partnership with @SpaceX “I&apos;m super excited about this partnership. I love this partnership with SpaceX. I think it&apos;s a visionary team that is going to drive a lot of innovation and connectivity. It is a large-scale nationwide terrestrial network. We provide the silicon for all the radio units. We provide the accelerator cards in the digital units.” Media
 
 🔗 [View original post](https://x.com/cb_doge/status/2127906144786292975)
+
+---
+
+### 🕐 22:57 UTC · @elonmusk
+
+> As the world&apos;s largest satellite constellation operator, we are deeply committed to space safety. Starlink operates with the most conservative maneuver thresholds in the industry, publicly shares its high-precision ephemerides, and has introduced a space safety service to ease coordination with other satellite operators and launch service providers. The Starlink team has also raised its safety criteria to require all satellites to have continuous contact with the ground. We are commanding ~1,000 satellites into a controlled deorbit to align to this requirement. All Starlink satellites are designed to fully demise on re-entry. All of the new deorbiting satellites will maintain active collision avoidance through descent, with reentries targeted over the open ocean and away from populated islands, in coordination with other operators and @US_SpaceCom. Fun fact, since SpaceX started launching Starlink the number of orbital debris has *decreased*. SpaceX launched 2/3rd of all satellites in orbit and managed to create virtually no debris.
+
+🔗 [View original post](https://x.com/Starlink/status/2127899959060222013)
 
 ---
 
@@ -29,6 +37,14 @@
 ![🛰 Kyber Galaxy — when SpaceX &amp; NVIDIA engineers collaborate The NVL72 space edition: • Cut size and weight 3x • Highest performance GPUs (specs to come) • Radiation-hardened with auto recovery fro](../../../../assets/images/2026/12/01/2127873079305277699-1.jpg)
 
 🔗 [View original post](https://x.com/FutureJurvetson/status/2127873079305277699)
+
+---
+
+### 🕐 21:05 UTC · @elonmusk
+
+> TBC is hiring exceptional construction and operations leaders to build Vegas Loop and Music City Loop. If interested, please email 3 bullet points demonstrating evidence of exceptional ability and your resume to construction@boringcompany.com
+
+🔗 [View original post](https://x.com/boringcompany/status/2127871765632401480)
 
 ---
 

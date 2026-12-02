@@ -2,7 +2,17 @@
 
 ## 📅 December 01, 2026
 
-> 5 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 22:43 UTC · @ylecun
+
+> My column: Trump and His Team Have Sided With the Enemy https://www.nytimes.com/2026/12/01/opinion/trump-witkoff-kushner-russia-putin-ukraine.html?smid=nytcore-ios-share
+
+![My column: Trump and His Team Have Sided With the Enemy https://www.nytimes.com/2026/12/01/opinion/trump-witkoff-kushner-russia-putin-ukraine.html?smid=nytcore-ios-share](../../../../assets/images/2026/12/01/2127896296077885536-1.jpg)
+
+🔗 [View original post](https://x.com/tomfriedman/status/2127896296077885536)
 
 ---
 

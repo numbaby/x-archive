@@ -2,7 +2,17 @@
 
 ## 📅 December 02, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 10:55 UTC · @swyx
+
+> inventor of the self driving car btw total ai engineering victory hows that prediction looking, gartner
+
+![inventor of the self driving car btw total ai engineering victory hows that prediction looking, gartner](../../../../assets/images/2026/12/02/2128080658828599431-1.jpg)
+
+🔗 [View original post](https://x.com/swyx/status/2128080658828599431)
 
 ---
 
