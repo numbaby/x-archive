@@ -2,7 +2,15 @@
 
 ## 📅 December 02, 2026
 
-> 4 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 17:28 UTC · @omarsar0
+
+> Lots of opportunities to build great platforms for self-improving agents. Static RL environments are not very useful. Self-improving agents need training environments that improve with them. @ArgaLabs keeps its hosted environments updated as customers hill-climb and post-train on them. Pantheon brings those environments together with on-demand tasks, graders, and dedicated GPU clusters in one stack. Today at @ArgaLabs, we’re launching Pantheon, the full-stack infrastructure for training self-improving agents. Continuously train your agents with realistic simulation environments, on-demand tasks with verifiers and graders, and dedicated compute. Learn more about Pantheon at …
+
+🔗 [View original post](https://x.com/omarsar0/status/2128179517650833856)
 
 ---
 

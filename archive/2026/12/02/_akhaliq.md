@@ -2,7 +2,23 @@
 
 ## 📅 December 02, 2026
 
-> 5 post(s) archived.
+> 7 post(s) archived.
+
+---
+
+### 🕐 16:09 UTC · @_akhaliq
+
+> Microsoft Research released EnvOpt A closed-loop framework that builds training environments for tool-using agents, turning behavior into executable tasks and verifiers so each RL round feeds the next. Media
+
+🔗 [View original post](https://x.com/HuggingPapers/status/2128159675199926519)
+
+---
+
+### 🕐 16:06 UTC · @_akhaliq
+
+> Introducing SubQ Savant, a big leap toward replacing Transformer-based LLMs. It&apos;s 20x cheaper than Sonnet and has a 4M-token context window. It sets a new Pareto frontier across cost, intelligence, latency, context, and reasoning length. - $.10 in / $.50 out, no long context premium - 386 tokens per second (output) - Time to first token: &lt;45s at 4M tokens - 92.6% on RULER at 4M tokens - 66.4% on DeepSWE This is the new workhorse model for developers and enterprise AI teams. Start contextmaxxing and tokenmaxxing today: http://subq.ai First 10K people to sign up get $15 in free tokens (150M tokens in / 30M tokens out) Media
+
+🔗 [View original post](https://x.com/alex_whedon/status/2128158992551587996)
 
 ---
 

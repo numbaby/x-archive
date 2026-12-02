@@ -2,7 +2,15 @@
 
 ## 📅 December 02, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 16:51 UTC · @dair_ai
+
+> Are we over-engineering decision heads? We ran a controlled comparison of five readout architectures, keeping the backbone, training data, recipe and seed fixed. A few interesting findings: → All five readouts achieved 81.3–82.0% in-domain accuracy. → A 0.5M-parameter cosine head matched a 27M-parameter joint-schema head, with half the inference time. → Processing multiple questions in a single prompt was 1.6× faster at inference and 2.5× faster during training. The bigger takeaway: the backbone matters more than the complexity of the decision head. Grateful to @omarsar0 for collaborating on this work! Excited to introduce our new paper on decision models. I&apos;ve been fascinated by the rapid adoption and widespread application of decision models like Jev. But we still know little about how to build them efficiently. In collaboration with @RitvikRastogi19, we compare decision mod…
+
+🔗 [View original post](https://x.com/RitvikRastogi19/status/2128170151988338789)
 
 ---
 

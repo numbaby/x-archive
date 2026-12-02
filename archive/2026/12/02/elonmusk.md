@@ -2,7 +2,23 @@
 
 ## 📅 December 02, 2026
 
-> 13 post(s) archived.
+> 16 post(s) archived.
+
+---
+
+### 🕐 17:03 UTC · @elonmusk
+
+> Maximize the light cone of consciousness Elon Musk reveals the deeper purpose connecting Tesla, SpaceX, 𝕏 and everything else he’s building: expanding the future of consciousness “At least aspirationally, I’m trying to take the set of actions that maximize the future light cone of consciousness. Although, it might not…
+
+🔗 [View original post](https://x.com/elonmusk/status/2128173265210483114)
+
+---
+
+### 🕐 16:44 UTC · @elonmusk
+
+> BREAKING: Jensen Huang gets a close look at NVIDIA and SpaceX&apos;s supercomputer for data centers in space. At GTC, NVIDIA VP Ian Buck explains to Jensen how Kyber Galaxy was redesigned to be just one-third the size of its Earth-based counterpart. Media
+
+🔗 [View original post](https://x.com/cb_doge/status/2128168443266711622)
 
 ---
 
@@ -39,6 +55,16 @@
 > Elon Musk predicts SpaceX will be deploying more SI compute in space each year than the entire cumulative total operating on Earth within five years “Five years from now, my prediction is we will launch and be operating every year more AI in space than the cumulative total on Earth” “I would expect it to be at least... a few hundred gigawatts per year of AI in space and rising” “I think you can get to around a terawatt a year of AI in space before you start having fuel supply challenges for the rocket” https://x.com/XFreeze/status/2019478066234323123/video/1 Media
 
 🔗 [View original post](https://x.com/XFreeze/status/2128117219825684539)
+
+---
+
+### 🕐 13:17 UTC · @elonmusk
+
+> Tesla took the top TWO spots in Italy’s fully electric car market in November 🇮🇹 Model 3 and Model Y registrations grew 44% combined, even as Italy’s overall BEV market fell 36% year over year November rankings: • #1 Model 3 — 1,004 registrations, UP 4.5% • #2 Model Y — 828 registrations, UP 167% • #3 Leapmotor T03 — 639 registrations Together, Tesla’s two models went from 1,271 registrations in November 2025 to 1,832 this November That gave them 18.8% of Italy’s new fully electric car registrations.....nearly 1 in 5 Model 3 took the top spot, while Model Y delivered most of the growth, adding 518 registrations compared with a year earlier
+
+![Tesla took the top TWO spots in Italy’s fully electric car market in November 🇮🇹 Model 3 and Model Y registrations grew 44% combined, even as Italy’s overall BEV market fell 36% year over year Novembe](../../../../assets/images/2026/12/02/2128116279882166709-1.jpg)
+
+🔗 [View original post](https://x.com/XFreeze/status/2128116279882166709)
 
 ---
 
