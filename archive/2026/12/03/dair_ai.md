@@ -2,7 +2,17 @@
 
 ## 📅 December 03, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 15:28 UTC · @dair_ai
+
+> Banger paper from Meta on using RL to improve industrial retrieval. They train an LLM generator against a live ad retrieval system, with two production launches. The generator writes profiles that feed a retrieval index. Generators like this are usually trained with language objectives that ignore where their text ranks. Reinforcement Learning from Ecosystem Feedback (RLEF) scores each rollout with the frozen production encoder and the serving candidate index. Profiles earn more reward when they rank real conversion and engagement targets ahead of hard negatives. Offline, recall@200 rises 10.6% over a reward-filtered distillation baseline. Reward-source controls show most of the gain comes from the ecosystem feedback. In production, the RLEF-trained generator added 2.79% to the App Ads topline metric and 0.8% to conversion rate, on top of an earlier zero-shot launch. https://arxiv.org/abs/2612.03359 Chat with Paper: https://academy.dair.ai/papers/rlef-reinforcement-learning-from-ecosystem-feedback-for-llm-powered-industrial-r-2612.03359
+
+![Banger paper from Meta on using RL to improve industrial retrieval. They train an LLM generator against a live ad retrieval system, with two production launches. The generator writes profiles that fee](../../../../assets/images/2026/12/03/2128511583378866287-1.jpg)
+
+🔗 [View original post](https://x.com/omarsar0/status/2128511583378866287)
 
 ---
 

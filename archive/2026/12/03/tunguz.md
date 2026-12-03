@@ -2,7 +2,23 @@
 
 ## 📅 December 03, 2026
 
-> 12 post(s) archived.
+> 14 post(s) archived.
+
+---
+
+### 🕐 15:48 UTC · @tunguz
+
+> Hey, you. Yes you. Go out and touch grass. Like actually physically touch it. With your hand. You need it. You really, really need it.
+
+🔗 [View original post](https://x.com/tunguz/status/2128516805270597990)
+
+---
+
+### 🕐 15:47 UTC · @tunguz
+
+> La réinitialisation, c&apos;est moi. My dot just confirmed that the reset is done
+
+🔗 [View original post](https://x.com/tunguz/status/2128516427795538101)
 
 ---
 

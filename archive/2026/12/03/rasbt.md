@@ -2,7 +2,17 @@
 
 ## 📅 December 03, 2026
 
-> 5 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 15:26 UTC · @rasbt
+
+> How far behind the frontier are open-weight models? Some numbers to make things concrete.
+
+![How far behind the frontier are open-weight models? Some numbers to make things concrete.](../../../../assets/images/2026/12/03/2128511153374482839-1.jpg)
+
+🔗 [View original post](https://x.com/rasbt/status/2128511153374482839)
 
 ---
 
