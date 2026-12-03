@@ -2,7 +2,15 @@
 
 ## 📅 December 02, 2026
 
-> 3 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 22:03 UTC · @demishassabis
+
+> Human DNA has 9 billion potential single-letter mutations, but finding the specific one that’s responsible for a rare disease is like searching for a needle in a haystack. The team at @GoogleDeepMind built a model, called AlphaGenome, to help. 🧵
+
+🔗 [View original post](https://x.com/Google/status/2128248771276341728)
 
 ---
 

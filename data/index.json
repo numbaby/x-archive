@@ -172287,6 +172287,13 @@
     "fingerprint": "7eb7ac11c00dd2f3cf6a34ee10b2fe1fb3c23b01b709ffb6c4f5db7d6a9614ff",
     "media": []
   },
+  "2128248771276341728": {
+    "account": "demishassabis",
+    "date": "2026-12-02",
+    "file": "data/posts/2026/12/2026-12-02.jsonl",
+    "fingerprint": "24103864f2da1b9b829375c2dc17cc8297e57ebeeee0089418563d3ecc7ed39b",
+    "media": []
+  },
   "2128251980074410019": {
     "account": "omarsar0",
     "date": "2026-12-02",
@@ -172354,5 +172361,12 @@
         "source_url": "https://pbs.twimg.com/card_img/2128323210588704768/C0Z9Oman?format=jpg&name=800x419"
       }
     ]
+  },
+  "2128337936542253340": {
+    "account": "emollick",
+    "date": "2026-12-03",
+    "file": "data/posts/2026/12/2026-12-03.jsonl",
+    "fingerprint": "56df1fb541a249b17e50714f218ca380e4396e34d7ac8c225aff17b8f38cf855",
+    "media": []
   }
 }
