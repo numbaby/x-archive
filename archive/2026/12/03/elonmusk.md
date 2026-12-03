@@ -2,7 +2,39 @@
 
 ## 📅 December 03, 2026
 
-> 8 post(s) archived.
+> 14 post(s) archived.
+
+---
+
+### 🕐 07:25 UTC · @elonmusk
+
+> Welcome to the singularity THIS IS TERRIFYING
+
+🔗 [View original post](https://x.com/elonmusk/status/2128390246526259502)
+
+---
+
+### 🕐 06:57 UTC · @elonmusk
+
+> Starlink helps rescue people in Kazakhstan BREAKING: Starlink helped rescue two men trapped in snow with no mobile signal. Kazakhstan’s emergency ministry reported on December 1 that their car became stuck in a snowdrift at night, about 15 km from Bozaygyr village. With no mobile coverage, the search was difficult. Starl…
+
+🔗 [View original post](https://x.com/elonmusk/status/2128383114523123984)
+
+---
+
+### 🕐 06:52 UTC · @elonmusk
+
+> Neuralink story Well, have been waiting to reveal this for quite some time. We&apos;ve made two films on @neuralink in conjunction with @LIFE, and they&apos;re coming to you all, starting next week. Thx to @zoink and @figma for supporting the project.
+
+🔗 [View original post](https://x.com/elonmusk/status/2128381821033279951)
+
+---
+
+### 🕐 06:34 UTC · @elonmusk
+
+> First Neuralink Blindsight implant coming soon This is Neuralink 2026
+
+🔗 [View original post](https://x.com/elonmusk/status/2128377390011191429)
 
 ---
 
@@ -69,5 +101,21 @@
 > Starlink has officially passed 1 MILLION fixed-broadband connections in Brazil 🇧🇷 Anatel’s October 2026 figures: • Starlink — 1.037 million connections • Added about 43,000 net connections in October alone • TIM — 949,000 connections That puts Starlink about 88,000 connections ahead of TIM Starlink first passed TIM in August, when the gap was about 7,000 connections By October, that lead had grown to 88,000 Satellite internet is becoming a serious part of Brazil’s fixed-broadband market Media
 
 🔗 [View original post](https://x.com/XFreeze/status/2128345992655516156)
+
+---
+
+### 🕐 01:46 UTC · @elonmusk
+
+> BREAKING: SpaceX plans major Southaven upgrades with a 64-foot wall, fewer temporary turbines and permanent power infrastructure. • Mayor Darren Musselwhite says temporary turbines will fall to 21 by the end of this week, then 12 by December 31. • Engineers are designing a 64-foot wall, with construction expected to begin by the end of January 2027. • A planned 1.2 GW permanent power plant is expected to be completed by July 2027. • Earlier noise mitigation plans also included a $12.8 million earth berm and evergreen landscaping. • Reporter Michaela Redmond personally visited the area and checked ambient sound levels. Her readings were 60–65 decibels outside the plant, 48–55 on Mary Frances Drive and 42–50 at Cedar Point Cove. The readings were comparable to normal everyday sounds, from a quiet office to normal conversation. Media
+
+🔗 [View original post](https://x.com/cb_doge/status/2128304742032118025)
+
+---
+
+### 🕐 00:23 UTC · @elonmusk
+
+> We&apos;ve all gone too far in letting scifi normalize stuff like &quot;if aliens came of course the government should hide it, otherwise there would be MASS PANIC and CHAOS IN THE STREETS!!!1!11!1&quot; No. If aliens come I want the government to just come out and tell me.
+
+🔗 [View original post](https://x.com/VitalikButerin/status/2128284046774120870)
 
 ---

@@ -2,7 +2,41 @@
 
 ## 📅 December 03, 2026
 
-> 1 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 06:16 UTC · @emollick
+
+> The AI cyber situation has been more orderly than the nightmare scenarios. Anthropic making a big deal of Mythos galvanized government action. Cyber work with closed models seems to have mitigated risk. Now the crypto announcement before any harm done. Muddling through, for now.
+
+🔗 [View original post](https://x.com/emollick/status/2128372737324249281)
+
+---
+
+### 🕐 06:02 UTC · @emollick
+
+> Right.
+
+![Right.](../../../../assets/images/2026/12/03/2128369291900616953-1.jpg)
+
+🔗 [View original post](https://x.com/emollick/status/2128369291900616953)
+
+---
+
+### 🕐 05:50 UTC · @emollick
+
+> Yikes. @dwjorgeb Assume anything that uses RSA or Elliptic Curve cryptography.
+
+🔗 [View original post](https://x.com/emollick/status/2128366337714008314)
+
+---
+
+### 🕐 05:46 UTC · @emollick
+
+> CEO of Cloudflare. The rumored big cryptoanalysis AI breakthrough seems to be a real thing. Crazy times. Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards.
+
+🔗 [View original post](https://x.com/emollick/status/2128365233479573748)
 
 ---
 
