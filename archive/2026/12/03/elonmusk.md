@@ -2,7 +2,33 @@
 
 ## 📅 December 03, 2026
 
-> 17 post(s) archived.
+> 22 post(s) archived.
+
+---
+
+### 🕐 22:48 UTC · @elonmusk
+
+> Welcome to the Singularity i can&apos;t stop thinking about these two charts
+
+🔗 [View original post](https://x.com/elonmusk/status/2128622506563055705)
+
+---
+
+### 🕐 21:47 UTC · @elonmusk
+
+> Getting things done with your government is harder than it should be. You don&apos;t know where to start. You end up on a dozen different websites. And somehow, you always need to find a printer that you probably don’t have. http://America.gov was built to change that. It started with a simpler way to get answers directly from official government sources. Next week, the first of many government services will launch on http://America.gov. For the first time, you&apos;ll be able to go through the entire process in one place, from beginning to end. This is the beginning of a government built around you. One that respects your time. That fits into your life, not the other way around. A government we can all be proud of as Americans. https://america.gov Media
+
+🔗 [View original post](https://x.com/americagov/status/2128607038489903192)
+
+---
+
+### 🕐 20:35 UTC · @elonmusk
+
+> I wrote up a field guide on surviving this cryptographic &quot;apocalypse&quot;, and the real impact on ① the web, ② data, ③ auth, and ④ cryptocurrencies. Also built and open sourced https://ismywebsitepostquantum.vercel.app to check your post-quantum web readiness. https://x.com/i/article/2128489929978118144
+
+![I wrote up a field guide on surviving this cryptographic &quot;apocalypse&quot;, and the real impact on ① the web, ② data, ③ auth, and ④ cryptocurrencies. Also built and open sourced https://ismywebsi](../../../../assets/images/2026/12/03/2128588951602811012-1.jpg)
+
+🔗 [View original post](https://x.com/rauchg/status/2128588951602811012)
 
 ---
 
@@ -11,6 +37,16 @@
 > The biggest lie the legacy media tells is choosing what to talk about in the first place! Choosing the narrative is the primary tool of propaganda. It is not technically a falsehood, which is what makes it so effective. Joe Scarborough Says Legacy Media Gets It Right &quot;90-95% of the Time&quot;. SHAME on Joe Scarborough. On Tuesday, on Morning Joe, he went after Elon for calling out legacy media. He said the criticism is &quot;bullsh*t&quot;. &quot;That&apos;s the only word I could use for it other than possibly horsesh*…
 
 🔗 [View original post](https://x.com/elonmusk/status/2128547579759591611)
+
+---
+
+### 🕐 14:05 UTC · @elonmusk
+
+> Billionaire Michael Dell reveals he was constantly checking his messages to avoid 3AM phone calls from Elon Musk over delays to his AI supercomputer! Michael Dell: &quot;The business we&apos;re in, we had done some of this, but no customer is as demanding as Elon. And, you know, he talks about hour-by-hour slips and, you know, how fast can you do it? And so our teams jumped into action. We love the challenge and rallied our supplier partners 24/7, 365. And I think one of the keys for us, which we&apos;d already sort of figured out ahead of time, was don&apos;t try to assemble these things on-site. Build them in our factories ahead of time, test them. And time to first tokens is incredibly important. So we were able to, with these racks showing up on a daily basis, within 24 hours, they were generating tokens because we&apos;d already tested them.&quot; Interviewer: &quot;And it was a total construction site. I mean, they were literally building the building infrastructure ahead of you and kind of filling it in.&quot; Michael Dell: &quot;Yeah, like 10 feet ahead of us. And we wanted to make sure that we were never late because then I would get the call from Elon at three in the morning, you know, &apos;What happened?&apos; And, you know, I&apos;m constantly checking my messages to make sure I&apos;m okay with what he&apos;s asking us to do. But yeah, it&apos;s a lot of fun and they&apos;ve continued to reward us.&quot; via: Invest like the Best Podcast
+
+![Billionaire Michael Dell reveals he was constantly checking his messages to avoid 3AM phone calls from Elon Musk over delays to his AI supercomputer! Michael Dell: &quot;The business we&apos;re in, we](../../../../assets/images/2026/12/03/2128490714602283219-1.jpg)
+
+🔗 [View original post](https://x.com/HKFinalThird/status/2128490714602283219)
 
 ---
 
@@ -29,6 +65,14 @@
 > People still don’t talk enough about what Elon Musk and Neuralink are trying to achieve with Blindsight. Someone born blind could see the world for the first time. Someone who lost their sight could see their loved ones again. Imagine what that would mean to someone who thought they would never see. I don’t think people fully appreciate how big this could be for humanity. Media
 
 🔗 [View original post](https://x.com/cb_doge/status/2128423945502445740)
+
+---
+
+### 🕐 08:48 UTC · @elonmusk
+
+> Andy Burnham has doubled down on passing the Conversion Practices Bill, saying “it represents the kind of country I want to lead”. Our Prime Minister wants to lead a country in which parents may be sent to jail for refusing to allow their child to take puberty blockers. Media
+
+🔗 [View original post](https://x.com/JamesEsses/status/2128410996070924776)
 
 ---
 

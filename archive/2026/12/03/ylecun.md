@@ -2,7 +2,17 @@
 
 ## 📅 December 03, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 20:29 UTC · @ylecun
+
+> Can JEPA learn a map of the world without explicit supervision? Come join us for this AI4Science talk, where Mengye Ren (@mengyer) will introduce a new approach to training world models that learn smooth representations of the world. This approach allows distances in latent space to reflect actual progress toward a goal, while preserving task-relevant information needed for planning. Whether you&apos;re working on JEPA, or just curious about world models, this one is the one to check out. 🗓 Friday December 4th 2026 · 10 AM PT 🎙 Featuring Mengye Ren A Casual Talk + Open Discussion Register here: https://luma.com/a6l8hqb4 Yet another amazing JEPA paper, and it&apos;s also supervised by Yann LeCun! &quot;The Content–Geometry Tradeoff in World Models: When JEPA Learns Latent Maps&quot; JEPA world models have a tradeoff where they can learn a smooth map for navigation, but would lose track of objects they need to …
+
+![Can JEPA learn a map of the world without explicit supervision? Come join us for this AI4Science talk, where Mengye Ren (@mengyer) will introduce a new approach to training world models that learn smo](../../../../assets/images/2026/12/03/2128587383256060051-1.png)
+
+🔗 [View original post](https://x.com/askalphaxiv/status/2128587383256060051)
 
 ---
 
