@@ -2,7 +2,39 @@
 
 ## 📅 December 03, 2026
 
-> 8 post(s) archived.
+> 12 post(s) archived.
+
+---
+
+### 🕐 14:41 UTC · @tunguz
+
+> ngl, getting unstuck from the local minimum is both exhilarating and disorienting
+
+🔗 [View original post](https://x.com/tunguz/status/2128499938338251221)
+
+---
+
+### 🕐 14:31 UTC · @tunguz
+
+> I&apos;m hearing even more things now. I&apos;m hearing rumors. I can&apos;t confirm anything yet, but big if true.
+
+🔗 [View original post](https://x.com/tunguz/status/2128497244265664816)
+
+---
+
+### 🕐 14:29 UTC · @tunguz
+
+> Encryption too cheap to matter.
+
+🔗 [View original post](https://x.com/tunguz/status/2128496827108610313)
+
+---
+
+### 🕐 14:07 UTC · @tunguz
+
+> Big things are happening. Congratulations to D. E. Shaw Research on a milestone result: the first unbiased simulation of a miniprotein folding using a MLIP trained on nothing but quantum mechanics. This is just the latest in a series of remarkable capability improvements in computational chemistry. Many …
+
+🔗 [View original post](https://x.com/tunguz/status/2128491437821972681)
 
 ---
 

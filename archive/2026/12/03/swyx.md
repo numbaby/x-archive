@@ -2,7 +2,15 @@
 
 ## 📅 December 03, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 14:25 UTC · @swyx
+
+> magic words for better backend • effect-ts • audit log • local-first • cloudflare • feature flag • gemini neon • observability • context layer • event-sourced • authn vs authz • durable objects • chaos engineering • anomaly detection • PII/secret redaction • versioning schemas • batching db queries • NSA CNSA Suite 2.0 • explicit state machine • composable primitives • workflow orchestration • preemptive pluralization • control plane vs data plane • I/O bound vs compute bound learn new words. you can only ask for what you can imagine • coyote time • hitstop • impact frame • perceived latency • optimistic UI • graceful degradation • progressive disclosure • information scent • liveness • deadlock freedom • linearizability • vacuously true
+
+🔗 [View original post](https://x.com/swyx/status/2128495811449491895)
 
 ---
 

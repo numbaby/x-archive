@@ -172718,5 +172718,47 @@
         "source_url": "https://pbs.twimg.com/media/HYnlA2EW4AA9wsB.png?name=orig"
       }
     ]
+  },
+  "2128491437821972681": {
+    "account": "tunguz",
+    "date": "2026-12-03",
+    "file": "data/posts/2026/12/2026-12-03.jsonl",
+    "fingerprint": "ca250f1665c222076da15e80b423986ee50dd712415bd741de126cf1ba298962",
+    "media": []
+  },
+  "2128495811449491895": {
+    "account": "swyx",
+    "date": "2026-12-03",
+    "file": "data/posts/2026/12/2026-12-03.jsonl",
+    "fingerprint": "01d7048a29121c33a10ee6d1583fa67f5c5ff1896c24bf344a9fc51e9fba17b4",
+    "media": []
+  },
+  "2128496827108610313": {
+    "account": "tunguz",
+    "date": "2026-12-03",
+    "file": "data/posts/2026/12/2026-12-03.jsonl",
+    "fingerprint": "0c6c158c511562e7886e1c725967742fdca6e778379c74023053ab15d10e7799",
+    "media": []
+  },
+  "2128497244265664816": {
+    "account": "tunguz",
+    "date": "2026-12-03",
+    "file": "data/posts/2026/12/2026-12-03.jsonl",
+    "fingerprint": "76f3f957e14cc04dff6115ac89a47e5873a5092ad8c6799dc732f8d7bdfae33b",
+    "media": []
+  },
+  "2128498746879045815": {
+    "account": "omarsar0",
+    "date": "2026-12-03",
+    "file": "data/posts/2026/12/2026-12-03.jsonl",
+    "fingerprint": "94054a69591180d60611910e5042075dbe6338dcb7109c26369a80ecaaa45b4e",
+    "media": []
+  },
+  "2128499938338251221": {
+    "account": "tunguz",
+    "date": "2026-12-03",
+    "file": "data/posts/2026/12/2026-12-03.jsonl",
+    "fingerprint": "4d79ec84a38c3f752b3272fcc693a9a3526df09b6e8776a236b9d8fdccf9d78c",
+    "media": []
   }
 }
