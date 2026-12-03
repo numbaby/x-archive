@@ -2,7 +2,7 @@
 
 ## 📅 December 02, 2026
 
-> 17 post(s) archived.
+> 18 post(s) archived.
 
 ---
 
@@ -27,6 +27,16 @@
 > BREAKING: Jensen Huang gets a close look at NVIDIA and SpaceX&apos;s supercomputer for data centers in space. At GTC, NVIDIA VP Ian Buck explains to Jensen how Kyber Galaxy was redesigned to be just one-third the size of its Earth-based counterpart. Media
 
 🔗 [View original post](https://x.com/cb_doge/status/2128168443266711622)
+
+---
+
+### 🕐 15:59 UTC · @elonmusk
+
+> Starlink V3 satellites are so massive that just two, fully deployed and placed end-to-end, nearly match the height of the entire Starship rocket Starship V3 stands about 124 meters tall. Each Starlink V3 spans about 60 meters with its solar arrays deployed Two end-to-end add up to 120 meters They’re so massive that only Starship is capable of launching them
+
+![Starlink V3 satellites are so massive that just two, fully deployed and placed end-to-end, nearly match the height of the entire Starship rocket Starship V3 stands about 124 meters tall. Each Starlink](../../../../assets/images/2026/12/02/2128157037003682190-1.jpg)
+
+🔗 [View original post](https://x.com/XFreeze/status/2128157037003682190)
 
 ---
 
