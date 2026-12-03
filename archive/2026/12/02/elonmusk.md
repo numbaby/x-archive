@@ -2,7 +2,7 @@
 
 ## 📅 December 02, 2026
 
-> 18 post(s) archived.
+> 19 post(s) archived.
 
 ---
 
@@ -65,6 +65,16 @@
 ![Warren Buffett was a legend. An icon. A giant. He was also my friend and mentor and hero. There was no one like him. Yes, he was the greatest business mind of a generation. Yes, he was a great philant](../../../../assets/images/2026/12/02/2128143974997045677-1.jpg)
 
 🔗 [View original post](https://x.com/Schwarzenegger/status/2128143974997045677)
+
+---
+
+### 🕐 14:29 UTC · @elonmusk
+
+> Tip: tell your @bot to go through our newest guides and recommend best practices for your Bots https://grok.com/guides/bot
+
+![Tip: tell your @bot to go through our newest guides and recommend best practices for your Bots https://grok.com/guides/bot](../../../../assets/images/2026/12/02/2128134475250827449-1.jpg)
+
+🔗 [View original post](https://x.com/benln/status/2128134475250827449)
 
 ---
 

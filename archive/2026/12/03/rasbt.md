@@ -2,7 +2,17 @@
 
 ## 📅 December 03, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 03:55 UTC · @rasbt
+
+> 138 LLM architectures. One gallery. From GPT-2 to Amazon&apos;s Ergo 1.1T, @rasbt&apos;s LLM Architecture Gallery lets you explore and compare modern LLM architectures side by side. An excellent visual learning resource! https://sebastianraschka.com/llm-architecture-gallery/ Happy Learning!
+
+![138 LLM architectures. One gallery. From GPT-2 to Amazon&apos;s Ergo 1.1T, @rasbt&apos;s LLM Architecture Gallery lets you explore and compare modern LLM architectures side by side. An excellent visua](../../../../assets/images/2026/12/03/2128337419418337736-1.jpg)
+
+🔗 [View original post](https://x.com/sudalairajkumar/status/2128337419418337736)
 
 ---
 
