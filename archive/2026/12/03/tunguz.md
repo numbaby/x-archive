@@ -2,7 +2,31 @@
 
 ## 📅 December 03, 2026
 
-> 14 post(s) archived.
+> 17 post(s) archived.
+
+---
+
+### 🕐 16:49 UTC · @tunguz
+
+> it&apos;s never been more over fr fr
+
+🔗 [View original post](https://x.com/tunguz/status/2128532118318047325)
+
+---
+
+### 🕐 16:45 UTC · @tunguz
+
+> Do you guys remember quantum computing? What was that all about?
+
+🔗 [View original post](https://x.com/tunguz/status/2128531095667060740)
+
+---
+
+### 🕐 16:07 UTC · @tunguz
+
+> This is insane. Make housing developments legal please. Fun Fact: This is illegal to build in 99% of the United States.
+
+🔗 [View original post](https://x.com/tunguz/status/2128521416723349557)
 
 ---
 

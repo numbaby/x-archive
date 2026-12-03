@@ -2,7 +2,17 @@
 
 ## 📅 December 03, 2026
 
-> 14 post(s) archived.
+> 15 post(s) archived.
+
+---
+
+### 🕐 10:44 UTC · @elonmusk
+
+> Starlink is helping keep construction workers connected and safer deep inside a mountain in Japan 🇯🇵 At the Kadohara Tunnel construction site in Gifu, KDDI is using au Starlink Station to bring mobile connectivity into an area where traditional networks cannot reach The safety trial with Kajima Corporation includes: • Cameras, AI and intercoms to monitor underground work • AI detecting when workers remove their safety helmets • Automatic voice alerts through the intercom • Automated safety checks to reduce the need for constant manual monitoring Starlink provides the satellite connection supporting the site&apos;s communications infrastructure, allowing connected safety systems to operate in a remote construction environment The goal is to help every construction worker return home safely Space-based connectivity is helping make construction sites safer, even deep inside mountains
+
+![Starlink is helping keep construction workers connected and safer deep inside a mountain in Japan 🇯🇵 At the Kadohara Tunnel construction site in Gifu, KDDI is using au Starlink Station to bring mobile](../../../../assets/images/2026/12/03/2128440208865759387-1.jpg)
+
+🔗 [View original post](https://x.com/XFreeze/status/2128440208865759387)
 
 ---
 

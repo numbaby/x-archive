@@ -2,7 +2,15 @@
 
 ## 📅 December 03, 2026
 
-> 6 post(s) archived.
+> 7 post(s) archived.
+
+---
+
+### 🕐 16:39 UTC · @emollick
+
+> We have only had real AI agents for a year or so. Moltbook and Gas Town both happened in 2026. Want to feel old? Gas Town came out this year
+
+🔗 [View original post](https://x.com/emollick/status/2128529616847667682)
 
 ---
 
