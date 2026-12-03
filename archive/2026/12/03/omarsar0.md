@@ -2,7 +2,23 @@
 
 ## 📅 December 03, 2026
 
-> 5 post(s) archived.
+> 7 post(s) archived.
+
+---
+
+### 🕐 19:03 UTC · @omarsar0
+
+> To add to this, I think both compression and compaction will be extremely hard to fully eliminate. And I don&apos;t think we need to get rid of them. There will be problems where these capabilities are useful. They look like limitations because they are core to the experience we get with agents today. If we develop better architectures, I argue these capabilities might still be useful downstream—perhaps as tools for retrieval or otherwise.
+
+🔗 [View original post](https://x.com/omarsar0/status/2128565904220774688)
+
+---
+
+### 🕐 18:59 UTC · @omarsar0
+
+> Recommended read. But I&apos;m not sure I would go so far as to call this a &quot;bitter lesson for agent memory&quot;. There is no denying that improvements in model capabilities have unlocked incredible performance in agentic search, which is why direct search over uncompressed logs works in the scoped experiment. I think this is useful in some scenarios and not applicable across industrial retrieval problems. For instance, I use this type of search and memory system for agent-to-agent communication. I have found it extremely useful to let my agent search the message logs of other related agent sessions (all backed by SQL). For other use cases—research, wikis, graphs, and structured data—compressed layers work better. When it comes to memory, the effectiveness of the system you use depends on the application and domain. There really hasn&apos;t been a generalized system that just works for all use cases. I think different types of memory systems, like domain-specific harnesses, will need to exist. Also, today&apos;s memory benchmark results aren&apos;t something I would use to determine whether one memory system is better than another. Results on FrontierMemory (instead of just testing recall, test memory quality and how it transfers to new tasks) might be interesting to see (not sure if they exist already). Public benchmarks are a useful signal, but to test the real feasibility of a memory system, you need to run your own evals with your own data. I also think latency is where many of these specialized memory systems shine, and you want that in many consumer-facing applications. As with everything in retrieval (I&apos;ve been doing this since my PhD way over a decade ago), I have learned that hybrid systems are typically the best. The essay actually proposes something along these lines (a cache and an index layered over the raw log). I wrote about the bitter lesson for agent memory. We show that an agent running SQL queries on its own event logs achieves SOTA on all major memory benchmarks, and scales with model intelligence. We also found that dreaming doesn&apos;t add meaningful gains over raw logs as models ge…
+
+🔗 [View original post](https://x.com/omarsar0/status/2128564903094940014)
 
 ---
 

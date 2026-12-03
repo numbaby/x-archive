@@ -2,7 +2,31 @@
 
 ## 📅 December 03, 2026
 
-> 3 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 19:56 UTC · @_akhaliq
+
+> RoMA VLM as Universal Robot Policy via Environment Scaling paper: https://huggingface.co/papers/2611.41797 Media
+
+🔗 [View original post](https://x.com/_akhaliq/status/2128579025300025471)
+
+---
+
+### 🕐 19:54 UTC · @_akhaliq
+
+> Rover Interaction-Preserving Video Reshooting paper: https://huggingface.co/papers/2612.04354 Media
+
+🔗 [View original post](https://x.com/_akhaliq/status/2128578595853668748)
+
+---
+
+### 🕐 19:52 UTC · @_akhaliq
+
+> Synchro Learning a Unified Video World Model with View-Time Autoregression paper: https://huggingface.co/papers/2612.04228 Media
+
+🔗 [View original post](https://x.com/_akhaliq/status/2128578135549714912)
 
 ---
 

@@ -2,7 +2,17 @@
 
 ## 📅 December 03, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 18:48 UTC · @dair_ai
+
+> Proud to sponsor and help organize this workshop on humanoid robotics. We believe robotics and space intersect in a really interesting way, and we are excited to hear from all the authors whose papers were accepted. Check out the lineup: https://space-robots.org/events/humanoids2026/ We&apos;re grateful to @dair_ai for supporting Humanoids at the Edge at @HumanoidsConf as a Gold Sponsor. They do R&amp;D in recursive self-improvement, evals, agent memory, and harness engineering. Director @omarsar0 also writes AI Papers of the Week. https://www.dair.ai/ #HAE2026
+
+![Proud to sponsor and help organize this workshop on humanoid robotics. We believe robotics and space intersect in a really interesting way, and we are excited to hear from all the authors whose papers](../../../../assets/images/2026/12/03/2128562030286127290-1.jpg)
+
+🔗 [View original post](https://x.com/dair_ai/status/2128562030286127290)
 
 ---
 
