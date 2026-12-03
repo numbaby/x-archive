@@ -2,7 +2,23 @@
 
 ## 📅 December 03, 2026
 
-> 2 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 17:49 UTC · @omarsar0
+
+> Intent modeling really pushes the boundaries of AI experiences. @magicX_ai just released Intent-1, a new class of model that suggests what the user will say next while they type. It&apos;s grounded in the app&apos;s real data, so it suggests only what the app can actually do. This matters because every clarifying turn costs latency and tokens. If the request is complete before you hit enter, the agent can just act. Today we are launching the first Intent Model that unlocks the next wave of assistants: Real-time assistants Today&apos;s assistants are often *slower* at completing multi-step tasks (like commerce, travel, food). Now, add Intent-1 to make assistants faster, and save token costs!
+
+🔗 [View original post](https://x.com/omarsar0/status/2128547067543101644)
+
+---
+
+### 🕐 17:41 UTC · @omarsar0
+
+> ShellBench is nice to follow. They just added 7 more models, and the top looks super tight. GPT-6 Astra is at 62.5%, with Claude Fable 5.2 and GPT-6.1 Sol within about a point. These everyday-task tests reveal gaps in agents. Great work by @parsewaveai, @openclaw, and @kaggle. Following last week’s ShellBench release, we’ve added 7 models: now 19 across five agent harnesses and 84,600 attempts. Everyday tasks are still hard. GPT-6 Astra leads at 62.5%, Claude Fable 5.2 and GPT-6.1 Sol are within 1pt and very closely followed with Gemini&apos;s Carbon. 🧵
+
+🔗 [View original post](https://x.com/omarsar0/status/2128545228244005236)
 
 ---
 

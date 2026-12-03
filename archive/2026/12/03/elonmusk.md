@@ -2,7 +2,15 @@
 
 ## 📅 December 03, 2026
 
-> 15 post(s) archived.
+> 17 post(s) archived.
+
+---
+
+### 🕐 17:51 UTC · @elonmusk
+
+> The biggest lie the legacy media tells is choosing what to talk about in the first place! Choosing the narrative is the primary tool of propaganda. It is not technically a falsehood, which is what makes it so effective. Joe Scarborough Says Legacy Media Gets It Right &quot;90-95% of the Time&quot;. SHAME on Joe Scarborough. On Tuesday, on Morning Joe, he went after Elon for calling out legacy media. He said the criticism is &quot;bullsh*t&quot;. &quot;That&apos;s the only word I could use for it other than possibly horsesh*…
+
+🔗 [View original post](https://x.com/elonmusk/status/2128547579759591611)
 
 ---
 
@@ -13,6 +21,14 @@
 ![Starlink is helping keep construction workers connected and safer deep inside a mountain in Japan 🇯🇵 At the Kadohara Tunnel construction site in Gifu, KDDI is using au Starlink Station to bring mobile](../../../../assets/images/2026/12/03/2128440208865759387-1.jpg)
 
 🔗 [View original post](https://x.com/XFreeze/status/2128440208865759387)
+
+---
+
+### 🕐 09:39 UTC · @elonmusk
+
+> People still don’t talk enough about what Elon Musk and Neuralink are trying to achieve with Blindsight. Someone born blind could see the world for the first time. Someone who lost their sight could see their loved ones again. Imagine what that would mean to someone who thought they would never see. I don’t think people fully appreciate how big this could be for humanity. Media
+
+🔗 [View original post](https://x.com/cb_doge/status/2128423945502445740)
 
 ---
 
