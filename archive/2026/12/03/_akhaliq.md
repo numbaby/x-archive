@@ -2,7 +2,17 @@
 
 ## 📅 December 03, 2026
 
-> 6 post(s) archived.
+> 7 post(s) archived.
+
+---
+
+### 🕐 20:16 UTC · @_akhaliq
+
+> Fast and Adaptive Visual Memory for Video and World Models paper: https://huggingface.co/papers/2612.04174
+
+![Fast and Adaptive Visual Memory for Video and World Models paper: https://huggingface.co/papers/2612.04174](../../../../assets/images/2026/12/03/2128584209233228259-1.jpg)
+
+🔗 [View original post](https://x.com/_akhaliq/status/2128584209233228259)
 
 ---
 

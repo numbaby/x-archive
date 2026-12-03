@@ -2,7 +2,33 @@
 
 ## 📅 December 03, 2026
 
-> 18 post(s) archived.
+> 21 post(s) archived.
+
+---
+
+### 🕐 21:51 UTC · @tunguz
+
+> I have not heard this many tings ever since they let me out of The Institution.
+
+🔗 [View original post](https://x.com/tunguz/status/2128608163431956544)
+
+---
+
+### 🕐 21:31 UTC · @tunguz
+
+> Yes Media
+
+🔗 [View original post](https://x.com/tunguz/status/2128603109966438598)
+
+---
+
+### 🕐 21:18 UTC · @tunguz
+
+> You’ve hear of the Elf on the Shelf I give you
+
+![You’ve hear of the Elf on the Shelf I give you](../../../../assets/images/2026/12/03/2128599859183628793-1.jpg)
+
+🔗 [View original post](https://x.com/tunguz/status/2128599859183628793)
 
 ---
 

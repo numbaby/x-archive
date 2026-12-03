@@ -173053,5 +173053,58 @@
     "file": "data/posts/2026/12/2026-12-03.jsonl",
     "fingerprint": "30647edd18d18ae2b8182fd0ec46efe573819282386c2ed969a4d32c49ec2fbb",
     "media": []
+  },
+  "2128584209233228259": {
+    "account": "_akhaliq",
+    "date": "2026-12-03",
+    "file": "data/posts/2026/12/2026-12-03.jsonl",
+    "fingerprint": "ed94c7476df2c62f3f05cffc2e04178f1232e83c6f61cf8d1296aea3892d3379",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/03/2128584209233228259-1.jpg",
+        "sha256": "d26803b97a9b1b64b0d1a11a42758b4a792508e21b0a2a6c5efb29e3dfaa4aa9",
+        "source_url": "https://pbs.twimg.com/media/HYpAC1iaMAAKDqe.jpg?name=orig"
+      }
+    ]
+  },
+  "2128598304250294606": {
+    "account": "dair_ai",
+    "date": "2026-12-03",
+    "file": "data/posts/2026/12/2026-12-03.jsonl",
+    "fingerprint": "fa5b22fec03928d7b3ffa63f7d26c54427c0fff4dfc984f5554b84bcc1eb3b07",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/03/2128598304250294606-1.jpg",
+        "sha256": "212fa21cac9a45920e1069a092eadab8a2e143e5d40131425a68674f1a2b670e",
+        "source_url": "https://pbs.twimg.com/media/HYpMiSGXMAACujw.jpg?name=orig"
+      }
+    ]
+  },
+  "2128599859183628793": {
+    "account": "tunguz",
+    "date": "2026-12-03",
+    "file": "data/posts/2026/12/2026-12-03.jsonl",
+    "fingerprint": "ce2799a5ed29cf14841dfe63947460adf640598e5823212405de86f850d2b4a0",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/03/2128599859183628793-1.jpg",
+        "sha256": "65cac429171c8e2ab2a8b4cd67a0e5dcd63cc896c4173ba191f0ac25431b91db",
+        "source_url": "https://pbs.twimg.com/media/HYpOSpIWAAAb8jq.jpg?name=orig"
+      }
+    ]
+  },
+  "2128603109966438598": {
+    "account": "tunguz",
+    "date": "2026-12-03",
+    "file": "data/posts/2026/12/2026-12-03.jsonl",
+    "fingerprint": "480d10d1b5f6b25f0de76aae93a39e6ddea9246f3452da415c326bac34150961",
+    "media": []
+  },
+  "2128608163431956544": {
+    "account": "tunguz",
+    "date": "2026-12-03",
+    "file": "data/posts/2026/12/2026-12-03.jsonl",
+    "fingerprint": "b59a107e9e090de461e2ffc2f5195cc16fe293a6755b4660f1b15bc6efd6a299",
+    "media": []
   }
 }

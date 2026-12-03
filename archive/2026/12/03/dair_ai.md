@@ -2,7 +2,17 @@
 
 ## 📅 December 03, 2026
 
-> 3 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 21:12 UTC · @dair_ai
+
+> Here is a nice set of skills and automations to help you grow. It’s an open-source growth engine released by Kylon. Use it to find creators for your launches and drive conversions. As a founder, growth is extremely hard these days, but you can hand most of the launch process to agents. The team handles the high-level decisions. I already run much of my research and coding through agent loops, so seeing a full growth loop packaged as skills caught my eye. How it works: Each launch runs one loop. Agents spot posts starting to spread in your category, map which accounts in your field follow, and draft a quote for each paid partner. Then they track impressions, clicks, and signups at 24 hours, 72 hours, and 7 days. To keep communication personal and approachable, a person still approves and sends every message. What stood out to me is the dry run. Every automation runs once and writes nothing before it gets scheduled. This guardrail is useful before an agent touches anything customer-facing. It&apos;s MIT-licensed and comes as skills, so Claude Code or Codex can set it up after asking how your team works. I think it’s a good starting point, and it won’t be perfect. But it’s open, so you can fork it and personalize it to your workflows.
+
+![Here is a nice set of skills and automations to help you grow. It’s an open-source growth engine released by Kylon. Use it to find creators for your launches and drive conversions. As a founder, growt](../../../../assets/images/2026/12/03/2128598304250294606-1.jpg)
+
+🔗 [View original post](https://x.com/omarsar0/status/2128598304250294606)
 
 ---
 
