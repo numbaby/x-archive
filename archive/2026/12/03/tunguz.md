@@ -2,7 +2,47 @@
 
 ## 📅 December 03, 2026
 
-> 2 post(s) archived.
+> 7 post(s) archived.
+
+---
+
+### 🕐 12:34 UTC · @tunguz
+
+> He&apos;s a ten but he posts FUD on the main.
+
+🔗 [View original post](https://x.com/tunguz/status/2128467891909431506)
+
+---
+
+### 🕐 12:31 UTC · @tunguz
+
+> &quot;everything hidden will be revealed&quot;
+
+🔗 [View original post](https://x.com/tunguz/status/2128467054239920429)
+
+---
+
+### 🕐 12:16 UTC · @tunguz
+
+> And juts like that everyone on my tl is now a cryptography expert.
+
+🔗 [View original post](https://x.com/tunguz/status/2128463432777363468)
+
+---
+
+### 🕐 12:03 UTC · @tunguz
+
+> 2027 came early this year.
+
+🔗 [View original post](https://x.com/tunguz/status/2128460025400369253)
+
+---
+
+### 🕐 11:59 UTC · @tunguz
+
+> f**k @dwjorgeb Assume anything that uses RSA or Elliptic Curve cryptography.
+
+🔗 [View original post](https://x.com/tunguz/status/2128459129308209467)
 
 ---
 
