@@ -2,7 +2,37 @@
 
 ## 📅 December 03, 2026
 
-> 2 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 13:38 UTC · @rasbt
+
+> For some short-term stress relief: the best open-weight models are still roughly 6 months behind the frontier in terms of general capabilities. So if one of the big labs made a major cryptographic discovery and handles it responsibly, this gap could buy us some additional time to migrate before similar capabilities become widely available. Plus, a practical attack may still require serious compute and $$$. My guess is that this is more a matter of accelerating the migration away from RSA (~2029 to ~2027) than &quot;it&apos;s game over&quot; today. (Disclaimer: just trying to read the room here, not a security expert.) Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography: We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of…
+
+![For some short-term stress relief: the best open-weight models are still roughly 6 months behind the frontier in terms of general capabilities. So if one of the big labs made a major cryptographic dis](../../../../assets/images/2026/12/03/2128484118480495078-1.png)
+
+🔗 [View original post](https://x.com/rasbt/status/2128484118480495078)
+
+---
+
+### 🕐 13:03 UTC · @rasbt
+
+> For context see below (Prince deleted the response but grok found me a screenshot):
+
+![For context see below (Prince deleted the response but grok found me a screenshot):](../../../../assets/images/2026/12/03/2128475167688982571-1.jpg)
+
+🔗 [View original post](https://x.com/rasbt/status/2128475167688982571)
+
+---
+
+### 🕐 12:54 UTC · @rasbt
+
+> Behold the power of vagueposting
+
+![Behold the power of vagueposting](../../../../assets/images/2026/12/03/2128472828781498852-1.jpg)
+
+🔗 [View original post](https://x.com/rasbt/status/2128472828781498852)
 
 ---
 
