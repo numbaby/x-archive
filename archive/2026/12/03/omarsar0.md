@@ -2,7 +2,15 @@
 
 ## 📅 December 03, 2026
 
-> 4 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 18:21 UTC · @omarsar0
+
+> We need harder benchmarks for enterprise AI. Company knowledge is really messy. Docs go stale, teams contradict each other, and the right answer often depends on who is asking. Enterprise evals should be testing for that. Love that @codos_ai is using this as motivation to push for better benchmarks on enterprise context retrieval. Bullish on company brains. Introducing Argus: #1 company brain on the EnterpriseRAG benchmark with 99.2% accuracy over 512k files. From now on, we need new benchmarks to measure enterprise context retrieval.
+
+🔗 [View original post](https://x.com/omarsar0/status/2128555272415420511)
 
 ---
 

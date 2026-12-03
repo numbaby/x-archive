@@ -2,7 +2,23 @@
 
 ## 📅 December 03, 2026
 
-> 7 post(s) archived.
+> 9 post(s) archived.
+
+---
+
+### 🕐 17:23 UTC · @emollick
+
+> Sometimes, when my various anthropromophizing agents keep reporting back as if they were people, I yearn for a weirder worldwhere a Deacon and his Dogs reporting to The Mayor about the misbehavior of the Polecats was the standard.
+
+🔗 [View original post](https://x.com/emollick/status/2128540576165621854)
+
+---
+
+### 🕐 16:59 UTC · @emollick
+
+> &quot;Of course agents communicate with each other when given a chance, and can be organized into complex structures to do real work.&quot; That was stuff that just happened.
+
+🔗 [View original post](https://x.com/emollick/status/2128534615040340212)
 
 ---
 

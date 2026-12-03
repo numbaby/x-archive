@@ -172902,6 +172902,13 @@
       }
     ]
   },
+  "2128534615040340212": {
+    "account": "emollick",
+    "date": "2026-12-03",
+    "file": "data/posts/2026/12/2026-12-03.jsonl",
+    "fingerprint": "7314712a74e924c3b1d8a9f014199954c3a1a99243458244619becf9bc8b46b0",
+    "media": []
+  },
   "2128535292651151678": {
     "account": "AiEvolutio58513",
     "date": "2026-12-03",
@@ -172928,6 +172935,13 @@
     "date": "2026-12-03",
     "file": "data/posts/2026/12/2026-12-03.jsonl",
     "fingerprint": "5bb9a16c4561c4414d782b966a15a08d61c9d31934f3d359602a9c6c75d766ba",
+    "media": []
+  },
+  "2128540576165621854": {
+    "account": "emollick",
+    "date": "2026-12-03",
+    "file": "data/posts/2026/12/2026-12-03.jsonl",
+    "fingerprint": "0a21c76edf24f544257590c778b9fc90dbd46f63bbdfa3596653baab5ec43b79",
     "media": []
   },
   "2128542684596031885": {
@@ -172969,6 +172983,20 @@
     "date": "2026-12-03",
     "file": "data/posts/2026/12/2026-12-03.jsonl",
     "fingerprint": "72d2c3af253b8227abddd9cf47a75c351be232fac1b265f82bdfc669dba22914",
+    "media": []
+  },
+  "2128555272415420511": {
+    "account": "omarsar0",
+    "date": "2026-12-03",
+    "file": "data/posts/2026/12/2026-12-03.jsonl",
+    "fingerprint": "4dc87e6b24781c66d1129ca9a22b2f895596494e53683f3750c2828411dacdc7",
+    "media": []
+  },
+  "2128555661977850040": {
+    "account": "tunguz",
+    "date": "2026-12-03",
+    "file": "data/posts/2026/12/2026-12-03.jsonl",
+    "fingerprint": "c776e35435cc2240cfa5ff553738dd152febe8a9ffe75d9b08a25f07767bd0f8",
     "media": []
   }
 }

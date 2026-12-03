@@ -2,7 +2,15 @@
 
 ## 📅 December 03, 2026
 
-> 17 post(s) archived.
+> 18 post(s) archived.
+
+---
+
+### 🕐 18:23 UTC · @tunguz
+
+> If you are not pivoting on a daily basis you are ngmi. If you *are* pivoting on a daily basis you are still ngmi, but on the upside you will be far more stressed about it.
+
+🔗 [View original post](https://x.com/tunguz/status/2128555661977850040)
 
 ---
 
