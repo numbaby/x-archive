@@ -2,7 +2,39 @@
 
 ## 📅 December 03, 2026
 
-> 4 post(s) archived.
+> 8 post(s) archived.
+
+---
+
+### 🕐 06:17 UTC · @elonmusk
+
+> Ur btc is safe (for now) 😂 No, Bitcoin isn’t fucked right now. It’s like a really strong lock that today’s computers (and even fancy AI) can’t pick. The only thing that could crack it is a future super-duper quantum computer that doesn’t exist yet. Your coins are safe for now. People are already working o…
+
+🔗 [View original post](https://x.com/elonmusk/status/2128373091260633307)
+
+---
+
+### 🕐 06:14 UTC · @elonmusk
+
+> Cool Grok Imagine got an upgrade and it&apos;s the best video model i&apos;ve used in my life. Do you have any idea how hard a shot like this is from a single reference image. SpaceXAI cooked.
+
+🔗 [View original post](https://x.com/elonmusk/status/2128372269663519108)
+
+---
+
+### 🕐 06:01 UTC · @elonmusk
+
+> Cool BREAKING: Southwest Airlines just released a new video clip of a live gaming tournament at 35,000 feet, powered by Starlink. Twitch creators competed in Fortnite and livestreamed to fans while flying from Austin to San Diego for TwitchCon, showcasing Starlink’s WiFi.
+
+🔗 [View original post](https://x.com/elonmusk/status/2128369136443236620)
+
+---
+
+### 🕐 05:52 UTC · @elonmusk
+
+> Made with Grok Imagine Made with Grok Imagine too 🎬 🎵 I wrote the song 🎨 Every scene without lip-sync singing was made with Grok Imagine 🎤 Lip-sync singing made with MiniMax H3 via GMI Cloud 👁 35,000 people watched, few noticed what she really is 🤖 Claudia by @anabology Thank you @elonmusk for G…
+
+🔗 [View original post](https://x.com/elonmusk/status/2128366864401326190)
 
 ---
 

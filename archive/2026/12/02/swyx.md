@@ -2,7 +2,17 @@
 
 ## 📅 December 02, 2026
 
-> 3 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 15:26 UTC · @swyx
+
+> I&apos;m delighted to announce that @DiscoLoopAI has raised our seed round of $1.2B to help us towards our mission of accelerating science and engineering. The round was led by @radicalvcfund and @khoslaventures, and joined by @lightspeedvp, @kleinerperkins, Doerr Capital (@johndoerr), and @Google, as well as more 200 individual investors, many of them scientists, researchers and builders we deeply admire, including @geoffreyhinton, @ylecun, John Hennessy, @DoudnaJennifer, @drfeifei, @RaquelUrtasun and Vint Cerf. When @OriolVinyalsML, @quocleix, @Sanjay_Ghemawat and I formed the company in August, it was just the four of us, but we&apos;ve since hired an amazing team of 39 more people, including many founders of companies or important projects, experienced researchers and rising stars. We&apos;re making great progress on a number of fronts, and will have more to share down the road. https://www.discoveryloop.com/blog/our-seed-round/
+
+![I&apos;m delighted to announce that @DiscoLoopAI has raised our seed round of $1.2B to help us towards our mission of accelerating science and engineering. The round was led by @radicalvcfund and @kho](../../../../assets/images/2026/12/02/2128148742809497633-1.jpg)
+
+🔗 [View original post](https://x.com/JeffDean/status/2128148742809497633)
 
 ---
 
