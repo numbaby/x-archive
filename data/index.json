@@ -172098,6 +172098,19 @@
     "fingerprint": "51e452922e7e9002de78f69be2c19304ddef67fa24dc8c378585d1f30dbba1f7",
     "media": []
   },
+  "2128174767408889905": {
+    "account": "demishassabis",
+    "date": "2026-12-02",
+    "file": "data/posts/2026/12/2026-12-02.jsonl",
+    "fingerprint": "c868f5a894b0d4cf8666bc6cd8d19fc4ff3dc6442c7f3a99db62a64616477a8e",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/02/2128174767408889905-1.jpg",
+        "sha256": "6f2324b11c630523ca7cbe6d4629eaf42942463ac78c514096f790efcdff7215",
+        "source_url": "https://pbs.twimg.com/media/HYjLiXNbAAEOqna.jpg?name=orig"
+      }
+    ]
+  },
   "2128176713356169676": {
     "account": "simonw",
     "date": "2026-12-02",

@@ -2,7 +2,7 @@
 
 ## 📅 December 02, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
 
 ---
 
@@ -13,6 +13,16 @@
 ![Gemini 4 Live and Gemini 4 Live Translate are here!! A huge step towards real-time conversational AI, with 2,000 preset voices, 3x faster time to first audio, custom voice replication, proactive video](../../../../assets/images/2026/12/02/2128177250336166383-1.jpg)
 
 🔗 [View original post](https://x.com/OfficialLoganK/status/2128177250336166383)
+
+---
+
+### 🕐 17:09 UTC · @demishassabis
+
+> As of this morning, I defaulted everyone at Replit to Neon. 2026 has had endless model drops, yet nothing else has earned unanimous trust across the whole company in just two weeks. Neon is now our daily-driver to build Replit and run the business.
+
+![As of this morning, I defaulted everyone at Replit to Neon. 2026 has had endless model drops, yet nothing else has earned unanimous trust across the whole company in just two weeks. Neon is now our da](../../../../assets/images/2026/12/02/2128174767408889905-1.jpg)
+
+🔗 [View original post](https://x.com/pirroh/status/2128174767408889905)
 
 ---
 
