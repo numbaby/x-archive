@@ -2,7 +2,15 @@
 
 ## 📅 December 03, 2026
 
-> 5 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 08:08 UTC · @emollick
+
+> And I agree that vagueposting by very senior people about critical issues is a not an ideal crisis communication policy.
+
+🔗 [View original post](https://x.com/emollick/status/2128401045600780766)
 
 ---
 
