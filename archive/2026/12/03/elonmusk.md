@@ -2,7 +2,7 @@
 
 ## 📅 December 03, 2026
 
-> 25 post(s) archived.
+> 27 post(s) archived.
 
 ---
 
@@ -22,6 +22,16 @@
 
 ---
 
+### 🕐 22:26 UTC · @elonmusk
+
+> Makes sense now. Why is the Economist trying to launder Bill Gates’ reputation? Everyone sees what’s going on here. Pathetic.
+
+![Makes sense now. Why is the Economist trying to launder Bill Gates’ reputation? Everyone sees what’s going on here. Pathetic.](../../../../assets/images/2026/12/03/2128616896396411320-1.jpg)
+
+🔗 [View original post](https://x.com/tyler/status/2128616896396411320)
+
+---
+
 ### 🕐 21:47 UTC · @elonmusk
 
 > Getting things done with your government is harder than it should be. You don&apos;t know where to start. You end up on a dozen different websites. And somehow, you always need to find a printer that you probably don’t have. http://America.gov was built to change that. It started with a simpler way to get answers directly from official government sources. Next week, the first of many government services will launch on http://America.gov. For the first time, you&apos;ll be able to go through the entire process in one place, from beginning to end. This is the beginning of a government built around you. One that respects your time. That fits into your life, not the other way around. A government we can all be proud of as Americans. https://america.gov Media
@@ -35,6 +45,14 @@
 > ELON MUSK: “Man, it&apos;s really hard to make things, let me tell you. Just making things and scaling production is underrated in terms of its difficulty. You know, I think about like movies, there&apos;s a lot of movies about an inventor in a garage who comes up with some new product and it goes like Eureka, and then suddenly they&apos;re making a million units a year. And I&apos;m like, wait a second, they missed a really big... Like, it&apos;s really hard to go from a prototype to making a million units a year. The difficulty of production is extremely underrated. So, I mean, I&apos;ve built probably more, a wider variety of production lines than probably any human ever, and I still have a deep appreciation for making things, manufacturing, and the difficulty of doing that and managing a complex supply chain. It is so difficult to scale production. And it&apos;s only thanks to the incredible team that we have at Tesla that we&apos;ve been able to do so.” Media
 
 🔗 [View original post](https://x.com/cb_doge/status/2128604340588048596)
+
+---
+
+### 🕐 21:36 UTC · @elonmusk
+
+> There are now over 1,000 Cybercabs in Texas And our entire fleet has driven over 10 million autonomous miles Robotaxi brings freedom to travel for everyone in 8 cities today: Austin, Dallas, Houston, San Antonio, Fort Worth, Miami, Tampa, Orlando Coming next: Las Vegas, Jacksonville, Phoenix Media
+
+🔗 [View original post](https://x.com/Tesla/status/2128604219531989330)
 
 ---
 

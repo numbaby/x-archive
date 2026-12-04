@@ -2,7 +2,25 @@
 
 ## 📅 December 03, 2026
 
-> 7 post(s) archived.
+> 9 post(s) archived.
+
+---
+
+### 🕐 21:48 UTC · @omarsar0
+
+> Exciting announcement from @ElevenLabs. In my experience with voice agents, three big issues stand out: trust, memory, and cost. @mati gave this great talk on how they are addressing these problems. Another exciting detail is the engine that routes simple requests to cheap models and complex ones, like refunds, to frontier models. To make AI useful, it needs to interact with people the way we interact with each other. At ElevenLabs Summit NYC, @Mati explained what’s required: agents that communicate naturally, understand context, and collaborate seamlessly with people. Watch the full keynote.
+
+🔗 [View original post](https://x.com/omarsar0/status/2128607206891241945)
+
+---
+
+### 🕐 21:12 UTC · @omarsar0
+
+> Try it here: https://github.com/KylonAI/self-driving-growth
+
+![Try it here: https://github.com/KylonAI/self-driving-growth](../../../../assets/images/2026/12/03/2128598306456474068-1.jpg)
+
+🔗 [View original post](https://x.com/omarsar0/status/2128598306456474068)
 
 ---
 
