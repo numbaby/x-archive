@@ -2,7 +2,15 @@
 
 ## 📅 December 04, 2026
 
-> 22 post(s) archived.
+> 23 post(s) archived.
+
+---
+
+### 🕐 22:11 UTC · @elonmusk
+
+> We&apos;re just getting warmed up X is the only big social app Americans are spending way more time on this year Time spent per user on X is up nearly 40% since January, while Instagram, YouTube, and TikTok have held about flat Charts of the Week: https://www.a16z.news/p/charts-of-the-week-situation-monitoring
+
+🔗 [View original post](https://x.com/allegrajacchia/status/2128975454799544395)
 
 ---
 

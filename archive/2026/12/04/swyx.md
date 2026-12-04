@@ -2,7 +2,17 @@
 
 ## 📅 December 04, 2026
 
-> 12 post(s) archived.
+> 13 post(s) archived.
+
+---
+
+### 🕐 22:19 UTC · @swyx
+
+> I have officially overfit on @latentspacepod, @swyx
+
+![I have officially overfit on @latentspacepod, @swyx](../../../../assets/images/2026/12/04/2128977558503108899-1.jpg)
+
+🔗 [View original post](https://x.com/Matkinson1864/status/2128977558503108899)
 
 ---
 

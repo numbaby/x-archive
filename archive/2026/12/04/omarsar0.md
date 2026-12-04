@@ -2,7 +2,15 @@
 
 ## 📅 December 04, 2026
 
-> 3 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 23:05 UTC · @omarsar0
+
+> Had to get Google AI Ultra. Gemini Neon is too good! 😅 I&apos;ve gotten addicted to this model&apos;s research outputs. I don&apos;t have to work hard to generate little artifacts that explain technical concepts. The absolute best for learning and generating explainers and diagrams. Media
+
+🔗 [View original post](https://x.com/omarsar0/status/2128989135507739019)
 
 ---
 
