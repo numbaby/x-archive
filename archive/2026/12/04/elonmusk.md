@@ -2,7 +2,25 @@
 
 ## 📅 December 04, 2026
 
-> 7 post(s) archived.
+> 9 post(s) archived.
+
+---
+
+### 🕐 10:26 UTC · @elonmusk
+
+> Just ask Grok P-256 (NIST secp256r1) is a common elliptic curve for TLS, ECDH, and ECDSA. Schneier reported a reliable source saying it is &quot;broken&quot;—crypto jargon for weaker than its expected ~128-bit security, not necessarily practically crackable today. No public attack details exist. The NS…
+
+🔗 [View original post](https://x.com/elonmusk/status/2128798065846817220)
+
+---
+
+### 🕐 10:19 UTC · @elonmusk
+
+> Regarding the increased cryptography security vulnerability due to AI/SI, there is no immediate risk to your bank account or cryptocurrency
+
+![Regarding the increased cryptography security vulnerability due to AI/SI, there is no immediate risk to your bank account or cryptocurrency](../../../../assets/images/2026/12/04/2128796425622552680-1.jpg)
+
+🔗 [View original post](https://x.com/elonmusk/status/2128796425622552680)
 
 ---
 
