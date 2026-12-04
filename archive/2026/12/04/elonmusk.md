@@ -2,7 +2,23 @@
 
 ## 📅 December 04, 2026
 
-> 1 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 04:14 UTC · @elonmusk
+
+> Cyberdiner Tesla built a mobile Tesla Diner that looks like Robovan and towed by Cybertruck!
+
+🔗 [View original post](https://x.com/elonmusk/status/2128704400285671667)
+
+---
+
+### 🕐 03:57 UTC · @elonmusk
+
+> Starlink helps schools BREAKING: Bolivian government announces @Starlink rollout for 393 schools, set to benefit nearly 100,000 students. Bolivia’s Ministry of Education has signed agreements with 35 municipalities in Oruro to implement the Aula Conectada program. • Starlink antennas will be installed…
+
+🔗 [View original post](https://x.com/elonmusk/status/2128700101208293507)
 
 ---
 
@@ -11,5 +27,23 @@
 > FSD 🪄 🐈 ELON MUSK: Tesla FSD is like a magic cat that looks like a normal cat. “It’s a good-looking car, but it looks kind of normal. It’s kind of like having a magic cat. So let’s say you’ve got a magic cat, and you tell your friends, ‘I have a magic cat that can sing and dance, and yo…
 
 🔗 [View original post](https://x.com/elonmusk/status/2128692595752665252)
+
+---
+
+### 🕐 01:56 UTC · @elonmusk
+
+> This statement, from a very, very impressive person, shows that the BBC edited her interview with them in a way that aligned with their hidden woke agenda Utterly disgraceful The BBC are not to be trusted Last night, I did a pre-record for BBC Newsnight. I spoke about how two thirds of Labour voters do not want children to give up a language and history at age 14. I spoke of how Ramsey McDonald, the first Labour PM, was inspired to enter politics when he read Walter Scott and how…
+
+🔗 [View original post](https://x.com/JohnCleese/status/2128669679698731271)
+
+---
+
+### 🕐 00:10 UTC · @elonmusk
+
+> Tesla&apos;s solar fab is going to make 100 GW of solar *EVERY YEAR* That&apos;s 2x as much as the current U.S. install rate, and it will all be made in America. Solar is the fastest-growing source of electricity in history We turn sand into high-efficiency cells, all in the US, at the world&apos;s largest integrated solar factory. Initial goal of 100 GW/year. Infinite energy to power infinite production!
+
+![Tesla&apos;s solar fab is going to make 100 GW of solar *EVERY YEAR* That&apos;s 2x as much as the current U.S. install rate, and it will all be made in America. Solar is the fastest-growing source of](../../../../assets/images/2026/12/04/2128643156484764035-1.jpg)
+
+🔗 [View original post](https://x.com/JessePeltan/status/2128643156484764035)
 
 ---

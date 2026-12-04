@@ -2,7 +2,7 @@
 
 ## 📅 December 03, 2026
 
-> 27 post(s) archived.
+> 40 post(s) archived.
 
 ---
 
@@ -14,11 +14,29 @@
 
 ---
 
+### 🕐 23:48 UTC · @elonmusk
+
+> BREAKING: SpaceX confirms Boca Chica Beach would remain public under its proposed Texas land deal. SpaceX has submitted an offer to buy state-managed land surrounding its Starbase launch site. The proposal aims to: • Improve safety around Starbase • Permanently protect approximately 600 acres of sensitive coastal habitat • Fund a new Texas state park in the Rio Grande Valley through the sale proceeds • Support local parks through a proposed $5 million grant program in Cameron County and across the region Boca Chica Beach would: • Be excluded from the transaction • Remain state-owned • Stay open to the public The proposed sale requires state review and approval, with an opportunity for public comment before a decision. More protection for coastal habitat. More resources for Texas parks. A safer future for Starbase.
+
+![BREAKING: SpaceX confirms Boca Chica Beach would remain public under its proposed Texas land deal. SpaceX has submitted an offer to buy state-managed land surrounding its Starbase launch site. The pro](../../../../assets/images/2026/12/03/2128637487514075372-1.jpg)
+
+🔗 [View original post](https://x.com/cb_doge/status/2128637487514075372)
+
+---
+
 ### 🕐 22:48 UTC · @elonmusk
 
 > Welcome to the Singularity i can&apos;t stop thinking about these two charts
 
 🔗 [View original post](https://x.com/elonmusk/status/2128622506563055705)
+
+---
+
+### 🕐 22:29 UTC · @elonmusk
+
+> Here’s Elon Musk’s full speech at Tesla’s 2026 Annual Shareholder Meeting today: 0:07 Amazing abundance vision 1:40 Universal high income, Star Trek future 3:10 Better healthcare, explore stars 4:20 Debt solved only by SI + robots 5:40 Join Tesla for abundance 7:00 Cybercabs, lithium, Semi 8:30 10M vehicles + flying car 9:50 Focus autonomy/robotics 11:20 Scaling production is hard 12:50 100GW solar + batteries + EVs 14:10 Power Core + Crystal Sun 15:50 FSD V15: 1.7M users, 7x safer 17:20 EU/China approval, save 1M lives 18:50 Cybercab every 5-10s 20:10 Optimus ~80% revenue 21:40 Optimus challenges + Fremont line 23:00 Scaled Optimus Q4 next year 24:20 TerraFab for chips 25:20 Thanks team &amp; shareholders Media
+
+🔗 [View original post](https://x.com/cb_doge/status/2128617557418725601)
 
 ---
 
@@ -29,6 +47,34 @@
 ![Makes sense now. Why is the Economist trying to launder Bill Gates’ reputation? Everyone sees what’s going on here. Pathetic.](../../../../assets/images/2026/12/03/2128616896396411320-1.jpg)
 
 🔗 [View original post](https://x.com/tyler/status/2128616896396411320)
+
+---
+
+### 🕐 22:07 UTC · @elonmusk
+
+> BREAKING: Elon Musk says he thinks “Bitcoin’s long-term future is good” Media
+
+🔗 [View original post](https://x.com/alx/status/2128612052306420064)
+
+---
+
+### 🕐 21:59 UTC · @elonmusk
+
+> Bill Gates personal blog for reference Elon Musk: &quot;We promised we&apos;d build a Tesla Semi that is long range. We are now making that vehicle. There were some prominent individuals that said such things were impossible. I won&apos;t name any names, but it turns out they&apos;re wrong.&quot; Bill Gates 😂
+
+![Bill Gates personal blog for reference Elon Musk: &quot;We promised we&apos;d build a Tesla Semi that is long range. We are now making that vehicle. There were some prominent individuals that said suc](../../../../assets/images/2026/12/03/2128610119516819603-1.jpg)
+
+🔗 [View original post](https://x.com/KatieMiller/status/2128610119516819603)
+
+---
+
+### 🕐 21:56 UTC · @elonmusk
+
+> Elon Musk says that HW3 @Tesla owners who bought FSD outright will be able to transfer FSD to a new car, and that they will also be able to get a discount on a new Tesla car purchase.
+
+![Elon Musk says that HW3 @Tesla owners who bought FSD outright will be able to transfer FSD to a new car, and that they will also be able to get a discount on a new Tesla car purchase.](../../../../assets/images/2026/12/03/2128609366844547528-1.jpg)
+
+🔗 [View original post](https://x.com/SawyerMerritt/status/2128609366844547528)
 
 ---
 
@@ -56,6 +102,24 @@
 
 ---
 
+### 🕐 21:31 UTC · @elonmusk
+
+> Solar is the fastest-growing source of electricity in history We turn sand into high-efficiency cells, all in the US, at the world&apos;s largest integrated solar factory. Initial goal of 100 GW/year. Infinite energy to power infinite production! Media
+
+🔗 [View original post](https://x.com/Tesla/status/2128602962062905759)
+
+---
+
+### 🕐 20:58 UTC · @elonmusk
+
+> . @TheEconomist YOU ARE A FUCKING JOKE Funny to watch the same journalist interview Elon Musk and Bill Gates a few months apart. Elon got 90 minutes of prosecution. &quot;People loathe you.&quot; Interruptions, gotchas, a trial. Bill gets soft lighting, warm nods, and a free platform to call Musk a liar. I think they&apos;re starti…
+
+![. @TheEconomist YOU ARE A FUCKING JOKE Funny to watch the same journalist interview Elon Musk and Bill Gates a few months apart. Elon got 90 minutes of prosecution. &quot;People loathe you.&quot; Inte](../../../../assets/images/2026/12/03/2128594798525272571-1.jpg)
+
+🔗 [View original post](https://x.com/brivael/status/2128594798525272571)
+
+---
+
 ### 🕐 20:35 UTC · @elonmusk
 
 > I wrote up a field guide on surviving this cryptographic &quot;apocalypse&quot;, and the real impact on ① the web, ② data, ③ auth, and ④ cryptocurrencies. Also built and open sourced https://ismywebsitepostquantum.vercel.app to check your post-quantum web readiness. https://x.com/i/article/2128489929978118144
@@ -74,11 +138,41 @@
 
 ---
 
+### 🕐 19:21 UTC · @elonmusk
+
+> Hundreds of thousands of Trump Accounts are being claimed a day. Parents, set up your kid’s future here https://TrumpAccounts.gov 🇺🇸 It’s now over 2 M last 5 days - &amp; accelerating! Parents realize just like social security but better for kids. Download app &amp; claim their kids acct - get free @SpaceX shares &amp; save $10 per week - could be $50k by age 18! 🚀🇺🇸 @USTreasury
+
+![Hundreds of thousands of Trump Accounts are being claimed a day. Parents, set up your kid’s future here https://TrumpAccounts.gov 🇺🇸 It’s now over 2 M last 5 days - &amp; accelerating! Parents realize](../../../../assets/images/2026/11/26/2125750151256092942-1.jpg)
+
+🔗 [View original post](https://x.com/jgebbia/status/2128570317757161866)
+
+---
+
+### 🕐 18:00 UTC · @elonmusk
+
+> Follow @americagov for updates on the https://America.gov platform Hello, America. 👋 🇺🇸
+
+![Follow @americagov for updates on the https://America.gov platform Hello, America. 👋 🇺🇸](../../../../assets/images/2026/10/01/2105676589820440618-1.png)
+
+🔗 [View original post](https://x.com/as400495/status/2128549829639090643)
+
+---
+
 ### 🕐 17:51 UTC · @elonmusk
 
 > The biggest lie the legacy media tells is choosing what to talk about in the first place! Choosing the narrative is the primary tool of propaganda. It is not technically a falsehood, which is what makes it so effective. Joe Scarborough Says Legacy Media Gets It Right &quot;90-95% of the Time&quot;. SHAME on Joe Scarborough. On Tuesday, on Morning Joe, he went after Elon for calling out legacy media. He said the criticism is &quot;bullsh*t&quot;. &quot;That&apos;s the only word I could use for it other than possibly horsesh*…
 
 🔗 [View original post](https://x.com/elonmusk/status/2128547579759591611)
+
+---
+
+### 🕐 15:44 UTC · @elonmusk
+
+> BREAKING: Japan’s KDDI announces Starlink-connected drones to help find missing people in remote areas with NO mobile signal. 🇯🇵 Following a successful drone-control test using au Starlink Direct, KDDI and KDDI SmartDrone plan early access to satellite-connected drone operations from spring 2027. Planned uses include: • Searching for missing people in mountains • Assessing damage after disasters • Inspecting infrastructure in remote areas • Exploring deliveries to mountainous areas and remote islands.
+
+![BREAKING: Japan’s KDDI announces Starlink-connected drones to help find missing people in remote areas with NO mobile signal. 🇯🇵 Following a successful drone-control test using au Starlink Direct, KDD](../../../../assets/images/2026/12/03/2128515817390350743-1.jpg)
+
+🔗 [View original post](https://x.com/cb_doge/status/2128515817390350743)
 
 ---
 
@@ -89,6 +183,22 @@
 ![Billionaire Michael Dell reveals he was constantly checking his messages to avoid 3AM phone calls from Elon Musk over delays to his AI supercomputer! Michael Dell: &quot;The business we&apos;re in, we](../../../../assets/images/2026/12/03/2128490714602283219-1.jpg)
 
 🔗 [View original post](https://x.com/HKFinalThird/status/2128490714602283219)
+
+---
+
+### 🕐 13:42 UTC · @elonmusk
+
+> It’s now over 2 M last 5 days - &amp; accelerating! Parents realize just like social security but better for kids. Download app &amp; claim their kids acct - get free @SpaceX shares &amp; save $10 per week - could be $50k by age 18! 🚀🇺🇸 @USTreasury BREAKING: Brad Gerstner says over 1 million families claimed Trump Accounts in 5 days after SpaceX shares announcement
+
+🔗 [View original post](https://x.com/altcap/status/2128485011921723453)
+
+---
+
+### 🕐 12:57 UTC · @elonmusk
+
+> BREAKING: Tesla becomes the FIRST imported car brand to surpass 100,000 registrations in South Korea in a single year. 🇰🇷 • 111,019 registrations through November, nearly DOUBLE the same period last year • One in three imported cars registered this year is a Tesla • Model Y leads South Korea’s entire passenger car market through November with 90,499 registrations. Tesla’s Model Y is leading on Hyundai and Kia’s home turf. Media
+
+🔗 [View original post](https://x.com/cb_doge/status/2128473735154074061)
 
 ---
 
@@ -163,6 +273,16 @@
 > Cool Grok Imagine got an upgrade and it&apos;s the best video model i&apos;ve used in my life. Do you have any idea how hard a shot like this is from a single reference image. SpaceXAI cooked.
 
 🔗 [View original post](https://x.com/elonmusk/status/2128372269663519108)
+
+---
+
+### 🕐 06:08 UTC · @elonmusk
+
+> The Tesla Model Y was the #1 best-selling car in November across all powertrains (gas, hybrid and electric) in these countries: • Australia • France • Ireland • Netherlands • Norway
+
+![The Tesla Model Y was the #1 best-selling car in November across all powertrains (gas, hybrid and electric) in these countries: • Australia • France • Ireland • Netherlands • Norway](../../../../assets/images/2026/12/03/2128370792312312204-1.jpg)
+
+🔗 [View original post](https://x.com/SawyerMerritt/status/2128370792312312204)
 
 ---
 
