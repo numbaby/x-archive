@@ -2,7 +2,15 @@
 
 ## 📅 December 04, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 05:43 UTC · @demishassabis
+
+> Gemini 4 Neon is the best model ever released. End of discussion.
+
+🔗 [View original post](https://x.com/ai_for_success/status/2128726894367637768)
 
 ---
 

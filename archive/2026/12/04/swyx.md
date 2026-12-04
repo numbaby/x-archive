@@ -2,7 +2,15 @@
 
 ## 📅 December 04, 2026
 
-> 5 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 08:47 UTC · @swyx
+
+> best response/addendum/criticism of my list. i talked about a lot of these in my @temporalio blogpost (look it up), which i lump under &quot;workflows&quot;. the term i tend to use is &quot;graceful degradation&quot; but perhaps these are more precise. https://x.com/eulerfx/status/2128507750099685589?a=EH5imxmcsA6iO-TZMNY&amp;s=20 @swyx 👍 a few more from industrial-grade systems engineering: admission control backpressure adaptive throttling prioritization idempotency compensation
+
+🔗 [View original post](https://x.com/swyx/status/2128773172526997784)
 
 ---
 

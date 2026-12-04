@@ -173542,6 +173542,13 @@
     "fingerprint": "87519d6ffde05ff6650c14da119527e0961f3bcf804565545a9c0671f338d85a",
     "media": []
   },
+  "2128726894367637768": {
+    "account": "demishassabis",
+    "date": "2026-12-04",
+    "file": "data/posts/2026/12/2026-12-04.jsonl",
+    "fingerprint": "8f5ad338863ff99c2e2dca7befb49abbcd4f290f96515dbbf1980b142e405585",
+    "media": []
+  },
   "2128726958242460047": {
     "account": "emollick",
     "date": "2026-12-04",
@@ -173614,6 +173621,13 @@
     "date": "2026-12-04",
     "file": "data/posts/2026/12/2026-12-04.jsonl",
     "fingerprint": "f8566844e03c11e8c4f32dde62117c7e38103648fa059c659ef8a1a3a1819e4a",
+    "media": []
+  },
+  "2128773172526997784": {
+    "account": "swyx",
+    "date": "2026-12-04",
+    "file": "data/posts/2026/12/2026-12-04.jsonl",
+    "fingerprint": "75e5a9e907b9a2f7aff702c42f20d748a8678af9ecf063b081e8498bab2e5acc",
     "media": []
   }
 }
