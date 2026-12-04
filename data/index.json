@@ -174043,5 +174043,33 @@
         "source_url": "https://pbs.twimg.com/card_img/2128916503047139328/1BRb1QHp?format=jpg&name=800x419"
       }
     ]
+  },
+  "2128966609779785977": {
+    "account": "tunguz",
+    "date": "2026-12-04",
+    "file": "data/posts/2026/12/2026-12-04.jsonl",
+    "fingerprint": "a61d966fd2e14f479237df8c8876fc2b0e00c229e225d479e754f010ee1a464f",
+    "media": []
+  },
+  "2128968368497832275": {
+    "account": "tunguz",
+    "date": "2026-12-04",
+    "file": "data/posts/2026/12/2026-12-04.jsonl",
+    "fingerprint": "28f5b487784b3054c20aee417f746cde2ad2384317a9b8df1c860a711d855525",
+    "media": []
+  },
+  "2128971372328300670": {
+    "account": "tunguz",
+    "date": "2026-12-04",
+    "file": "data/posts/2026/12/2026-12-04.jsonl",
+    "fingerprint": "14a1220a453f31221cffd449ef81a61e0e9ad01a2d05fa6886a58feb46b19b14",
+    "media": []
+  },
+  "2128973830794158175": {
+    "account": "tunguz",
+    "date": "2026-12-04",
+    "file": "data/posts/2026/12/2026-12-04.jsonl",
+    "fingerprint": "b41c891952f38a0c2938e52b511eeecb1c66ba6fb37174078b46cde7d6f5fab5",
+    "media": []
   }
 }

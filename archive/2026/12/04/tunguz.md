@@ -2,7 +2,39 @@
 
 ## 📅 December 04, 2026
 
-> 3 post(s) archived.
+> 7 post(s) archived.
+
+---
+
+### 🕐 22:04 UTC · @tunguz
+
+> Nope, it’s not a show, they really are that dumb.
+
+🔗 [View original post](https://x.com/tunguz/status/2128973830794158175)
+
+---
+
+### 🕐 21:55 UTC · @tunguz
+
+> Quantum supremacy was a low AI phenomenon.
+
+🔗 [View original post](https://x.com/tunguz/status/2128971372328300670)
+
+---
+
+### 🕐 21:43 UTC · @tunguz
+
+> How many dimensions does the chess have now? I’ve lost count.
+
+🔗 [View original post](https://x.com/tunguz/status/2128968368497832275)
+
+---
+
+### 🕐 21:36 UTC · @tunguz
+
+> And yet it will only be the warmup. 2027 gonna be most insane in history
+
+🔗 [View original post](https://x.com/tunguz/status/2128966609779785977)
 
 ---
 
