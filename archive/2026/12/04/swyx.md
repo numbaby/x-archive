@@ -2,7 +2,25 @@
 
 ## 📅 December 04, 2026
 
-> 3 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 06:46 UTC · @swyx
+
+> one is the king of sequoia, the other is a bloomberg journalist. nuff said https://x.com/alfred_lin/status/2128503430482419764?a=UBxVuVHua_X5werTlxo&amp;s=46 I&apos;m surprised by all the criticism around agentic sales volume during Black Friday. The agent economy is going to be a much bigger economy than most of us can imagine, even if we&apos;re not there yet. It&apos;s true we aren&apos;t all ready to hand over our personally identifiable information…
+
+🔗 [View original post](https://x.com/swyx/status/2128742810132369633)
+
+---
+
+### 🕐 05:51 UTC · @swyx
+
+> @poteto @mattyp https://youtu.be/wyM8cSv85hk
+
+![@poteto @mattyp https://youtu.be/wyM8cSv85hk](../../../../assets/images/2026/12/04/2128728823843958893-1.jpg)
+
+🔗 [View original post](https://x.com/swyx/status/2128728823843958893)
 
 ---
 
