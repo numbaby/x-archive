@@ -2,7 +2,17 @@
 
 ## 📅 December 04, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 13:35 UTC · @_akhaliq
+
+> we are adding a new repo type to @huggingface containers 📦 thanks to Xet, layers are deduplicated at the chunk level. If only a small part of a layer changes (common in projects like vLLM and Pytorch), you re-upload only that small part. and thanks to our HF CDN, pulls from our registry are blazing fast 🔥
+
+![we are adding a new repo type to @huggingface containers 📦 thanks to Xet, layers are deduplicated at the chunk level. If only a small part of a layer changes (common in projects like vLLM and Pytorch)](../../../../assets/images/2026/12/04/2128845651127480743-1.jpg)
+
+🔗 [View original post](https://x.com/julien_c/status/2128845651127480743)
 
 ---
 
