@@ -2,7 +2,17 @@
 
 ## 📅 December 04, 2026
 
-> 6 post(s) archived.
+> 7 post(s) archived.
+
+---
+
+### 🕐 14:09 UTC · @swyx
+
+> @f @swyx @latentspacepod Those were great times Fred, and I fondly remember your early TC designs and writeups (you wrote the first post about @pmarca’s web 2.0 startup, Ning). Not sure if you ever saw my memoir about those days? https://cybercultural.com/p/005-arriving-at-the-techcrunch-ranch/
+
+![@f @swyx @latentspacepod Those were great times Fred, and I fondly remember your early TC designs and writeups (you wrote the first post about @pmarca’s web 2.0 startup, Ning). Not sure if you ever sa](../../../../assets/images/2026/12/04/2128854132467593440-1.jpg)
+
+🔗 [View original post](https://x.com/ricmac/status/2128854132467593440)
 
 ---
 

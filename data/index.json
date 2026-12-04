@@ -173690,6 +173690,19 @@
       }
     ]
   },
+  "2128854132467593440": {
+    "account": "swyx",
+    "date": "2026-12-04",
+    "file": "data/posts/2026/12/2026-12-04.jsonl",
+    "fingerprint": "fea398cc75efc05175dfea95f01f082f3b4225bccd628689e5911e1e6f718c98",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/04/2128854132467593440-1.jpg",
+        "sha256": "734071eb3ebc163c064f9cbc5dade7dffef6f9ca3d0da08300783ea2510651a4",
+        "source_url": "https://pbs.twimg.com/card_img/2128854130420551680/GMEds-ek?format=jpg&name=800x419"
+      }
+    ]
+  },
   "2128859426593587306": {
     "account": "dair_ai",
     "date": "2026-12-04",
@@ -173713,6 +173726,19 @@
         "local_path": "assets/images/2026/12/04/2128860130443981000-1.jpg",
         "sha256": "e6d362aaa22cc9277e2317d9411f258e86508f94d23548b6eda4b8e016bb53f9",
         "source_url": "https://pbs.twimg.com/media/HYs7AZTb0AAzDFs.jpg?name=orig"
+      }
+    ]
+  },
+  "2128877203689521377": {
+    "account": "rasbt",
+    "date": "2026-12-04",
+    "file": "data/posts/2026/12/2026-12-04.jsonl",
+    "fingerprint": "730a3e2da28d94a96090555595a74e89da7b0f3141114b07e5d8afede1a9c7f4",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/04/2128877203689521377-1.jpg",
+        "sha256": "fdd1eb0e792239fbed342623d4a4e35d57b8c9693ccf606a735a507b241ff102",
+        "source_url": "https://pbs.twimg.com/media/HYtKgNgXwAAChb5.jpg?name=orig"
       }
     ]
   }
