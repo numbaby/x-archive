@@ -2,7 +2,15 @@
 
 ## 📅 December 04, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 10:07 UTC · @demishassabis
+
+> This was the original formulation of the DeepMind mission when we founded it in back 2010! &quot;Step one, solve intelligence. Step two, solve everything else.&quot;
+
+🔗 [View original post](https://x.com/demishassabis/status/2128793286521614719)
 
 ---
 

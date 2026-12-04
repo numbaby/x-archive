@@ -173629,5 +173629,19 @@
     "file": "data/posts/2026/12/2026-12-04.jsonl",
     "fingerprint": "75e5a9e907b9a2f7aff702c42f20d748a8678af9ecf063b081e8498bab2e5acc",
     "media": []
+  },
+  "2128793286521614719": {
+    "account": "demishassabis",
+    "date": "2026-12-04",
+    "file": "data/posts/2026/12/2026-12-04.jsonl",
+    "fingerprint": "c1c4cb89303901ff37e767cbc4f2c8d7cb1f92d916046ba599952875d3c97995",
+    "media": []
+  },
+  "2128798302858605003": {
+    "account": "tunguz",
+    "date": "2026-12-04",
+    "file": "data/posts/2026/12/2026-12-04.jsonl",
+    "fingerprint": "d32ccc67bf634e31ee098b5e48f677fa5b0beb9a30240bf4d0ae3594ef536f59",
+    "media": []
   }
 }

@@ -2,7 +2,15 @@
 
 ## 📅 December 04, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 10:27 UTC · @tunguz
+
+> One of my favorite things about politics is that it lets people who have never built anything rule over those who have built things of enormous value.
+
+🔗 [View original post](https://x.com/tunguz/status/2128798302858605003)
 
 ---
 
