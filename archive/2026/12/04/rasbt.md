@@ -2,7 +2,17 @@
 
 ## 📅 December 04, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 16:31 UTC · @rasbt
+
+> Another interesting follow-up tidbit: Concretely, when comparing Qwen3.8-35B-A3B (no n-gram) with Qwen4-35B-A3B, the latter uses about 12 GB more memory.
+
+![Another interesting follow-up tidbit: Concretely, when comparing Qwen3.8-35B-A3B (no n-gram) with Qwen4-35B-A3B, the latter uses about 12 GB more memory.](../../../../assets/images/2026/12/04/2128889828884250926-1.png)
+
+🔗 [View original post](https://x.com/rasbt/status/2128889828884250926)
 
 ---
 
