@@ -2,7 +2,15 @@
 
 ## 📅 December 04, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 20:47 UTC · @omarsar0
+
+> One thing to clarify: OpenAI and Anthropic charts (especially height) aren&apos;t directly comparable. The datasets and units differ. But they do provide some signal on the trend in their models&apos; progress.
+
+🔗 [View original post](https://x.com/omarsar0/status/2128954332263633174)
 
 ---
 

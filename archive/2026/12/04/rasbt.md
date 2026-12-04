@@ -2,7 +2,17 @@
 
 ## 📅 December 04, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 19:02 UTC · @rasbt
+
+> Follow-up number 2: Note that most of that 12 GB the 20B n-gram table, and we could outsource it to the SSD without incurring a big token/sec penalty. I just tried that via the --lazy-mode on setting in llama.cpp.
+
+![Follow-up number 2: Note that most of that 12 GB the 20B n-gram table, and we could outsource it to the SSD without incurring a big token/sec penalty. I just tried that via the --lazy-mode on setting ](../../../../assets/images/2026/12/04/2128927958647926911-1.jpg)
+
+🔗 [View original post](https://x.com/rasbt/status/2128927958647926911)
 
 ---
 

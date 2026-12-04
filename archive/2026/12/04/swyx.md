@@ -2,7 +2,27 @@
 
 ## 📅 December 04, 2026
 
-> 10 post(s) archived.
+> 12 post(s) archived.
+
+---
+
+### 🕐 21:29 UTC · @swyx
+
+> @lennysan @latentspacepod @OdeDevs https://youtu.be/KpqDOP3YoTo
+
+![@lennysan @latentspacepod @OdeDevs https://youtu.be/KpqDOP3YoTo](../../../../assets/images/2026/12/04/2128964998018019495-1.jpg)
+
+🔗 [View original post](https://x.com/swyx/status/2128964998018019495)
+
+---
+
+### 🕐 21:29 UTC · @swyx
+
+> Forward Deployed Engineering is the fastest growing tech job sector according to @lennysan — and we&apos;re excited to launch our new FDE @latentspacepod! This is the first podcast that @OdeDevs with Anthropic has EVER done — revealing the entire story from founding to raising $1.5B from Ant, Blackstone, Hellman &amp; Friedman, Goldman Sachs etc as a team of ~100 people for a SERVICES business — and why quality FDE is both so hard and so valuable. stay a while and listen! and subscribe ofc In the last few months, $9B+ has been committed to building out FDE orgs, so @swyx and I chatted with @OdeDevs&apos; @SiegelEddie (CTO &amp; Cofounder) and @moredataneeded about why the next trillion-dollar AI company might be a services business. We get into: - their $1.5B investment fr…
+
+![Forward Deployed Engineering is the fastest growing tech job sector according to @lennysan — and we&apos;re excited to launch our new FDE @latentspacepod! This is the first podcast that @OdeDevs with ](../../../../assets/images/2026/12/04/2128964891298144590-1.jpg)
+
+🔗 [View original post](https://x.com/swyx/status/2128964891298144590)
 
 ---
 

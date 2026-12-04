@@ -2,7 +2,41 @@
 
 ## 📅 December 04, 2026
 
-> 17 post(s) archived.
+> 22 post(s) archived.
+
+---
+
+### 🕐 21:03 UTC · @elonmusk
+
+> Good assessment Unlike 𝖯 = 𝖭𝖯, 𝖯 = 𝖡𝖰𝖯 violates no widely believed post-quantum assumption (LWE, BPR12, PH infinite, P != NP, ETH all survive unscathed). Even if true, this would collapse Abelian Cryptomania only (RSA, ECC, DH). Leaves LWE, hashes, PH, 3-SAT, and all 5 post-quantum Impag…
+
+🔗 [View original post](https://x.com/elonmusk/status/2128958339111641387)
+
+---
+
+### 🕐 20:58 UTC · @elonmusk
+
+> If you want to reach the smartest and most important decision-makers on Earth, advertise or promote your post on 𝕏! X is the only big social app Americans are spending way more time on this year Time spent per user on X is up nearly 40% since January, while Instagram, YouTube, and TikTok have held about flat Charts of the Week: https://www.a16z.news/p/charts-of-the-week-situation-monitoring
+
+🔗 [View original post](https://x.com/elonmusk/status/2128957196318753191)
+
+---
+
+### 🕐 20:53 UTC · @elonmusk
+
+> Several new quality-of-life updates for Grok Bot: adjust speaking speed, better usage breakdown, gesture directly on images, and more. We know that little moments of delight matter lots in a tool you use every day. We want Bot to be a product you love. What improvements should we ship next? What annoys you about Bot? A few quality-of-life updates to Grok Bot. Grok Bot can now make calls from your own phone number.
+
+🔗 [View original post](https://x.com/mntruell/status/2128955813611864110)
+
+---
+
+### 🕐 20:51 UTC · @elonmusk
+
+> BREAKING: 𝕏 time spent up nearly 40% this year in the US, per a16z
+
+![BREAKING: 𝕏 time spent up nearly 40% this year in the US, per a16z](../../../../assets/images/2026/12/04/2128955383016497493-1.jpg)
+
+🔗 [View original post](https://x.com/DimaZeniuk/status/2128955383016497493)
 
 ---
 
@@ -27,6 +61,14 @@
 > 𝕏 keeps reaching new all-time highs of usage! X is the only big social app Americans are spending way more time on this year Time spent per user on X is up nearly 40% since January, while Instagram, YouTube, and TikTok have held about flat Charts of the Week: https://www.a16z.news/p/charts-of-the-week-situation-monitoring
 
 🔗 [View original post](https://x.com/elonmusk/status/2128930081397510319)
+
+---
+
+### 🕐 19:04 UTC · @elonmusk
+
+> A few quality-of-life updates to Grok Bot. Grok Bot can now make calls from your own phone number. Media
+
+🔗 [View original post](https://x.com/bot/status/2128928386970255681)
 
 ---
 

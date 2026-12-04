@@ -2,7 +2,17 @@
 
 ## 📅 December 04, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 20:37 UTC · @AiEvolutio58513
+
+> Tomorrow&apos;s email is still a blank draft. You open your dashboard to figure out what to send. 20 minutes later, you&apos;ve got 11 tabs open, a segment called final_FINAL_v3, and still no email. You end up duplicating last week&apos;s campaign, changing the subject line and hoping nobody notices. The answers were sitting in your account the whole time. You just didn&apos;t have time to dig for them. @omnisend Agent does the digging for you. Try asking: → &quot;How are my campaigns doing?&quot; It checks your revenue, opens, and best sellers. → &quot;What should I send next?&quot; You get ideas based on what&apos;s worked for you before. → &quot;Repeat buyers who haven&apos;t ordered in two months.&quot; That sentence becomes your segment. Then tell it what you want to send, and it sets up the campaign. You approve every change, so you&apos;re still the boss. Close the 11 tabs and ask your Omnisend Agent: https://www.omnisend.com/ai/omnisend-agent/
+
+![Tomorrow&apos;s email is still a blank draft. You open your dashboard to figure out what to send. 20 minutes later, you&apos;ve got 11 tabs open, a segment called final_FINAL_v3, and still no email. Y](../../../../assets/images/2026/12/04/2128951970329416100-1.jpg)
+
+🔗 [View original post](https://x.com/ecomchasedimond/status/2128951970329416100)
 
 ---
 
