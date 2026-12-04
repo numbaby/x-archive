@@ -2,7 +2,25 @@
 
 ## 📅 December 04, 2026
 
-> 7 post(s) archived.
+> 9 post(s) archived.
+
+---
+
+### 🕐 19:09 UTC · @swyx
+
+> 🆕 @ArtificialAnlys’s Intelligence Index Deep Dive! Full episode + show notes: http://l.sc/aav5 Cofounders @micahhsmith and @georgecameron are back on the pod to break down v5 and what it takes to benchmark an agent that works for hours. • Why v5 gives coding, science, knowledge work, and general capability equal weight • In v5, 60% of the score now comes from evals with private test sets or held-out answers • How to publish examples without giving away the test set • Why cheap tokens can turn into an expensive run once you count reasoning, cache hits, and every turn • How AA-Briefcase grades an investment-committee deck after an agent spends hundreds of steps digging through a data room • What a robot arm writing “hello world” can tell you about a language model • How to shortlist models with public scores, then test them on your own workload Finally, AA shipped Tokedex yesterday, an open-source router that can pick models using constraints like a minimum Intelligence Index score.
+
+![🆕 @ArtificialAnlys’s Intelligence Index Deep Dive! Full episode + show notes: http://l.sc/aav5 Cofounders @micahhsmith and @georgecameron are back on the pod to break down v5 and what it takes to benc](../../../../assets/images/2026/12/04/2128929580363010190-1.jpg)
+
+🔗 [View original post](https://x.com/latentspacepod/status/2128929580363010190)
+
+---
+
+### 🕐 18:17 UTC · @swyx
+
+> In the last few months, $9B+ has been committed to building out FDE orgs, so @swyx and I chatted with @OdeDevs&apos; @SiegelEddie (CTO &amp; Cofounder) and @moredataneeded about why the next trillion-dollar AI company might be a services business. We get into: - their $1.5B investment from @AnthropicAI and a consortium of PE firms - why acquiring companies is not off the table for them - deciding between outcome-based pricing and fixed-price contracts - why they’ve deliberately decided not to build a platform (for now) and much, much more… Enjoy! Timestamps 0:00 Intro 0:42 Meet Eddie Siegel and Hugh Wimberly of Ode 1:11 Why @FractionalAI became a services company 9:47 Turning months of software setup into a few AI sessions 16:54 Medical coding: getting hospitals paid billions more 24:08 Going viral in private equity 25:34 The 30-person firm that delivered source code in Word 31:34 Why billable-hour consultancies are in trouble 33:12 How the @AnthropicAI and @blackstone deal came together 44:53 Do FDEs just &quot;eat pain and excrete product&quot;? 46:05 Anatomy of an Ode engagement 49:37 Tiny pods, billion-dollar impact 50:31 Outcome-based pricing and the 8¢ document 54:41 100 engineers and growing 6x a year 1:02:29 &quot;The model is the platform&quot; 1:06:51 Why AI code modernization hasn&apos;t worked yet 1:10:48 What the capital is for: M&amp;A and Casper Studios 1:12:56 Who Ode is hiring Link in the comments. Media
+
+🔗 [View original post](https://x.com/realbasilchatha/status/2128916495694430284)
 
 ---
 

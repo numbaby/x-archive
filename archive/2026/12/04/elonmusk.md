@@ -2,7 +2,25 @@
 
 ## 📅 December 04, 2026
 
-> 12 post(s) archived.
+> 15 post(s) archived.
+
+---
+
+### 🕐 19:10 UTC · @elonmusk
+
+> 𝕏 keeps reaching new all-time highs of usage! X is the only big social app Americans are spending way more time on this year Time spent per user on X is up nearly 40% since January, while Instagram, YouTube, and TikTok have held about flat Charts of the Week: https://www.a16z.news/p/charts-of-the-week-situation-monitoring
+
+🔗 [View original post](https://x.com/elonmusk/status/2128930081397510319)
+
+---
+
+### 🕐 16:12 UTC · @elonmusk
+
+> Falcon 9 launches the @MDA_space – MDA CHORUS mission to orbit from Florida
+
+![Falcon 9 launches the @MDA_space – MDA CHORUS mission to orbit from Florida](../../../../assets/images/2026/12/04/2128885257378099676-1.jpg)
+
+🔗 [View original post](https://x.com/SpaceX/status/2128885257378099676)
 
 ---
 
@@ -11,6 +29,16 @@
 > From 160 seconds to 59 - Casting shop tour at Giga Berlin with @ckuehmann Media
 
 🔗 [View original post](https://x.com/gigafactories/status/2128869143386398720)
+
+---
+
+### 🕐 14:26 UTC · @elonmusk
+
+> France’s Transport Minister endorses Tesla’s FSD technology, highlighting its massive potential to make European roads safer 🇫🇷
+
+![France’s Transport Minister endorses Tesla’s FSD technology, highlighting its massive potential to make European roads safer 🇫🇷](../../../../assets/images/2026/12/04/2128858502319984986-1.jpg)
+
+🔗 [View original post](https://x.com/XFreeze/status/2128858502319984986)
 
 ---
 

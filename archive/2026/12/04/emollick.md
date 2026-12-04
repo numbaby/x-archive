@@ -2,7 +2,17 @@
 
 ## 📅 December 04, 2026
 
-> 7 post(s) archived.
+> 8 post(s) archived.
+
+---
+
+### 🕐 19:11 UTC · @emollick
+
+> Here is a copy on YouTube in case that is useful. Fable wrote the text and used the ElevenLabs API for narration. I only gave a couple prompts of minor guidance. https://youtu.be/cS8JowFCGBk
+
+![Here is a copy on YouTube in case that is useful. Fable wrote the text and used the ElevenLabs API for narration. I only gave a couple prompts of minor guidance. https://youtu.be/cS8JowFCGBk](../../../../assets/images/2026/12/04/2128930271353242096-1.jpg)
+
+🔗 [View original post](https://x.com/emollick/status/2128930271353242096)
 
 ---
 
