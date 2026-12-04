@@ -2,7 +2,7 @@
 
 ## 📅 December 03, 2026
 
-> 4 post(s) archived.
+> 5 post(s) archived.
 
 ---
 
@@ -21,6 +21,16 @@
 > 100%. Intelligence is over-rated (in the sense that for most problems the bottleneck lies elsewhere). One of the most valuable skills in the age of superintelligence will be understanding which problems are actually intelligence-bounded. A surprising number of problems in the world (most) aren’t! My dad taught me something early in life that I think about often: most ambitions h…
 
 🔗 [View original post](https://x.com/sirbayes/status/2128568009572954245)
+
+---
+
+### 🕐 17:58 UTC · @ylecun
+
+> From the model’s design to its safety benchmarks, Self Drive News breaks down the BADAS 3.0 release and how developers can try it on their own footage. Check it out at https://selfdrivenews.com/empiric-earth-badas-3-open-weights-safety-model/
+
+![From the model’s design to its safety benchmarks, Self Drive News breaks down the BADAS 3.0 release and how developers can try it on their own footage. Check it out at https://selfdrivenews.com/empiri](../../../../assets/images/2026/12/03/2128549499077366239-1.jpg)
+
+🔗 [View original post](https://x.com/EmpiricEarth/status/2128549499077366239)
 
 ---
 

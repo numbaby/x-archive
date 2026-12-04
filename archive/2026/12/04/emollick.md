@@ -2,7 +2,31 @@
 
 ## 📅 December 04, 2026
 
-> 3 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 05:43 UTC · @emollick
+
+> Wow, the bot answers are particularly bad at catching the actual implications I am referring to here. YES FELLOW HUMAN, GOOD POINT THOSE RECORDINGS ARE VERY USEFUL AS YOU SAY THERE SHOULD BE MORE RECORDINGS. THAT IS THE THING I KEEP COMING BACK TO.
+
+🔗 [View original post](https://x.com/emollick/status/2128726958242460047)
+
+---
+
+### 🕐 05:34 UTC · @emollick
+
+> That is an unexpected jump. 2026 so far
+
+🔗 [View original post](https://x.com/emollick/status/2128724675572400425)
+
+---
+
+### 🕐 05:30 UTC · @emollick
+
+> So every interaction is going to be recorded now by one of the many devices being launched to do so, right? And, while recordings were not that useful because no one had time to listen to them all, now LLMs can sort out valuable (or unfortunate) stuff. Seems like a big shift.
+
+🔗 [View original post](https://x.com/emollick/status/2128723592926118079)
 
 ---
 

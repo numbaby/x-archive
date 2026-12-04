@@ -2,7 +2,25 @@
 
 ## 📅 December 04, 2026
 
-> 1 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 05:34 UTC · @swyx
+
+> 🆕 Deep Dive on Grok Bot 1.0 @poteto tells her bot to go talk to a coworker’s bot in Slack, figure out the change, and come back with a PR. We got Lauren and @mattyp at AI Engineer CODE to show us what happens when everyone on the team gets a bot. 02:35 Why agents are showing up as bots 04:10 Jira from Atlassian 07:22 What happens when the whole team has bots in Slack 09:05 Onboarding at Cursor without having to Slack your manager 09:38 What part of your job would you hire a bot for? 09:49 Turning feedback on X into work for a bot 11:36 What shipped in Grok Bot 1.0 12:37 The bot catches a performance idea Lauren missed in a meeting 13:45 The bot that brought a katana to a meeting 15:28 11,000 PRs in a month, and maybe fewer than 20% were new features 17:24 Lauren’s one-sentence “In Your Own Words” skill 24:13 Turn past sessions into skills 26:58 How to grade the same skill across models 31:44 What the harness still has to do 34:24 Two coworkers’ bots figure out a PR together 44:00 Why the bot gets its own VM 51:38 Why Matt’s walking demos beat more polished videos 58:05 Why the rewrite gets credit for what the team learned 1:01:19 How feedback gets straight to the engineers Media
+
+🔗 [View original post](https://x.com/swyx/status/2128724609763877013)
+
+---
+
+### 🕐 05:08 UTC · @swyx
+
+> [AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot! https://lspace.beehiiv.com/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot - @cognition went $10.2B → $26B → $48B → $78B in about 15 months. Just 86 days between the last two rounds. Since September, it says “daily merged Devin PRs are up 95%” and its revenue run rate grew from $900M to over $1.4B. - @baseten went $2.15B → $5B → $13B → $30B. Its $3B Series G came in two tranches at $26B and $30B. Baseten calls inference “the operating cost of software and work.” Cognition’s example is a Devin Bot “keeping Android apps at parity with iOS.” Every iOS release gives the bot another job.
+
+![[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot! https://lspace.beehiiv.com/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot - @cognition went $10.2B → $26B → $48](../../../../assets/images/2026/12/04/2128718031333552329-1.jpg)
+
+🔗 [View original post](https://x.com/latentspacepod/status/2128718031333552329)
 
 ---
 
