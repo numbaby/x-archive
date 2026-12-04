@@ -2,7 +2,23 @@
 
 ## 📅 December 04, 2026
 
-> 15 post(s) archived.
+> 17 post(s) archived.
+
+---
+
+### 🕐 20:18 UTC · @elonmusk
+
+> Cool The X surge is going global too Time spent per user since January, ex-US: - X up about 20% - Instagram up about 5% - TikTok, YouTube, and Reddit down Charts of the Week: https://www.a16z.news/p/charts-of-the-week-situation-monitoring
+
+🔗 [View original post](https://x.com/elonmusk/status/2128947003908382800)
+
+---
+
+### 🕐 19:53 UTC · @elonmusk
+
+> Grok @bot can actually place the call then connect to your cell to finish the call and you can hand it back. It’s actually incredible for dealing with companies with terrible customer service. JUST IN: Grok Bot can now make phone calls on your behalf using your own phone number.
+
+🔗 [View original post](https://x.com/KatieMiller/status/2128940746946248930)
 
 ---
 

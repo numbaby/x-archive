@@ -173809,6 +173809,13 @@
     "fingerprint": "946f735bf164b65038402fd733e35b162aae35b79d70d20a2045c6f9ba3ff354",
     "media": []
   },
+  "2128906109482082545": {
+    "account": "_akhaliq",
+    "date": "2026-12-04",
+    "file": "data/posts/2026/12/2026-12-04.jsonl",
+    "fingerprint": "f619b7cd51b930eb64eb7ba7c4075defbe0fbf7b6a7b86c1ee5598f524d20e47",
+    "media": []
+  },
   "2128906869754241122": {
     "account": "emollick",
     "date": "2026-12-04",
@@ -173875,5 +173882,53 @@
         "source_url": "https://pbs.twimg.com/card_img/2128930271793750017/kIYC9ABS?format=jpg&name=800x419"
       }
     ]
+  },
+  "2128936645152170067": {
+    "account": "swyx",
+    "date": "2026-12-04",
+    "file": "data/posts/2026/12/2026-12-04.jsonl",
+    "fingerprint": "36ec4b003f94ba048aa9c37e4faa4cc0527e721204a9b87272836363daee4f90",
+    "media": []
+  },
+  "2128938163615789160": {
+    "account": "omarsar0",
+    "date": "2026-12-04",
+    "file": "data/posts/2026/12/2026-12-04.jsonl",
+    "fingerprint": "045279bcd64bc40d42091528715208fd8ca1581f6e956beaf0dd739f50bd758a",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/04/2128938163615789160-1.jpg",
+        "sha256": "bc75ad79ab563684a093e13827127f4fbeb1ce764e053ec946c96cc824537f10",
+        "source_url": "https://pbs.twimg.com/media/HYt_B6tWgAAG8qD.jpg?name=orig"
+      }
+    ]
+  },
+  "2128940424857637140": {
+    "account": "emollick",
+    "date": "2026-12-04",
+    "file": "data/posts/2026/12/2026-12-04.jsonl",
+    "fingerprint": "df5ed0d1b1596e5705de341caee8a8f6df2adfb80700e73743a85ecf6435a40a",
+    "media": []
+  },
+  "2128940746946248930": {
+    "account": "elonmusk",
+    "date": "2026-12-04",
+    "file": "data/posts/2026/12/2026-12-04.jsonl",
+    "fingerprint": "d68d72a6e3cf21d90a7f15ea2c17dfd2d4270e8d387c2034843cc55a03c81557",
+    "media": []
+  },
+  "2128947003908382800": {
+    "account": "elonmusk",
+    "date": "2026-12-04",
+    "file": "data/posts/2026/12/2026-12-04.jsonl",
+    "fingerprint": "058a2b7233ef4fec1951a532a96d8b42348592ac205fffe028010ec31537895d",
+    "media": []
+  },
+  "2128948423608987724": {
+    "account": "dair_ai",
+    "date": "2026-12-04",
+    "file": "data/posts/2026/12/2026-12-04.jsonl",
+    "fingerprint": "4156f0eda6e394af4c553b04f247fee15e98e633a63fb2b2f78be773143c65e0",
+    "media": []
   }
 }

@@ -2,7 +2,15 @@
 
 ## 📅 December 04, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 17:35 UTC · @_akhaliq
+
+> USDCraft v2 Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation paper: https://huggingface.co/papers/2612.03411 Media
+
+🔗 [View original post](https://x.com/_akhaliq/status/2128906109482082545)
 
 ---
 

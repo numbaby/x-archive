@@ -2,7 +2,15 @@
 
 ## 📅 December 04, 2026
 
-> 9 post(s) archived.
+> 10 post(s) archived.
+
+---
+
+### 🕐 19:37 UTC · @swyx
+
+> YESS OpenAI’s @merettm recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kaplan, is sharing ours. Jared also discusses the advantages and drawbacks of loss as a measure for pacing the frontier: https://www.anthropic.com/research/measuri…
+
+🔗 [View original post](https://x.com/swyx/status/2128936645152170067)
 
 ---
 

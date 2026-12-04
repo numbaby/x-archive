@@ -2,7 +2,17 @@
 
 ## 📅 December 04, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 19:43 UTC · @omarsar0
+
+> Good to see Anthropic following OpenAI&apos;s lead in sharing pretraining loss trends. Much better than some vague reporting on gamed benchmarks. Measuring and tracking frontier intelligence requires a different set of protocols and standards, so it&apos;s great to see frontier model labs willing to share metrics. Keep in mind that loss misses some of the downstream capability gains (largely from RL at scale). They also propose several important metrics to monitor: - ECI (or similar standard) reporting to measure post-training capability - Evading capabilities of the model - How much AI speeds up AI research More of this, please. OpenAI’s @merettm recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kaplan, is sharing ours. Jared also discusses the advantages and drawbacks of loss as a measure for pacing the frontier: https://www.anthropic.com/research/measuri…
+
+![Good to see Anthropic following OpenAI&apos;s lead in sharing pretraining loss trends. Much better than some vague reporting on gamed benchmarks. Measuring and tracking frontier intelligence requires ](../../../../assets/images/2026/12/04/2128938163615789160-1.jpg)
+
+🔗 [View original post](https://x.com/omarsar0/status/2128938163615789160)
 
 ---
 
