@@ -2,7 +2,7 @@
 
 ## 📅 December 03, 2026
 
-> 3 post(s) archived.
+> 4 post(s) archived.
 
 ---
 
@@ -13,6 +13,14 @@
 ![Can JEPA learn a map of the world without explicit supervision? Come join us for this AI4Science talk, where Mengye Ren (@mengyer) will introduce a new approach to training world models that learn smo](../../../../assets/images/2026/12/03/2128587383256060051-1.png)
 
 🔗 [View original post](https://x.com/askalphaxiv/status/2128587383256060051)
+
+---
+
+### 🕐 19:12 UTC · @ylecun
+
+> 100%. Intelligence is over-rated (in the sense that for most problems the bottleneck lies elsewhere). One of the most valuable skills in the age of superintelligence will be understanding which problems are actually intelligence-bounded. A surprising number of problems in the world (most) aren’t! My dad taught me something early in life that I think about often: most ambitions h…
+
+🔗 [View original post](https://x.com/sirbayes/status/2128568009572954245)
 
 ---
 

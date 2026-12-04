@@ -2,7 +2,15 @@
 
 ## 📅 December 03, 2026
 
-> 22 post(s) archived.
+> 25 post(s) archived.
+
+---
+
+### 🕐 23:50 UTC · @elonmusk
+
+> ❤️ Il futuro della mobilità passa dall’Italia. Ho provato il nuovo sistema di guida assistita di Tesla, per le strade del centro di Roma: l’Italia è il primo tra i quattro maggiori Paesi dell’Unione europea ad averlo autorizzato. Vogliamo essere protagonisti a tutto campo di questa…
+
+🔗 [View original post](https://x.com/elonmusk/status/2128638151044530206)
 
 ---
 
@@ -22,6 +30,14 @@
 
 ---
 
+### 🕐 21:36 UTC · @elonmusk
+
+> ELON MUSK: “Man, it&apos;s really hard to make things, let me tell you. Just making things and scaling production is underrated in terms of its difficulty. You know, I think about like movies, there&apos;s a lot of movies about an inventor in a garage who comes up with some new product and it goes like Eureka, and then suddenly they&apos;re making a million units a year. And I&apos;m like, wait a second, they missed a really big... Like, it&apos;s really hard to go from a prototype to making a million units a year. The difficulty of production is extremely underrated. So, I mean, I&apos;ve built probably more, a wider variety of production lines than probably any human ever, and I still have a deep appreciation for making things, manufacturing, and the difficulty of doing that and managing a complex supply chain. It is so difficult to scale production. And it&apos;s only thanks to the incredible team that we have at Tesla that we&apos;ve been able to do so.” Media
+
+🔗 [View original post](https://x.com/cb_doge/status/2128604340588048596)
+
+---
+
 ### 🕐 20:35 UTC · @elonmusk
 
 > I wrote up a field guide on surviving this cryptographic &quot;apocalypse&quot;, and the real impact on ① the web, ② data, ③ auth, and ④ cryptocurrencies. Also built and open sourced https://ismywebsitepostquantum.vercel.app to check your post-quantum web readiness. https://x.com/i/article/2128489929978118144
@@ -29,6 +45,14 @@
 ![I wrote up a field guide on surviving this cryptographic &quot;apocalypse&quot;, and the real impact on ① the web, ② data, ③ auth, and ④ cryptocurrencies. Also built and open sourced https://ismywebsi](../../../../assets/images/2026/12/03/2128588951602811012-1.jpg)
 
 🔗 [View original post](https://x.com/rauchg/status/2128588951602811012)
+
+---
+
+### 🕐 19:39 UTC · @elonmusk
+
+> Il futuro della mobilità passa dall’Italia. Ho provato il nuovo sistema di guida assistita di Tesla, per le strade del centro di Roma: l’Italia è il primo tra i quattro maggiori Paesi dell’Unione europea ad averlo autorizzato. Vogliamo essere protagonisti a tutto campo di questa rivoluzione tecnologica. E come MIT siamo al lavoro per accelerare le sperimentazioni sulla guida autonoma, eliminare ogni possibile ostacolo all’innovazione, attrarre nuovi investimenti e creare le condizioni affinché le aziende - italiane e straniere - possano sviluppare e produrre queste tecnologie nel nostro Paese, valorizzando le eccellenze delle nostre università e dei nostri centri di ricerca. Più innovazione, più opportunità di sviluppo e di lavoro, più sicurezza sulle nostre strade. Avanti, verso il futuro! 🇮🇹 @elonmusk Media
+
+🔗 [View original post](https://x.com/matteosalvinimi/status/2128574759378223201)
 
 ---
 
