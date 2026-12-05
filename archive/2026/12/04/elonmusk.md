@@ -2,7 +2,35 @@
 
 ## 📅 December 04, 2026
 
-> 27 post(s) archived.
+> 37 post(s) archived.
+
+---
+
+### 🕐 23:20 UTC · @elonmusk
+
+> I was not following this incident closely until today The facts seem quite bad When we are soft on crime we get more of it When we have a two-tier justice system resentment boils over I have no words for Jacky Jie Cai Liang’s family 💔
+
+![I was not following this incident closely until today The facts seem quite bad When we are soft on crime we get more of it When we have a two-tier justice system resentment boils over I have no words ](../../../../assets/images/2026/12/04/2128992976361922862-1.jpg)
+
+🔗 [View original post](https://x.com/shaunmmaguire/status/2128992976361922862)
+
+---
+
+### 🕐 22:46 UTC · @elonmusk
+
+> BREAKING: Starlink will connect 15 universities and higher institutes in DR Congo. The government handed over Starlink kits in Beni, North Kivu to expand high-speed internet access for students, lecturers and researchers, supporting academic research and access to knowledge. Media
+
+🔗 [View original post](https://x.com/cb_doge/status/2128984216381862317)
+
+---
+
+### 🕐 22:27 UTC · @elonmusk
+
+> &quot;Stopped It Dead In Its Tracks&quot;: Censorship Group Bragged To USAID Staff About Killing The Hunter Biden Laptop Story https://www.zerohedge.com/markets/stopped-it-dead-its-tracks-censorship-group-bragged-usaid-staff-about-killing-hunter-biden?utm_source=x&amp;utm_medium=social&amp;utm_campaign=zerohedge&amp;utm_content=auto-1135003
+
+![&quot;Stopped It Dead In Its Tracks&quot;: Censorship Group Bragged To USAID Staff About Killing The Hunter Biden Laptop Story https://www.zerohedge.com/markets/stopped-it-dead-its-tracks-censorship-g](../../../../assets/images/2026/12/04/2128979521952977243-1.jpg)
+
+🔗 [View original post](https://x.com/zerohedge/status/2128979521952977243)
 
 ---
 
@@ -14,6 +42,24 @@
 
 ---
 
+### 🕐 22:09 UTC · @elonmusk
+
+> There is no justification for bitcoin to lose 40% of its value in 1 month unless investors don’t believe it will be able to upgrade its encryption schemes over the next 6-12 months. Once the bitcoin community and core devs can demonstrate convincingly to the market that they can, the price will rebound quickly.
+
+![There is no justification for bitcoin to lose 40% of its value in 1 month unless investors don’t believe it will be able to upgrade its encryption schemes over the next 6-12 months. Once the bitcoin c](../../../../assets/images/2026/12/04/2128975052754374997-1.jpg)
+
+🔗 [View original post](https://x.com/tyler/status/2128975052754374997)
+
+---
+
+### 🕐 21:29 UTC · @elonmusk
+
+> We often say @Bot is &quot;like&quot; a personal assistant, but changes like this are closing the gap. Increasingly, Bot *is* a real-world personal assistant. The world doesn&apos;t have to change to adopt Bots. Bots are adapting to fit the world as it already is. A few quality-of-life updates to Grok Bot. Grok Bot can now make calls from your own phone number.
+
+🔗 [View original post](https://x.com/JasonBud/status/2128964878333530416)
+
+---
+
 ### 🕐 21:22 UTC · @elonmusk
 
 > BREAKING: Cochise County staff recommends approval of SpaceX’s $50 billion Colossus 3 AI data center in Arizona. The recommendation includes 13 conditions covering power supply, water protection, emergency response and other community safeguards. SpaceX projects major benefits for the community: • Approximately 5,500 construction jobs at peak and 1,000 permanent positions • $3.6 billion in grid upgrades funded by SpaceX • $250 million in first-year county sales taxes • $34 million–$103 million in annual property tax revenue • Up to 24 GWh of battery storage supporting the campus and grid. The proposed campus near Willcox would feature up to nine supercomputing buildings across four phases. The Planning &amp; Zoning Commission is scheduled to vote December 9.
@@ -21,6 +67,16 @@
 ![BREAKING: Cochise County staff recommends approval of SpaceX’s $50 billion Colossus 3 AI data center in Arizona. The recommendation includes 13 conditions covering power supply, water protection, emer](../../../../assets/images/2026/12/04/2128963082924040513-1.jpg)
 
 🔗 [View original post](https://x.com/cb_doge/status/2128963082924040513)
+
+---
+
+### 🕐 21:18 UTC · @elonmusk
+
+> Grok Bot on iOS can now connect to Apple Health. Use it to track workouts, sync data from other apps, and ask questions about your health.
+
+![Grok Bot on iOS can now connect to Apple Health. Use it to track workouts, sync data from other apps, and ask questions about your health.](../../../../assets/images/2026/12/04/2128962106926243931-1.jpg)
+
+🔗 [View original post](https://x.com/bot/status/2128962106926243931)
 
 ---
 
@@ -84,6 +140,16 @@
 
 ---
 
+### 🕐 20:09 UTC · @elonmusk
+
+> Chinese chef, 42, dies after being beaten to a pulp by boys aged 12 and 17 and girl aged 15 on NYC subway https://trib.al/ljR4xZd
+
+![Chinese chef, 42, dies after being beaten to a pulp by boys aged 12 and 17 and girl aged 15 on NYC subway https://trib.al/ljR4xZd](../../../../assets/images/2026/12/04/2128944874279809036-1.jpg)
+
+🔗 [View original post](https://x.com/Daily_MailUS/status/2128944874279809036)
+
+---
+
 ### 🕐 19:53 UTC · @elonmusk
 
 > Grok @bot can actually place the call then connect to your cell to finish the call and you can hand it back. It’s actually incredible for dealing with companies with terrible customer service. JUST IN: Grok Bot can now make phone calls on your behalf using your own phone number.
@@ -113,6 +179,33 @@
 > A few quality-of-life updates to Grok Bot. Grok Bot can now make calls from your own phone number. Media
 
 🔗 [View original post](https://x.com/bot/status/2128928386970255681)
+
+---
+
+### 🕐 17:50 UTC · @elonmusk
+
+> X is the only big social app Americans are spending way more time on this year Time spent per user on X is up nearly 40% since January, while Instagram, YouTube, and TikTok have held about flat Charts of the Week: https://www.a16z.news/p/charts-of-the-week-situation-monitoring
+
+![X is the only big social app Americans are spending way more time on this year Time spent per user on X is up nearly 40% since January, while Instagram, YouTube, and TikTok have held about flat Charts](../../../../assets/images/2026/12/04/2128955383016497493-1.jpg)
+
+🔗 [View original post](https://x.com/a16z/status/2128909705645101132)
+
+---
+
+### 🕐 17:03 UTC · @elonmusk
+
+
+![](../../../../assets/images/2026/12/04/2128897943058911379-1.jpg)
+
+🔗 [View original post](https://x.com/TheBabylonBee/status/2128897943058911379)
+
+---
+
+### 🕐 16:25 UTC · @elonmusk
+
+> App download not required. Visit https://trumpaccount.com to claim your child’s account. Hundreds of thousands of Trump Accounts are being claimed a day. Parents, set up your kid’s future here https://TrumpAccounts.gov 🇺🇸
+
+🔗 [View original post](https://x.com/jgebbia/status/2128888507024474202)
 
 ---
 
