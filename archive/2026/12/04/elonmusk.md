@@ -2,7 +2,15 @@
 
 ## 📅 December 04, 2026
 
-> 37 post(s) archived.
+> 42 post(s) archived.
+
+---
+
+### 🕐 23:39 UTC · @elonmusk
+
+> Lewis Hamilton thought it was a good idea to criticize Elon Musk and the existence of trillionaires while sitting at the Abu Dhabi Grand Prix press conference on Thursday. He said there are kids starving “when there’s a trillionaire out there today” and that “there’s clearly plenty of money but in all the wrong places.” Hamilton’s own net worth is estimated around $586 million. The watch he was wearing is valued at roughly $400,000. His partner Kim Kardashian is worth about $1.9 billion. Their combined fortune sits near $2.5 billion. The lack of self-awareness is astounding. Hamilton has spent years at the top of Formula 1 earning tens of millions annually and now dates one of the highest-profile billionaires in entertainment. Pointing at other people’s wealth as the problem while living at that level is pure performance. Musk built companies that produce electric vehicles, reusable rockets, and a major communications platform. Hamilton drives a race car. Both generate enormous personal wealth. The difference is that one of them is lecturing the other about where the money is while wearing a six-figure watch and partnered with a woman whose stake in a single company is valued in the billions. Celebrity criticism of “the wrong places” for money almost always skips the mirror. Hamilton’s comments don’t require him to sell the watch or liquidate his assets. They just require the audience to ignore the obvious. People notice when the person complaining about billionaires and trillionaires has a partner who is a billionaire and a personal fortune that would take most people multiple lifetimes to earn. His statement lands as tone-deaf because it is.
+
+🔗 [View original post](https://x.com/Bubblebathgirl/status/2128997662393610553)
 
 ---
 
@@ -96,6 +104,16 @@
 
 ---
 
+### 🕐 20:56 UTC · @elonmusk
+
+> We’re proud to be TSMC Arizona’s first and largest customer and we’re thrilled to support their expansion as part of our $600 billion commitment to America. This year alone, this facility will produce over 100 million cutting-edge chips for Apple products.
+
+![We’re proud to be TSMC Arizona’s first and largest customer and we’re thrilled to support their expansion as part of our $600 billion commitment to America. This year alone, this facility will produce](../../../../assets/images/2026/12/04/2128956706797576596-1.jpg)
+
+🔗 [View original post](https://x.com/tim_cook/status/2128956706797576596)
+
+---
+
 ### 🕐 20:53 UTC · @elonmusk
 
 > Several new quality-of-life updates for Grok Bot: adjust speaking speed, better usage breakdown, gesture directly on images, and more. We know that little moments of delight matter lots in a tool you use every day. We want Bot to be a product you love. What improvements should we ship next? What annoys you about Bot? A few quality-of-life updates to Grok Bot. Grok Bot can now make calls from your own phone number.
@@ -166,6 +184,14 @@
 
 ---
 
+### 🕐 19:29 UTC · @elonmusk
+
+> Grok Bot can now use your phone number for calls. A few quality-of-life updates to Grok Bot. Grok Bot can now make calls from your own phone number.
+
+🔗 [View original post](https://x.com/mattyp/status/2128934711137608160)
+
+---
+
 ### 🕐 19:10 UTC · @elonmusk
 
 > 𝕏 keeps reaching new all-time highs of usage! X is the only big social app Americans are spending way more time on this year Time spent per user on X is up nearly 40% since January, while Instagram, YouTube, and TikTok have held about flat Charts of the Week: https://www.a16z.news/p/charts-of-the-week-situation-monitoring
@@ -179,6 +205,14 @@
 > A few quality-of-life updates to Grok Bot. Grok Bot can now make calls from your own phone number. Media
 
 🔗 [View original post](https://x.com/bot/status/2128928386970255681)
+
+---
+
+### 🕐 17:58 UTC · @elonmusk
+
+> The fact that he turns off comments tells you all you need to know about this nonce. The actions I outlined don’t settle every issue related to AI, but they will help us achieve common goals: driving economic growth, keeping the U.S. competitive globally, promoting national security, protecting children, and making government more effective.
+
+🔗 [View original post](https://x.com/cameron/status/2128911910045417759)
 
 ---
 
@@ -268,6 +302,14 @@
 ![Regarding the increased cryptography security vulnerability due to AI/SI, there is no immediate risk to your bank account or cryptocurrency](../../../../assets/images/2026/12/04/2128796425622552680-1.jpg)
 
 🔗 [View original post](https://x.com/elonmusk/status/2128796425622552680)
+
+---
+
+### 🕐 10:05 UTC · @elonmusk
+
+> Everyone’s talking about Bitcoin lately, but here’s Elon Musk explaining Dogecoin, the coin that made crypto fun 😂 Media
+
+🔗 [View original post](https://x.com/cb_doge/status/2128792783599349836)
 
 ---
 
