@@ -2,7 +2,41 @@
 
 ## 📅 December 05, 2026
 
-> 5 post(s) archived.
+> 9 post(s) archived.
+
+---
+
+### 🕐 15:51 UTC · @tunguz
+
+> Scaling didn&apos;t die. Or even slow down. There are algorithmic breakthroughs ahead that will take us well past the singularity. Also, we see that all big labs have at least one or two generations of more capable internal models than what the plebs are getting access to. OpenAI’s @merettm recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kaplan, is sharing ours. Jared also discusses the advantages and drawbacks of loss as a measure for pacing the frontier: https://www.anthropic.com/research/measuri…
+
+🔗 [View original post](https://x.com/tunguz/status/2129242297300910126)
+
+---
+
+### 🕐 15:33 UTC · @tunguz
+
+> He love her no time. heartbreaking -- Jensen Huang says he and Alice were &quot;not in love&quot;
+
+🔗 [View original post](https://x.com/tunguz/status/2129237702579044442)
+
+---
+
+### 🕐 15:29 UTC · @tunguz
+
+> All of this recent brouhaha regarding encryption could actually end up helping make the case for Bitcoin. *IF* (and at this point it’s still a big if), there are at least some forms of encryption that are safe. Quantum-proof money is the new narrative for Bitcoin. You are welcome. Send it 🚀
+
+🔗 [View original post](https://x.com/tunguz/status/2129236708621250612)
+
+---
+
+### 🕐 15:17 UTC · @tunguz
+
+> Most SaaS solutions be like
+
+![Most SaaS solutions be like](../../../../assets/images/2026/12/05/2129233629037383728-1.jpg)
+
+🔗 [View original post](https://x.com/tunguz/status/2129233629037383728)
 
 ---
 
