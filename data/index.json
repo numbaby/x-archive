@@ -175008,5 +175008,31 @@
     "file": "data/posts/2026/12/2026-12-05.jsonl",
     "fingerprint": "cc858a64b46d5cb8aedc0d5cc7fa06eadb9135649947ea0d01902abe22fac9cc",
     "media": []
+  },
+  "2129317661616337322": {
+    "account": "sama",
+    "date": "2026-12-05",
+    "file": "data/posts/2026/12/2026-12-05.jsonl",
+    "fingerprint": "409b56ded3d777f096c7b5c9129a1d47b4a5ccc3b37cd82dbf6f4521246aaef2",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/05/2129317661616337322-1.jpg",
+        "sha256": "2c88311df4eb2472a95f7496bef2fa2b26a8c29a3e3cd47a4f19c564429eda11",
+        "source_url": "https://pbs.twimg.com/media/HYzbGdvbAAAZi2q.jpg?name=orig"
+      }
+    ]
+  },
+  "2129327467144061154": {
+    "account": "dair_ai",
+    "date": "2026-12-05",
+    "file": "data/posts/2026/12/2026-12-05.jsonl",
+    "fingerprint": "608f6b7eeae5cb243d879ff46289709d6408be0aa22c7006239ba0c177112970",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/05/2129327467144061154-1.jpg",
+        "sha256": "f67abab402c414782b65424eb36063586f1bda2516b4df50ecd4d70b7d6c8af7",
+        "source_url": "https://pbs.twimg.com/media/HYzkC_YbQAAvAMW.jpg?name=orig"
+      }
+    ]
   }
 }
