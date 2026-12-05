@@ -174942,6 +174942,13 @@
       }
     ]
   },
+  "2129294009923174659": {
+    "account": "rasbt",
+    "date": "2026-12-05",
+    "file": "data/posts/2026/12/2026-12-05.jsonl",
+    "fingerprint": "07d7437f267328fc90bde2d40847cb884249d6a01b845f9330734bc7bf4d0537",
+    "media": []
+  },
   "2129295215357800465": {
     "account": "emollick",
     "date": "2026-12-05",
@@ -174960,6 +174967,46 @@
     "date": "2026-12-05",
     "file": "data/posts/2026/12/2026-12-05.jsonl",
     "fingerprint": "1c4021ad091df484ad3014797d7a3505ff0a14f1995a1f046d71cd8505cf3cf3",
+    "media": []
+  },
+  "2129296704046243907": {
+    "account": "emollick",
+    "date": "2026-12-05",
+    "file": "data/posts/2026/12/2026-12-05.jsonl",
+    "fingerprint": "362e87f9e8e113bf59d5b92529cb30e6f117df70f49197bf78adeb5b67413130",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/05/2129296704046243907-1.jpg",
+        "sha256": "e613617ab231ea966c20953aeb95304c699a8267626da4cbbd9754c4e1b4fba8",
+        "source_url": "https://pbs.twimg.com/card_img/2126436333006499841/D8Jcsl4r?format=jpg&name=800x419"
+      }
+    ]
+  },
+  "2129297278758486401": {
+    "account": "simonw",
+    "date": "2026-12-05",
+    "file": "data/posts/2026/12/2026-12-05.jsonl",
+    "fingerprint": "f407a28f4a5941c9a792aeb54c0eb2aa419a233dcfa1ad3653f0d6057c811276",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/05/2129297278758486401-1.jpg",
+        "sha256": "68f3eda23341d93797d37fc21834cc54939f0a8349688f63d4a638e60bc64337",
+        "source_url": "https://pbs.twimg.com/media/HYzIluBaYAAKLDV.jpg?name=orig"
+      }
+    ]
+  },
+  "2129298535573053700": {
+    "account": "emollick",
+    "date": "2026-12-05",
+    "file": "data/posts/2026/12/2026-12-05.jsonl",
+    "fingerprint": "f7331a6597b3c39251c57e6f2f6e94b0190ec28b88846c8f438d58f30a9355a9",
+    "media": []
+  },
+  "2129308360109408310": {
+    "account": "tunguz",
+    "date": "2026-12-05",
+    "file": "data/posts/2026/12/2026-12-05.jsonl",
+    "fingerprint": "cc858a64b46d5cb8aedc0d5cc7fa06eadb9135649947ea0d01902abe22fac9cc",
     "media": []
   }
 }

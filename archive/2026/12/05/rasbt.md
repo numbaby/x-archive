@@ -2,7 +2,15 @@
 
 ## 📅 December 05, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 19:17 UTC · @rasbt
+
+> Hoping an open model that helps everyone actually apply the fixes comes sooner rather than later :) Joint statement from Anthropic and OpenAI on recent advances in cryptography https://www.anthropic.com/news/joint-statement-cryptography
+
+🔗 [View original post](https://x.com/rasbt/status/2129294009923174659)
 
 ---
 

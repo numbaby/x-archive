@@ -2,7 +2,17 @@
 
 ## 📅 December 05, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 19:30 UTC · @simonw
+
+> The Datasette advent calendar is now live on the https://datasette.io homepage - four videos so far, will post another one later today
+
+![The Datasette advent calendar is now live on the https://datasette.io homepage - four videos so far, will post another one later today](../../../../assets/images/2026/12/05/2129297278758486401-1.jpg)
+
+🔗 [View original post](https://x.com/simonw/status/2129297278758486401)
 
 ---
 

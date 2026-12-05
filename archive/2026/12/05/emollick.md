@@ -2,7 +2,25 @@
 
 ## 📅 December 05, 2026
 
-> 9 post(s) archived.
+> 11 post(s) archived.
+
+---
+
+### 🕐 19:35 UTC · @emollick
+
+> Making of video, how the AI generated this all in code. Media
+
+🔗 [View original post](https://x.com/emollick/status/2129298535573053700)
+
+---
+
+### 🕐 19:27 UTC · @emollick
+
+> If you don’t know it: https://krillion.io/
+
+![If you don’t know it: https://krillion.io/](../../../../assets/images/2026/12/05/2129296704046243907-1.jpg)
+
+🔗 [View original post](https://x.com/emollick/status/2129296704046243907)
 
 ---
 

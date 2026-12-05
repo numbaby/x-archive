@@ -2,7 +2,15 @@
 
 ## 📅 December 05, 2026
 
-> 10 post(s) archived.
+> 11 post(s) archived.
+
+---
+
+### 🕐 20:14 UTC · @tunguz
+
+> This is why the (near) future of computing is all about Lean and formal verifiability. Optimizing beyond the compiler: using LLMs for provably correct speedups. A compiler lowers your program to optimized assembly while preserving its semantics. Its optimizations are guided by deterministic heuristics that must be safe for every program, so they can&apos;t take advanta…
+
+🔗 [View original post](https://x.com/tunguz/status/2129308360109408310)
 
 ---
 
