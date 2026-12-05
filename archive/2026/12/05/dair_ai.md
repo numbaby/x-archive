@@ -2,7 +2,17 @@
 
 ## 📅 December 05, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 21:32 UTC · @dair_ai
+
+> Good empirical paper on what multi-agent systems look like in real code. This work analyzes 443 open-source LangGraph systems that ship deployment files. 67.3% of them are fixed workflows or single-agent apps. Of the repositories that describe their architecture, 40.7% claim more agents than the code contains. Two-thirds of fixed multi-agent systems define agents below the top-level graph, where a reader would not see them. Only three systems give an agent role its own container. The security finding matters most. Systems that really are multi-agent are much more likely to run model-generated code, and they often run it without isolation. https://arxiv.org/abs/2612.05071 Chat with Paper: https://academy.dair.ai/papers/are-they-really-multi-agent-architectures-claims-and-containers-in-langgraph-sys-2612.05071
+
+![Good empirical paper on what multi-agent systems look like in real code. This work analyzes 443 open-source LangGraph systems that ship deployment files. 67.3% of them are fixed workflows or single-ag](../../../../assets/images/2026/12/05/2129327963061813495-1.jpg)
+
+🔗 [View original post](https://x.com/dair_ai/status/2129327963061813495)
 
 ---
 
