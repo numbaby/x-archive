@@ -2,7 +2,37 @@
 
 ## 📅 December 05, 2026
 
-> 4 post(s) archived.
+> 7 post(s) archived.
+
+---
+
+### 🕐 18:09 UTC · @emollick
+
+> https://openai.com/index/joint-statement-recent-advances-cryptography/
+
+![https://openai.com/index/joint-statement-recent-advances-cryptography/](../../../../assets/images/2026/12/05/2129276920550522969-1.jpg)
+
+🔗 [View original post](https://x.com/emollick/status/2129276920550522969)
+
+---
+
+### 🕐 18:05 UTC · @emollick
+
+> There were two seperate discoveries, the lattice one that seemed overhyped &amp; &quot;weaknesses in some of the cryptography that protects the internet&quot; that caused the US government announcement. Recommendation is to move migration to post-quantum cryptography in months, not years.
+
+![There were two seperate discoveries, the lattice one that seemed overhyped &amp; &quot;weaknesses in some of the cryptography that protects the internet&quot; that caused the US government announcemen](../../../../assets/images/2026/12/05/2129275970515263620-1.jpg)
+
+🔗 [View original post](https://x.com/emollick/status/2129275970515263620)
+
+---
+
+### 🕐 17:34 UTC · @emollick
+
+> OpenRouter has endpoints labelled GPT-4 and GPT-3.5, but I found out they actually go to GPT-4.1 mini/4o. Heads up for anyone doing research trying to replicate the many papers using GPT-4 or GPT-3.5. That is no longer possible (a general problem with research on older models).
+
+![OpenRouter has endpoints labelled GPT-4 and GPT-3.5, but I found out they actually go to GPT-4.1 mini/4o. Heads up for anyone doing research trying to replicate the many papers using GPT-4 or GPT-3.5.](../../../../assets/images/2026/12/05/2129268121307414610-1.jpg)
+
+🔗 [View original post](https://x.com/emollick/status/2129268121307414610)
 
 ---
 
