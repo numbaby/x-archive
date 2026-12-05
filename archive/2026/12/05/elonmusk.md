@@ -2,7 +2,83 @@
 
 ## 📅 December 05, 2026
 
-> 18 post(s) archived.
+> 28 post(s) archived.
+
+---
+
+### 🕐 16:18 UTC · @elonmusk
+
+> Great interview Helen Andrews appearance on Joe Rogan has brought attention to the Great Feminization. Now that the sex composition of institutions has changed, we should be allowed to appraise the effects of this, both negative and positive. A contribution solidly based on research is Cory Cla…
+
+🔗 [View original post](https://x.com/elonmusk/status/2129248977014988852)
+
+---
+
+### 🕐 15:34 UTC · @elonmusk
+
+> SpaceX is seeing GPU rental prices increase significantly for large blocks of GPUs with high-quality networking. Prices are decreasing for small blocks of GPUs below ~5000 and where network speed is not very important. We ourselves desperately want to rent AI/SI compute for Grok inference, so that we can focus all unrented Colossus 2 on training! Please reach out to us if you have any available right now.
+
+🔗 [View original post](https://x.com/elonmusk/status/2129238004443009475)
+
+---
+
+### 🕐 15:23 UTC · @elonmusk
+
+> Correct, Bill Gates wants the USAID for himself I figured out why Bill Gates is targeting Elon Musk about USAID 🚨 USAID sent over $9 BILLION to groups Bill Gates founded and funds Get this, I also found a former Bill Gates Foundation Director EVEN RAN USAID Bill Gates said Elon Musk is &quot;killing the world&apos;s poorest children&quot; …
+
+🔗 [View original post](https://x.com/elonmusk/status/2129235237691412976)
+
+---
+
+### 🕐 14:32 UTC · @elonmusk
+
+> Arizona residents want SpaceX in Arizona! Watch this resident stand up for his county&apos;s future. He says SpaceX alone could provide 60% of Cochise County&apos;s income in 10 years, warning that if it is rejected, no other company will bring anything close to that economic development. Media
+
+🔗 [View original post](https://x.com/cb_doge/status/2129222332925481315)
+
+---
+
+### 🕐 14:22 UTC · @elonmusk
+
+> Either the ethnicity of the victim and the attacker(s) are legitimate news or they are not. @CNN please explain why you have an inconsistent approach in disclosing the ethnicity of victims and attackers depending on their skin color. Can you spot the difference by CNN?
+
+🔗 [View original post](https://x.com/BillAckman/status/2129219784432623783)
+
+---
+
+### 🕐 13:18 UTC · @elonmusk
+
+> Steve Jobs on Bill Gates: &quot;Bill is basically unimaginative and has never invented anything.&quot; Elon Musk, asked where his wildest ideas come from: &quot;It&apos;s somewhat clichéd but it happens a lot in the shower.&quot; Long showers. New ideas every day. Those two quotes explain the last 40 years of tech, and the next 10 of AI. That&apos;s what a creator looks like. When a creator sees a problem, his first reflex is to imagine a solution nobody has tried. Reusable rockets. Electric cars people actually want. Satellites that bring internet to places governments forgot. His ideas are his weapon, and he has an endless supply of them. Now imagine someone who doesn&apos;t have that. When you can&apos;t imagine new solutions, every change is a threat. You can&apos;t out-invent the next kid with a better idea, so you only have one strategy left: freeze the picture. Keep the world exactly as it is on the day you&apos;re on top. Lock the standard. Lock the market. Lock the patents. Lock the global health agenda. And now, lock AI behind a federal desk. That&apos;s the deep difference between the two men. Musk solves problems by creating. Gates &quot;solves&quot; them by controlling. One makes the pie bigger and doesn&apos;t care who gets a slice. The other can&apos;t make a bigger pie, so he spends his life making sure he keeps the one he has, and the power that comes with it. A creator wants the future to arrive faster, because he knows he&apos;ll have ideas for it. A man with no ideas wants the future to arrive slower, under supervision, through him. That&apos;s why Bill Gates is afraid of open superintelligence. Not because it&apos;s dangerous for humanity. Because it&apos;s dangerous for a world where he decides. Bet on the man with ideas in the shower. Not the man trying to freeze the picture. Media I think Bill Gates is, in large part, the reason young people hate capitalism. Not because he&apos;s rich. Because he showed an entire generation the worst version of it and called it success. There are two kinds of capitalism, and we keep confusing them. The first is value creation:…
+
+🔗 [View original post](https://x.com/brivael/status/2129203866818187325)
+
+---
+
+### 🕐 09:53 UTC · @elonmusk
+
+> I was delighted to see @herandrews on Rogan. People can argue with the details but her central thesis deserves serious consideration, not least because the dynamics she describes are easily observed in our own lives.
+
+🔗 [View original post](https://x.com/KonstantinKisin/status/2129152239361048892)
+
+---
+
+### 🕐 08:51 UTC · @elonmusk
+
+> Elon Musk was right when he said the legacy media is a propaganda arm of the far left.
+
+![Elon Musk was right when he said the legacy media is a propaganda arm of the far left.](../../../../assets/images/2026/12/05/2129136642153931017-1.jpg)
+
+🔗 [View original post](https://x.com/cb_doge/status/2129136642153931017)
+
+---
+
+### 🕐 08:44 UTC · @elonmusk
+
+> SpaceXSI just launched a new post-quantum cryptography migration tool in Grok Build and is offering $1,000 in credits to eligible organizations to help secure their codebases Just days after the NSA urged an immediate transition toward quantum-resistant cryptography, Grok Build is giving engineering teams the tools to accelerate that transition The new Post-Quantum Upgrade Project coordinates multiple agents to: • Audit entire codebases for vulnerable cryptography • Upgrade TLS connections to quantum-resistant or hybrid key exchange • Identify outdated encryption algorithms and keys • Upgrade digital certificates and software signatures • Update dependencies and remove insecure defaults • Create mitigation plans for systems that cannot be upgraded yet Grok Build creates a prioritized migration plan and opens pull requests containing proposed fixes for engineers to review SpaceXSI has also upgraded its security agents to detect newly introduced cryptographic weaknesses and identify existing vulnerabilities across entire repositories Dedicated engineering support is available for organizations with complex infrastructure Eligible paid Teams and Enterprise organizations receive $1,000 in Grok credits to support their migration Elon Musk: “Grok Build can help assess and improve your security and it costs peanuts” Cryptographic migrations that traditionally required years of manual engineering work are now being accelerated by intelligent agents https://grok.com/news/post-quantum-migration-with-grok-build
+
+![SpaceXSI just launched a new post-quantum cryptography migration tool in Grok Build and is offering $1,000 in credits to eligible organizations to help secure their codebases Just days after the NSA u](../../../../assets/images/2026/12/05/2129134830088847653-1.jpg)
+
+🔗 [View original post](https://x.com/XFreeze/status/2129134830088847653)
 
 ---
 
@@ -115,6 +191,16 @@
 ![Starship 43 demonstrating a deorbit burn with a single engine static fire](../../../../assets/images/2026/12/05/2129052493070123304-1.jpg)
 
 🔗 [View original post](https://x.com/SpaceX/status/2129052493070123304)
+
+---
+
+### 🕐 02:22 UTC · @elonmusk
+
+> Helen Andrews appearance on Joe Rogan has brought attention to the Great Feminization. Now that the sex composition of institutions has changed, we should be allowed to appraise the effects of this, both negative and positive. A contribution solidly based on research is Cory Clark, From Worriers to Warriors: The Cultural Rise of Women, Journal of Controversial Ideas, 2025. Clark brings evidence of three changes: 1. More priority to equity vs merit-based hierarchy; 2. More priority to harm-avoidance vs free speech and truth-seeking; 3. More ostracism such as cancel culture.
+
+![Helen Andrews appearance on Joe Rogan has brought attention to the Great Feminization. Now that the sex composition of institutions has changed, we should be allowed to appraise the effects of this, b](../../../../assets/images/2026/12/05/2129038604756496424-1.jpg)
+
+🔗 [View original post](https://x.com/whyvert/status/2129038604756496424)
 
 ---
 
