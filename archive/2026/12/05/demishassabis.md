@@ -2,7 +2,15 @@
 
 ## 📅 December 05, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 22:05 UTC · @demishassabis
+
+> Antigravity is growing quickly, just hit 5 million weekly active users 🚀 Resetting Gemini quota for everyone! Once again, thank you all for being users and keep the feedback coming, lots more to come!
+
+🔗 [View original post](https://x.com/_mohansolo/status/2129336314948681895)
 
 ---
 

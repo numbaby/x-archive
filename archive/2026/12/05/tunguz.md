@@ -2,7 +2,23 @@
 
 ## 📅 December 05, 2026
 
-> 11 post(s) archived.
+> 13 post(s) archived.
+
+---
+
+### 🕐 23:01 UTC · @tunguz
+
+> Tibo is all you need. Google has found its Tibo
+
+🔗 [View original post](https://x.com/tunguz/status/2129350390915441117)
+
+---
+
+### 🕐 22:38 UTC · @tunguz
+
+> This is why I give Neon’s results to Fable for review. Claude models are the least sycophantic in my experience. They call out all other models’ BS. I love Neon, but in the chat UI, it is really manipulative: Every answer starts with producing a dopamine hit, followed by a relatively neutral meat, a polite explanation why the answer is subtly flawed, then it downplays its flaws. Concludes with an upbeat &quot;next steps&quot;.
+
+🔗 [View original post](https://x.com/tunguz/status/2129344767050031493)
 
 ---
 

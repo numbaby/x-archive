@@ -175047,5 +175047,26 @@
         "source_url": "https://pbs.twimg.com/media/HYzkf1dasAENFzB.jpg?name=orig"
       }
     ]
+  },
+  "2129336314948681895": {
+    "account": "demishassabis",
+    "date": "2026-12-05",
+    "file": "data/posts/2026/12/2026-12-05.jsonl",
+    "fingerprint": "2de02eafa1a5b7ecdbe5b4f1885955fc4b76ca1c48af75e495e0cbd2cb84cf66",
+    "media": []
+  },
+  "2129344767050031493": {
+    "account": "tunguz",
+    "date": "2026-12-05",
+    "file": "data/posts/2026/12/2026-12-05.jsonl",
+    "fingerprint": "2fb7c03aa0ec7eb77e285ea44f0200ad56e5dab751d198e5a95bde8696d59bf2",
+    "media": []
+  },
+  "2129350390915441117": {
+    "account": "tunguz",
+    "date": "2026-12-05",
+    "file": "data/posts/2026/12/2026-12-05.jsonl",
+    "fingerprint": "392c533048819b30e0583a4083bd51bf0f099e5f7896e7f35d81ef110a4fca50",
+    "media": []
   }
 }
