@@ -2,7 +2,25 @@
 
 ## 📅 December 05, 2026
 
-> 2 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 04:09 UTC · @emollick
+
+> I did switch the avatar to a Shoggoth. A cute Shoggoth, but nonetheless.
+
+![I did switch the avatar to a Shoggoth. A cute Shoggoth, but nonetheless.](../../../../assets/images/2026/12/05/2129065495093522934-1.jpg)
+
+🔗 [View original post](https://x.com/emollick/status/2129065495093522934)
+
+---
+
+### 🕐 02:46 UTC · @emollick
+
+> People asked about cost. I pay for my own accounts, but I did most of this while having preview access to the model, and token usage was not metered. Best estimate is this would have cost $1,500 if done through the API at one time, or slowly in my Ultra plan over a weekly reset.
+
+🔗 [View original post](https://x.com/emollick/status/2129044610366259643)
 
 ---
 
