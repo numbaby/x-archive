@@ -2,7 +2,17 @@
 
 ## 📅 December 05, 2026
 
-> 4 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 14:41 UTC · @tunguz
+
+> “AI will enable full mastery of our physical world.”
+
+![“AI will enable full mastery of our physical world.”](../../../../assets/images/2026/12/05/2129224633551585673-1.jpg)
+
+🔗 [View original post](https://x.com/tunguz/status/2129224633551585673)
 
 ---
 
