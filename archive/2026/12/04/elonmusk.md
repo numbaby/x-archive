@@ -2,7 +2,7 @@
 
 ## 📅 December 04, 2026
 
-> 24 post(s) archived.
+> 27 post(s) archived.
 
 ---
 
@@ -11,6 +11,16 @@
 > We&apos;re just getting warmed up X is the only big social app Americans are spending way more time on this year Time spent per user on X is up nearly 40% since January, while Instagram, YouTube, and TikTok have held about flat Charts of the Week: https://www.a16z.news/p/charts-of-the-week-situation-monitoring
 
 🔗 [View original post](https://x.com/allegrajacchia/status/2128975454799544395)
+
+---
+
+### 🕐 21:22 UTC · @elonmusk
+
+> BREAKING: Cochise County staff recommends approval of SpaceX’s $50 billion Colossus 3 AI data center in Arizona. The recommendation includes 13 conditions covering power supply, water protection, emergency response and other community safeguards. SpaceX projects major benefits for the community: • Approximately 5,500 construction jobs at peak and 1,000 permanent positions • $3.6 billion in grid upgrades funded by SpaceX • $250 million in first-year county sales taxes • $34 million–$103 million in annual property tax revenue • Up to 24 GWh of battery storage supporting the campus and grid. The proposed campus near Willcox would feature up to nine supercomputing buildings across four phases. The Planning &amp; Zoning Commission is scheduled to vote December 9.
+
+![BREAKING: Cochise County staff recommends approval of SpaceX’s $50 billion Colossus 3 AI data center in Arizona. The recommendation includes 13 conditions covering power supply, water protection, emer](../../../../assets/images/2026/12/04/2128963082924040513-1.jpg)
+
+🔗 [View original post](https://x.com/cb_doge/status/2128963082924040513)
 
 ---
 
@@ -58,6 +68,14 @@
 
 ---
 
+### 🕐 20:46 UTC · @elonmusk
+
+> BREAKING: President Trump just praised SpaceX and Tesla’s $17 billion Terafab project in Texas. “SpaceX and Tesla are spending $17 billion to build a colossal semiconductor facility in Texas. That&apos;s Elon. More money is being invested in the United States right now than has ever been invested in any country at any time. I just view it very simply as jobs, jobs, jobs.” Media
+
+🔗 [View original post](https://x.com/cb_doge/status/2128954063098409459)
+
+---
+
 ### 🕐 20:18 UTC · @elonmusk
 
 > Cool The X surge is going global too Time spent per user since January, ex-US: - X up about 20% - Instagram up about 5% - TikTok, YouTube, and Reddit down Charts of the Week: https://www.a16z.news/p/charts-of-the-week-situation-monitoring
@@ -71,6 +89,14 @@
 > Grok @bot can actually place the call then connect to your cell to finish the call and you can hand it back. It’s actually incredible for dealing with companies with terrible customer service. JUST IN: Grok Bot can now make phone calls on your behalf using your own phone number.
 
 🔗 [View original post](https://x.com/KatieMiller/status/2128940746946248930)
+
+---
+
+### 🕐 19:41 UTC · @elonmusk
+
+> “Meta’s Threads will replace 𝕏.” “Rebranding Twitter to 𝕏 will destroy the brand.” “Elon Musk has destroyed 𝕏” “𝕏 is worth almost nothing now.” “Everyone is abandoning 𝕏 for Bluesky.” “Hate speech is driving everyone away from 𝕏.” “Paid verification will ruin 𝕏.” Remember all these predictions? Today, American users are spending more time on 𝕏 than ever before. 𝕏 isn’t dying. It’s breaking records. X is the only big social app Americans are spending way more time on this year Time spent per user on X is up nearly 40% since January, while Instagram, YouTube, and TikTok have held about flat Charts of the Week: https://www.a16z.news/p/charts-of-the-week-situation-monitoring
+
+🔗 [View original post](https://x.com/iam_smx/status/2128937842764357738)
 
 ---
 

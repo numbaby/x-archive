@@ -173910,6 +173910,13 @@
     "fingerprint": "36ec4b003f94ba048aa9c37e4faa4cc0527e721204a9b87272836363daee4f90",
     "media": []
   },
+  "2128937842764357738": {
+    "account": "elonmusk",
+    "date": "2026-12-04",
+    "file": "data/posts/2026/12/2026-12-04.jsonl",
+    "fingerprint": "492e08a273de78e639ad84a57f15bd301c8754c2407689ddb3b52da8873d191d",
+    "media": []
+  },
   "2128938163615789160": {
     "account": "omarsar0",
     "date": "2026-12-04",
@@ -173977,6 +173984,13 @@
       }
     ]
   },
+  "2128954063098409459": {
+    "account": "elonmusk",
+    "date": "2026-12-04",
+    "file": "data/posts/2026/12/2026-12-04.jsonl",
+    "fingerprint": "f7954404393e6f43e1544c34687abce66a4efd0d4599a338cf87f14f237be83b",
+    "media": []
+  },
   "2128954332263633174": {
     "account": "omarsar0",
     "date": "2026-12-04",
@@ -174030,6 +174044,19 @@
     "file": "data/posts/2026/12/2026-12-04.jsonl",
     "fingerprint": "4693abc460b2fd4cb192cc43d7d86068009d0b7f069c03e86be7e2fd8cfb2548",
     "media": []
+  },
+  "2128963082924040513": {
+    "account": "elonmusk",
+    "date": "2026-12-04",
+    "file": "data/posts/2026/12/2026-12-04.jsonl",
+    "fingerprint": "a1ea3d4582324ceab9b532f7f87050647e8720ccade476f3115e0ef88d374b44",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/04/2128963082924040513-1.jpg",
+        "sha256": "922160e84c22c5a9ef474999f6c77f428df5963accd7342db6785d8a98e5a45d",
+        "source_url": "https://pbs.twimg.com/media/HYuYoqVboAAIzXo.jpg?name=orig"
+      }
+    ]
   },
   "2128964891298144590": {
     "account": "swyx",
@@ -174110,6 +174137,20 @@
     "date": "2026-12-04",
     "file": "data/posts/2026/12/2026-12-04.jsonl",
     "fingerprint": "591918e6d49c5b67bf0e44e81fb1e48747ac57f5308d61ff5ff804dd84b678fd",
+    "media": []
+  },
+  "2129009868380279120": {
+    "account": "demishassabis",
+    "date": "2026-12-05",
+    "file": "data/posts/2026/12/2026-12-05.jsonl",
+    "fingerprint": "f1e4f9417a061a9791f99fb9088d6c100985971719170cf3b113fe90f485bdae",
+    "media": []
+  },
+  "2129028018085810201": {
+    "account": "elonmusk",
+    "date": "2026-12-05",
+    "file": "data/posts/2026/12/2026-12-05.jsonl",
+    "fingerprint": "c625b0199d7ef11d75ca58ea04b34923d574780b8c5368072c72be456478282f",
     "media": []
   }
 }
