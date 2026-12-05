@@ -2,7 +2,17 @@
 
 ## 📅 December 05, 2026
 
-> 3 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 11:52 UTC · @tunguz
+
+> I still can&apos;t use Grok Bot. This keeps popping up. I&apos;ve changed privacy settings, logged out of all of my accounts, tried all sorts of other fixes, but nothing works.
+
+![I still can&apos;t use Grok Bot. This keeps popping up. I&apos;ve changed privacy settings, logged out of all of my accounts, tried all sorts of other fixes, but nothing works.](../../../../assets/images/2026/12/05/2129182216836325476-1.png)
+
+🔗 [View original post](https://x.com/tunguz/status/2129182216836325476)
 
 ---
 

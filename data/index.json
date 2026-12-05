@@ -174600,5 +174600,18 @@
     "file": "data/posts/2026/12/2026-12-05.jsonl",
     "fingerprint": "a452da3bc946483856c65e6a1a37dd7a650edfaec29301bce80e67b80e159655",
     "media": []
+  },
+  "2129182216836325476": {
+    "account": "tunguz",
+    "date": "2026-12-05",
+    "file": "data/posts/2026/12/2026-12-05.jsonl",
+    "fingerprint": "7f5308facee57649399130709b37a0f073bdb65595187945ba8139dc1ee20774",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/05/2129182216836325476-1.png",
+        "sha256": "0fd02a4fddea1f11d1860d1a6723fb08e1429e4b573c5882fb4241c5c171f5c5",
+        "source_url": "https://pbs.twimg.com/media/HYxf5LKWIAA075f.png?name=orig"
+      }
+    ]
   }
 }
