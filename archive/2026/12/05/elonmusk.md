@@ -2,7 +2,31 @@
 
 ## 📅 December 05, 2026
 
-> 29 post(s) archived.
+> 33 post(s) archived.
+
+---
+
+### 🕐 19:01 UTC · @elonmusk
+
+> Super Heavy Super Heavy booster positioned horizontally in the Starbase Gigabay in preparation for its transport to Florida
+
+🔗 [View original post](https://x.com/elonmusk/status/2129290161989042477)
+
+---
+
+### 🕐 18:32 UTC · @elonmusk
+
+> Try 𝕏 Money. It is secure and awesome. X Money is post-quantum ready, with browser connections over TLS 1.3 only, X25519MLKEM768 key exchange (protecting traffic from future decryption), and P-384 certificates that align with interim NSA guidance.
+
+🔗 [View original post](https://x.com/elonmusk/status/2129282899773960357)
+
+---
+
+### 🕐 18:23 UTC · @elonmusk
+
+> Did a walkthrough of SpaceX Colossus 1 &amp; 2 last night and then our Duke powerplant &amp; Colossus 2 again this morning. They look amazing! Massive thank you to the SpaceX team and contractors who are doing amazing work setting world speed records bringing an incredible amount of compute online!! ❤️❤️🦾🦾 Thank you also to Tennessee, Mississippi, and especially Memphis and Southaven for your support. We will make sure that our supercomputer clusters are a significant long-term asset for your communities. This is both the right thing to do and the only way that we would ever deserve your support.
+
+🔗 [View original post](https://x.com/elonmusk/status/2129280423226380508)
 
 ---
 
@@ -95,6 +119,16 @@
 > 𝕏 SensorTower: X saw average user time spent surge ~40% YTD through late November; Instagram, YouTube, TikTok have stayed roughly the same, while Reddit declined (@mosessternstein / a16z) (Visit Techmeme dot com for the link and full context!)
 
 🔗 [View original post](https://x.com/elonmusk/status/2129133414452216240)
+
+---
+
+### 🕐 08:14 UTC · @elonmusk
+
+> The difference between these interviews is $400,000. Elon Musk, who refuses to pay any media, gets tough &amp; propaganda-filled questions. Bill Gates funded The Economist $400k so he gets easy questions, PR cleanup, and a free platform to attack Elon.
+
+![The difference between these interviews is $400,000. Elon Musk, who refuses to pay any media, gets tough &amp; propaganda-filled questions. Bill Gates funded The Economist $400k so he gets easy questi](../../../../assets/images/2026/12/05/2129127302714024155-1.jpg)
+
+🔗 [View original post](https://x.com/cb_doge/status/2129127302714024155)
 
 ---
 

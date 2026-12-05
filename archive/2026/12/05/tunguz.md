@@ -2,7 +2,17 @@
 
 ## 📅 December 05, 2026
 
-> 9 post(s) archived.
+> 10 post(s) archived.
+
+---
+
+### 🕐 19:12 UTC · @tunguz
+
+> This issue has now been fully resolved to my satisfaction. NVIDIA is a world-class company, staffed with eminently professional personnel who take these sorts of issues seriously. I will not comment on this matter further. I want to make a brief statement about certain malicious attack on my tenure at NVIDIA by a current NVIDIA employee that has come to my attention. The attack makes false accusations about me that can easily be disputed by a simple Google search. I have contacted NVIDIA&apos;s legal c…
+
+![This issue has now been fully resolved to my satisfaction. NVIDIA is a world-class company, staffed with eminently professional personnel who take these sorts of issues seriously. I will not comment o](../../../../assets/images/2026/12/05/2129292867600584977-1.jpg)
+
+🔗 [View original post](https://x.com/tunguz/status/2129292867600584977)
 
 ---
 

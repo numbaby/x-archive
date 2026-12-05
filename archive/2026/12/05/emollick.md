@@ -2,7 +2,25 @@
 
 ## 📅 December 05, 2026
 
-> 7 post(s) archived.
+> 9 post(s) archived.
+
+---
+
+### 🕐 19:25 UTC · @emollick
+
+> Especially because I came in last place among the family yesterday
+
+🔗 [View original post](https://x.com/emollick/status/2129296134933791010)
+
+---
+
+### 🕐 19:21 UTC · @emollick
+
+> Best way to rub in a Krillion victory is to brag about my one-in-krillion answer to the New York Times. https://www.nytimes.com/2026/12/05/style/krillion-trivia-gen-z.html?unlocked_article_code=1.VlE.hf2j.BEQXGeNYRf5o&amp;smid=nytcore-ios-share
+
+![Best way to rub in a Krillion victory is to brag about my one-in-krillion answer to the New York Times. https://www.nytimes.com/2026/12/05/style/krillion-trivia-gen-z.html?unlocked_article_code=1.VlE.](../../../../assets/images/2026/12/05/2129295215357800465-1.jpg)
+
+🔗 [View original post](https://x.com/emollick/status/2129295215357800465)
 
 ---
 
