@@ -173997,6 +173997,19 @@
       }
     ]
   },
+  "2128955736290181173": {
+    "account": "elonmusk",
+    "date": "2026-12-04",
+    "file": "data/posts/2026/12/2026-12-04.jsonl",
+    "fingerprint": "2d739a53c8ef00d23b465f4f1b61235c547edd91a61888346520f0ac33edadc0",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/04/2128955736290181173-1.jpg",
+        "sha256": "9a626b9e289cb6e12286a9c1ecb5869e58d2f56cbffc66895b3dbbbc99770342",
+        "source_url": "https://pbs.twimg.com/media/HYuR9O_bEAA1pdw.jpg?name=orig"
+      }
+    ]
+  },
   "2128955813611864110": {
     "account": "elonmusk",
     "date": "2026-12-04",

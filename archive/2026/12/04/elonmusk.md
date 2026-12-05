@@ -2,7 +2,7 @@
 
 ## 📅 December 04, 2026
 
-> 23 post(s) archived.
+> 24 post(s) archived.
 
 ---
 
@@ -35,6 +35,16 @@
 > Several new quality-of-life updates for Grok Bot: adjust speaking speed, better usage breakdown, gesture directly on images, and more. We know that little moments of delight matter lots in a tool you use every day. We want Bot to be a product you love. What improvements should we ship next? What annoys you about Bot? A few quality-of-life updates to Grok Bot. Grok Bot can now make calls from your own phone number.
 
 🔗 [View original post](https://x.com/mntruell/status/2128955813611864110)
+
+---
+
+### 🕐 20:52 UTC · @elonmusk
+
+> 𝕏 is massively outperforming other major social media platforms in user engagement growth, both in the US and internationally New analysis from a16z using Sensor Tower data shows that average daily time spent per user on 𝕏 has surged since January 2026: • US: UP 37% • Outside the US: UP around 20% While most other major social media platforms have remained relatively flat or declined, 𝕏 has seen a remarkable surge in engagement since July What makes this even more impressive is that 𝕏&apos;s momentum is growing across the world, not just in the United States After years of predictions about its downfall, 𝕏 is now leading the growth in user engagement among the major platforms analyzed People are spending more and more of their time on 𝕏
+
+![𝕏 is massively outperforming other major social media platforms in user engagement growth, both in the US and internationally New analysis from a16z using Sensor Tower data shows that average daily ti](../../../../assets/images/2026/12/04/2128955736290181173-1.jpg)
+
+🔗 [View original post](https://x.com/XFreeze/status/2128955736290181173)
 
 ---
 
