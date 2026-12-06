@@ -2,7 +2,25 @@
 
 ## 📅 December 06, 2026
 
-> 16 post(s) archived.
+> 19 post(s) archived.
+
+---
+
+### 🕐 09:27 UTC · @elonmusk
+
+> Colossus 2 will be ~double that number within ~30 days Colossus 2 is the largest AI data center in the world. 1,246 MW of IT power, ahead of Amazon&apos;s New Carlisle campus at 1,037 MW and OpenAI&apos;s Stargate Abilene at 824 MW. Source: Epoch AI https://epoch.ai/data/ai-data-centers/directory/colossus-2
+
+🔗 [View original post](https://x.com/elonmusk/status/2129507934644396418)
+
+---
+
+### 🕐 09:08 UTC · @elonmusk
+
+> X Money is highlighting its post-quantum security architecture to protect financial transactions against emerging cybersecurity threats. The system uses TLS 1.3 exclusively for secure connections. It implements X25519MLKEM768, a hybrid key exchange designed to protect data against future quantum computing attacks. P-384 certificates are also used, aligning with NSA interim security guidance. The announcement comes as X Money prepares to expand its financial services in the United States. Users are also reacting to its planned debit card features, including 6% interest on balances and 3% cash back, although the initial rollout remains limited to the US.
+
+![X Money is highlighting its post-quantum security architecture to protect financial transactions against emerging cybersecurity threats. The system uses TLS 1.3 exclusively for secure connections. It ](../../../../assets/images/2026/12/06/2129503301704237105-1.jpg)
+
+🔗 [View original post](https://x.com/teslaownersSV/status/2129503301704237105)
 
 ---
 
@@ -99,6 +117,14 @@
 > True Helen Andrews is a civilizational treasure. https://www.youtube.com/watch?v=QE8RUq-qiZI
 
 🔗 [View original post](https://x.com/elonmusk/status/2129469330492727695)
+
+---
+
+### 🕐 04:58 UTC · @elonmusk
+
+> One reason I work on Cybercab is the everyday danger many Americans face just trying to get home. Too many people, especially those who rely on public transit, have no safer alternative. I still remember a text from my family: the bus they were on got caught in the middle of a gang fight. They’ve also described how unsafe BART can feel. Those messages stay with me. Getting home safely should not be a luxury. I want people from every walk of life, particularly those who depend on public transportation, to have a reliable way to reach home without fear.
+
+🔗 [View original post](https://x.com/yunta_tsai/status/2129440352759378104)
 
 ---
 
