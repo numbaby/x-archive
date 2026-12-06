@@ -2,7 +2,23 @@
 
 ## 📅 December 06, 2026
 
-> 3 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 03:20 UTC · @emollick
+
+> The annoying habit of Gemini models to refuse to identify themselves adds to the the confusion. The models often won&apos;t tell you, and if you dare ask them if they are Neon or Carbon, it will tell you &quot;I am a large language model, not an element, silly&quot;
+
+🔗 [View original post](https://x.com/emollick/status/2129415625852203420)
+
+---
+
+### 🕐 03:18 UTC · @emollick
+
+> Frustrating thing about Google is that they have a mix of models everywhere in their products, all in different harnesses, mostly unidentified Also means people don&apos;t get to see the frontier because they encounter some bit of Gemini 3 Flash or old Gemini Live embedded somewhere
+
+🔗 [View original post](https://x.com/emollick/status/2129415167314370846)
 
 ---
 
