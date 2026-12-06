@@ -2,7 +2,15 @@
 
 ## 📅 December 06, 2026
 
-> 4 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 12:07 UTC · @tunguz
+
+> If we get AI that’s “ethical” (A BIG IF), then absolutely. &quot;If men were angels, no government would be necessary. If angels were to govern men, neither external nor internal controls on government would be necessary.&quot; - James Madison We know that men are not angels. The question is if non-angelic men have it within their power to summon an angelic AI from the depths of the convex hull that we’ve built. Hot take: I think AI ruling humans would actually be better than humans ruling humans.
+
+🔗 [View original post](https://x.com/tunguz/status/2129548362303128026)
 
 ---
 
