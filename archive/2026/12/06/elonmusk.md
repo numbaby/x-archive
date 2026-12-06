@@ -2,7 +2,33 @@
 
 ## 📅 December 06, 2026
 
-> 31 post(s) archived.
+> 34 post(s) archived.
+
+---
+
+### 🕐 19:16 UTC · @elonmusk
+
+> 💯 Bill Gates is clearly using his foundation to buy protection and favorable soft ball news media interviews. They avoid asking him any uncomfortable questions because they want the donations to continue to fund their money losing “news” media business. They should be required to …
+
+🔗 [View original post](https://x.com/elonmusk/status/2129656245493592539)
+
+---
+
+### 🕐 19:15 UTC · @elonmusk
+
+> Really? Wow In ~30 days one single SpaceX data center will have more AI compute than the entire European Union COMBINED. This is how far behind the EU is. A single SpaceX building has more compute than the entire continent. They know this, and now Macron is calling for Europe to break up Am…
+
+🔗 [View original post](https://x.com/elonmusk/status/2129655971689472192)
+
+---
+
+### 🕐 18:17 UTC · @elonmusk
+
+> USAID was mostly tax fraud! It was important to stop it and maybe restart some aid without all the overhead, salaries and other bullshit. 80 to 90% of all aid and money spend for NGO&apos;s never reach people in need or danger! Gates is a money driven mogul talking like he is Jesus and the left media loves him - but there is a reason why Warren Edward Buffett pulled all his money from him. Because his a bullshit actor like his daughter (who tanked a lot of money with her shady business). After CITIZEN VIGILANTE 2 it is time for Bill Williamson in RAMPAGE 4 to take care of the Epstein List. Goodbye Prinz Andrew, Bill Gates, Bill Clinton and the other child fuckers!
+
+![USAID was mostly tax fraud! It was important to stop it and maybe restart some aid without all the overhead, salaries and other bullshit. 80 to 90% of all aid and money spend for NGO&apos;s never reac](../../../../assets/images/2026/12/06/2129641382675370053-1.jpg)
+
+🔗 [View original post](https://x.com/BollFILMS/status/2129641382675370053)
 
 ---
 

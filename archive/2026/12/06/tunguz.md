@@ -2,7 +2,15 @@
 
 ## 📅 December 06, 2026
 
-> 9 post(s) archived.
+> 10 post(s) archived.
+
+---
+
+### 🕐 18:57 UTC · @tunguz
+
+> You know you are doing something right as a poaster when your posts are triggering all the right people.
+
+🔗 [View original post](https://x.com/tunguz/status/2129651423545589807)
 
 ---
 
