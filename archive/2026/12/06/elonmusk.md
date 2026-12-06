@@ -2,7 +2,97 @@
 
 ## 📅 December 06, 2026
 
-> 19 post(s) archived.
+> 30 post(s) archived.
+
+---
+
+### 🕐 16:50 UTC · @elonmusk
+
+> Hypocrite Hamilton Why does Lewis Hamilton have all these homes when there are starving children in the world?
+
+🔗 [View original post](https://x.com/elonmusk/status/2129619553705480507)
+
+---
+
+### 🕐 16:50 UTC · @elonmusk
+
+> Yeah, that’s real Here’s a chat between Elon Musk and Bill Gates. Bill Gates, the man who constantly lectures the world about climate change, admits he holds a half-billion dollar short position against Tesla, the company doing more than anyone to accelerate the shift to electric vehicles.
+
+🔗 [View original post](https://x.com/elonmusk/status/2129619436193685625)
+
+---
+
+### 🕐 16:40 UTC · @elonmusk
+
+> Was surprising to learn that Gates does not understand technology and he doesn’t even try ELON MUSK: Bill Gates is not strong in the sciences. He also called long-range electric trucks impossible while Pepsi was already using them. “You’d think he’d be really quite strong in the sciences. But actually, my direct conversations with him … he is not strong in the scienc…
+
+🔗 [View original post](https://x.com/elonmusk/status/2129616860215676983)
+
+---
+
+### 🕐 16:38 UTC · @elonmusk
+
+> USAID was a slush fund for Bill Gates In total, USAID awarded $173,704,380,773.42 ($170.70 Billion) in direct or pass-through grants to 621 different Gates Foundation grantees or partners.
+
+🔗 [View original post](https://x.com/elonmusk/status/2129616421529477139)
+
+---
+
+### 🕐 16:05 UTC · @elonmusk
+
+> Elon Musk on the harsh reality of philanthropy and the illusion of goodness: “I agree with love of humanity, and I think we should try to do things that help our fellow human beings But if you care about the reality of goodness rather than simply the perception of it, it&apos;s very difficult to give away money well I have a large foundation, but I don&apos;t put my name on it. In fact, I said I don&apos;t want my name on anything The biggest challenge I find with my foundation is trying to give money away in a way that is truly beneficial to people It is very easy to give money away to get the appearance of goodness. It is very difficult to give money away for the reality of goodness” https://x.com/XFreeze/status/2002115518590001470/video/1 Media
+
+🔗 [View original post](https://x.com/XFreeze/status/2129608157781766430)
+
+---
+
+### 🕐 15:39 UTC · @elonmusk
+
+> https://x.com/i/article/2129600843364339713
+
+🔗 [View original post](https://x.com/satyanadella/status/2129601701812592963)
+
+---
+
+### 🕐 15:25 UTC · @elonmusk
+
+> Lewis Hamilton deadass gave an interview about how rich people have too much money while wearing a $400,000 watch and not talking about himself.
+
+🔗 [View original post](https://x.com/neontaster/status/2129598042034590134)
+
+---
+
+### 🕐 15:19 UTC · @elonmusk
+
+> Last nights SpaceX Starbase Christmas Party Media
+
+🔗 [View original post](https://x.com/SERobinsonJr/status/2129596652012888309)
+
+---
+
+### 🕐 13:29 UTC · @elonmusk
+
+> BREAKING: Tesla just overtook Volkswagen in Japan as November registrations surged nearly 280% year over year. 🇯🇵 • Around 3,440 registrations in November. • 25,824 in January–November, up 155.7% Media
+
+🔗 [View original post](https://x.com/cb_doge/status/2129568800559472878)
+
+---
+
+### 🕐 12:52 UTC · @elonmusk
+
+> &quot;𝕏 is where CEOs, heads of state, and really the most influential people, people who are influences in real life, not online, influences, that is where they go. They don&apos;t go to Tiktok. Nobody announces anything important on Tiktok.&quot; 一 Elon Musk Media
+
+🔗 [View original post](https://x.com/cb_doge/status/2129559614400397740)
+
+---
+
+### 🕐 12:50 UTC · @elonmusk
+
+> President Obama appointed Rajiv Shah to be USAID Administrator in 2009. He ran agricultural development at the Gates Foundation, including its $1.5 billion Gavi pledge. USAID gave $4 billion to Gavi. The Gates Foundation holds a permanent seat on Gavi&apos;s board. USAID was a Bill Gates slush fund
+
+![President Obama appointed Rajiv Shah to be USAID Administrator in 2009. He ran agricultural development at the Gates Foundation, including its $1.5 billion Gavi pledge. USAID gave $4 billion to Gavi. ](../../../../assets/images/2026/12/06/2129559149197574313-1.jpg)
+
+🔗 [View original post](https://x.com/KatieMiller/status/2129559149197574313)
 
 ---
 
