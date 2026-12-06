@@ -2,7 +2,23 @@
 
 ## 📅 December 05, 2026
 
-> 4 post(s) archived.
+> 7 post(s) archived.
+
+---
+
+### 🕐 21:31 UTC · @ylecun
+
+> Just arrived in Sydney! Honored to receive best paper runner up at continual WM workshop and will give a spotlight talk on Dec 12. Look forward to meeting old and new friends 🫶 3. AdaJEPA: An Adaptive Latent World Model (Spotlight) @yingwww_ @oumaymabounou @ylecun @mengyer Your world model should never stop learning. We introduce test-time adaptation to JEPA world models, where every action leads to a new observation and every transition refines the la…
+
+🔗 [View original post](https://x.com/yingwww_/status/2129327725278364074)
+
+---
+
+### 🕐 17:23 UTC · @ylecun
+
+> Depends of your definition of SI. If it is: &quot;SI happens when computers become better than humans at a few tasks&quot; Then, SI happened in the 1940s. We&apos;ve just been adding more tasks to the list since then. If it is: &quot;SI happens when computers become better than humans at most tasks&quot; Then, we&apos;re not there yet. Not even close.
+
+🔗 [View original post](https://x.com/ylecun/status/2129265343679893960)
 
 ---
 
@@ -13,6 +29,16 @@
 ![AI constitutes an amazing progress in the dissemination of human knowledge, and creation of knowledge and artifacts in (so far) limited domains like mathematics and coding. Keeping it under lock and k](../../../../assets/images/2026/12/05/2129226970374234555-1.jpg)
 
 🔗 [View original post](https://x.com/ylecun/status/2129226970374234555)
+
+---
+
+### 🕐 14:39 UTC · @ylecun
+
+> 3. AdaJEPA: An Adaptive Latent World Model (Spotlight) @yingwww_ @oumaymabounou @ylecun @mengyer Your world model should never stop learning. We introduce test-time adaptation to JEPA world models, where every action leads to a new observation and every transition refines the latent representation and prediction. https://x.com/yingwww_/status/2073563670437904423 Warm take: Your world model should never stop learning Introducing AdaJEPA, an adaptive WM that plans, acts, and adapts in a closed loop. Every action leads to a new observation, and every transition refines the latent representation and prediction. 📝: https://agenticlearning.a…
+
+![3. AdaJEPA: An Adaptive Latent World Model (Spotlight) @yingwww_ @oumaymabounou @ylecun @mengyer Your world model should never stop learning. We introduce test-time adaptation to JEPA world models, wh](../../../../assets/images/2026/12/05/2129224153580597454-1.jpg)
+
+🔗 [View original post](https://x.com/agentic_ai_lab/status/2129224153580597454)
 
 ---
 

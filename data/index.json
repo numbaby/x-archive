@@ -174715,6 +174715,19 @@
     "fingerprint": "64439ff8859967ee17bf8764c90f058f2a639a0e3435d234398c85ab49397c26",
     "media": []
   },
+  "2129224153580597454": {
+    "account": "ylecun",
+    "date": "2026-12-05",
+    "file": "data/posts/2026/12/2026-12-05.jsonl",
+    "fingerprint": "5927591217e476f6fa5af238b57dab288fe8bc0cf7ce6187311f7d2e55ee1479",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/05/2129224153580597454-1.jpg",
+        "sha256": "15facff27e8af12ea1ab7147cbfadb13030b23a56892dcfdffdba665c4c71ad5",
+        "source_url": "https://pbs.twimg.com/media/HYyBtgtacAEZy9p.jpg?name=orig"
+      }
+    ]
+  },
   "2129224633551585673": {
     "account": "tunguz",
     "date": "2026-12-05",
@@ -174841,6 +174854,13 @@
         "source_url": "https://pbs.twimg.com/card_img/2129264770020941824/vx-I2da-?format=jpg&name=800x419"
       }
     ]
+  },
+  "2129265343679893960": {
+    "account": "ylecun",
+    "date": "2026-12-05",
+    "file": "data/posts/2026/12/2026-12-05.jsonl",
+    "fingerprint": "2bc64db2feaa1743dbe9f1d31701e00c3af7c228d36aa11e1049bf9740ea84d3",
+    "media": []
   },
   "2129268121307414610": {
     "account": "emollick",
@@ -175035,6 +175055,13 @@
       }
     ]
   },
+  "2129327725278364074": {
+    "account": "ylecun",
+    "date": "2026-12-05",
+    "file": "data/posts/2026/12/2026-12-05.jsonl",
+    "fingerprint": "022e85ec4d7aca7951975d9956685495eaa96743e865779430d5395392426590",
+    "media": []
+  },
   "2129327963061813495": {
     "account": "dair_ai",
     "date": "2026-12-05",
@@ -175068,5 +175095,25 @@
     "file": "data/posts/2026/12/2026-12-05.jsonl",
     "fingerprint": "392c533048819b30e0583a4083bd51bf0f099e5f7896e7f35d81ef110a4fca50",
     "media": []
+  },
+  "2129364362666381483": {
+    "account": "tunguz",
+    "date": "2026-12-05",
+    "file": "data/posts/2026/12/2026-12-05.jsonl",
+    "fingerprint": "37d5858fc2e7ad2ad47f810e0a16d35a10edc0da155f5fbe160d8b0e8aec0bdb",
+    "media": []
+  },
+  "2129367277577662902": {
+    "account": "simonw",
+    "date": "2026-12-06",
+    "file": "data/posts/2026/12/2026-12-06.jsonl",
+    "fingerprint": "14850958cddd58533e40ece7d0e6fd0a841ea4659da02df3cbcba84c3149eab4",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/06/2129367277577662902-1.jpg",
+        "sha256": "53a4753456d41e602609120aaa75b040e8e5988ac94fa0619c612a45ad99c5d1",
+        "source_url": "https://img.youtube.com/vi/K3cf-0cBg9A/maxresdefault.jpg"
+      }
+    ]
   }
 }

@@ -2,7 +2,15 @@
 
 ## 📅 December 05, 2026
 
-> 13 post(s) archived.
+> 14 post(s) archived.
+
+---
+
+### 🕐 23:56 UTC · @tunguz
+
+> It will be insane. I am barely keeping up with what&apos;s going on right now. I&apos;ll probably totally lose it in the next few months. AI but fast is going to be fucking crazy.
+
+🔗 [View original post](https://x.com/tunguz/status/2129364362666381483)
 
 ---
 
