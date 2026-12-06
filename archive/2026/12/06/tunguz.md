@@ -2,7 +2,15 @@
 
 ## 📅 December 06, 2026
 
-> 5 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 13:55 UTC · @tunguz
+
+> Huge if true. Hey @Google 👋 Turns out you don&apos;t need billions of parameters and huge amounts of data to understand cells. @DanaiBrilli and I, two European founders in Silicon Valley, just proved it with zero funding. @ZoLabs #Zo_1 beats Google&apos;s #CellGemma on a third-party benchmark.
+
+🔗 [View original post](https://x.com/tunguz/status/2129575386493415630)
 
 ---
 
