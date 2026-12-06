@@ -2,7 +2,15 @@
 
 ## 📅 December 06, 2026
 
-> 30 post(s) archived.
+> 31 post(s) archived.
+
+---
+
+### 🕐 18:11 UTC · @elonmusk
+
+> True From 1994 to 2024 -- over a full generation -- Bill Gates has spent half a billion dollars buying off Western journalism. That is why Elon Musk is demonized and Bill Gates is treated as untouchable and above the law in the press. Bill Gates purchased the journalists.
+
+🔗 [View original post](https://x.com/elonmusk/status/2129639789695791521)
 
 ---
 
