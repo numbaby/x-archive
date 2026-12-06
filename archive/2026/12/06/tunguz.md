@@ -2,7 +2,31 @@
 
 ## 📅 December 06, 2026
 
-> 6 post(s) archived.
+> 9 post(s) archived.
+
+---
+
+### 🕐 14:28 UTC · @tunguz
+
+> Anyone whose idea of AI&apos;s capabilities is more than a couple of months old is now effectively an AI boomer.
+
+🔗 [View original post](https://x.com/tunguz/status/2129583823893467260)
+
+---
+
+### 🕐 14:28 UTC · @tunguz
+
+> Thankfully my CEO job is safe. If your CEO is not on X, you need a new CEO.
+
+🔗 [View original post](https://x.com/tunguz/status/2129583645442920579)
+
+---
+
+### 🕐 14:21 UTC · @tunguz
+
+> I for one am extremely happy that we now have three top AI labs all of which have SOTA publicly available models, each with its own set of strengths and weaknesses. Ensambling them is a superpower. Triple redundancy is sufficient to get us to achieve almost any goal we have set out right now.
+
+🔗 [View original post](https://x.com/tunguz/status/2129582121446473849)
 
 ---
 
