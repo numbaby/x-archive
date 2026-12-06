@@ -175770,5 +175770,18 @@
         "source_url": "https://pbs.twimg.com/media/HY4sSARWYAAcQXk.jpg?name=orig"
       }
     ]
+  },
+  "2129697003789779187": {
+    "account": "simonw",
+    "date": "2026-12-06",
+    "file": "data/posts/2026/12/2026-12-06.jsonl",
+    "fingerprint": "d43db18439a223b4e0e53683546c86bc3051bb4f313860ebf535068e0c9e7944",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/06/2129697003789779187-1.jpg",
+        "sha256": "c9718542d91cd6c5a58866cce89d9ebebd973e378d03424f4fc27e6ca5ebd5d0",
+        "source_url": "https://img.youtube.com/vi/nOL3aDkAjZg/maxresdefault.jpg"
+      }
+    ]
   }
 }

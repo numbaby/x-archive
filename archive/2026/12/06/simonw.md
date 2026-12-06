@@ -2,7 +2,17 @@
 
 ## 📅 December 06, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 21:58 UTC · @simonw
+
+> Here&apos;s my video demo of Datasette Apps - think Claude Artifacts for Datasette, it lets you build HTML-JS apps inside Datasette that can run queries against your data https://www.youtube.com/watch?v=nOL3aDkAjZg
+
+![Here&apos;s my video demo of Datasette Apps - think Claude Artifacts for Datasette, it lets you build HTML-JS apps inside Datasette that can run queries against your data https://www.youtube.com/watch](../../../../assets/images/2026/12/06/2129697003789779187-1.jpg)
+
+🔗 [View original post](https://x.com/simonw/status/2129697003789779187)
 
 ---
 
