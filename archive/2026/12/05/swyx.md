@@ -2,7 +2,15 @@
 
 ## 📅 December 05, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 18:10 UTC · @swyx
+
+> ⚠️ important care tip for keeping singaporeans ⚠️ if you’re a startup founder with a few pet Singaporeans in your org chart it is ‼️EXTREMELY‼️ Important to let them go on a Japan trip in December at least once every two years, otherwise they might get stressed and die.
+
+🔗 [View original post](https://x.com/eigen_moomin/status/2129277198624534970)
 
 ---
 
