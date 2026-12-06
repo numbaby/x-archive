@@ -2,7 +2,23 @@
 
 ## 📅 December 06, 2026
 
-> 10 post(s) archived.
+> 12 post(s) archived.
+
+---
+
+### 🕐 21:21 UTC · @tunguz
+
+> 10% is huge when it comes to frontier intelligence. THAT is one thing that people should understand about intelligence. Given the scaling laws, 10x the AI compute translates into something like 10-15% better models. Possibly less. That&apos;s the other thing people should understand.
+
+🔗 [View original post](https://x.com/tunguz/status/2129687612701253817)
+
+---
+
+### 🕐 21:16 UTC · @tunguz
+
+> They are the same market. The market to cleanup the mess left by AI will be nearly as big as the AI market.
+
+🔗 [View original post](https://x.com/tunguz/status/2129686472647393491)
 
 ---
 

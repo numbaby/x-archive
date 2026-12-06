@@ -2,7 +2,17 @@
 
 ## 📅 December 06, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 20:49 UTC · @ylecun
+
+> Eager to hear from this incredible trio of world modeling experts! All concerned by the same underlying question, but each considering different paths forward. If anything, it will be a unique opportunity to see where the field stands and what are the open research problems! And we will be in Amphitheater Bordeaux! After a quick 5min opening remark, our three presenters will expose their arguments (about 35min each) on how a world model should encode and remember its inputs!
+
+![Eager to hear from this incredible trio of world modeling experts! All concerned by the same underlying question, but each considering different paths forward. If anything, it will be a unique opportu](../../../../assets/images/2026/12/06/2129679551303155955-1.jpg)
+
+🔗 [View original post](https://x.com/randall_balestr/status/2129679551303155955)
 
 ---
 

@@ -2,7 +2,17 @@
 
 ## 📅 December 06, 2026
 
-> 9 post(s) archived.
+> 10 post(s) archived.
+
+---
+
+### 🕐 21:25 UTC · @emollick
+
+> I haven&apos;t seen enough discussion on the introduction of inline experiences to the answers given by ChatGPT, Claude, and Gemini. The idea of having little graphical simulations or visualizations to illustrate points is a long-time pedagogical dream, but now it is just normal.
+
+![I haven&apos;t seen enough discussion on the introduction of inline experiences to the answers given by ChatGPT, Claude, and Gemini. The idea of having little graphical simulations or visualizations t](../../../../assets/images/2026/12/06/2129688734102913200-1.jpg)
+
+🔗 [View original post](https://x.com/emollick/status/2129688734102913200)
 
 ---
 
