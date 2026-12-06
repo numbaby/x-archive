@@ -2,7 +2,47 @@
 
 ## 📅 December 06, 2026
 
-> 37 post(s) archived.
+> 46 post(s) archived.
+
+---
+
+### 🕐 23:24 UTC · @elonmusk
+
+> This is why rental prices for large, coherent GPU clusters with excellent networking are so valuable! The prices we are being offered are eye-wateringly high. Feels almost wrong. Training spend is going to accelerate given these loss curves even if the cost of the final pretraining run asymptotes to zero. The expense is not in the final run, it’s in all of the experimentation and ablation to get there. Experiments drive AI progress and experiments are co…
+
+🔗 [View original post](https://x.com/elonmusk/status/2129718744012218491)
+
+---
+
+### 🕐 22:36 UTC · @elonmusk
+
+> Be sure to claim your child’s account! Hoping to be able to distribute the first SpaceX shares within a week or so. Then another SpaceX share from me personally as soon as my lockup expires in June next year. Update: 3 MILLION kids 530A | Trump Accts claimed in last 7 days. Huge bi-partisan momentum. Every parent wants their kid’s shares of @SpaceX for Christmas. Download app or claim at https://trumpaccount.com. Every child a shareholder in America! 🇺🇸🤍🚀
+
+🔗 [View original post](https://x.com/elonmusk/status/2129706654359036267)
+
+---
+
+### 🕐 22:30 UTC · @elonmusk
+
+> Vindication 🚨突发！大反转！老黄危机解除！ 3天前，国会山还在喊着要把老黄送进监狱； 今天，美国司法部长直接在全美王牌节目里给英伟达发了“良民证”！ 前两天，舆论场简直要把老黄生吞活剥。先是传出被司法部传唤，接着老黄在听证会上实话实说了一句“我不否认存在走私”，伊丽莎白·沃伦这帮政客立刻扑上来喊着要公诉，恨不得把引领 AI 时代的天才当成罪犯按在地上摩擦。 结果在 NBC 王牌节目《Meet the Press》上，主持人直球拷问司法部长托德·布兰奇：“看过听证会了，你觉得黄仁勋违法了吗？” 布兰奇直接一盆冰水，把国会山浇了个透心凉： 原来司法部查的根本不是英伟…
+
+🔗 [View original post](https://x.com/elonmusk/status/2129705065392832542)
+
+---
+
+### 🕐 22:29 UTC · @elonmusk
+
+> 275X is a big number &quot;we&apos;re not going to pit racial groups against each other&quot; Great! That would be awesome. Which group is the one not getting with the program?
+
+🔗 [View original post](https://x.com/elonmusk/status/2129704773683388520)
+
+---
+
+### 🕐 21:36 UTC · @elonmusk
+
+> Grok Bot can preheat your oven for you while you’re on your way home I can now control my kitchen appliances from Grok @Bot. With one text, I can turn the oven on and it alerts me when it’s preheated. In the mornings, I text the bot so the oven is ready when I come downstairs. I set a nightly routine so it preheats at the same time every night fo…
+
+🔗 [View original post](https://x.com/elonmusk/status/2129691375545303187)
 
 ---
 
@@ -11,6 +51,14 @@
 > 💯 Bill Gates is the greatest con man in human history, and his downfall will spark a renaissance across the entire West.
 
 🔗 [View original post](https://x.com/elonmusk/status/2129657498298675302)
+
+---
+
+### 🕐 19:17 UTC · @elonmusk
+
+> This is really fucked up and wrong. WOW 🚨 The Gates Foundation pays to run an ENTIRE SECTION of The Guardian, directly involved in pushing USAID and targeting Elon Musk Bill Gates has paid off The Guardian with OVER $17 MILLION DOLLARS The Bill Gates funded section ran at least 21 stories since Jan 2025 framing t…
+
+🔗 [View original post](https://x.com/chamath/status/2129656456303784393)
 
 ---
 
@@ -40,6 +88,16 @@
 
 ---
 
+### 🕐 18:28 UTC · @elonmusk
+
+> Just a reminder: This so-called philanthropist exchanged 542 emails with Jeffrey Epstein.
+
+![Just a reminder: This so-called philanthropist exchanged 542 emails with Jeffrey Epstein.](../../../../assets/images/2026/12/06/2129644206499234187-1.jpg)
+
+🔗 [View original post](https://x.com/cb_doge/status/2129644206499234187)
+
+---
+
 ### 🕐 18:17 UTC · @elonmusk
 
 > USAID was mostly tax fraud! It was important to stop it and maybe restart some aid without all the overhead, salaries and other bullshit. 80 to 90% of all aid and money spend for NGO&apos;s never reach people in need or danger! Gates is a money driven mogul talking like he is Jesus and the left media loves him - but there is a reason why Warren Edward Buffett pulled all his money from him. Because his a bullshit actor like his daughter (who tanked a lot of money with her shady business). After CITIZEN VIGILANTE 2 it is time for Bill Williamson in RAMPAGE 4 to take care of the Epstein List. Goodbye Prinz Andrew, Bill Gates, Bill Clinton and the other child fuckers!
@@ -63,6 +121,22 @@
 > Bill Gates will go down as the biggest net negative in human history. And Steve Jobs saw it back in 1995. &quot;The only problem with Microsoft is they just have no taste.&quot; A lot of people read it as a designer&apos;s jab. To me, it was a diagnosis of a civilization. To understand it, you have to go back to IBM. Jobs wanted to kill IBM. Not because it was a competitor, but because IBM embodied bureaucracy: the grey, the conformist, the organization that crushes the individual. The Mac was a declaration of war on that world. And who took over from IBM? Bill Gates. He launched on the IBM rocket with MS-DOS, then he became IBM. Bureaucracy is the most evil thing there is. It&apos;s almost always the same story. People with zero creativity, unable to build anything, who instead of accepting their place turn to regulatory capture. Those who can&apos;t create end up regulating those who do. And they make everyone&apos;s life miserable. Bill Gates never had any taste, any relationship with beauty. To me, he&apos;s a nerd who never got over middle school, and came out of it with a deep contempt for humanity. Someone who can&apos;t feel beauty can&apos;t feel culture. And someone who can&apos;t feel culture can&apos;t feel Western civilization. Athens. Rome. The cathedrals. The Renaissance. You don&apos;t protect what you can&apos;t feel. His project, at its core, is a grey, managed, optimized world with no transcendence. To me, it&apos;s a project to destroy Western civilization. That&apos;s why what Elon is doing to him makes me optimistic. His Tesla short has already cost him billions, and Elon says it could end up bankrupting him. It won&apos;t fix everything. But it&apos;ll be a great first domino. We need to bring back beauty. Transcendence. Culture. A connection to something greater than ourselves. Jobs started this fight. It&apos;s on us to finish it. Media I think Bill Gates is, in large part, the reason young people hate capitalism. Not because he&apos;s rich. Because he showed an entire generation the worst version of it and called it success. There are two kinds of capitalism, and we keep confusing them. The first is value creation:…
 
 🔗 [View original post](https://x.com/brivael/status/2129627645889437785)
+
+---
+
+### 🕐 17:15 UTC · @elonmusk
+
+> Full duration six-engine static fire with Starship 43 Media
+
+🔗 [View original post](https://x.com/SpaceX/status/2129625872361525345)
+
+---
+
+### 🕐 17:03 UTC · @elonmusk
+
+> Hugging Face CEO Clem Delangue on Nvidia acquiring his company amid investigations: @margbrennan: “Given the controversy, do you still trust Nvidia with your company?” Delangue: “Yeah, we do. I mean, for me, and I think a lot of people, this whole thing sounds kind of like a lot right now. It&apos;s almost like, you know, a smear campaign, character assassination…almost kind of like trial by headlines, not really based on facts.” Media
+
+🔗 [View original post](https://x.com/FaceTheNation/status/2129622815192105429)
 
 ---
 
