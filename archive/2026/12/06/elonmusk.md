@@ -2,7 +2,15 @@
 
 ## 📅 December 06, 2026
 
-> 34 post(s) archived.
+> 37 post(s) archived.
+
+---
+
+### 🕐 19:21 UTC · @elonmusk
+
+> 💯 Bill Gates is the greatest con man in human history, and his downfall will spark a renaissance across the entire West.
+
+🔗 [View original post](https://x.com/elonmusk/status/2129657498298675302)
 
 ---
 
@@ -22,6 +30,16 @@
 
 ---
 
+### 🕐 18:38 UTC · @elonmusk
+
+> hall of fame post call me jaded but i’m not really surprised by legacy media being rosy about Bill Gates and USAID given both donated **millions** to them. basic stuff there. but, like, still kinda shocking that they totally overlook his Epstein relationship. what are we even doing here?
+
+![hall of fame post call me jaded but i’m not really surprised by legacy media being rosy about Bill Gates and USAID given both donated **millions** to them. basic stuff there. but, like, still kinda sh](../../../../assets/images/2026/12/06/2129646665951010896-1.jpg)
+
+🔗 [View original post](https://x.com/ArthurMacwaters/status/2129646665951010896)
+
+---
+
 ### 🕐 18:17 UTC · @elonmusk
 
 > USAID was mostly tax fraud! It was important to stop it and maybe restart some aid without all the overhead, salaries and other bullshit. 80 to 90% of all aid and money spend for NGO&apos;s never reach people in need or danger! Gates is a money driven mogul talking like he is Jesus and the left media loves him - but there is a reason why Warren Edward Buffett pulled all his money from him. Because his a bullshit actor like his daughter (who tanked a lot of money with her shady business). After CITIZEN VIGILANTE 2 it is time for Bill Williamson in RAMPAGE 4 to take care of the Epstein List. Goodbye Prinz Andrew, Bill Gates, Bill Clinton and the other child fuckers!
@@ -37,6 +55,14 @@
 > True From 1994 to 2024 -- over a full generation -- Bill Gates has spent half a billion dollars buying off Western journalism. That is why Elon Musk is demonized and Bill Gates is treated as untouchable and above the law in the press. Bill Gates purchased the journalists.
 
 🔗 [View original post](https://x.com/elonmusk/status/2129639789695791521)
+
+---
+
+### 🕐 17:22 UTC · @elonmusk
+
+> Bill Gates will go down as the biggest net negative in human history. And Steve Jobs saw it back in 1995. &quot;The only problem with Microsoft is they just have no taste.&quot; A lot of people read it as a designer&apos;s jab. To me, it was a diagnosis of a civilization. To understand it, you have to go back to IBM. Jobs wanted to kill IBM. Not because it was a competitor, but because IBM embodied bureaucracy: the grey, the conformist, the organization that crushes the individual. The Mac was a declaration of war on that world. And who took over from IBM? Bill Gates. He launched on the IBM rocket with MS-DOS, then he became IBM. Bureaucracy is the most evil thing there is. It&apos;s almost always the same story. People with zero creativity, unable to build anything, who instead of accepting their place turn to regulatory capture. Those who can&apos;t create end up regulating those who do. And they make everyone&apos;s life miserable. Bill Gates never had any taste, any relationship with beauty. To me, he&apos;s a nerd who never got over middle school, and came out of it with a deep contempt for humanity. Someone who can&apos;t feel beauty can&apos;t feel culture. And someone who can&apos;t feel culture can&apos;t feel Western civilization. Athens. Rome. The cathedrals. The Renaissance. You don&apos;t protect what you can&apos;t feel. His project, at its core, is a grey, managed, optimized world with no transcendence. To me, it&apos;s a project to destroy Western civilization. That&apos;s why what Elon is doing to him makes me optimistic. His Tesla short has already cost him billions, and Elon says it could end up bankrupting him. It won&apos;t fix everything. But it&apos;ll be a great first domino. We need to bring back beauty. Transcendence. Culture. A connection to something greater than ourselves. Jobs started this fight. It&apos;s on us to finish it. Media I think Bill Gates is, in large part, the reason young people hate capitalism. Not because he&apos;s rich. Because he showed an entire generation the worst version of it and called it success. There are two kinds of capitalism, and we keep confusing them. The first is value creation:…
+
+🔗 [View original post](https://x.com/brivael/status/2129627645889437785)
 
 ---
 
