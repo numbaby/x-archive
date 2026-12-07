@@ -2,7 +2,7 @@
 
 ## 📅 December 07, 2026
 
-> 34 post(s) archived.
+> 35 post(s) archived.
 
 ---
 
@@ -19,6 +19,14 @@
 > Well said In light of the Helen Andrews controversy, let&apos;s be honest about the male/female &amp; sex difference discourse. I have said from the day anyone cared to listen that anyone who seeks to drive a wedge between men and women is the enemy of all things good and productive. To present th…
 
 🔗 [View original post](https://x.com/elonmusk/status/2129954467730571467)
+
+---
+
+### 🕐 10:57 UTC · @elonmusk
+
+> ELON MUSK: The claim that DOGE cut off food money for kids in Africa is completely false. “People who are receiving waste and fraud wish to continue receiving it. And they get very upset if you stop sending them free money. … They’ll say like, well, Elon Musk cut off money for food for kids in Africa, which they’ve said many times. And I’m like, that is completely false.” Media
+
+🔗 [View original post](https://x.com/cb_doge/status/2129892928319603004)
 
 ---
 

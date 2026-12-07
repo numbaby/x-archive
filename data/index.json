@@ -176513,6 +176513,13 @@
       }
     ]
   },
+  "2129892928319603004": {
+    "account": "elonmusk",
+    "date": "2026-12-07",
+    "file": "data/posts/2026/12/2026-12-07.jsonl",
+    "fingerprint": "e5d97cf2f3f899a82b08d2506d5c78a67f6d3befd7213c233d7476baacbaf45b",
+    "media": []
+  },
   "2129894724383473789": {
     "account": "AiEvolutio58513",
     "date": "2026-12-07",
@@ -176525,6 +176532,13 @@
     "date": "2026-12-07",
     "file": "data/posts/2026/12/2026-12-07.jsonl",
     "fingerprint": "df239dd642439efd7ba2d949bd02411cf13c489a2579cceab62dbf36566526fe",
+    "media": []
+  },
+  "2129908805203050599": {
+    "account": "omarsar0",
+    "date": "2026-12-07",
+    "file": "data/posts/2026/12/2026-12-07.jsonl",
+    "fingerprint": "9666c5da9f8f8e2c6355accac1eca87cc3e102784837e15d7aa9dcba73a58319",
     "media": []
   },
   "2129920359025750151": {
@@ -176554,6 +176568,19 @@
     "file": "data/posts/2026/12/2026-12-07.jsonl",
     "fingerprint": "cd3d15f6c5f7e1b93ee6f7b6a927d341b6ab5a6a6e27298d805bb1bef6c1a855",
     "media": []
+  },
+  "2129949636425052436": {
+    "account": "omarsar0",
+    "date": "2026-12-07",
+    "file": "data/posts/2026/12/2026-12-07.jsonl",
+    "fingerprint": "e352df2e710a5b8fb9156fdc3f01f116f7cf07832d9192efecf4f18f5a455486",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/07/2129949636425052436-1.png",
+        "sha256": "9b175769120db688fe4c29bb41bdde11b06b74b6dfebc75abecf234680671af8",
+        "source_url": "https://pbs.twimg.com/media/HY8ZTqGa8AApgXy.png?name=orig"
+      }
+    ]
   },
   "2129951540135764019": {
     "account": "tunguz",
@@ -176601,5 +176628,19 @@
         "source_url": "https://pbs.twimg.com/media/HY8j5-waUAASkLj.jpg?name=orig"
       }
     ]
+  },
+  "2129971025416958277": {
+    "account": "omarsar0",
+    "date": "2026-12-07",
+    "file": "data/posts/2026/12/2026-12-07.jsonl",
+    "fingerprint": "649b00dae375491474dbcd9214f582a5efa2291b013c65758f6b0adad6315c95",
+    "media": []
+  },
+  "2129972014178033829": {
+    "account": "tunguz",
+    "date": "2026-12-07",
+    "file": "data/posts/2026/12/2026-12-07.jsonl",
+    "fingerprint": "c397a7e0598401f6c7dc59815242cccea632608303ef1f0efc45c4df95470414",
+    "media": []
   }
 }
