@@ -2,7 +2,7 @@
 
 ## 📅 December 07, 2026
 
-> 5 post(s) archived.
+> 6 post(s) archived.
 
 ---
 
@@ -37,6 +37,14 @@
 ![How good are agents at designing experiments? Models are improving rapidly at carrying out experiments, but if the design isn&apos;t good, lots of compute is wasted. FrontierExperiment evaluates exper](../../../../assets/images/2026/12/07/2129949636425052436-1.png)
 
 🔗 [View original post](https://x.com/omarsar0/status/2129949636425052436)
+
+---
+
+### 🕐 13:05 UTC · @omarsar0
+
+> JUST IN: AI video startup Higgsfield is closing in on a deal that would stretch its $400M Series B past $1.5B and value the company near $15B, nearly triple its $5.4B mark from August
+
+🔗 [View original post](https://x.com/KalshiAI/status/2129925321113649393)
 
 ---
 

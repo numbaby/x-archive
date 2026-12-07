@@ -176603,6 +176603,13 @@
     "fingerprint": "81ea043a969ecafb0c69fd3d6e7900b27ebdec765bb1b3576a7d930cbd257b30",
     "media": []
   },
+  "2129925321113649393": {
+    "account": "omarsar0",
+    "date": "2026-12-07",
+    "file": "data/posts/2026/12/2026-12-07.jsonl",
+    "fingerprint": "4329a0484a3f73dceb6d1116d5ffcc4741257acb0dd50c582087772d0f65d2c7",
+    "media": []
+  },
   "2129936862030807228": {
     "account": "tunguz",
     "date": "2026-12-07",
@@ -176929,6 +176936,19 @@
     "fingerprint": "85c6076bbce5c21f0244faf849bdc16000da8be3410d2db320c810217750c8ba",
     "media": []
   },
+  "2130005290460541181": {
+    "account": "AndrewYNg",
+    "date": "2026-12-07",
+    "file": "data/posts/2026/12/2026-12-07.jsonl",
+    "fingerprint": "f6178d95b768d0bed300df4612a8c543a12600980f877a4e037be8d0d07f3139",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/07/2130005290460541181-1.jpg",
+        "sha256": "f0e508a914fd38e825b37cd2560639ad205f1b1b9e9fc18c92658bc613355ea4",
+        "source_url": "https://pbs.twimg.com/media/HY9A3ELbAAEGU4D.jpg?name=orig"
+      }
+    ]
+  },
   "2130008488759964016": {
     "account": "elonmusk",
     "date": "2026-12-07",
@@ -177056,6 +177076,33 @@
     "date": "2026-12-07",
     "file": "data/posts/2026/12/2026-12-07.jsonl",
     "fingerprint": "a4512151fb8fd6829287e2dab9016cf6a62d63f8a9839a3cfe7424409e09983b",
+    "media": []
+  },
+  "2130055938908520621": {
+    "account": "elonmusk",
+    "date": "2026-12-07",
+    "file": "data/posts/2026/12/2026-12-07.jsonl",
+    "fingerprint": "dbe2c1b889fed5a8d9a62359cf0f10f0d3e954b81e1c9bcf1b0c2555c47c1e48",
+    "media": []
+  },
+  "2130056958887780487": {
+    "account": "simonw",
+    "date": "2026-12-07",
+    "file": "data/posts/2026/12/2026-12-07.jsonl",
+    "fingerprint": "fc8e82b23b5e43be5911f2227dc3f7da574d225f52075b1fa7b9f5411683bc0e",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/07/2130056958887780487-1.jpg",
+        "sha256": "8c1fc42f7b5696550b8a7d7e00311e2a0aa6d8d3325705f9eccd16e1083417f6",
+        "source_url": "https://pbs.twimg.com/card_img/2130056961429495809/zaDwBlT8?format=jpg&name=420x420_2"
+      }
+    ]
+  },
+  "2130057259812290867": {
+    "account": "simonw",
+    "date": "2026-12-07",
+    "file": "data/posts/2026/12/2026-12-07.jsonl",
+    "fingerprint": "b4d4bcdb28042542cb85ec6d7d75214ce96e9f509550292be7b385868346902e",
     "media": []
   }
 }
