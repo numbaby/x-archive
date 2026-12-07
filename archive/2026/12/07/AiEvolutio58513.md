@@ -2,7 +2,15 @@
 
 ## 📅 December 07, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 11:04 UTC · @AiEvolutio58513
+
+> Sam Altman says OpenAI&apos;s best recruiting tool was a belief Yann LeCun called insane: &quot;We believed that AGI was possible and it was worth going after, and we were willing to say that. That was an insane, heretical belief.&quot; &quot;All of these giants of the field were saying this is insane, it&apos;s hype, it&apos;s irresponsible. Really respected people like Yann LeCun telling journalists, &apos;These guys aren&apos;t very good and it&apos;s not going to work.&apos;&quot; &quot;It really appealed to a certain kind of researcher that wanted to go on this crazy adventure with low probability of success.&quot; &quot;Do something that matters. Do something that is important, and if your company doesn&apos;t succeed, might not happen.&quot; Interested in AI? Follow @AiEvolutio58513 and never fall behind. I track ChatGPT, Claude, and every tool quietly changing how we work and create, then hand you the tested signals. Media
+
+🔗 [View original post](https://x.com/AiEvolutio58513/status/2129894724383473789)
 
 ---
 

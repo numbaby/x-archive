@@ -2,7 +2,15 @@
 
 ## 📅 December 07, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 12:46 UTC · @swyx
+
+> spanish ahora que tengo tiempo, me puse a leer un poco mas sobre lo que ahora se llama AI engineering, creo que es primera vez que me pongo a leer serio serio y vi que Shawn Wang @swyx, el de Latent Space, publicó un ensayo sobre por qué tantos proyectos con IA no terminan de dar result…
+
+🔗 [View original post](https://x.com/swyx/status/2129920359025750151)
 
 ---
 

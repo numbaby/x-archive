@@ -1,0 +1,15 @@
+# 🐦 @tunguz
+
+## 📅 December 07, 2026
+
+> 1 post(s) archived.
+
+---
+
+### 🕐 11:47 UTC · @tunguz
+
+> This is so unbelievably wrong I don’t even know where to start. But let’s take a look at the following sentence: “However, AI capabilities today no longer bear a simple monotonic relationship to pre-training scale (which wa; OpenAI and Anthropic today use only 7% of their compute on pre-training, compared to 67% percent two years ago.” First of all, these labs have at least an order of magnitude more compute now, than they did two years ago. So ABSOLUTE pre-training has kept growing. Algorithmic efficiency has also increased by at least another order of magnitude in the interim. Furthermore, RL is now a far bigger part of AI model development than before - increasing from low single digits in terms of total compute utilization to well over half according to most estimates. And then we also have the fact that far more compute is now used for running various experiments that precede pre-training, instead of just relying on research taste, intuition, and heuristics. No, the bitter lesson has only gotten even more relevant over the past few years. Delighted to share my @palladiummag article on the end of the AI scaling age. (link after) In his well-known 2019 essay “The Bitter Lesson,” AI pioneer Richard Sutton argued that the biggest lesson from seventy years of AI research was “the great power of general purpose methods…
+
+🔗 [View original post](https://x.com/tunguz/status/2129905677338309088)
+
+---
