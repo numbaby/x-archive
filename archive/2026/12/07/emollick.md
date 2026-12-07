@@ -2,7 +2,47 @@
 
 ## 📅 December 07, 2026
 
-> 1 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 03:29 UTC · @emollick
+
+> The scientific method is not science. It tells us remarkably little about how to organize science, which problems to pursue, what to reward, or what we should ultimately want science to accomplish. Those are choices, and AI alters everything about the constraints that led to them
+
+🔗 [View original post](https://x.com/emollick/status/2129780383990313120)
+
+---
+
+### 🕐 03:11 UTC · @emollick
+
+> And this is not the first time we had to rebuild science. From the 17th century scientific societies to the deliberate creation of Big Science after WWII, we have repeatedly reinvented how science is organized, conducted &amp; rewarded. We don&apos;t have to believe this is the final form
+
+🔗 [View original post](https://x.com/emollick/status/2129775814984233215)
+
+---
+
+### 🕐 02:49 UTC · @emollick
+
+> We will need to reconstruct the nature of science. Much of its institutional and intellectual structure was built around the strengths &amp; limitations of human intelligence. What would we build if we were starting from scratch in a world with both human &amp; artificial intelligence?
+
+🔗 [View original post](https://x.com/emollick/status/2129770232898281959)
+
+---
+
+### 🕐 02:41 UTC · @emollick
+
+> Vannevar Bush, 1945: &quot;It is a far cry from the abacus to the modern keyboard accounting machine. It will be an equal step to the arithmetical machine of the future. But even this new machine will not take the scientist where he needs to go. Relief must be secured from laborious detailed manipulation of higher mathematics as well, if the users of it are to free their brains for something more than repetitive detailed transformations in accordance with established rules. A mathematician is not a man who can readily manipulate figures; often he cannot. He is not even a man who can readily perform the transformation of equations by the use of calculus. He is primarily an individual who is skilled in the use of symbolic logic on a high plane, and especially he is a man of intuitive judgment in the choice of the manipulative processes he employs. All else he should be able to turn over to his mechanism, just as confidently as he turns over the propelling of his car to the intricate mechanism under the hood. Only then will mathematics be practically effective in bringing the growing knowledge of atomistics to the useful solution of the advanced problems of chemistry, metallurgy, and biology. For this reason there will come more machines to handle advanced mathematics for the scientist. Some of them will be sufficiently bizarre to suit the most fastidious connoisseur of the present artifacts of civilization.&quot;
+
+🔗 [View original post](https://x.com/emollick/status/2129768283725558034)
+
+---
+
+### 🕐 02:30 UTC · @emollick
+
+> One of the biggest issues in companies is thinking forward in time about AI. Capabilities are increasing and costs dropping. And sometimes the Wait Equation suggests worth waiting for AIs to get better rather than trying to build an imperfect and expensive implementation today.
+
+🔗 [View original post](https://x.com/emollick/status/2129765370508489124)
 
 ---
 

@@ -2,7 +2,7 @@
 
 ## 📅 December 06, 2026
 
-> 56 post(s) archived.
+> 59 post(s) archived.
 
 ---
 
@@ -11,6 +11,14 @@
 > “Nvidia has been a good corporate citizen.” Todd Blanche, Attorney General Media
 
 🔗 [View original post](https://x.com/GavinSBaker/status/2129726677806899244)
+
+---
+
+### 🕐 23:51 UTC · @elonmusk
+
+> Purely as an achievement of gradient descent, FSD impresses me far more than the proving the Riemann Hypothesis. Mark my words. In a few years AI progress will be more about the sentience and intuition FSD demonstrates already today than anything else.
+
+🔗 [View original post](https://x.com/p_ferragu/status/2129725477942345874)
 
 ---
 
@@ -198,6 +206,14 @@
 
 ---
 
+### 🕐 17:03 UTC · @elonmusk
+
+> Most people have the impression that the Gates Foundation leverages the enormous wealth of Gates himself to make the world a &quot;better place.&quot; But when you&apos;re getting billions from the taxpayer, it starts to look like another jobs program for sociology majors.
+
+🔗 [View original post](https://x.com/FischerKing64/status/2129622713736306752)
+
+---
+
 ### 🕐 17:00 UTC · @elonmusk
 
 > No axis labels
@@ -287,6 +303,16 @@
 > BREAKING: Tesla just overtook Volkswagen in Japan as November registrations surged nearly 280% year over year. 🇯🇵 • Around 3,440 registrations in November. • 25,824 in January–November, up 155.7% Media
 
 🔗 [View original post](https://x.com/cb_doge/status/2129568800559472878)
+
+---
+
+### 🕐 13:08 UTC · @elonmusk
+
+> Starlink helped rescue three fishermen stranded for 10 days on a remote island ❤️ The men from Papua New Guinea had been stranded in the Torres Strait, surviving on coconuts and using mirrors to signal passing boats. A family sailing aboard Nawaks spotted their distress signals and came to help. There was no mobile signal. Their onboard Starlink connection enabled calls and emails with Australian authorities, helping coordinate permission to bring the men aboard and their safe transfer ashore. Starlink is a life-saving technology
+
+![Starlink helped rescue three fishermen stranded for 10 days on a remote island ❤️ The men from Papua New Guinea had been stranded in the Torres Strait, surviving on coconuts and using mirrors to signa](../../../../assets/images/2026/12/06/2129563661694026052-1.jpg)
+
+🔗 [View original post](https://x.com/cb_doge/status/2129563661694026052)
 
 ---
 

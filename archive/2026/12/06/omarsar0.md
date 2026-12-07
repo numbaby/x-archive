@@ -2,7 +2,15 @@
 
 ## 📅 December 06, 2026
 
-> 5 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 23:35 UTC · @omarsar0
+
+> Can you imagine I made this in one try??? Black Falcon is coming soon to @higgsfield Try recreating with other models, prompt and assets below: Media
+
+🔗 [View original post](https://x.com/adilinthewild/status/2129721506502791650)
 
 ---
 

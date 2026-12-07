@@ -2,7 +2,7 @@
 
 ## 📅 December 06, 2026
 
-> 10 post(s) archived.
+> 11 post(s) archived.
 
 ---
 
@@ -81,6 +81,14 @@
 > I don&apos;t know if Meta or Google turn out to win, of course, but there is a huge difference between how much they seem to be embracing AI-driven change and innovation to what Apple, Amazon, etc. are doing. It isn&apos;t a single frontier model, but owning a stream of them that helpps.
 
 🔗 [View original post](https://x.com/emollick/status/2129403613814432233)
+
+---
+
+### 🕐 02:30 UTC · @emollick
+
+> I am not sure anyone can really enter the frontier race anymore, which leaves companies like Apple dependent on deals with one of the players. If you aren&apos;t in the race, you have to depend both on a steady stream of open weights innovation and no regulatory action on open AI.
+
+🔗 [View original post](https://x.com/emollick/status/2129403040692121981)
 
 ---
 
