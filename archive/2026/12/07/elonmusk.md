@@ -2,7 +2,63 @@
 
 ## 📅 December 07, 2026
 
-> 23 post(s) archived.
+> 32 post(s) archived.
+
+---
+
+### 🕐 07:30 UTC · @elonmusk
+
+> I hope so Dario Amodei agrees with Elon. In his essay The Adolescence of Technology, he wrote that the creation of powerful AI &apos;was probably inevitable the instant humanity invented the transistor, or arguably even earlier when we first learned to control fire.&apos;
+
+🔗 [View original post](https://x.com/elonmusk/status/2129840845641932826)
+
+---
+
+### 🕐 07:21 UTC · @elonmusk
+
+> 𝕏 is the only platform that matters for serious issues Elon Musk says X is setting engagement records almost every week and remains the platform for influence: “World leaders are not really making their statements on TikTok. That’d be cheesy.” MUSK: “We are seeing all-time highs. I’d say almost every week or every other week, we see…
+
+🔗 [View original post](https://x.com/elonmusk/status/2129838721851679071)
+
+---
+
+### 🕐 07:16 UTC · @elonmusk
+
+> Ron Perlman is a mensch. Bravo! &quot;I have a list of things that completely f***ing p*** me off... please, come for me!&quot; Ron Perlman gives his uncensored view on the John Wayne airport name change: &quot;Grow a f***ing pair!&quot; Watch more 👇 📺 https://youtu.be/d24KbJ-RIeA @piersmorgan | @perlmutations
+
+🔗 [View original post](https://x.com/elonmusk/status/2129837368693698896)
+
+---
+
+### 🕐 07:15 UTC · @elonmusk
+
+> ELON MUSK: Tesla’s market cap is now about 1,000 times higher than when it went public. “If you put money in SpaceX and Tesla, I think the probability of it being worth a lot in the future is very high. It certainly has been true thus far. … When I took Tesla public, market cap was about $1.5 billion. It’s now 1,000 times higher.” Media
+
+🔗 [View original post](https://x.com/cb_doge/status/2129837229103358225)
+
+---
+
+### 🕐 07:11 UTC · @elonmusk
+
+> Communism was not just breadlines, it was also ugly shoes that didn’t fit you 😩 Folks, I’m afraid Elon just gave us another banger against socialists/commies. “By degrees, the closer you get to communism, the shittier things get.&quot; &quot;It&apos;s not just that communism had bread lines. They also had bad shoes.&quot; 😂😂😂
+
+🔗 [View original post](https://x.com/elonmusk/status/2129836102353662381)
+
+---
+
+### 🕐 07:00 UTC · @elonmusk
+
+> Elon Musk on why prosperous countries stop having babies: &quot;the opportunities for hedonism increase&quot; ELON MUSK: &quot;The United States has been below replacement birth rate since roughly &apos;71. I mean, it briefly touched above replacement for a split second. But basically, the domestic population in the U.S. has been declining in terms of babies born domestically. It&apos;s been below replacement for like 55 years. &quot;And the same is true in basically any country that achieves a certain level of prosperity. So it&apos;s maybe somewhat counterintuitive to most people that the wealthier a country gets, the lower the birth rate. &quot;And this is not just true in modern day. It was true with the ancient Greeks, the Romans, Babylonians. You look throughout history, and any society that achieved a sustained period of prosperity with no serious external threat experienced a low birth rate.&quot; TIM POOL: &quot;But why is that? Or what do you think?&quot; ELON MUSK: &quot;Yeah. Essentially, the opportunities for hedonism increase. Like, basically, having fun. And if there&apos;s no external threat, that&apos;s why I tried to state it carefully. It&apos;s like you have to have sustained prosperity for a long time, several generations, and also have no external threat. &quot;So Rome, for example, had very high birth rate during the wars with Carthage. But several generations after the wars with Carthage, they had severe birth rate issues. Like, the birth rate dropped dramatically because there was no threat.&quot; Media
+
+🔗 [View original post](https://x.com/firesidealpha/status/2129833523381227668)
+
+---
+
+### 🕐 06:36 UTC · @elonmusk
+
+> Grok Bot is currently going through all my credit card accounts, bank accounts, and emails to find every expense possible for my accounting for 2026. This would have taken me at least two days. Took two minutes with @bot and everything will be done while I sleep. Thanks, @elonmusk!
+
+🔗 [View original post](https://x.com/BillboardChris/status/2129827290754486434)
 
 ---
 
@@ -27,6 +83,16 @@
 > Elon Musk responds to people who say his timelines are always off: &quot;I might be late, but I always deliver&quot; “I&apos;ve actually been early many times, but the press never reports on when I&apos;m early. They only report on when I&apos;m late.&quot; &quot;The news obviously has a strong negative bias. The newspapers seem to basically be trying to answer the question, what&apos;s the worst thing that happened on Earth today?&quot; &quot;And Earth&apos;s a big place. There&apos;s something terrible that happened somewhere on Earth every day. So you read the newspapers, you&apos;d be like, man, Earth sucks. But actually it doesn&apos;t. Go out and touch some grass.&quot; &quot;So, you know, maybe late, but I always deliver, and a bunch of times it&apos;s been early and way ahead, and there&apos;s no press about that.&quot; Media Elon Musk says almost nobody would actually want to be him: “I work every waking hour, pretty much.” &quot;My mind is a storm, and it&apos;s not always a happy storm. I think most people wouldn&apos;t want to be me, to be honest.&quot; &quot;It may seem like they want some part of it, but then it&apos;s like…
 
 🔗 [View original post](https://x.com/dnapway/status/2129789522607219071)
+
+---
+
+### 🕐 04:04 UTC · @elonmusk
+
+> I don’t think people realize how much anger and resistance the Tesla team faced building Robotaxi. So many smug morons were so convinced that pure vision and end to end neural networks would never work. They shouted down Elon and the Tesla team screaming “You need LIDAR to be safe!” and “end to end models are a black box!”. They said “How dare you even try this? You’re going to kill millions of people!” They even went after me for saying that I liked using the product and thought it could scale to completely driverless operation. They called me a liar, said I must be paid by Tesla, and Tesla short sellers filed frivolous lawsuits against me and Tesla for a decade (which they continue to do to this day). If the haters and naysayers had gotten their way, we wouldn’t have these incredible models that protect millions of paying customers from harm every day. Without meaningful competition, Waymo and the industry in general would be scaling much slower. So I just want to say thank you to the Tesla team and Elon for persisting and seeing it through, even in the face of so much resistance and hatred. Thank you for putting these amazing products in our hands and ignoring everyone who said it was impossible, and that anyone who tried was a liar and a fraud. I don’t think it’s an exaggeration to say your determination saved many lives, prevented many injuries, and made millions of people’s driving days more convenient. Thank you so much, from the bottom of my heart. And for all the sneering morons like Dan O’Dowd who fought against this every step of the way…
+
+![I don’t think people realize how much anger and resistance the Tesla team faced building Robotaxi. So many smug morons were so convinced that pure vision and end to end neural networks would never wor](../../../../assets/images/2026/12/07/2129789049657536871-1.jpg)
+
+🔗 [View original post](https://x.com/wholemars/status/2129789049657536871)
 
 ---
 
@@ -173,6 +239,14 @@
 > Cybercab in Miami today with no one inside it. Media
 
 🔗 [View original post](https://x.com/SawyerMerritt/status/2129742956693205331)
+
+---
+
+### 🕐 01:00 UTC · @elonmusk
+
+> Elon Musk: &quot;We&apos;re In The Singularity&quot; — Billions Of Robots Are Coming I sat down with Elon Musk to discuss the AI singularity and how the world as we know it is about to change dramatically. Billions of robots are coming, human labor may become obsolete, and Elon predicts an era of unprecedented abundance and &quot;Universal Epic Income&quot; within 5-10 years. We also get into whether we&apos;re living in a simulation, Neuralink, population collapse, colonizing Mars, and the insane amount of government waste and fraud Elon says he uncovered during his time with DOGE. @elonmusk Media
+
+🔗 [View original post](https://x.com/Timcast/status/2129742690116149433)
 
 ---
 
