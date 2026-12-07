@@ -2,7 +2,17 @@
 
 ## 📅 December 07, 2026
 
-> 7 post(s) archived.
+> 8 post(s) archived.
+
+---
+
+### 🕐 20:10 UTC · @swyx
+
+> &quot;... perhaps AI Systems Engineering applies systems thinking and process engineering concepts to the design and management of AI Engineering systems itself.&quot; https://latent.space/p/aisys/ &lt; @swyx thinks its time to return to (systems) engineering and away from sloppy AI work
+
+![&quot;... perhaps AI Systems Engineering applies systems thinking and process engineering concepts to the design and management of AI Engineering systems itself.&quot; https://latent.space/p/aisys/ &l](../../../../assets/images/2026/12/07/2130032095095406876-1.jpg)
+
+🔗 [View original post](https://x.com/rseroter/status/2130032095095406876)
 
 ---
 

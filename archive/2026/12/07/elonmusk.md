@@ -2,7 +2,15 @@
 
 ## 📅 December 07, 2026
 
-> 53 post(s) archived.
+> 62 post(s) archived.
+
+---
+
+### 🕐 19:56 UTC · @elonmusk
+
+> Hey guys I&apos;m not sure does this still work? I&apos;m considering posting here more often especially with how much crazy stuff thats been going on The community has nearly 50k members but I&apos;m not sure how many of you all are active
+
+🔗 [View original post](https://x.com/Asmongold/status/2130028661549957121)
 
 ---
 
@@ -88,6 +96,46 @@
 
 ---
 
+### 🕐 17:31 UTC · @elonmusk
+
+> True Believing in the “independent press” is like believing in Santa: someone else is paying, and the magic only works if you don’t ask who. Santa’s still better than the “independent press”: — Only fools you once a year — Doesn’t charge for his bullshit — Delivers
+
+🔗 [View original post](https://x.com/elonmusk/status/2129992160548446663)
+
+---
+
+### 🕐 17:27 UTC · @elonmusk
+
+> Good one how unpleasant
+
+🔗 [View original post](https://x.com/elonmusk/status/2129991219065352367)
+
+---
+
+### 🕐 17:02 UTC · @elonmusk
+
+> We live in a bureaucracy, not a democracy ELON MUSK: Most modern democracies are, to some degree, an illusion. They’re actually bureaucracies. “Most modern advanced so-called democracies are, I think, to some degree an illusion. Like, they’re actually bureaucracies, not democracies. … When there’s an election, there’s l…
+
+🔗 [View original post](https://x.com/elonmusk/status/2129984789730177421)
+
+---
+
+### 🕐 17:00 UTC · @elonmusk
+
+> Well said Voices on the left are calling for a blitz on billionaires when Democrats sweep into Congress. I lay out a better way to tackle inequality in America:
+
+🔗 [View original post](https://x.com/elonmusk/status/2129984506786652504)
+
+---
+
+### 🕐 16:59 UTC · @elonmusk
+
+> 9th flight of this rocket Falcon 9’s first stage has landed on Landing Zone 4
+
+🔗 [View original post](https://x.com/elonmusk/status/2129984226762056089)
+
+---
+
 ### 🕐 16:56 UTC · @elonmusk
 
 > A lot of people have been asking about this, so I put together an article about cleaning up my X timeline. I unfollowed 3,369 accounts in five days, but IMO how I felt was more interesting than how I did it. Check it out 👇 https://x.com/i/article/2128958427317907456
@@ -103,6 +151,34 @@
 ![One in five Norwegian women have been raped. Every single day, a Norwegian woman is raped in Oslo. The police in Oslo have now confirmed every single woman raped in the city over the last three years ](../../../../assets/images/2026/12/07/2129982373152407662-1.jpg)
 
 🔗 [View original post](https://x.com/TRobinsonNewEra/status/2129982373152407662)
+
+---
+
+### 🕐 16:09 UTC · @elonmusk
+
+> X was the only website among the global top 10 to record traffic growth in November 2026, according to Similarweb data. X traffic increased 1.53% to 4.446 billion visits, placing it sixth among the world&apos;s most-visited websites. Other top platforms, including Google, YouTube, Facebook, Instagram, ChatGPT, TikTok, WhatsApp, Bing, and Reddit, all recorded traffic declines. Their reported declines ranged from 0.39% to 3.45%. The figures highlight X&apos;s continued reach as a global platform for news, conversations, and real-time updates.
+
+![X was the only website among the global top 10 to record traffic growth in November 2026, according to Similarweb data. X traffic increased 1.53% to 4.446 billion visits, placing it sixth among the wo](../../../../assets/images/2026/12/07/2129971453269569540-1.jpg)
+
+🔗 [View original post](https://x.com/teslaownersSV/status/2129971453269569540)
+
+---
+
+### 🕐 15:59 UTC · @elonmusk
+
+> Falcon 9’s first stage has landed on Landing Zone 4 Media
+
+🔗 [View original post](https://x.com/SpaceX/status/2129969075548016825)
+
+---
+
+### 🕐 15:57 UTC · @elonmusk
+
+> 6 days after @SamanthaJPower was sworn in by @KamalaHarris. Look carefully. 👀👇 Do you think these people see any daylight between their authority, their global NGOs, their personal radical projects and your tax dollars? @gavi @USAID @BillGates @OpenSociety @gatesfoundation
+
+![6 days after @SamanthaJPower was sworn in by @KamalaHarris. Look carefully. 👀👇 Do you think these people see any daylight between their authority, their global NGOs, their personal radical projects an](../../../../assets/images/2026/12/07/2129968589075632300-1.jpg)
+
+🔗 [View original post](https://x.com/Petermarocco/status/2129968589075632300)
 
 ---
 

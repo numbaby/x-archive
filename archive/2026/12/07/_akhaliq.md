@@ -2,7 +2,15 @@
 
 ## 📅 December 07, 2026
 
-> 6 post(s) archived.
+> 7 post(s) archived.
+
+---
+
+### 🕐 20:23 UTC · @_akhaliq
+
+> 🎬We are 1 week into NeurIPS 2026 × ML Intern Repro Hackathon: 🤗200+ Papers already reproduced 🧑‍💻1500+ devs participating 📄2000+ NeurIPS 2026 papers to go Reproduce papers, write explainers, build RL environments, learn to do AI Research. ⏳ 5 days left. Deadline Dec 13 👇 Media
+
+🔗 [View original post](https://x.com/Gradio/status/2130035605564473694)
 
 ---
 

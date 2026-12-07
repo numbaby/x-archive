@@ -2,7 +2,23 @@
 
 ## 📅 December 07, 2026
 
-> 9 post(s) archived.
+> 11 post(s) archived.
+
+---
+
+### 🕐 20:41 UTC · @emollick
+
+> So what is the prevailing view about handling safety with open weights models as they grow better? I feel like asking this often runs into a religious war about open vs. closed, but there really are known risks associated with high-ability abliterated models that need mitigation.
+
+🔗 [View original post](https://x.com/emollick/status/2130040018874085800)
+
+---
+
+### 🕐 17:59 UTC · @emollick
+
+> The last major reconstruction of how science is done was kicked off by Vannevar Bush at the behest of FDR in 1944, and led to the creation of the NSF and most of the institutions of Big Science. We don&apos;t really have any comparable efforts yet to consider &amp; build new institutions.
+
+🔗 [View original post](https://x.com/emollick/status/2129999271881855153)
 
 ---
 
