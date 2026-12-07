@@ -2,7 +2,31 @@
 
 ## 📅 December 07, 2026
 
-> 3 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 18:16 UTC · @_akhaliq
+
+> CoRe Jointly Learning Contextual Representations for Understanding and Generation paper: https://huggingface.co/papers/2611.31397 Media
+
+🔗 [View original post](https://x.com/_akhaliq/status/2130003498003746949)
+
+---
+
+### 🕐 18:10 UTC · @_akhaliq
+
+> The True Teacher Is Data Matching Diffusion Rollouts to Data Distributions paper: https://huggingface.co/papers/2612.05783 Media
+
+🔗 [View original post](https://x.com/_akhaliq/status/2130001999496393098)
+
+---
+
+### 🕐 17:42 UTC · @_akhaliq
+
+> Inside Cortex 🧠 Cortex, our 35B parameter humanoid brain, learns to understand the world and choose actions by imagining the future Today, we are taking a look at the internal dream world of Cortex Media
+
+🔗 [View original post](https://x.com/EmboAI/status/2129994976805486852)
 
 ---
 

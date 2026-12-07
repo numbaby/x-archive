@@ -2,7 +2,41 @@
 
 ## 📅 December 07, 2026
 
-> 4 post(s) archived.
+> 8 post(s) archived.
+
+---
+
+### 🕐 18:44 UTC · @tunguz
+
+> Leading signal. singularity?
+
+🔗 [View original post](https://x.com/tunguz/status/2130010689515274685)
+
+---
+
+### 🕐 17:43 UTC · @tunguz
+
+> Accurate. via @TerribleMaps
+
+![Accurate. via @TerribleMaps](../../../../assets/images/2026/12/07/2129995186654617610-1.jpg)
+
+🔗 [View original post](https://x.com/tunguz/status/2129995186654617610)
+
+---
+
+### 🕐 17:30 UTC · @tunguz
+
+> 🇺🇸🇺🇸🇺🇸🔥🔥🔥🦅🦅🦅 So... unexpectedly, I&apos;m moving home from Kyoto to go all in on helping the U.S. government. 🇺🇸 I&apos;m advising @USTechForce to make it the coolest brand in government and attract thousands of engineers to build America&apos;s future. Here&apos;s why I&apos;m turning my life upside down for this…
+
+🔗 [View original post](https://x.com/tunguz/status/2129991830326452606)
+
+---
+
+### 🕐 16:56 UTC · @tunguz
+
+> Never been more bullish on Nvidia. BREAKING: Jim Cramer’s trust announces plans to sell 35% of its Nvidia holdings.
+
+🔗 [View original post](https://x.com/tunguz/status/2129983393467420939)
 
 ---
 

@@ -2,7 +2,107 @@
 
 ## 📅 December 07, 2026
 
-> 35 post(s) archived.
+> 53 post(s) archived.
+
+---
+
+### 🕐 19:44 UTC · @elonmusk
+
+> The ECHR system has been abused to a catastrophic level. All countries should leave it. BREAKING: The Denmark Democrats becomes the first established Danish party to call for the withdrawal from the European Convention on Human Rights (ECHR) The party leader Inger Støjberg and the party&apos;s Member of the European Parliament @KristofferStorm are both of the opinion th…
+
+🔗 [View original post](https://x.com/elonmusk/status/2130025618704421222)
+
+---
+
+### 🕐 19:42 UTC · @elonmusk
+
+> We’re so BACK!! 🤣🤣 hey babe wake up, vagueposting anthem of the year just dropped. elon, sama, dario, zuck, jensen ft theo
+
+🔗 [View original post](https://x.com/elonmusk/status/2130025175446159395)
+
+---
+
+### 🕐 19:11 UTC · @elonmusk
+
+> Robotaxi Miami Serving more of Miami 🌴
+
+🔗 [View original post](https://x.com/elonmusk/status/2130017394873840005)
+
+---
+
+### 🕐 18:43 UTC · @elonmusk
+
+> 18-year-old Amar Lampkins has surrendered to police after disturbing footage surfaced appearing to show him repeatedly punching and kicking a woman before forcing her into a vehicle. Lampkins now faces four criminal charges, including aggravated battery and kidnapping, and is being held without bond. Absolutely disgusting behavior. Hopefully, the victim receives the justice she deserves. https://x.com/libsoftiktok/status/2129973523934318709/video/1?a=8lod5163Uf17zOp1KOQ&amp;s=46 Media
+
+🔗 [View original post](https://x.com/ClownWorld/status/2130010386317656398)
+
+---
+
+### 🕐 18:36 UTC · @elonmusk
+
+> Even the most advanced civilization can fall apart in thirty years once the people who built it are gone. Regular reminder that South Africa used to be a nuclear armed country with a space program
+
+🔗 [View original post](https://x.com/dhh/status/2130008488759964016)
+
+---
+
+### 🕐 18:13 UTC · @elonmusk
+
+> Federal prosecutors are charging 31 individuals in a $730 MILLION healthcare fraud scheme involving fake brokers, wigs, makeup, and patients who never existed. You can put bad lipstick on a pig, but it&apos;s still a pig. 🐷
+
+![Federal prosecutors are charging 31 individuals in a $730 MILLION healthcare fraud scheme involving fake brokers, wigs, makeup, and patients who never existed. You can put bad lipstick on a pig, but i](../../../../assets/images/2026/12/07/2130002895244570676-1.jpg)
+
+🔗 [View original post](https://x.com/WhiteHouse/status/2130002895244570676)
+
+---
+
+### 🕐 18:12 UTC · @elonmusk
+
+> Yes “Mercy to the guilty is cruelty to the innocent.” — Adam Smith
+
+🔗 [View original post](https://x.com/elonmusk/status/2130002646883049713)
+
+---
+
+### 🕐 18:11 UTC · @elonmusk
+
+> Interesting This might be a shocking fact to many, but Lewis Hamilton owns more wealth than the entire bottom 28% of American households combined. 1 race car driver &gt; 38 million households COMBINED. But this is more a reflection of the insanely misleading nature of how the left has describe…
+
+🔗 [View original post](https://x.com/elonmusk/status/2130002262634434794)
+
+---
+
+### 🕐 17:33 UTC · @elonmusk
+
+> Lazy fraudsters! Elon Musk reveals DOGE&apos;s bar for releasing aid money was so low that a photo of &quot;some skinny kid&quot; would have cleared it &quot;I just want to be clear, the standard for sending money out was not a high standard. It was literally, please give us the contact information of the end recip…
+
+🔗 [View original post](https://x.com/elonmusk/status/2129992819083448719)
+
+---
+
+### 🕐 17:31 UTC · @elonmusk
+
+> 𝕏 X was the only website among the global top 10 to record traffic growth in November 2026, according to Similarweb data. X traffic increased 1.53% to 4.446 billion visits, placing it sixth among the world&apos;s most-visited websites. Other top platforms, including Google, YouTube, Fa…
+
+🔗 [View original post](https://x.com/elonmusk/status/2129992308913225769)
+
+---
+
+### 🕐 16:56 UTC · @elonmusk
+
+> A lot of people have been asking about this, so I put together an article about cleaning up my X timeline. I unfollowed 3,369 accounts in five days, but IMO how I felt was more interesting than how I did it. Check it out 👇 https://x.com/i/article/2128958427317907456
+
+🔗 [View original post](https://x.com/SteveKBark/status/2129983509322252583)
+
+---
+
+### 🕐 16:52 UTC · @elonmusk
+
+> One in five Norwegian women have been raped. Every single day, a Norwegian woman is raped in Oslo. The police in Oslo have now confirmed every single woman raped in the city over the last three years was raped by an invader.
+
+![One in five Norwegian women have been raped. Every single day, a Norwegian woman is raped in Oslo. The police in Oslo have now confirmed every single woman raped in the city over the last three years ](../../../../assets/images/2026/12/07/2129982373152407662-1.jpg)
+
+🔗 [View original post](https://x.com/TRobinsonNewEra/status/2129982373152407662)
 
 ---
 
@@ -14,6 +114,16 @@
 
 ---
 
+### 🕐 15:17 UTC · @elonmusk
+
+> The top 1% of New Yorkers already pay for 46% of all income taxes collected... The bottom 50%, pay absolutely nothing. Tax the Rich. Rally. Tomorrow. Brooklyn. Join us.
+
+![The top 1% of New Yorkers already pay for 46% of all income taxes collected... The bottom 50%, pay absolutely nothing. Tax the Rich. Rally. Tomorrow. Brooklyn. Join us.](../../../../assets/images/2026/12/07/2129958484137677260-1.jpg)
+
+🔗 [View original post](https://x.com/Geiger_Capital/status/2129958484137677260)
+
+---
+
 ### 🕐 15:01 UTC · @elonmusk
 
 > Well said In light of the Helen Andrews controversy, let&apos;s be honest about the male/female &amp; sex difference discourse. I have said from the day anyone cared to listen that anyone who seeks to drive a wedge between men and women is the enemy of all things good and productive. To present th…
@@ -22,11 +132,35 @@
 
 ---
 
+### 🕐 14:06 UTC · @elonmusk
+
+> HOLY SHLIT 30 Venezuelan nationals charged in a $730 million healthcare fraud scheme. They allegedly posed as brokers then used stolen and fake identities to enroll over 500k people in government subsidized healthcare. Just imagine how much more fraud there is that hasn’t been uncovered yet
+
+🔗 [View original post](https://x.com/libsoftiktok/status/2129940690142392516)
+
+---
+
 ### 🕐 10:57 UTC · @elonmusk
 
 > ELON MUSK: The claim that DOGE cut off food money for kids in Africa is completely false. “People who are receiving waste and fraud wish to continue receiving it. And they get very upset if you stop sending them free money. … They’ll say like, well, Elon Musk cut off money for food for kids in Africa, which they’ve said many times. And I’m like, that is completely false.” Media
 
 🔗 [View original post](https://x.com/cb_doge/status/2129892928319603004)
+
+---
+
+### 🕐 10:36 UTC · @elonmusk
+
+> ELON MUSK: Government waste and fraud is at least one or two trillion dollars. “Well, if you say like waste and fraud, like waste meaning just money is spent but no good comes of it. Fraud being like not only does no good come of it, somebody is enriching themselves. My guess is that’s at least one or two trillion. … What’s either wasteful or fraudulent is probably equal to the entire deficit, like roughly two trillion.” Media
+
+🔗 [View original post](https://x.com/cb_doge/status/2129887744042365413)
+
+---
+
+### 🕐 08:14 UTC · @elonmusk
+
+> ELON MUSK: DOGE only asked for proof of who actually receives the money abroad. They couldn&apos;t even provide that. “At DOGE, our requirement was simply we wish to be put in touch with the recipients of the funds. … It was literally, please give us the contact information of the end recipients in Africa or anywhere else so we can call them. … The amount of effort that would have been required to get DOGE to release the money was tiny and easy. They weren&apos;t even willing to do that.” Media
+
+🔗 [View original post](https://x.com/cb_doge/status/2129852095860035886)
 
 ---
 
@@ -91,6 +225,14 @@
 > Well done! Giga Shanghai has produced its 5 millionth vehicle 🎉 Thank you to all our owners and supporters for every journey that started here ❤️
 
 🔗 [View original post](https://x.com/elonmusk/status/2129826412575990047)
+
+---
+
+### 🕐 05:10 UTC · @elonmusk
+
+> What AI math is like: a look into the sub-n-log-n multiplication algorithm https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html The goal of this was not to study multiplication. Rather, it&apos;s a look into what &quot;superhuman AI math&quot; actually looks like on the inside. My verdict: it&apos;s the same sort of combining a few hundred known types of lego bricks that human math is, except while humans can hold 5-9 objects in their head at a time, AI can hold a thousand. Furthermore, the very same fact that has put these algos outside our reach until now (the large number of moving parts) is also exactly what makes the constant factors galactic. This is important to understand. It&apos;s also a key reason why I believe that we will see diminishing returns from increasing fanciness in algorithms, and things will settle down at a point where many hard problems will be &quot;wounded&quot; relative to today, but few will be &quot;broken&quot; - we&apos;ll settle down at a new normal and cryptography will go on with firmer foundations.
+
+🔗 [View original post](https://x.com/VitalikButerin/status/2129805681176051802)
 
 ---
 
@@ -247,6 +389,14 @@
 > I’ve tried all the AIs. Grok @bot is by far the best and most truthful/ resourceful.
 
 🔗 [View original post](https://x.com/teslaownersSV/status/2129749856323530906)
+
+---
+
+### 🕐 01:20 UTC · @elonmusk
+
+> A twelve-year-old who stomps someone to death is not the fault of “society,” but a very specific subset of society: that child’s family, peers, and community. And liberals have spent trillions of dollars trying to “improve” these places since the mid-1960s, and from a sociological perspective, they have become even more degraded and pathological over time. The libs have no solution to the problem—and frankly, there is no solution except permanent removal from society for a preteen face-stomping murderer. It’s tragic, but after he has tasted blood, there is nothing to do but isolate, punish, and protect the members of the community that are still capable of maintaining basic social norms. I spent three years documenting the poorest and most violent communities in America. Liberals don’t want to hear it, but the only hope for this child is a genuine Christian conversion in prison. This really is one of those cases where there is no obvious and easy solution. A 12-year-old who stomps someone to death is not a well child, and 18 months in juvie is not an adequate penalty. A society that imprisons children for life is also not a well society. This kid needs …
+
+🔗 [View original post](https://x.com/christopherrufo/status/2129747908870435050)
 
 ---
 
