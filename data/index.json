@@ -176212,6 +176212,19 @@
     "fingerprint": "f6096c6435dab649fd33c8033a98466d1f8a360ce0f6cf94f941ec10aa9095f9",
     "media": []
   },
+  "2129760529937846775": {
+    "account": "ylecun",
+    "date": "2026-12-07",
+    "file": "data/posts/2026/12/2026-12-07.jsonl",
+    "fingerprint": "02333b6776ac87f9bf6368d36365ae3d32f4a9488bc980e927311a5ae531b2e5",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/07/2129760529937846775-1.png",
+        "sha256": "f7ba4bc5357e0a1550aa8841c2a6a5269fb2450e0e5f150313d1f46f1536f5b3",
+        "source_url": "https://pbs.twimg.com/media/HY5tvObXkAASr7a.png?name=orig"
+      }
+    ]
+  },
   "2129761012912205880": {
     "account": "elonmusk",
     "date": "2026-12-07",
