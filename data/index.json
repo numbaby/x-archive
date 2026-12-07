@@ -176610,6 +176610,19 @@
     "fingerprint": "4329a0484a3f73dceb6d1116d5ffcc4741257acb0dd50c582087772d0f65d2c7",
     "media": []
   },
+  "2129936628902719607": {
+    "account": "tunguz",
+    "date": "2026-12-07",
+    "file": "data/posts/2026/12/2026-12-07.jsonl",
+    "fingerprint": "6e43a542caba2ad8b99915a8f2ef86149f8f199f2dd0b7cba4e220d8962fc724",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/07/2129936628902719607-1.jpg",
+        "sha256": "c42e1bc6e877d0f82f533bd13d51de86d14bf158fa499a073a3a9e67c50fea5c",
+        "source_url": "https://pbs.twimg.com/card_img/2129949168546238464/aih2wQOX?format=jpg&name=800x419"
+      }
+    ]
+  },
   "2129936862030807228": {
     "account": "tunguz",
     "date": "2026-12-07",
@@ -176641,6 +176654,19 @@
         "local_path": "assets/images/2026/12/07/2129949636425052436-1.png",
         "sha256": "9b175769120db688fe4c29bb41bdde11b06b74b6dfebc75abecf234680671af8",
         "source_url": "https://pbs.twimg.com/media/HY8ZTqGa8AApgXy.png?name=orig"
+      }
+    ]
+  },
+  "2129950354708013439": {
+    "account": "omarsar0",
+    "date": "2026-12-07",
+    "file": "data/posts/2026/12/2026-12-07.jsonl",
+    "fingerprint": "e9957fceddedd711b7d1560c55ed6573f4d8b07640b5dae0fd71d4310424d132",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/07/2129950354708013439-1.jpg",
+        "sha256": "7099b9ca0c174321d6fa55becccbca78358f4b08547b3d05107adee109c2c9c7",
+        "source_url": "https://pbs.twimg.com/card_img/2129950357002276864/k2Ov4nlW?format=jpg&name=800x419"
       }
     ]
   },
@@ -177103,6 +177129,13 @@
     "date": "2026-12-07",
     "file": "data/posts/2026/12/2026-12-07.jsonl",
     "fingerprint": "b4d4bcdb28042542cb85ec6d7d75214ce96e9f509550292be7b385868346902e",
+    "media": []
+  },
+  "2130064463353319486": {
+    "account": "simonw",
+    "date": "2026-12-07",
+    "file": "data/posts/2026/12/2026-12-07.jsonl",
+    "fingerprint": "96f5c8cee8fa2bf81181b211ca0d013460b150c7babd8facc4e4906ec4e77557",
     "media": []
   }
 }

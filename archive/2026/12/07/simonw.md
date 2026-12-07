@@ -2,7 +2,15 @@
 
 ## 📅 December 07, 2026
 
-> 3 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 22:18 UTC · @simonw
+
+> Urgh, speech-to-text, not text-to-speech (I make that mistake all the time)
+
+🔗 [View original post](https://x.com/simonw/status/2130064463353319486)
 
 ---
 

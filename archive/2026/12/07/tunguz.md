@@ -2,7 +2,7 @@
 
 ## 📅 December 07, 2026
 
-> 8 post(s) archived.
+> 9 post(s) archived.
 
 ---
 
@@ -61,6 +61,16 @@
 > More mlx-learn goodness. This week we have several accelerated linear models, with up to 32.5 X times faster training times than stock sklearn on select datasets on Apple Silicon. Upgrade with pip install -U mlx-learn==0.1.9. mlx-learn 0.1.9 is out. It adds accelerated Ridge, Lasso, and ElasticNet for Apple silicon and speeds up LinearRegression. We benchmarked all four on an M4 Max against stock scikit-learn 1.9.1. 1/4
 
 🔗 [View original post](https://x.com/tunguz/status/2129936862030807228)
+
+---
+
+### 🕐 13:50 UTC · @tunguz
+
+> All four estimators work with patch_sklearn(). Upgrade with pip install -U mlx-learn==0.1.9. GitHub repo: https://github.com/tabulai/mlx-learn Release notes and benchmarks: https://github.com/tabulai/mlx-learn/releases/tag/v0.1.9 4/4
+
+![All four estimators work with patch_sklearn(). Upgrade with pip install -U mlx-learn==0.1.9. GitHub repo: https://github.com/tabulai/mlx-learn Release notes and benchmarks: https://github.com/tabulai/](../../../../assets/images/2026/12/07/2129936628902719607-1.jpg)
+
+🔗 [View original post](https://x.com/tabul_ai/status/2129936628902719607)
 
 ---
 

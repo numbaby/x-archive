@@ -2,7 +2,7 @@
 
 ## 📅 December 07, 2026
 
-> 6 post(s) archived.
+> 7 post(s) archived.
 
 ---
 
@@ -27,6 +27,16 @@
 > Time to reveal. Black Falcon is Higgsfield HappyWan. I generated this 45-second scene for $2.25. $0.05 per second, isn&apos;t that crazy? Guess the prompt: Media Introducing HappyWan, the next gen of AI video. Debuted at #1 on Higgsfield Arena as Black Falcon. &gt; Up to 45 sec and 70 inputs &gt; Context-aware editing with frame continuity &gt; Realistic camera work, physics and CGI &gt; Next-level detail and sharp image Now live on Higgsfield.
 
 🔗 [View original post](https://x.com/adilinthewild/status/2129971025416958277)
+
+---
+
+### 🕐 14:45 UTC · @omarsar0
+
+> AI video startup Higgsfield raises new money at a $15 billion valuation https://www.bloomberg.com/news/articles/2026-12-07/ai-video-startup-higgsfield-nears-15-billion-valuation?taid=6b16c67701c9f80001b739bf&amp;utm_campaign=trueanthem&amp;utm_content=business&amp;utm_medium=social&amp;utm_source=twitter
+
+![AI video startup Higgsfield raises new money at a $15 billion valuation https://www.bloomberg.com/news/articles/2026-12-07/ai-video-startup-higgsfield-nears-15-billion-valuation?taid=6b16c67701c9f8000](../../../../assets/images/2026/12/07/2129950354708013439-1.jpg)
+
+🔗 [View original post](https://x.com/business/status/2129950354708013439)
 
 ---
 
