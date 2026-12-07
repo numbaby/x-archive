@@ -2,7 +2,33 @@
 
 ## 📅 December 07, 2026
 
-> 6 post(s) archived.
+> 9 post(s) archived.
+
+---
+
+### 🕐 05:20 UTC · @emollick
+
+> Go Shoggoth go!
+
+![Go Shoggoth go!](../../../../assets/images/2026/12/07/2129808214027911661-1.jpg)
+
+🔗 [View original post](https://x.com/emollick/status/2129808214027911661)
+
+---
+
+### 🕐 05:13 UTC · @emollick
+
+> Meta agents arguing with Meta agents about getting help from Meta agents to assist with my Meta agent. Ouroboros that I want no part of.
+
+🔗 [View original post](https://x.com/emollick/status/2129806397177294956)
+
+---
+
+### 🕐 05:10 UTC · @emollick
+
+> Ironically, the Muse Charm is helping me deal with Meta&apos;s support AIs about the fact that something went wrong in the installation process and I don&apos;t have cellular service on my Muse Charm. The Charm is dealing with emails &amp; escalations. I am telling it to keep escalating. Ha.
+
+🔗 [View original post](https://x.com/emollick/status/2129805609218515324)
 
 ---
 
