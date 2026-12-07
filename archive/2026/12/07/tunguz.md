@@ -2,7 +2,15 @@
 
 ## 📅 December 07, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 13:51 UTC · @tunguz
+
+> More mlx-learn goodness. This week we have several accelerated linear models, with up to 32.5 X times faster training times than stock sklearn on select datasets on Apple Silicon. Upgrade with pip install -U mlx-learn==0.1.9. mlx-learn 0.1.9 is out. It adds accelerated Ridge, Lasso, and ElasticNet for Apple silicon and speeds up LinearRegression. We benchmarked all four on an M4 Max against stock scikit-learn 1.9.1. 1/4
+
+🔗 [View original post](https://x.com/tunguz/status/2129936862030807228)
 
 ---
 

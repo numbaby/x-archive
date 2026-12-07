@@ -2,7 +2,15 @@
 
 ## 📅 December 07, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 13:03 UTC · @AiEvolutio58513
+
+> Elon Musk was asked whether he picks friends who agree with him or friends who challenge him: &quot;I&apos;m not going on http://friendhunter.com. It&apos;s just people that you resonated with on an emotional and intellectual level.&quot; &quot;A friend is someone who is going to support you in difficult times. If someone is still supporting you when the chips are down, that&apos;s a friend.&quot; &quot;Fair weather friends are useless. They&apos;re not real friends. Everyone likes you when the chips are up, but who likes you when the chips are down?&quot; Interested in AI? Follow @AiEvolutio58513 and never fall behind. I track ChatGPT, Claude, and every tool quietly changing how we work and create, then hand you the tested signals. Media
+
+🔗 [View original post](https://x.com/AiEvolutio58513/status/2129924672104153499)
 
 ---
 
