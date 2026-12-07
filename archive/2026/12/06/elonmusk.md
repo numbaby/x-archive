@@ -2,7 +2,7 @@
 
 ## 📅 December 06, 2026
 
-> 59 post(s) archived.
+> 60 post(s) archived.
 
 ---
 
@@ -51,6 +51,16 @@
 > Be sure to claim your child’s account! Hoping to be able to distribute the first SpaceX shares within a week or so. Then another SpaceX share from me personally as soon as my lockup expires in June next year. Update: 3 MILLION kids 530A | Trump Accts claimed in last 7 days. Huge bi-partisan momentum. Every parent wants their kid’s shares of @SpaceX for Christmas. Download app or claim at https://trumpaccount.com. Every child a shareholder in America! 🇺🇸🤍🚀
 
 🔗 [View original post](https://x.com/elonmusk/status/2129706654359036267)
+
+---
+
+### 🕐 22:32 UTC · @elonmusk
+
+> Many don’t know this, but the ISS is a naturally occurring object. We just found it up there one day and started regularly visiting it. It’s the only explanation, since it’s obviously too large to fit into any of our rockets. &quot;Telescopes need to move to space&quot;. OK. How are you launching this? With what? When? The primary mirror is nearly as big as Starship is *tall*.
+
+![Many don’t know this, but the ISS is a naturally occurring object. We just found it up there one day and started regularly visiting it. It’s the only explanation, since it’s obviously too large to fit](../../../../assets/images/2026/12/06/2129705664121553387-1.jpg)
+
+🔗 [View original post](https://x.com/SpaceBasedFox/status/2129705664121553387)
 
 ---
 

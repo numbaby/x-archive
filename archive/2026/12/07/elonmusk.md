@@ -2,7 +2,39 @@
 
 ## 📅 December 07, 2026
 
-> 18 post(s) archived.
+> 23 post(s) archived.
+
+---
+
+### 🕐 06:32 UTC · @elonmusk
+
+> Well done! Giga Shanghai has produced its 5 millionth vehicle 🎉 Thank you to all our owners and supporters for every journey that started here ❤️
+
+🔗 [View original post](https://x.com/elonmusk/status/2129826412575990047)
+
+---
+
+### 🕐 04:59 UTC · @elonmusk
+
+> True Elon Musk calls out Lewis Hamilton for saying Americans are starving &quot;A lot of people are under the clearly false idea that people are starving in America. There really are no starving deaths in America.&quot; &quot;Even throughout the world, the only place where there&apos;s starvation is whe…
+
+🔗 [View original post](https://x.com/elonmusk/status/2129803072167924199)
+
+---
+
+### 🕐 04:06 UTC · @elonmusk
+
+> Elon Musk responds to people who say his timelines are always off: &quot;I might be late, but I always deliver&quot; “I&apos;ve actually been early many times, but the press never reports on when I&apos;m early. They only report on when I&apos;m late.&quot; &quot;The news obviously has a strong negative bias. The newspapers seem to basically be trying to answer the question, what&apos;s the worst thing that happened on Earth today?&quot; &quot;And Earth&apos;s a big place. There&apos;s something terrible that happened somewhere on Earth every day. So you read the newspapers, you&apos;d be like, man, Earth sucks. But actually it doesn&apos;t. Go out and touch some grass.&quot; &quot;So, you know, maybe late, but I always deliver, and a bunch of times it&apos;s been early and way ahead, and there&apos;s no press about that.&quot; Media Elon Musk says almost nobody would actually want to be him: “I work every waking hour, pretty much.” &quot;My mind is a storm, and it&apos;s not always a happy storm. I think most people wouldn&apos;t want to be me, to be honest.&quot; &quot;It may seem like they want some part of it, but then it&apos;s like…
+
+🔗 [View original post](https://x.com/dnapway/status/2129789522607219071)
+
+---
+
+### 🕐 03:25 UTC · @elonmusk
+
+> think about how insane it is that this is a real video. there has quite literally never been a better time to be alive. we are living through the AI singularity and the birth of a space-faring civilization in the same generation. Media
+
+🔗 [View original post](https://x.com/ArthurMacwaters/status/2129779426628194558)
 
 ---
 
@@ -11,6 +43,14 @@
 > Yeah Elon Musk says his net worth is shares in the companies he built, not cash: &quot;My so-called wealth is simply shares in the companies that I&apos;ve built. Really, almost entirely just Tesla and SpaceX. Neuralink and Boring Company too. But it&apos;s not like I&apos;ve got some vast amount of cas…
 
 🔗 [View original post](https://x.com/elonmusk/status/2129778726313271540)
+
+---
+
+### 🕐 03:13 UTC · @elonmusk
+
+> Elon Musk says almost nobody would actually want to be him: “I work every waking hour, pretty much.” &quot;My mind is a storm, and it&apos;s not always a happy storm. I think most people wouldn&apos;t want to be me, to be honest.&quot; &quot;It may seem like they want some part of it, but then it&apos;s like, oh, also you have a mountain of responsibilities, like insane stress every day.&quot; &quot;I honestly think very few people would actually want to be me if they knew what that actually meant. I work every waking hour, pretty much.&quot; Tim Pool: &quot;They&apos;re going to see you in a spaceship and say, I deserve that.&quot; Elon: &quot;Well, actually, I think anyone will be able to go on a spaceship in the future. There&apos;ll be less and less that I have that anyone else cannot have.&quot; &quot;If you take, say, phones, I can&apos;t really get a better phone than somebody else. I can&apos;t get a better video game than somebody else. There&apos;s lots of things that I can&apos;t really do better than anyone else.&quot; Media
+
+🔗 [View original post](https://x.com/dnapway/status/2129776175061070196)
 
 ---
 
