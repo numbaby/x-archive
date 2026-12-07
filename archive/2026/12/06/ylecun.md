@@ -2,7 +2,7 @@
 
 ## 📅 December 06, 2026
 
-> 5 post(s) archived.
+> 7 post(s) archived.
 
 ---
 
@@ -37,6 +37,22 @@
 > Nothing Elon Musk has done or may do for the rest of his life -- including rocketry, self driving cars, robots, devices that enable the blind to &quot;see,&quot; colonizing the Moon or even landing men on Mars -- could possibly make up for putting USAID into the woodchipper. Musk and DOGE&apos;s shutdown of USAID is projected to result in 14,051,750 preventable deaths including 4,537,157 in children younger than 5 years old by 2030. That is 2.34 times the 6,000,000 deaths in the Holocaust. According to Google AI, &quot;epidemiological models and policy trackers estimate that between 500,000 and 1.6 million excess deaths have occurred to date following the early 2025 dismantling of USAID, with prominent trackers placing the figure around 760,000 to 800,000 deaths. There is no way to expiate that level of human suffering from malnutrition, disease and death. What has Musk done or can he possibly do that could make up for that much human suffering he caused and that many lives lost. Musk once tweeted &quot;My pronouns are Prosecute/Fauci.&quot; What about Musk? 🚨 JUST NOW: At 2:12 AM Elon Musk exposed Bill Gatee for using USAID as his own “slush fund” 🔥 BILL GATES SHOULD BE INVESTIGATED TIME TO GET LOUD
 
 🔗 [View original post](https://x.com/LarryBoorstein/status/2129555302877970555)
+
+---
+
+### 🕐 11:22 UTC · @ylecun
+
+> L’ignorant croit que le soutien de l’Ukraine le ruine. L’égoïste dit que chaque euro versé est de trop. L’idiot pense que le combat de l’Ukraine ne le concerne pas. Le traitre admire la dictature russe et méprise la démocratie. Et celui qui coche toutes les cases vote Le Pen.
+
+🔗 [View original post](https://x.com/Francois_Cherix/status/2129536964110209236)
+
+---
+
+### 🕐 02:41 UTC · @ylecun
+
+> https://x.com/i/article/2129392617138130944
+
+🔗 [View original post](https://x.com/noahatwhere/status/2129405864062996529)
 
 ---
 

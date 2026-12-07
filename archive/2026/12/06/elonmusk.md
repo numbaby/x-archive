@@ -2,7 +2,23 @@
 
 ## 📅 December 06, 2026
 
-> 46 post(s) archived.
+> 56 post(s) archived.
+
+---
+
+### 🕐 23:56 UTC · @elonmusk
+
+> “Nvidia has been a good corporate citizen.” Todd Blanche, Attorney General Media
+
+🔗 [View original post](https://x.com/GavinSBaker/status/2129726677806899244)
+
+---
+
+### 🕐 23:26 UTC · @elonmusk
+
+> I was one of the first to take @elonmusk’s side. And have done so for eight years. Elon made the decision 10 years ago when he put cameras in the Model 3 and no LiDAR. Reading the comments here and see how uninformed most still are. And proves again that most have no clue about AI’s capabilities. Even those who work inside the industry often turn out to be wrong. Get a ride in a Cybercab. You will see camera only is a better approach. Smoother. Safer. Cheaper. @Heaney555 is right. It should be obvious by now, to anyone paying attention, that Waymo was the Blackberry of robotaxis and Tesla Cybercab is the iPhone. (LiDAR is the physical keyboard almost everyone thought was necessary)
+
+🔗 [View original post](https://x.com/Scobleizer/status/2129719209156591937)
 
 ---
 
@@ -11,6 +27,14 @@
 > This is why rental prices for large, coherent GPU clusters with excellent networking are so valuable! The prices we are being offered are eye-wateringly high. Feels almost wrong. Training spend is going to accelerate given these loss curves even if the cost of the final pretraining run asymptotes to zero. The expense is not in the final run, it’s in all of the experimentation and ablation to get there. Experiments drive AI progress and experiments are co…
 
 🔗 [View original post](https://x.com/elonmusk/status/2129718744012218491)
+
+---
+
+### 🕐 23:05 UTC · @elonmusk
+
+> USAID: Taking from the poor To give to the rich There are 1,911,486 emails between USAID and the Gates Foundation.
+
+🔗 [View original post](https://x.com/BasedMikeLee/status/2129713971397554528)
 
 ---
 
@@ -43,6 +67,30 @@
 > Grok Bot can preheat your oven for you while you’re on your way home I can now control my kitchen appliances from Grok @Bot. With one text, I can turn the oven on and it alerts me when it’s preheated. In the mornings, I text the bot so the oven is ready when I come downstairs. I set a nightly routine so it preheats at the same time every night fo…
 
 🔗 [View original post](https://x.com/elonmusk/status/2129691375545303187)
+
+---
+
+### 🕐 20:41 UTC · @elonmusk
+
+> The future of transportation is going to transform to what you get to do while the car drives. I literally don&apos;t do anything now… I get in, tell my Tesla where I&apos;m going, and FSD takes me there. Literally zero stress, no fighting traffic. I just sit back, enjoy the scene &amp; convos and let it do all the work. People still talk about self driving tech like it&apos;s years away… it&apos;s already here. You need to try Tesla FSD to understand it. Just take a couple rides on Tesla FSD and you&apos;ll get what I mean. It’s an unbelievable time to be alive and witness this technology evolve and expand around the world. It needs to be on every transportation vehicle, it’ll change and save so many lives… Media Media
+
+🔗 [View original post](https://x.com/Teslaconomics/status/2129677685496697062)
+
+---
+
+### 🕐 20:17 UTC · @elonmusk
+
+> This isnt some scifi movie, this is what AI can do now The White Pill is real and it is here TIL about slopcore and I ain&apos;t mad Great work by @anabology cc @elonmusk Media
+
+🔗 [View original post](https://x.com/michaelmalice/status/2129671505055191042)
+
+---
+
+### 🕐 19:34 UTC · @elonmusk
+
+> When Tesla FSD avoids one pothole, that could be a coincidence. But when it avoids seven of them in less than 100 meters, that&apos;s real capability. This is FSD V15.0.2. It caught all seven potholes and avoided every single one. @aelluswamy @TeslaSI Media
+
+🔗 [View original post](https://x.com/01Ananto/status/2129660679951192152)
 
 ---
 
@@ -132,11 +180,31 @@
 
 ---
 
+### 🕐 17:11 UTC · @elonmusk
+
+> Our $6.25 billion gift puts $250 to work for 25 million American children, reaching: Nearly 3 in 4 children born from 2016–2024 🇺🇸 Nearly 90% of children living in poverty ❤️ Nearly 80% of all ZIP codes 📍 Over 90% of children in rural communities and small towns 🌾 From America’s poorest communities to the heart of the middle class, we’re expanding opportunity and ownership. Every child deserves a financial head start and the opportunity to participate in the extraordinary power of American capitalism. Start early. Dream big. Let compounding do its magic. Claim your child’s account: https://investamerica.org/
+
+![Our $6.25 billion gift puts $250 to work for 25 million American children, reaching: Nearly 3 in 4 children born from 2016–2024 🇺🇸 Nearly 90% of children living in poverty ❤️ Nearly 80% of all ZIP cod](../../../../assets/images/2026/12/06/2129624842093670795-1.jpg)
+
+🔗 [View original post](https://x.com/MichaelDell/status/2129624842093670795)
+
+---
+
 ### 🕐 17:03 UTC · @elonmusk
 
 > Hugging Face CEO Clem Delangue on Nvidia acquiring his company amid investigations: @margbrennan: “Given the controversy, do you still trust Nvidia with your company?” Delangue: “Yeah, we do. I mean, for me, and I think a lot of people, this whole thing sounds kind of like a lot right now. It&apos;s almost like, you know, a smear campaign, character assassination…almost kind of like trial by headlines, not really based on facts.” Media
 
 🔗 [View original post](https://x.com/FaceTheNation/status/2129622815192105429)
+
+---
+
+### 🕐 17:00 UTC · @elonmusk
+
+> No axis labels
+
+![No axis labels](../../../../assets/images/2026/12/06/2129621902452736178-1.jpg)
+
+🔗 [View original post](https://x.com/SmokeAwayyy/status/2129621902452736178)
 
 ---
 
@@ -201,6 +269,16 @@
 > Last nights SpaceX Starbase Christmas Party Media
 
 🔗 [View original post](https://x.com/SERobinsonJr/status/2129596652012888309)
+
+---
+
+### 🕐 15:12 UTC · @elonmusk
+
+> Why does Lewis Hamilton have all these homes when there are starving children in the world? Lewis Hamilton has been added to the ever-growing list of celebrity numbskulls
+
+![Why does Lewis Hamilton have all these homes when there are starving children in the world? Lewis Hamilton has been added to the ever-growing list of celebrity numbskulls](../../../../assets/images/2026/12/06/2129594938127950315-1.jpg)
+
+🔗 [View original post](https://x.com/Teslarati/status/2129594938127950315)
 
 ---
 
@@ -385,5 +463,15 @@
 ![🤯](../../../../assets/images/2026/12/06/2129404885267587337-1.jpg)
 
 🔗 [View original post](https://x.com/tyler/status/2129404885267587337)
+
+---
+
+### 🕐 02:13 UTC · @elonmusk
+
+> Falcon 9 launches NROL-132 to orbit from pad 4E in California
+
+![Falcon 9 launches NROL-132 to orbit from pad 4E in California](../../../../assets/images/2026/12/06/2129398710664823259-1.jpg)
+
+🔗 [View original post](https://x.com/SpaceX/status/2129398710664823259)
 
 ---

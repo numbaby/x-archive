@@ -2,7 +2,31 @@
 
 ## 📅 December 06, 2026
 
-> 2 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 23:12 UTC · @omarsar0
+
+> AI video is solved. Black Falcon is coming soon to @higgsfield Media
+
+🔗 [View original post](https://x.com/madmadhere/status/2129715542747680948)
+
+---
+
+### 🕐 22:27 UTC · @omarsar0
+
+> One shotted this 35-second video with Black Falcon. It took me 4 generations (of which 3 failed) to achieve this output. 27 input images and 3 videos. Coming soon to @higgsfield Media
+
+🔗 [View original post](https://x.com/adilinthewild/status/2129704339107447293)
+
+---
+
+### 🕐 22:26 UTC · @omarsar0
+
+> Black Falcon nails complicated physics. Prompt and inputs below, try testing it with other models: Coming soon to @higgsfield Media
+
+🔗 [View original post](https://x.com/axultan/status/2129703982604185998)
 
 ---
 
