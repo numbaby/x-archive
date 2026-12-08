@@ -177316,5 +177316,18 @@
         "source_url": "https://pbs.twimg.com/media/HY-14lKWwAAoVp8.jpg?name=orig"
       }
     ]
+  },
+  "2130136492358201712": {
+    "account": "emollick",
+    "date": "2026-12-08",
+    "file": "data/posts/2026/12/2026-12-08.jsonl",
+    "fingerprint": "e19d1b63b5c1dc3cce3e95d22208029f0c8f1cbae0e6cf75bf702a21c063e0a1",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/08/2130136492358201712-1.jpg",
+        "sha256": "4a565a368cd8348a27803ac1190d3f3847530a5462d7b1845bad6cba0bbdb4bf",
+        "source_url": "https://pbs.twimg.com/media/HY_D2Ypa4AA5G6r.jpg?name=orig"
+      }
+    ]
   }
 }
