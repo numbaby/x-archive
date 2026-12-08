@@ -2,7 +2,23 @@
 
 ## 📅 December 07, 2026
 
-> 63 post(s) archived.
+> 66 post(s) archived.
+
+---
+
+### 🕐 22:22 UTC · @elonmusk
+
+> Thank you to @LIFE and @ashleevance for helping tell the story of Neuralink’s incredible participants and our technology. Media
+
+🔗 [View original post](https://x.com/shivon/status/2130065357033607634)
+
+---
+
+### 🕐 22:06 UTC · @elonmusk
+
+> It’s been a long road to get Starship to Florida, but it’s finally game time!!! Starship operations are coming to Florida, with the first Super Heavy booster headed to the Space Coast → https://spacex.com/updates#starship-to-florida
+
+🔗 [View original post](https://x.com/TurkeyBeaver/status/2130061523469160505)
 
 ---
 
@@ -11,6 +27,14 @@
 > 😂 If you hate Elon or America, better be sure to leave before any more of the unfathomable benefits befall you.
 
 🔗 [View original post](https://x.com/jgebbia/status/2130055938908520621)
+
+---
+
+### 🕐 20:00 UTC · @elonmusk
+
+> (1/2) The first episode of our two-part documentary series “The Merge” premieres this Wednesday. Created in collaboration with @corememory and presented by @figma, the series follows the first patients to receive brain implants made by Neuralink, a company changing the relationship between flesh and machine. Media
+
+🔗 [View original post](https://x.com/LIFE/status/2130029633517338686)
 
 ---
 
