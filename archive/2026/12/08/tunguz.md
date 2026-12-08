@@ -2,7 +2,23 @@
 
 ## 📅 December 08, 2026
 
-> 19 post(s) archived.
+> 21 post(s) archived.
+
+---
+
+### 🕐 18:33 UTC · @tunguz
+
+> vagueposting is back on the menu boys. Someone said &quot;big&quot; on slack, and I agree
+
+🔗 [View original post](https://x.com/tunguz/status/2130370274038280494)
+
+---
+
+### 🕐 18:32 UTC · @tunguz
+
+> Plot thickens. 🆕 @billgates has started following @DarioAmodei $MSFT $ANT
+
+🔗 [View original post](https://x.com/tunguz/status/2130369926175285621)
 
 ---
 

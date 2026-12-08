@@ -2,7 +2,23 @@
 
 ## 📅 December 08, 2026
 
-> 8 post(s) archived.
+> 10 post(s) archived.
+
+---
+
+### 🕐 18:57 UTC · @omarsar0
+
+> Agents need oversight that runs while they act, outside the model. @whitecircle builds supervision models that check every message and tool call against a company&apos;s own rules as the agent runs. Lovable already uses it to supervise its agent. Congrats to them on their $60M Series A! Excited to announce that White Circle has raised a $60M Series A at a $500M valuation, led by DST Global Partners. We&apos;re an independent AI alignment lab building a family of real-time supervision models that steer AI in both training and production. Our team of 35 works across P…
+
+🔗 [View original post](https://x.com/omarsar0/status/2130376195812343966)
+
+---
+
+### 🕐 18:30 UTC · @omarsar0
+
+> Data remains the workhorse of robot learning. @MeckaAI expects general-purpose robot models within 12 months. The same model would fold laundry at home and run experiments in a science lab. Mecka runs that as a loop. Evals find where a model fails, then teleoperation, tactile, simulation data, and RL environments target those failures. Today @MeckaAI announces our $126M Series C at a $1.4B valuation led by @lightspeedvp, with @CapitalG We continue to accelerate towards a future of abundant general purpose robotics and it seems closer than ever
+
+🔗 [View original post](https://x.com/omarsar0/status/2130369350129373202)
 
 ---
 

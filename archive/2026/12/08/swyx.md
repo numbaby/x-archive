@@ -2,7 +2,15 @@
 
 ## 📅 December 08, 2026
 
-> 6 post(s) archived.
+> 7 post(s) archived.
+
+---
+
+### 🕐 16:59 UTC · @swyx
+
+> notable bench i wasnt aware of https://x.com/alexgdimakis/status/2128631039019057620?a=8wOa9XMTqDME3fQ0RCs&amp;s=46 We are excited to announce SlackBench, a new benchmark for agents solving collaborative projects across Slack, Github and Google Docs and will be presented in Neurips next week. Our benchmark involves 140 tasks on a complex environment with real users using real systems. Agents …
+
+🔗 [View original post](https://x.com/swyx/status/2130346482004091366)
 
 ---
 

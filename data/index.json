@@ -178041,6 +178041,13 @@
       }
     ]
   },
+  "2130346482004091366": {
+    "account": "swyx",
+    "date": "2026-12-08",
+    "file": "data/posts/2026/12/2026-12-08.jsonl",
+    "fingerprint": "412f1ac56da0564032606d87917afd64b38d15547eebc642d65efc4c81a12cd6",
+    "media": []
+  },
   "2130346711348637795": {
     "account": "AiEvolutio58513",
     "date": "2026-12-08",
@@ -178051,6 +178058,19 @@
         "local_path": "assets/images/2026/12/08/2130346711348637795-1.jpg",
         "sha256": "228d22ed1547a60add371104f29eb6b61a7bc2d434bb09ba12ef5c220e0ac38d",
         "source_url": "https://pbs.twimg.com/card_img/2130027683014959105/2EuY5ZN1?format=jpg&name=800x419"
+      }
+    ]
+  },
+  "2130349240996237796": {
+    "account": "rasbt",
+    "date": "2026-12-08",
+    "file": "data/posts/2026/12/2026-12-08.jsonl",
+    "fingerprint": "2fda01c45dfecfc91228fb78d876b91970325df53a3f97a069804cd3096c7da9",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/08/2130349240996237796-1.jpg",
+        "sha256": "c52937c5a80531658df84d1ff62a3abf1a7c100833f5e196f5de113bcd1070cf",
+        "source_url": "https://pbs.twimg.com/media/HZCFIONWwAA8g4C.jpg?name=orig"
       }
     ]
   },
@@ -178089,11 +178109,52 @@
     "fingerprint": "881d31fe16581217ffd29d1f43655618919403bd4e59ab18d75bd1100b457348",
     "media": []
   },
+  "2130360637150924981": {
+    "account": "Letstalk246",
+    "date": "2026-12-08",
+    "file": "data/posts/2026/12/2026-12-08.jsonl",
+    "fingerprint": "a77fd50a26805e6f95e33e47239810dbb6ac079abb1b55844dac40eb0c298aa1",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/08/2130360637150924981-1.jpg",
+        "sha256": "d21dd8e92f4e1da322c7d084b6b8355d3ce4eb20cb57ef0e3cc9bcb3a738676f",
+        "source_url": "https://pbs.twimg.com/media/HZCPsz0XEAEVq9N.jpg?name=orig"
+      }
+    ]
+  },
   "2130361604243955921": {
     "account": "omarsar0",
     "date": "2026-12-08",
     "file": "data/posts/2026/12/2026-12-08.jsonl",
     "fingerprint": "ba1741886747185094d56651d56b8751f59d4cb51a5e5cc0c78f17f21e0a1621",
+    "media": []
+  },
+  "2130369350129373202": {
+    "account": "omarsar0",
+    "date": "2026-12-08",
+    "file": "data/posts/2026/12/2026-12-08.jsonl",
+    "fingerprint": "e501302c1fd2b8200e4ccee88fa5dca484ac11d9df3dcd06808d016ec7a40fc0",
+    "media": []
+  },
+  "2130369926175285621": {
+    "account": "tunguz",
+    "date": "2026-12-08",
+    "file": "data/posts/2026/12/2026-12-08.jsonl",
+    "fingerprint": "a3192249651666d8b0cbbd32f7791db26ff267758357b1abc504b1ce23fbc510",
+    "media": []
+  },
+  "2130370274038280494": {
+    "account": "tunguz",
+    "date": "2026-12-08",
+    "file": "data/posts/2026/12/2026-12-08.jsonl",
+    "fingerprint": "245465a6fdb7a9ab05b5b8984c53138990e75308ecb164b7129b7b99f7d3e9be",
+    "media": []
+  },
+  "2130376195812343966": {
+    "account": "omarsar0",
+    "date": "2026-12-08",
+    "file": "data/posts/2026/12/2026-12-08.jsonl",
+    "fingerprint": "48e90cad760d2e8c8fbb099ef01a0e42f4292826370b235cb3696cf23879da17",
     "media": []
   }
 }
