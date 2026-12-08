@@ -2,7 +2,31 @@
 
 ## 📅 December 08, 2026
 
-> 16 post(s) archived.
+> 19 post(s) archived.
+
+---
+
+### 🕐 17:37 UTC · @tunguz
+
+> This is nuts! Shipping continues at Google. It’s crazy…Nano Banana 3 can split any image into editable layers. Try it out in Antigravity today.
+
+🔗 [View original post](https://x.com/tunguz/status/2130356042072731946)
+
+---
+
+### 🕐 17:30 UTC · @tunguz
+
+> if true big
+
+🔗 [View original post](https://x.com/tunguz/status/2130354287876182498)
+
+---
+
+### 🕐 17:29 UTC · @tunguz
+
+> SVGs is all you need. say hello to nano banana 3 🍌 finally with support for transparent backgrounds, SVGs, and more! (great for making game sprites!)
+
+🔗 [View original post](https://x.com/tunguz/status/2130354074893832402)
 
 ---
 

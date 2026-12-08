@@ -2,7 +2,15 @@
 
 ## 📅 December 08, 2026
 
-> 3 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 17:47 UTC · @dair_ai
+
+> I gave an AI model 3Blue1Brown clips and asked it to learn the style. I was surprised by the results. I tested whether the model could learn styles and use them to generate personal animated explainers on any AI topic. Polished technical animation is slow to make by hand. A model that can learn a visual style by watching can then write and render new videos on its own. That makes explainers far cheaper for anyone who teaches technical ideas. I ran this workflow with Step 5 from @StepFun_ai inside the Pi harness. Step 5 watched the video along with its narration. From that, it wrote its own style guide. It described how color carries meaning, how text and math appear on screen, and how objects move and transform. It also rewatched specific moments to study the motion and wrote down ten animation techniques. Then it built this RAG explainer end to end. It wrote the script and generated the narration with ElevenLabs. The animation code is Manim with LaTeX for the math, and every scene is timed to the voice. It also reviews its own work. Step 5 sends each render back through its video input, critiques it like a viewer, and fixes what it finds. Two rounds of this caught colliding labels, leftover objects, and crossing lines. The setup is small. Pi is the harness, and Step 5 runs at high reasoning. The tools are Manim, LaTeX, ffmpeg, and ElevenLabs. The build took about 22 minutes of autonomous work and 103 agent turns. It cost $1.51 in API usage. A few things I learned along the way. Chunking decides what the model sees. Long clips turn into a handful of stills. Short clips let it follow the motion. Long sessions stay cheap. Most of the input is cached context at $0.10 per million tokens, which keeps a 100-turn build under two dollars. This is exciting because I do see myself generating many of these visual explainers for myself. To be clear, the whole workflow (from learning the style to the animation) can be improved with more effort. There is a lot to squeeze from this model. A human review still helps. I spotted a corner label that clashed with the scene titles and removed it. Again, it helps to iterate back and forth with the model to improve the little things. This is one of the most fun experiments I have run in a while. Next, I want to turn new research papers into explainers with the same pipeline. Media
+
+🔗 [View original post](https://x.com/omarsar0/status/2130358570642444510)
 
 ---
 

@@ -2,7 +2,25 @@
 
 ## 📅 December 08, 2026
 
-> 4 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 16:13 UTC · @_akhaliq
+
+> We are living in a bizarre reality: frontier models can prove the Riemann Hypothesis, but most companies can’t even trust an AI agent to do their accounting or run payroll. The gap is continual learning. Humans are lifelong and versatile learners. We can quickly specialize and grow expertise in any job over time. This is perhaps the most consequential gap left between human and machine intelligence, and a major reason why agents have spread so little beyond coding. That gap is closing now. Introducing Symbolic World Models (SWMs), empowering any agent to learn the way people do. Agents recursively build a symbolic model of the job and the environment while doing a job. The growing SWM then turns the agents from smart novices to experienced experts: efficient, cost-effective, and reliable. &gt; Same level of sample efficiency as human learning (orders of magnitude better than RL). &gt; Small models (DeepSeek, Qwen-27B) reach frontier performance (Opus 5.5) at 1/90 cost on sophisticated knowledge work. &gt; New SOTA on ApprenticeBench, OSWorld, and more. 1/n Media
+
+🔗 [View original post](https://x.com/ysu_nlp/status/2130335021571702790)
+
+---
+
+### 🕐 16:08 UTC · @_akhaliq
+
+> LoopMax: 9.9x faster decoding for looped Transformers Instead of a separate draft model, the target drafts for itself. A shallow pass of its own backbone proposes whole blocks, and one full-depth pass verifies several at once. Lossless, with 16+ tokens accepted per pass.
+
+![LoopMax: 9.9x faster decoding for looped Transformers Instead of a separate draft model, the target drafts for itself. A shallow pass of its own backbone proposes whole blocks, and one full-depth pass](../../../../assets/images/2026/12/08/2130333764567900315-1.jpg)
+
+🔗 [View original post](https://x.com/HuggingPapers/status/2130333764567900315)
 
 ---
 

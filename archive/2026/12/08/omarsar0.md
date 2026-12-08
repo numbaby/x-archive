@@ -2,7 +2,23 @@
 
 ## 📅 December 08, 2026
 
-> 6 post(s) archived.
+> 8 post(s) archived.
+
+---
+
+### 🕐 17:59 UTC · @omarsar0
+
+> While not perfect, I expect AI models to significantly improve at these tasks. It&apos;s great that the @StepFun_ai model supports video, enabling more interesting end-to-end use cases like this. I&apos;ll keep experimenting with other educational use cases, but let me know if you have questions about the process.
+
+🔗 [View original post](https://x.com/omarsar0/status/2130361604243955921)
+
+---
+
+### 🕐 17:25 UTC · @omarsar0
+
+> Bullish on specialized models. Concept post-trained Inkling 2 Small with RL on ten months of its own Slack to write messages the way a specific teammate would. On held-out questions, it beats every frontier API they tested, at 12x lower cost than the best one. RL also changed how it writes. Restating what readers already know fell from 48% to 16% of messages. Saying what it is unsure of rose from 17% to 32%. We’ve raised $18M led by a16z to build Operator, the first company-aligned agent. I was Ramp’s 20th employee and started Ramp Labs. I saw firsthand how Ramp adopted frontier tools and 100x’d its velocity. My cofounder Phil was on Noam Brown’s team at OpenAI, working on continual…
+
+🔗 [View original post](https://x.com/omarsar0/status/2130353174741729734)
 
 ---
 

@@ -2,7 +2,17 @@
 
 ## 📅 December 08, 2026
 
-> 4 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 17:00 UTC · @AiEvolutio58513
+
+> A $2B valuation in 10 months is pretty wild. Viktor got there with a team of just over 50 people. Now they’re launching Viktor Jobs. As an email marketer, here’s a job I’d want to try: “Get our welcome flow ready for an A/B test by Friday. Keep the offer the same, and get my approval before anything goes live.” With Jobs, you give Viktor an outcome, a deadline, and boundaries. He works through it in your tools and comes back when he needs approval or the job is done. A welcome flow update can sit on the to-do list for months while the team keeps up with campaigns. I’d want to approve what goes live without having to manage every step. Start your first job with @viktor_com https://ref.viktor.com/cdimond-x-7 Ten months ago we launched Viktor. It was just an experiment. Today we’re announcing our $100M Series B at $2B, led by DST Global. We’re also launching Viktor Jobs - our attempt to make companies more autonomous. Jobs represent the high-level outcomes your company wants to achie…
+
+![A $2B valuation in 10 months is pretty wild. Viktor got there with a team of just over 50 people. Now they’re launching Viktor Jobs. As an email marketer, here’s a job I’d want to try: “Get our welcom](../../../../assets/images/2026/12/08/2130346711348637795-1.jpg)
+
+🔗 [View original post](https://x.com/ecomchasedimond/status/2130346711348637795)
 
 ---
 
