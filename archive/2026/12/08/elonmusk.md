@@ -2,7 +2,17 @@
 
 ## 📅 December 08, 2026
 
-> 22 post(s) archived.
+> 24 post(s) archived.
+
+---
+
+### 🕐 06:22 UTC · @elonmusk
+
+> From a Swedish study: 1% of the population is responsible for over 60% of violent crime. The Bottom 1% are the problem. Stop them and you stop crime.
+
+![From a Swedish study: 1% of the population is responsible for over 60% of violent crime. The Bottom 1% are the problem. Stop them and you stop crime.](../../../../assets/images/2026/12/08/2130186208034820447-1.jpg)
+
+🔗 [View original post](https://x.com/TheRabbitHole/status/2130186208034820447)
 
 ---
 
@@ -122,6 +132,14 @@
 > I honestly love the people that closely track every change we make to 𝕏. It’s like a collaborative changelog with our power users.
 
 🔗 [View original post](https://x.com/benjitaylor/status/2130123400337330598)
+
+---
+
+### 🕐 01:26 UTC · @elonmusk
+
+> Elon Musk has helped more people in need than most governments. Starting with Starlink: • Donated Starlink to remote schools in Kenya, connecting 32,000+ students and about 1,000 teachers. Many of these schools had fast internet for the first time ever • Hundreds of Starlink kits donated to public schools in the Bahamas, one for every public school, reaching 40,000 students • Hundreds of Starlink systems for children&apos;s homes across Africa and Latin America, with hardware, installation and service all free, to help reunite kids with their families • Starlink kits donated to Africa CDC to fight Ebola in eastern Congo • Free Starlink terminals for Tonga after the 2022 volcano and tsunami cut the islands off from the world • Thousands of Starlink terminals donated to Ukraine in 2022, including hundreds for hospitals, with SpaceX covering the service • Hundreds of Starlink units sent free to evacuation shelters after Japan&apos;s Noto earthquake in 2024, so survivors could reach family • A thousand terminals donated to rescuers after the 2024 floods in southern Brazil, plus free service for the whole region • Hurricanes Ian, Helene and Milton: donated units and free service across Florida and the Southeast, with more than 10,000 kits sent in • Los Angeles wildfires in 2025: thousands of free kits for first responders and families, plus free satellite texting so people could reach each other and call 911 • Texas floods in 2025: Starlink Minis for search and rescue teams and free service for thousands of families • Hurricane Melissa in 2025: nearly 1,000 donated kits for Jamaica&apos;s government and relief groups, plus free service for 21,000 households in Jamaica and the Bahamas • Free Starlink service after wildfires in Canada, floods in Argentina, Indonesia, Sri Lanka and Florida, and earthquakes in Venezuela and Panama These are just a few examples from Starlink alone. There are hundreds more across his other companies, including Tesla and SpaceX. Tesla • Free Supercharging for families fleeing hurricanes, plus extra battery range unlocked over the air so Floridians could escape Hurricane Irma • Solar panels and batteries donated to Hospital del Niño, a children&apos;s hospital in Puerto Rico, after Hurricane Maria knocked out its power. Elon also gave $250,000 of his own money for Puerto Rico relief • Solar and Powerwall systems donated to field clinics in the Bahamas after Hurricane Dorian • Solar panels and Powerwall batteries donated to clinics in Irpin and Borodyanka, Ukraine, in 2022 • SolarCity, which became part of Tesla, gave solar panels, batteries and lighting to more than 500 schools in Africa and Central America in 2014 Musk Foundation • $55 million to St. Jude Children&apos;s Research Hospital • $12.5 million to Khan Academy, which offers free lessons to kids anywhere • $5 million to UNICEF USA for education of students in need • $945,000 to DonorsChoose, funding 1,364 classroom projects at 805 schools • $3.6 million to GiveDirectly for families living in poverty • $2 million for Texas winter storm relief, split between Feeding Texas and the Austin Disaster Relief Network • Nearly $1.8 million to World Central Kitchen for refugees in and around Ukraine • $1 million to Doctors Without Borders for humanitarian aid • $5 million to Austin Habitat for Humanity for affordable housing • Millions for hurricane victims and disaster relief, including $2.4 million to rebuild homes after Hurricane Helene • Millions more for food banks and disaster meals through Feeding America, Mercy Chefs and Operation BBQ Relief • About $900,000 for Flint, Michigan: water filters in every school and laptops for students • Over $700,000 to Good Neighbor Settlement House in Brownsville for social services for people in need • $30 million for South Texas: $20 million for Cameron County schools and $10 million for downtown Brownsville And now Elon and SpaceX are giving every child in America two SpaceX shares, one from the company and one from Elon personally. This is just the tip of the iceberg of what Elon has done for humanity.
+
+🔗 [View original post](https://x.com/cb_doge/status/2130111841271755241)
 
 ---
 

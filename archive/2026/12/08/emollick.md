@@ -2,7 +2,31 @@
 
 ## 📅 December 08, 2026
 
-> 2 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 07:20 UTC · @emollick
+
+> I remember it like it was yesterday. Hey, remember when the past 6 months in math were the equivalent of merely 25 years of progress?
+
+🔗 [View original post](https://x.com/emollick/status/2130200891039064354)
+
+---
+
+### 🕐 07:06 UTC · @emollick
+
+> If you haven&apos;t been watching: since the Riemann Hypothesis proof last month, math has seen a new breakthrough almost daily, capped today by an announcement that, if it holds, settles many of number theory&apos;s biggest open problems Math has formal verification which makes it easier
+
+🔗 [View original post](https://x.com/emollick/status/2130197282658422947)
+
+---
+
+### 🕐 07:00 UTC · @emollick
+
+> What is happening in math is certainly a von Neumann Singularity (accelerating change that breaks old human ways of working) &amp; seems to be a Vingean Singularity too (work that passes beyond human comprehension: proofs we can verify but not understand) What fields are next? When?
+
+🔗 [View original post](https://x.com/emollick/status/2130195896524836962)
 
 ---
 
