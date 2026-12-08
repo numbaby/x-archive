@@ -2,7 +2,39 @@
 
 ## 📅 December 08, 2026
 
-> 12 post(s) archived.
+> 22 post(s) archived.
+
+---
+
+### 🕐 06:20 UTC · @elonmusk
+
+> The future will have universal epic income Elon Musk on what would actually happen if he tried to liquidate his shares, and why robots and superintelligence will make the wealth tax debate irrelevant within 5 to 10 years: &quot;In theory, I could do that, yeah. But people would probably be a little puzzled as to why I&apos;m doing…
+
+🔗 [View original post](https://x.com/elonmusk/status/2130185696350761430)
+
+---
+
+### 🕐 06:01 UTC · @elonmusk
+
+> They are hiding a crime scene USAID: &quot;We&apos;re just an aid organization, like an international meals on wheels&quot; Also USAID: &quot;We require a level of secrecy like that given to CIA agents who carry out secret missions abroad&quot;
+
+🔗 [View original post](https://x.com/elonmusk/status/2130180854974730433)
+
+---
+
+### 🕐 05:51 UTC · @elonmusk
+
+> Exactly THIS IS A BRAZEN LIE. Here are the mortality rates for African children under 5 going back to the 1950s. The rate was essentially unchanged since the 2010s: Roughly 70–100 deaths per 1,000 children. These rates have CONTINUED TO DECLINE in 2026: Estimated to be 64 per 1,000 live…
+
+🔗 [View original post](https://x.com/elonmusk/status/2130178425235116345)
+
+---
+
+### 🕐 05:19 UTC · @elonmusk
+
+> 🚨MLGW PRESIDENT DOUG MCGOWEN: SpaceXSI&apos;s Colossus 2 barely uses any water, Colossus 1 uses less than 1% of Memphis&apos;s supply, and SpaceXSI joined the city to build a recycling plant that will take 10 million gallons a day less out of the aquifer “The good news for us is… Colossus 2… is using closed loop cooling. So, it does not use a significant amount of water at this time. Colossus 1… uses about 800,000 gallons of water per day… MLGW produces and gives to all of its customers more than 100 million gallons of water per day. So, it&apos;s less than 1% of the overall water that we are using. The Tennessee Valley Authority… plant that is right across the street, uses between four and 7 million gallons of water per day… We were fortunate when SpaceXAI came… They saw the wisdom of that. They saw how much that can benefit us… So that&apos;s 10 million gallons of less water we&apos;re taking out of the aquifer.” Media
+
+🔗 [View original post](https://x.com/cb_doge/status/2130170321210872023)
 
 ---
 
@@ -30,6 +62,44 @@
 
 ---
 
+### 🕐 04:20 UTC · @elonmusk
+
+> Yes. True to life. how unpleasant
+
+![Yes. True to life. how unpleasant](../../../../assets/images/2026/12/08/2130155651716268457-1.jpg)
+
+🔗 [View original post](https://x.com/gailalfaratx/status/2130155651716268457)
+
+---
+
+### 🕐 04:16 UTC · @elonmusk
+
+> SpaceX funds over $7 million in bonuses for Louisiana teachers and school staff. Vermilion Parish is set to give every school district employee a one-time bonus equal to 12% of their base salary. The board hopes to pay staff on Dec. 18, giving families a boost before Christmas.
+
+![SpaceX funds over $7 million in bonuses for Louisiana teachers and school staff. Vermilion Parish is set to give every school district employee a one-time bonus equal to 12% of their base salary. The ](../../../../assets/images/2026/12/08/2130154587026063439-1.jpg)
+
+🔗 [View original post](https://x.com/cb_doge/status/2130154587026063439)
+
+---
+
+### 🕐 03:52 UTC · @elonmusk
+
+> @Sparkpoodle1 Universal suffrage was a mistake, we don&apos;t let children vote but we let adults who think like children vote The founding fathers and nearly all Western philosophy comes to this conclusion Being ruled by the lowest common denominator of peasant morality will destroy the country
+
+🔗 [View original post](https://x.com/Asmongold/status/2130148438624907754)
+
+---
+
+### 🕐 03:45 UTC · @elonmusk
+
+> Reid Hoffman is excited about Pete Buttigieg. As Transportation Secretary, he implemented an FAA policy that focused on hiring people with ‘severe intellectual’ and ‘psychiatric’ disabilities. Reid Hoffman proactively name-drops Pete Buttigieg when asked who in AI + politics he is &quot;excited about&quot;
+
+![Reid Hoffman is excited about Pete Buttigieg. As Transportation Secretary, he implemented an FAA policy that focused on hiring people with ‘severe intellectual’ and ‘psychiatric’ disabilities. Reid Ho](../../../../assets/images/2026/12/08/2130146772211384467-1.jpg)
+
+🔗 [View original post](https://x.com/KatieMiller/status/2130146772211384467)
+
+---
+
 ### 🕐 03:30 UTC · @elonmusk
 
 > 人が目で追えない範囲も、8つのカメラとAIによる強力な処理能力で高い安全性を実現します。 テスラのFSD (Supervised) v15はここまで進化しました。 Tesla Reality View - 走行状況をリアルタイムで可視化する機能を追加。 カメラから得た情報をAIが瞬時に判断しています。標識、動物、路上の障害物、道路の穴、水たまりも高度に認知し、より安全な走行を実現しています。 Safety - 安全上重要な状況への対応が25倍向上しています。 安全への思想は、いま日本で走るテスラにも。 テクノロジーに裏打ちされた高い安全性を、テスラストアで体験できます。 https://www.tesla.com/ja_JP/drive?utm_source=x ※FSD (Supervised) は米国を含む一部の国、地域でのみ展開中です。 Media
@@ -44,6 +114,14 @@
 ![](../../../../assets/images/2026/12/08/2130124231065448854-1.jpg)
 
 🔗 [View original post](https://x.com/GadSaad/status/2130124231065448854)
+
+---
+
+### 🕐 02:12 UTC · @elonmusk
+
+> I honestly love the people that closely track every change we make to 𝕏. It’s like a collaborative changelog with our power users.
+
+🔗 [View original post](https://x.com/benjitaylor/status/2130123400337330598)
 
 ---
 
@@ -100,5 +178,13 @@
 > I’m seeing a lot of people outside the Tesla bubble experiencing Robotaxi and FSD (Supervised) for the first time. Never seen anything like this before in 8 years of covering Tesla. Autonomy is going mainstream. Media
 
 🔗 [View original post](https://x.com/wholemars/status/2130093478873043387)
+
+---
+
+### 🕐 00:02 UTC · @elonmusk
+
+> It’s just weird to want to hide the files of an entirely benevolent organization that existed merely to provide HIV medication and food and medical care for children. I mean that’s what I keep reading. A federal judge has temporarily blocked the administration from releasing any more of the so-called “USAID Files,” citing the risk of immediate and irreparable harm to those named in the documents. Thank you to @DDFund_, @afsatweets , and the Jacobson Law Group for leading this …
+
+🔗 [View original post](https://x.com/FischerKing64/status/2130090527110672418)
 
 ---

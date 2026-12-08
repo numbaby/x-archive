@@ -2,7 +2,25 @@
 
 ## 📅 December 08, 2026
 
-> 1 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 04:46 UTC · @swyx
+
+> basically how @ScottWu46 recruits avengers Media Scott Wu, CEO of $78B Cognition, on how to hire people who&apos;ve already told you no
+
+🔗 [View original post](https://x.com/swyx/status/2130162035245937082)
+
+---
+
+### 🕐 04:09 UTC · @swyx
+
+> To be clear the takeaway here is not to be anti-ai. We all work with it every day and demonstrated tasteful ai usage is also a strong positive signal to convey. Since we all work with it every day, however, all hiring institutions have a little pangram in their head that knows when you&apos;re trying to bs, so stop trying to. The last thing anyone wants is some Claude meat wrapper to give me even more unverified work to wrangle, which is the real bottleneck of the day. When your application/blog/codebase/paper is getting such little time in the institution&apos;s initial quality filter, you better comb that over and verify it actually makes sense and is interesting + to the point. This is vague advice so let me give some heuristics. The first is to follow your genuine interest in some topic, get totally up to speed on it, then share your unique take on either the learning process (evergreen from @swyx: Learn In Public https://swyx.io/learn-in-public) or on something you did to help the topic, or both in succession. This is especially useful for positions like ai research bc you&apos;re demonstrating lit review and some research. You stand out here via novelty (new or underexplored topics, or a new take on an existing topic). Don&apos;t write some rehash blog on &quot;understanding the attention mechanism&quot; with obviously zero-shot Claude animations I can get that anywhere. But you can absolutely share novel things about something as explored as attention by digging deep and following your curiosity and unique perspective. The reader can tell when you actually deeply understand the topic yourself, because you&apos;ll know what to include and how to convey it. Other heuristics for how to know if you&apos;re on the right track are to focus on the substance of progress instead of the appearance, including to yourself. It should feel mentally perspiratory, otherwise it&apos;s too easy to be worth doing or too hard to really engage/grok.
+
+![To be clear the takeaway here is not to be anti-ai. We all work with it every day and demonstrated tasteful ai usage is also a strong positive signal to convey. Since we all work with it every day, ho](../../../../assets/images/2026/12/08/2130152695701155951-1.jpg)
+
+🔗 [View original post](https://x.com/QuentinAnthon15/status/2130152695701155951)
 
 ---
 

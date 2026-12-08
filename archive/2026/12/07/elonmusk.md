@@ -2,7 +2,7 @@
 
 ## 📅 December 07, 2026
 
-> 73 post(s) archived.
+> 76 post(s) archived.
 
 ---
 
@@ -98,6 +98,22 @@
 
 ---
 
+### 🕐 19:17 UTC · @elonmusk
+
+> Grok Build agents are now multiplayer by default. Tag @Build in Slack, Microsoft Teams, Linear, Jira, or GitHub, and teammates can steer the same agent while it works. It replies right away, posts live progress, and asks the right person for permission in the thread. Media
+
+🔗 [View original post](https://x.com/build/status/2130018821020987417)
+
+---
+
+### 🕐 19:15 UTC · @elonmusk
+
+> @paulg Take this lesson yourself, buddy
+
+🔗 [View original post](https://x.com/elonmusk/status/2130018257704739131)
+
+---
+
 ### 🕐 19:11 UTC · @elonmusk
 
 > Robotaxi Miami Serving more of Miami 🌴
@@ -111,6 +127,16 @@
 > 18-year-old Amar Lampkins has surrendered to police after disturbing footage surfaced appearing to show him repeatedly punching and kicking a woman before forcing her into a vehicle. Lampkins now faces four criminal charges, including aggravated battery and kidnapping, and is being held without bond. Absolutely disgusting behavior. Hopefully, the victim receives the justice she deserves. https://x.com/libsoftiktok/status/2129973523934318709/video/1?a=8lod5163Uf17zOp1KOQ&amp;s=46 Media
 
 🔗 [View original post](https://x.com/ClownWorld/status/2130010386317656398)
+
+---
+
+### 🕐 18:37 UTC · @elonmusk
+
+> the vast majority of violent crimes are committed by a very small portion of the population. when you stop those people, crime drops immediately. El Salvador realized this and is literally safer than France now (and a good amount safer than the US) Yes
+
+![the vast majority of violent crimes are committed by a very small portion of the population. when you stop those people, crime drops immediately. El Salvador realized this and is literally safer than ](../../../../assets/images/2026/12/07/2130008756935406040-1.jpg)
+
+🔗 [View original post](https://x.com/ArthurMacwaters/status/2130008756935406040)
 
 ---
 
