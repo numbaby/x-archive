@@ -2,7 +2,31 @@
 
 ## 📅 December 08, 2026
 
-> 11 post(s) archived.
+> 14 post(s) archived.
+
+---
+
+### 🕐 14:01 UTC · @tunguz
+
+> Astonishing. This is a remarkable case of blatant fraud passing peer review at the AER. The story of how it was caught is equally amazing. The smoking gun? The shape of quotation marks. Here&apos;s the story: In 2019, Michela Giorcelli (UCLA) published a paper in the AER studying the effects of a…
+
+🔗 [View original post](https://x.com/tunguz/status/2130301628477575264)
+
+---
+
+### 🕐 13:58 UTC · @tunguz
+
+> Using Python to find vulnerabilities in your codebase. Media
+
+🔗 [View original post](https://x.com/tunguz/status/2130300866292850971)
+
+---
+
+### 🕐 13:49 UTC · @tunguz
+
+> All those old wives tales might have been correct after all. BRB, gonna close all of my doors to prevent promaja. Chicken soup slows the white blood cells that contribute to cold congestion in vitro. Grandma was right.
+
+🔗 [View original post](https://x.com/tunguz/status/2130298809658073127)
 
 ---
 

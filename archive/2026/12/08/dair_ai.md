@@ -2,7 +2,25 @@
 
 ## 📅 December 08, 2026
 
-> 1 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 15:40 UTC · @dair_ai
+
+> Recommended read. Super exciting work with big implications for scientific discovery. It&apos;s another example of why I believe verification is AI&apos;s next frontier. The use of Lean here is fascinating. Advanced AI can combine known physical laws into new mechanisms, and every combination is formally checked for mathematical soundness. We&apos;re seeing the same trend in math and software engineering. A new age of AI-powered scientific discovery is among us. Anyone can generate ideas cheaply, but which ones can you trust? That&apos;s where verification comes in. Pay extra attention to this space. A new research breakthrough in my lab at MIT: we built an AI that turns scientific discovery into a LEGO game. It brings the transition from open-ended AI reasoning to formal, Lean-checked mathematical reasoning into the physical sciences and engineering, opening up a new scalin…
+
+🔗 [View original post](https://x.com/omarsar0/status/2130326590886211966)
+
+---
+
+### 🕐 14:52 UTC · @dair_ai
+
+> Brilliant paper from Sakana AI. They get coding agents to write physics simulators from data. Machine learning can fit physical measurements, but the result is usually a network that predicts without explaining anything. AutoSim searches for complete simulation programs instead. Coding agents write a program, run it, compare it with measurements, and revise it. The authors call this programmatic regression. Among the learned methods they compared, AutoSim had the lowest median prediction error on 9 of 20 physical datasets. A manual audit of three generated solvers identified the physical terms and numerical schemes each one implements. So a scientist can read, edit, and version the result like hand-written simulation code. In interviews, 13 scientists said they would trust such models only after checking physical plausibility, tracking versions, and testing on independent data. Paper: https://arxiv.org/abs/2612.11280 Chat with Paper: https://academy.dair.ai/papers/programmatic-discovery-of-physical-dynamics-2612.11280
+
+![Brilliant paper from Sakana AI. They get coding agents to write physics simulators from data. Machine learning can fit physical measurements, but the result is usually a network that predicts without ](../../../../assets/images/2026/12/08/2130314464327295462-1.jpg)
+
+🔗 [View original post](https://x.com/omarsar0/status/2130314464327295462)
 
 ---
 

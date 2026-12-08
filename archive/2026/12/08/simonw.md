@@ -2,7 +2,15 @@
 
 ## 📅 December 08, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 14:01 UTC · @simonw
+
+> Introducing the first wave of keynote speakers for AGNTCon + MCPCon North America 🔥 🔶️ David Soria Parra @dsp_ 🔵 Ethan Mollick @emollick 🔶️ Jesse Vincent @obra 🔵 Harrison Chase @hwchase17 🔶️ Lin Sun @linsun_unc 🔵 Louis Vichy @louis_g_v 🔶️ Simon Willison @simonw April 28-29, 2027 · San Francisco https://events.linuxfoundation.org/agntcon-mcpcon-north-america/ Media
+
+🔗 [View original post](https://x.com/AgenticAIFdn/status/2130301622383448375)
 
 ---
 

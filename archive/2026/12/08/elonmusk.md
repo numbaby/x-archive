@@ -2,7 +2,25 @@
 
 ## 📅 December 08, 2026
 
-> 24 post(s) archived.
+> 26 post(s) archived.
+
+---
+
+### 🕐 13:49 UTC · @elonmusk
+
+> I will be filing a FOIA within the hour demanding release of all documents already slated for release by USAID. BREAKING: Trump&apos;s USAID document dump gratuitously smears innocent people in the US &amp; globally It violates federal law &amp; we just secured a TRO We @DDFund_ are proud to bring the case w/ Jacobson Law Group AFSA, AFGE Local 1534 &amp; more👇
+
+🔗 [View original post](https://x.com/mtaibbi/status/2130298690917310484)
+
+---
+
+### 🕐 13:35 UTC · @elonmusk
+
+> Renee DiResta seems super upset at the new document release. Is that because we learn State Dept personnel were concerned she participated in &quot;dsinfo campaign in Alabama&quot; during an election? Renee, you adding this to your book? Next post: Renee&apos;s involvement in Alabama election
+
+![Renee DiResta seems super upset at the new document release. Is that because we learn State Dept personnel were concerned she participated in &quot;dsinfo campaign in Alabama&quot; during an election?](../../../../assets/images/2026/12/08/2130295207505641558-1.jpg)
+
+🔗 [View original post](https://x.com/thackerpd/status/2130295207505641558)
 
 ---
 
