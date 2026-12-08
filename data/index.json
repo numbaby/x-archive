@@ -177809,5 +177809,18 @@
     "file": "data/posts/2026/12/2026-12-08.jsonl",
     "fingerprint": "4e06d74a5776724a40d9d1604a86de2ecc413ce66f3af8922ecbbb77fb2adeae",
     "media": []
+  },
+  "2130313457052655873": {
+    "account": "dair_ai",
+    "date": "2026-12-08",
+    "file": "data/posts/2026/12/2026-12-08.jsonl",
+    "fingerprint": "21a6cfd5247fd7ff8f67d686892769a6f424a2cc860f52ba0358af3ace7088b5",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/08/2130313457052655873-1.jpg",
+        "sha256": "306afd963703dad59ed8539cc2c54428c5b654bc8b7f00eb04f05ed5fbcb0bf6",
+        "source_url": "https://pbs.twimg.com/media/HZBkzHsaAAAVdg5.jpg?name=orig"
+      }
+    ]
   }
 }
