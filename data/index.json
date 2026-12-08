@@ -177673,5 +177673,18 @@
     "file": "data/posts/2026/12/2026-12-08.jsonl",
     "fingerprint": "91e39247ba6fef80264ac0bc4e9df208ad0c25fe122b4a04ff812c41698416b2",
     "media": []
+  },
+  "2130232928726822912": {
+    "account": "Letstalk246",
+    "date": "2026-12-08",
+    "file": "data/posts/2026/12/2026-12-08.jsonl",
+    "fingerprint": "857d3ac318e2d86dfbd0d62dab7f44afd1af0a0e8d177c6f0f6fc04e94d276e3",
+    "media": [
+      {
+        "local_path": "assets/images/2026/10/06/2107549204079874155-1.jpg",
+        "sha256": "286b963143cdb0a0a4629efb36f8b4c20d16787561d8bb5170cd6e680741451e",
+        "source_url": "https://pbs.twimg.com/media/HZAbjYVWgAAhTSx.jpg?name=orig"
+      }
+    ]
   }
 }
