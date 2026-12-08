@@ -2,7 +2,15 @@
 
 ## 📅 December 08, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 13:02 UTC · @AiEvolutio58513
+
+> Michael Dell was asked if Elon Musk is the most demanding customer he has. His answer: &quot;He&apos;s definitely the most demanding customer there is.&quot; Dell built half the servers in the Colossus 1 AI supercomputer in about six weeks, a record build. Was there a bonus for hitting it? &quot;I don&apos;t know that there was a bonus involved, but they have rewarded us with additional business because we&apos;ve done a great job, and that&apos;s pretty much the pattern.&quot; Interested in AI? Follow @AiEvolutio58513 and never fall behind. I track ChatGPT, Claude, and every tool quietly changing how we work and create, then hand you the tested signals. Media
+
+🔗 [View original post](https://x.com/AiEvolutio58513/status/2130286796802253136)
 
 ---
 

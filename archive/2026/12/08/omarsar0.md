@@ -2,7 +2,23 @@
 
 ## 📅 December 08, 2026
 
-> 2 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 12:45 UTC · @omarsar0
+
+> This really looks like a solid blockbuster scene to me. Higgsfield HappyWan is genuinely very straightforward to prompt. Media Introducing HappyWan, the next gen of AI video. Debuted at #1 on Higgsfield Arena as Black Falcon. &gt; Up to 45 sec and 70 inputs &gt; Context-aware editing with frame continuity &gt; Realistic camera work, physics and CGI &gt; Next-level detail and sharp image Now live on Higgsfield.
+
+🔗 [View original post](https://x.com/axultan/status/2130282653769490548)
+
+---
+
+### 🕐 12:03 UTC · @omarsar0
+
+> This rooster fight took me 5 hours and 73 failed attempts to make with Higgsfield HappyWan Sometimes it gets ridiculously hard to nail it, AI video is not that easy at all. Media Introducing HappyWan, the next gen of AI video. Debuted at #1 on Higgsfield Arena as Black Falcon. &gt; Up to 45 sec and 70 inputs &gt; Context-aware editing with frame continuity &gt; Realistic camera work, physics and CGI &gt; Next-level detail and sharp image Now live on Higgsfield.
+
+🔗 [View original post](https://x.com/adilinthewild/status/2130272031354847465)
 
 ---
 

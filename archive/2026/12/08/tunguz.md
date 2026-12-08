@@ -2,7 +2,65 @@
 
 ## 📅 December 08, 2026
 
-> 4 post(s) archived.
+> 11 post(s) archived.
+
+---
+
+### 🕐 13:48 UTC · @tunguz
+
+> Hear hear. A few notes on &quot;AI Safety&quot; 1. We should be extremely wary of anyone who exits a lab and then immediately starts an AI safety crusade/organization. I am fairly certain at least some of them were fired, either for performance reasons or because the labs downsized their part of the…
+
+🔗 [View original post](https://x.com/tunguz/status/2130298390974190079)
+
+---
+
+### 🕐 13:44 UTC · @tunguz
+
+> New version of SciMetal is out. A few more SciPy algorithms accelerated at ludicrous speeds for your Macs. SciMetal 0.1.2 is live on PyPI. On an M1 Ultra, an exact distance transform on a 2048 × 2048 random mask with 35% foreground took 1.84 ms vs. 256.54 ms in SciPy 1.18.1 (139×). Timings are medians of five warm calls. 1/4
+
+🔗 [View original post](https://x.com/tunguz/status/2130297345287893420)
+
+---
+
+### 🕐 13:32 UTC · @tunguz
+
+> Can’t wait! A new OpenAI model coming in a few hours. Possibly GPT 6.3
+
+🔗 [View original post](https://x.com/tunguz/status/2130294393517256743)
+
+---
+
+### 🕐 13:25 UTC · @tunguz
+
+> It’s number theory. It’s always been the f***ing number theory. it’s always what’s the riemann’s hypothesis of biology and never what’s the cancer of math
+
+🔗 [View original post](https://x.com/tunguz/status/2130292598149369994)
+
+---
+
+### 🕐 12:51 UTC · @tunguz
+
+> Why would that be doing that???
+
+![Why would that be doing that???](../../../../assets/images/2026/12/08/2130284136250187911-1.jpg)
+
+🔗 [View original post](https://x.com/tunguz/status/2130284136250187911)
+
+---
+
+### 🕐 12:49 UTC · @tunguz
+
+> Everything eventually comes to Florida. Starship operations are coming to Florida, with the first Super Heavy booster headed to the Space Coast → https://spacex.com/updates#starship-to-florida
+
+🔗 [View original post](https://x.com/tunguz/status/2130283521667158501)
+
+---
+
+### 🕐 12:25 UTC · @tunguz
+
+> Learned this the hard way. Most tech companies are deeply committed to long-term research provided that it ships by the end of the quarter.
+
+🔗 [View original post](https://x.com/tunguz/status/2130277612240912810)
 
 ---
 
