@@ -2,7 +2,27 @@
 
 ## 📅 December 08, 2026
 
-> 3 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 09:50 UTC · @swyx
+
+> guys anthropic is ddosing math the worst part is it is just two dudes and claude mogging the past century of mathematicians a couple days after grh an anonymous-for-now colleague and i obtained the following heavily heavily using Claude. 1. abc (over number fields, uniform, optimal to first order, Szpiro, …) 2. effective Roth (subspace, …) 3. effective Mordell (Shafarevich, …) 4. Vojta (Bombieri-Lang…
+
+![guys anthropic is ddosing math the worst part is it is just two dudes and claude mogging the past century of mathematicians a couple days after grh an anonymous-for-now colleague and i obtained the fo](../../../../assets/images/2026/12/08/2130238474905346080-1.jpg)
+
+🔗 [View original post](https://x.com/swyx/status/2130238474905346080)
+
+---
+
+### 🕐 09:42 UTC · @swyx
+
+> guys the @latentspacepod catfishing has escalated we are NOT organizers of the neurips drinks event tonight called “Latent Space” idk who these people even are wtf this person is a real former employee that we parted ways with that email domain is not one we use
+
+![guys the @latentspacepod catfishing has escalated we are NOT organizers of the neurips drinks event tonight called “Latent Space” idk who these people even are wtf this person is a real former employe](../../../../assets/images/2026/12/08/2130236546469253209-1.jpg)
+
+🔗 [View original post](https://x.com/swyx/status/2130236546469253209)
 
 ---
 

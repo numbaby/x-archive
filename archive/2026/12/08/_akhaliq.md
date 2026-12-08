@@ -2,7 +2,15 @@
 
 ## 📅 December 08, 2026
 
-> 3 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 08:37 UTC · @_akhaliq
+
+> BLIP-3D Fully Open Recipe and Data for Unified Text-to-3D and Image-to-3D Generation paper: https://huggingface.co/papers/2612.04855 Media
+
+🔗 [View original post](https://x.com/_akhaliq/status/2130220256451084794)
 
 ---
 
