@@ -177200,6 +177200,20 @@
     "fingerprint": "e405fccf6448b574a9512eef47406d5960f94a8488be7602b210e5c455b560fc",
     "media": []
   },
+  "2130093478873043387": {
+    "account": "elonmusk",
+    "date": "2026-12-08",
+    "file": "data/posts/2026/12/2026-12-08.jsonl",
+    "fingerprint": "e406126c89e6ba176c7013ed5447505cbc2b2b75c8726945ada9e0cbaef311b3",
+    "media": []
+  },
+  "2130095375012769924": {
+    "account": "omarsar0",
+    "date": "2026-12-08",
+    "file": "data/posts/2026/12/2026-12-08.jsonl",
+    "fingerprint": "fc60b0f65821b13422682d3d0067972a4a7f2b28d5a3fc753872e95e5be62619",
+    "media": []
+  },
   "2130098783992365216": {
     "account": "elonmusk",
     "date": "2026-12-08",
@@ -177262,5 +177276,45 @@
     "file": "data/posts/2026/12/2026-12-08.jsonl",
     "fingerprint": "3d06ed7b971bccf6219fd4bde92882f1c450e54e32149cf06def623028ceed46",
     "media": []
+  },
+  "2130110501992734882": {
+    "account": "elonmusk",
+    "date": "2026-12-08",
+    "file": "data/posts/2026/12/2026-12-08.jsonl",
+    "fingerprint": "d462f0afc2b56efa7f39aa6fafe872b2e6606434d5db93c8d2e17d999a28f544",
+    "media": []
+  },
+  "2130110790514749931": {
+    "account": "elonmusk",
+    "date": "2026-12-08",
+    "file": "data/posts/2026/12/2026-12-08.jsonl",
+    "fingerprint": "8bc984fa334026bd142ff76db9ecadc63df9dfb148cf63c7e0f02ad535bb2fe7",
+    "media": []
+  },
+  "2130114071387369931": {
+    "account": "simonw",
+    "date": "2026-12-08",
+    "file": "data/posts/2026/12/2026-12-08.jsonl",
+    "fingerprint": "d22b0db2d3eecb73425000b191fa354813730b3ecbde01e32338d586fdba5d94",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/08/2130114071387369931-1.jpg",
+        "sha256": "895ee7dc368d08dad167d882f118db7fa73398dc06b42ff91f89c717ee69e6e6",
+        "source_url": "https://img.youtube.com/vi/Sseapp4W3yk/maxresdefault.jpg"
+      }
+    ]
+  },
+  "2130121168870891751": {
+    "account": "Letstalk246",
+    "date": "2026-12-08",
+    "file": "data/posts/2026/12/2026-12-08.jsonl",
+    "fingerprint": "3e2f997651c3ce643a5ed00659eed1adad0034eec073f4440a90e4619e76d7c7",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/08/2130121168870891751-1.jpg",
+        "sha256": "f454d4152210baeb7e002e09392bb5307df7f3924e6dd10554a0ba5ef7ec0907",
+        "source_url": "https://pbs.twimg.com/media/HY-14lKWwAAoVp8.jpg?name=orig"
+      }
+    ]
   }
 }

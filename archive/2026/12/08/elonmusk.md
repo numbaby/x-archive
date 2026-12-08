@@ -2,7 +2,23 @@
 
 ## 📅 December 08, 2026
 
-> 4 post(s) archived.
+> 7 post(s) archived.
+
+---
+
+### 🕐 01:22 UTC · @elonmusk
+
+> Controlling a robot arm just by thinking What telepathic robot arm control feels like
+
+🔗 [View original post](https://x.com/elonmusk/status/2130110790514749931)
+
+---
+
+### 🕐 01:21 UTC · @elonmusk
+
+> Correct They keep telling you that all they wanted to do was help poor people around the world. If that was true, they wouldn&apos;t care if you saw the USAID files. But since it&apos;s not remotely true, they are on a mission to hide the truth from the people that footed the bill. You.
+
+🔗 [View original post](https://x.com/elonmusk/status/2130110501992734882)
 
 ---
 
@@ -35,5 +51,13 @@
 > A women angry with Asian-Americans for taking to the streets to protest Jacky Liang’s killing decided to take out her anger on an Asian-American nail salon owner Qin Loiang runs Fancy Nails Salon on the Lower East Side in case New Yorkers want to help her Media
 
 🔗 [View original post](https://x.com/visegrad24/status/2130098783992365216)
+
+---
+
+### 🕐 00:13 UTC · @elonmusk
+
+> I’m seeing a lot of people outside the Tesla bubble experiencing Robotaxi and FSD (Supervised) for the first time. Never seen anything like this before in 8 years of covering Tesla. Autonomy is going mainstream. Media
+
+🔗 [View original post](https://x.com/wholemars/status/2130093478873043387)
 
 ---
