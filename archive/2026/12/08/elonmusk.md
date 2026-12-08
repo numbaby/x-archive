@@ -2,7 +2,39 @@
 
 ## 📅 December 08, 2026
 
-> 26 post(s) archived.
+> 33 post(s) archived.
+
+---
+
+### 🕐 16:15 UTC · @elonmusk
+
+> Grok Imagine gains traction BREAKING: Grok Imagine now ranks #1 in BOTH videos generated and requests on Vercel’s AI Gateway leaderboard. Ahead of Seedance 2.5, Google’s Veo 3.1, Wan v3.0 Video and Kling across both video usage rankings.
+
+🔗 [View original post](https://x.com/elonmusk/status/2130335523961233497)
+
+---
+
+### 🕐 16:06 UTC · @elonmusk
+
+> The Tesla Christmas Special software release is a lot of fun
+
+🔗 [View original post](https://x.com/elonmusk/status/2130333190682227171)
+
+---
+
+### 🕐 16:01 UTC · @elonmusk
+
+> I met with Obama in 2015 to request that there be a safety regulatory agency for AI, just like there is for all matters that affect public safety Obama recalls his 2015 meeting with Elon Musk on A.I. Full episode out tomorrow wherever you get your podcasts...
+
+🔗 [View original post](https://x.com/elonmusk/status/2130332001689292905)
+
+---
+
+### 🕐 15:41 UTC · @elonmusk
+
+> Elon Musk says communism is pushed by bitter trust fund kids, and that even Karl Marx’s own dad thought he was “full of sh*t.” MUSK: “Ironically, a lot of the people that complain about wealthy people are themselves wealthy people, especially if they grew up in wealthy households. I think actually it’s relatively rare to find someone who actually grew up poor who complains about wealth.” TIM POOL: “I grew up poor.” MUSK: “Yeah. I mean, Karl Marx was upper middle class income. His dad gave him—he was like a trust fund kid, basically. That’s what Karl Marx was. He never had to get a real job. His dad just gave him money.” “By the way, Karl Marx’s dad was cool. He kept writing these letters to Karl telling him he was basically full of sh*t and just being crazy.” “Basically, communism is pushed by bitter trust fund kids. That’s who pushes communism.” ADDED CONTEXT: Marx’s father, Heinrich, was a lawyer who paid his son’s way through school, and his worried letters still survive. Marx later lived largely off Friedrich Engels, whose family owned a cotton mill. In a December 9, 1837 letter, Heinrich Marx scolded Karl for blowing through nearly 700 Prussian thalers in a single year, when even the richest students spent under 500. Media
+
+🔗 [View original post](https://x.com/VigilantFox/status/2130326990703976561)
 
 ---
 
@@ -24,6 +56,14 @@
 
 ---
 
+### 🕐 11:00 UTC · @elonmusk
+
+> BREAKING NEWS 🚨: Grok Bot can now trace your family tree like a $100 per hour genealogist. One user had it dig through census records and old newspapers and it took his family back six generations to 1823. Tell Grok Bot what you know about your family and use these 7 prompts:
+
+🔗 [View original post](https://x.com/free_ai_guides/status/2130256124364599306)
+
+---
+
 ### 🕐 06:22 UTC · @elonmusk
 
 > From a Swedish study: 1% of the population is responsible for over 60% of violent crime. The Bottom 1% are the problem. Stop them and you stop crime.
@@ -39,6 +79,14 @@
 > The future will have universal epic income Elon Musk on what would actually happen if he tried to liquidate his shares, and why robots and superintelligence will make the wealth tax debate irrelevant within 5 to 10 years: &quot;In theory, I could do that, yeah. But people would probably be a little puzzled as to why I&apos;m doing…
 
 🔗 [View original post](https://x.com/elonmusk/status/2130185696350761430)
+
+---
+
+### 🕐 06:15 UTC · @elonmusk
+
+> USAID: “We’re basically just international Meals on Wheels.”🤗 Also USAID: “We need the same level of secrecy as CIA officers running covert ops.”🤫
+
+🔗 [View original post](https://x.com/TheJadeWarwick/status/2130184451334537671)
 
 ---
 
@@ -125,6 +173,16 @@
 ![Reid Hoffman is excited about Pete Buttigieg. As Transportation Secretary, he implemented an FAA policy that focused on hiring people with ‘severe intellectual’ and ‘psychiatric’ disabilities. Reid Ho](../../../../assets/images/2026/12/08/2130146772211384467-1.jpg)
 
 🔗 [View original post](https://x.com/KatieMiller/status/2130146772211384467)
+
+---
+
+### 🕐 03:32 UTC · @elonmusk
+
+> The excuse in today&apos;s censorship order blocking the USAID Files that &quot;lives are at risk if anyone sees our files&quot; is the exact same excuse USAID used for decades to get away with running secret programs with no Congressional oversight or public disclosure.
+
+![The excuse in today&apos;s censorship order blocking the USAID Files that &quot;lives are at risk if anyone sees our files&quot; is the exact same excuse USAID used for decades to get away with runnin](../../../../assets/images/2026/12/08/2130143484841762944-1.png)
+
+🔗 [View original post](https://x.com/MikeBenzCyber/status/2130143484841762944)
 
 ---
 

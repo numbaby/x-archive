@@ -2,7 +2,23 @@
 
 ## 📅 December 08, 2026
 
-> 5 post(s) archived.
+> 7 post(s) archived.
+
+---
+
+### 🕐 16:28 UTC · @emollick
+
+> Academic paper here: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7797879
+
+🔗 [View original post](https://x.com/emollick/status/2130338632263401581)
+
+---
+
+### 🕐 16:23 UTC · @emollick
+
+> 🚨New paper from our Lab: After six months of work studying scaffolding to allow AI to make games, AIs got good enough that our work wasn&apos;t needed. We are releasing the tools &amp; learning. Our first Pre-Obsoleted Report of promising research lapped by AI : https://gail.wharton.upenn.edu/research-and-insights/pre-obsoleted-report-1/ Media
+
+🔗 [View original post](https://x.com/emollick/status/2130337565706420430)
 
 ---
 

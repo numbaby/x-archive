@@ -2,7 +2,17 @@
 
 ## 📅 December 08, 2026
 
-> 3 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 16:50 UTC · @AiEvolutio58513
+
+> When I evaluate an outbound tool, I want to know how much work is left for my team after it finds the leads. Here&apos;s a prompt I&apos;d give @rottoaiagent: &quot;Find founders of ecommerce software companies that raised a Series A in the last 12 months. Reach out and book introductory calls.&quot; Rotto finds the people, gets their verified contact details, sends emails from your own account, handles replies, and books meetings. You can also review and edit replies yourself before they&apos;re sent. I&apos;d start there. I&apos;d want to see how it handles questions and objections before giving it more control. Ultimately, I&apos;d judge its success by how many qualified meetings it puts on my calendar. http://rotto.com #ad Today we&apos;re launching @rottoaiagent An AI teammate that finds the right people, gets their verified email and mobile, and books calls for you. You say who you want to meet. Rotto does the rest. Reply &quot;Rotto&quot; and I&apos;ll DM you free access 👇
+
+![When I evaluate an outbound tool, I want to know how much work is left for my team after it finds the leads. Here&apos;s a prompt I&apos;d give @rottoaiagent: &quot;Find founders of ecommerce software](../../../../assets/images/2026/12/08/2130344212130570642-1.jpg)
+
+🔗 [View original post](https://x.com/ecomchasedimond/status/2130344212130570642)
 
 ---
 

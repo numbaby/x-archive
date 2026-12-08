@@ -2,7 +2,23 @@
 
 ## 📅 December 08, 2026
 
-> 14 post(s) archived.
+> 16 post(s) archived.
+
+---
+
+### 🕐 16:32 UTC · @tunguz
+
+> World class intelligence in every pocket. i used google gemini neon to write an LLM engine from scratch in C that runs exactly one model on exactly one chip: Qwen4-35B-A3B (+ 20B Engram) on my Galaxy Z Fold 8 NPU, in 6 GB on a 12 GB phone: ~520 tok/s reading, ~22 tok/s writing no llama.cpp, no QNN just bare-metal Hexago…
+
+🔗 [View original post](https://x.com/tunguz/status/2130339632265023549)
+
+---
+
+### 🕐 16:24 UTC · @tunguz
+
+> In God we trust. Everyone else bring verified Lean proofs.
+
+🔗 [View original post](https://x.com/tunguz/status/2130337758468243814)
 
 ---
 

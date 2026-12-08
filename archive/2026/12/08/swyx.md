@@ -2,7 +2,17 @@
 
 ## 📅 December 08, 2026
 
-> 5 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 15:51 UTC · @swyx
+
+> We look at the web time travel offerings of four different companies — @p0, @perplexity_ai, @ExaAILabs, and @epochal — and how their tools can be used in post-training. We also speak to Parallel’s @agarwalipshita, product lead for the newly announced Parallel for Model Labs initiative. https://latent.space/p/time-travel/
+
+![We look at the web time travel offerings of four different companies — @p0, @perplexity_ai, @ExaAILabs, and @epochal — and how their tools can be used in post-training. We also speak to Parallel’s @ag](../../../../assets/images/2026/12/08/2130329382119956651-1.jpg)
+
+🔗 [View original post](https://x.com/latentspacepod/status/2130329382119956651)
 
 ---
 
