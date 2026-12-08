@@ -2,7 +2,23 @@
 
 ## 📅 December 08, 2026
 
-> 21 post(s) archived.
+> 23 post(s) archived.
+
+---
+
+### 🕐 20:48 UTC · @tunguz
+
+> The best one to ever play it. Jensen&apos;s game must be studied...
+
+🔗 [View original post](https://x.com/tunguz/status/2130404240053166201)
+
+---
+
+### 🕐 19:21 UTC · @tunguz
+
+> I had some wine again. AMA
+
+🔗 [View original post](https://x.com/tunguz/status/2130382172536340885)
 
 ---
 

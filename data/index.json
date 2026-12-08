@@ -177613,6 +177613,13 @@
     "fingerprint": "08278c6f06c78c3bce153eea61a27c9b5bfb366dccab005a6004294aece1e6ad",
     "media": []
   },
+  "2130183950341431766": {
+    "account": "simonw",
+    "date": "2026-12-08",
+    "file": "data/posts/2026/12/2026-12-08.jsonl",
+    "fingerprint": "a94bb7fb0acf5276ef6537026fc46954f93ea2a6761bf9d0faa15f5e9df91261",
+    "media": []
+  },
   "2130184451334537671": {
     "account": "elonmusk",
     "date": "2026-12-08",
@@ -178123,6 +178130,19 @@
     "fingerprint": "7e5f2d71c2b5a3ab0085cd2919b404e4d31c3c89cf344cf338ee163c94ac84e8",
     "media": []
   },
+  "2130356132401279194": {
+    "account": "simonw",
+    "date": "2026-12-08",
+    "file": "data/posts/2026/12/2026-12-08.jsonl",
+    "fingerprint": "3513c4954731cb9178e1bfa276cdc00ddd76549acb9a0b4cbf726b38d4e25563",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/08/2130356132401279194-1.jpg",
+        "sha256": "4a887ecfbbcc15a04570535088d5e491d3a315ae2eab39d1a81ed2fb368e7ffc",
+        "source_url": "https://pbs.twimg.com/card_img/2130356011970244609/lFOsmmQk?format=jpg&name=800x419"
+      }
+    ]
+  },
   "2130358570642444510": {
     "account": "dair_ai",
     "date": "2026-12-08",
@@ -178198,6 +178218,26 @@
     "fingerprint": "245465a6fdb7a9ab05b5b8984c53138990e75308ecb164b7129b7b99f7d3e9be",
     "media": []
   },
+  "2130371548532167164": {
+    "account": "demishassabis",
+    "date": "2026-12-08",
+    "file": "data/posts/2026/12/2026-12-08.jsonl",
+    "fingerprint": "cdb15bc6c663b2cd12359a0f627fe30bcd2fd75c87998aab3b52440f7a52cedf",
+    "media": []
+  },
+  "2130371551463874683": {
+    "account": "demishassabis",
+    "date": "2026-12-08",
+    "file": "data/posts/2026/12/2026-12-08.jsonl",
+    "fingerprint": "12e2658cc6ecf2487dae1515c0164d6ee0cc7bc8d95f3599b24c3bf8f34cb1c6",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/08/2130371551463874683-1.jpg",
+        "sha256": "9da8e82736366a18762ca88c4434d55e67885c3ed8a3758661f9fa3270d4004f",
+        "source_url": "https://pbs.twimg.com/card_img/2130347161313263616/NW8eAXyU?format=jpg&name=800x419"
+      }
+    ]
+  },
   "2130372632151523433": {
     "account": "elonmusk",
     "date": "2026-12-08",
@@ -178223,6 +178263,13 @@
     "date": "2026-12-08",
     "file": "data/posts/2026/12/2026-12-08.jsonl",
     "fingerprint": "dacaaf3efb7cba9ac08682b5aa518e4c8ef1a6eb2ccba3118487e3fc5897f42a",
+    "media": []
+  },
+  "2130382172536340885": {
+    "account": "tunguz",
+    "date": "2026-12-08",
+    "file": "data/posts/2026/12/2026-12-08.jsonl",
+    "fingerprint": "23c6948784bfba4006414a0b0676a153fc70868722e6da65bcb810ae964858e4",
     "media": []
   },
   "2130386278852198891": {
@@ -178257,6 +178304,41 @@
     "date": "2026-12-08",
     "file": "data/posts/2026/12/2026-12-08.jsonl",
     "fingerprint": "dc81dbd69a72781951d39c7626f4d0452c1a32e9b7b98b68489ed70f007001d2",
+    "media": []
+  },
+  "2130394278539280779": {
+    "account": "omarsar0",
+    "date": "2026-12-08",
+    "file": "data/posts/2026/12/2026-12-08.jsonl",
+    "fingerprint": "fe1cf26cbf49f82057041c9f18bf46815366a6316b15d56405793d3b619e2eea",
+    "media": []
+  },
+  "2130396474257309968": {
+    "account": "simonw",
+    "date": "2026-12-08",
+    "file": "data/posts/2026/12/2026-12-08.jsonl",
+    "fingerprint": "cc6a8c7de0bb2127d945b400206e955dad7b3747cf16744d6b45dad8b5d2a956",
+    "media": []
+  },
+  "2130399455560253758": {
+    "account": "omarsar0",
+    "date": "2026-12-08",
+    "file": "data/posts/2026/12/2026-12-08.jsonl",
+    "fingerprint": "bea6b3439169f5ec7fc1ea4edcce96efb59d3c675d7c839a69f2350f6db0bf93",
+    "media": []
+  },
+  "2130400891257995589": {
+    "account": "AiEvolutio58513",
+    "date": "2026-12-08",
+    "file": "data/posts/2026/12/2026-12-08.jsonl",
+    "fingerprint": "bb8d7a61520458953ddf43e846d9b18055aef4c29d03d1a5c49b476ebff71548",
+    "media": []
+  },
+  "2130404240053166201": {
+    "account": "tunguz",
+    "date": "2026-12-08",
+    "file": "data/posts/2026/12/2026-12-08.jsonl",
+    "fingerprint": "1ea85c196b7ed39488e507e9868b7a3f3f22e77baa1cca673c1f2bf6a6fba4c1",
     "media": []
   }
 }

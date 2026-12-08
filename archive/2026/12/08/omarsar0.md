@@ -2,7 +2,23 @@
 
 ## 📅 December 08, 2026
 
-> 10 post(s) archived.
+> 12 post(s) archived.
+
+---
+
+### 🕐 20:29 UTC · @omarsar0
+
+> Nano Banana 3 debuts at #1 on the Higgsfield Arena image leaderboard, tied with Seedream 5.5. At launch, the two are neck and neck. - Score: 1067 (±16) - Win rate: 57.4% - +47 points over Nano Banana 2.1 - #1 in Prompt Following, Reference Match and Physics Ranked by blind head-to-head votes. Our prompt engineers are still voting, so rankings may shift. Full breakdown on Higgsfield Arena. Media
+
+🔗 [View original post](https://x.com/higgsfield/status/2130399455560253758)
+
+---
+
+### 🕐 20:09 UTC · @omarsar0
+
+> Train your own drafter, folks. Speculative decoding uses a small drafter model to guess tokens that the big model then checks. Stock drafters are trained on generic data, so they guess worse on your traffic. SpecFoundry trains the drafter on your own workload. The big model&apos;s outputs stay the same, and it runs up to 30% faster than stock drafters on AMD GPUs. Your model&apos;s drafter has never seen your prompts. Now you can train your own. Excited to launch the Foundry series today. - SpecFoundry is up to 30% faster than the FASTEST stock drafters. - DecisionFoundry trains decision models on your traffic, ready to deploy in production in…
+
+🔗 [View original post](https://x.com/omarsar0/status/2130394278539280779)
 
 ---
 
