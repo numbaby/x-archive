@@ -2,7 +2,27 @@
 
 ## 📅 December 08, 2026
 
-> 6 post(s) archived.
+> 8 post(s) archived.
+
+---
+
+### 🕐 19:43 UTC · @_akhaliq
+
+> Knowledge Circuits for Knowledge Manipulation in Large Language Models paper: https://huggingface.co/papers/2612.09775
+
+![Knowledge Circuits for Knowledge Manipulation in Large Language Models paper: https://huggingface.co/papers/2612.09775](../../../../assets/images/2026/12/08/2130387875581861955-1.jpg)
+
+🔗 [View original post](https://x.com/_akhaliq/status/2130387875581861955)
+
+---
+
+### 🕐 18:16 UTC · @_akhaliq
+
+> Excited to announce that White Circle has raised a $60M Series A at a $500M valuation, led by DST Global Partners. We&apos;re an independent AI alignment lab building a family of real-time supervision models that steer AI in both training and production. Our team of 35 works across Paris, London, and New York, and we&apos;re actively hiring! https://whitecircle.com/careers
+
+![Excited to announce that White Circle has raised a $60M Series A at a $500M valuation, led by DST Global Partners. We&apos;re an independent AI alignment lab building a family of real-time supervision](../../../../assets/images/2026/12/08/2130365913060831509-1.jpg)
+
+🔗 [View original post](https://x.com/whitecircle/status/2130365913060831509)
 
 ---
 

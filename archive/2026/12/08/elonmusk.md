@@ -2,7 +2,73 @@
 
 ## 📅 December 08, 2026
 
-> 34 post(s) archived.
+> 43 post(s) archived.
+
+---
+
+### 🕐 19:56 UTC · @elonmusk
+
+> What I mean by super intelligence and robotics enabling universal epic income is that everyone can live a better life than any billionaire can today! That’s our goal with Grok and Optimus: making a future that you love.
+
+🔗 [View original post](https://x.com/elonmusk/status/2130391088187982112)
+
+---
+
+### 🕐 19:40 UTC · @elonmusk
+
+> China really is incredible! We need to step up our game in America in many areas, solar being particularly critical. Tesla and SpaceX are building towards 100GW/year production capacity each. Still far below China, which has a~1500GW/year capacity, but a major step in the right direction. China added nearly 5 TIMES as much solar power capacity as the United States in the first nine months of 2026, despite a massive slowdown in China&apos;s solar installations this year Here’s how the two countries compare from January to September 2026: Total electricity generated: …
+
+🔗 [View original post](https://x.com/elonmusk/status/2130387112579182788)
+
+---
+
+### 🕐 19:37 UTC · @elonmusk
+
+> Register your child to be able to receive SpaceX shares and many other benefits from people like Michael Dell’s generous gift! Our goal is to give kids a stake in the future. In case you haven’t been paying attention, let me translate what @elonmusk is saying. 🚀 Every eligible child in America who is 17 years old or younger can become a shareholder in @SpaceX. For free. One share from SpaceX, expected very soon. Another share from Elon personally, e…
+
+🔗 [View original post](https://x.com/elonmusk/status/2130386278852198891)
+
+---
+
+### 🕐 18:43 UTC · @elonmusk
+
+> I know so many people who have bought Teslas recently, and the biggest thing they’ve all said is “wow, I should’ve bought one sooner”
+
+![I know so many people who have bought Teslas recently, and the biggest thing they’ve all said is “wow, I should’ve bought one sooner”](../../../../assets/images/2026/12/08/2130372632151523433-1.jpg)
+
+🔗 [View original post](https://x.com/BLKMDL3/status/2130372632151523433)
+
+---
+
+### 🕐 18:21 UTC · @elonmusk
+
+> Given scaling laws we continue to see the frontier models advance, and new capabilities “emerge” (e.g. cryptography &amp; cyber). We are effectively at a point where we have two frontiers. Sovereign frontier with dual use capabilities. And a Commercial frontier with broad diffusion throughout the economy. It’s great to see the USG/SI Force engaged with the sovereign frontier and providing guidance to model developers on safety. And as Brad said, it’s time to formalize the rules of the road. This way we can ensure safety, control of dual use tech proliferation, while also ensuring commercial innovation and competition can thrive with choice of closed and open weight models. The sovereign frontier should bear the cost of building safely and managing the risk, so the rest of the economy can use the tool without the tax of defending against it. At the commercial frontier, open- and closed-weight models should compete freely. We also need to ensure that we learn from other industries such as Aerospace or Nuclear or Defense Tech and separate out the model development such that capabilities don’t cross over and create proliferation risk and/or regulatory capture. We need to discuss and create solutions to ensure the most powerful AI is built responsibly, while everyone else remains free to build with it. AI safety can’t wait. That’s why today we’re calling for action on five fronts to help address it: • Place legal limits on the development and use of the most dangerous AI capabilities • Adopt safety regulation, including government evaluations, for advanced frontier models • Mo…
+
+🔗 [View original post](https://x.com/satyanadella/status/2130367291191968139)
+
+---
+
+### 🕐 17:51 UTC · @elonmusk
+
+> These billionaires are really good people, and they know how hard it is to build a company from ground up and succeed Giving away money is easy, but making sure it actually reaches the people you’re trying to help and creates a lasting impact is soo much harder Here, they’re literally giving children a piece of SpaceX, a company Elon has poured his heart and soul into building This shows they have a heart ❤️ and genuinely want to make the world a better place They’re giving the next generation an opportunity to own a piece of a company that’s doing incredible things for the future of humanity and to share in its success as they grow up In case you haven’t been paying attention, let me translate what @elonmusk is saying. 🚀 Every eligible child in America who is 17 years old or younger can become a shareholder in @SpaceX. For free. One share from SpaceX, expected very soon. Another share from Elon personally, e…
+
+🔗 [View original post](https://x.com/XFreeze/status/2130359523076645354)
+
+---
+
+### 🕐 17:30 UTC · @elonmusk
+
+> Until now the challenge with image generation hasn&apos;t been creating something new, it&apos;s been changing one small thing without losing the things you liked. Now with Nano Banana 3 you can: - Isolate &amp; edit specific objects with a tap or prompt - Export with transparent backgrounds - Adjust exact colors (with hex codes) and fonts - Keep characters and subjects consistent across turns - In Google Flow and the API, split flat images into editable layers with live text editing and effects Rolling out across @GeminiApp and Google Search, for Pro/Ultra in @GoogleAIStudio, @FlowbyGoogle and more! https://x.com/GoogleDeepMind/status/2130347348953845824/video/1 Media
+
+🔗 [View original post](https://x.com/sundarpichai/status/2130354457565421885)
+
+---
+
+### 🕐 16:47 UTC · @elonmusk
+
+> In 2015, Elon came to the White House to meet with President Obama, and he used that one-on-one meeting to ask for a safety regulatory agency for AI, &quot;just like there is for all matters that affect public safety.&quot; Now Obama looks back on that meeting and remembers Elon as &quot;very earnest&quot; and warning that &quot;A.G.I. is coming&quot; and that &quot;if we don&apos;t do something now — it&apos;s going to destroy humanity,&quot; adding, &quot;And he was sincere about it.&quot; Elon is a visionary who saw the risks of artificial intelligence years before it became a daily conversation, and who cared enough about the future of humanity to bring that warning to the President himself. I adore that he used a rare meeting with a sitting president to speak up for people&apos;s safety, and that today his concern is remembered as sincere ❤️ I met with Obama in 2015 to request that there be a safety regulatory agency for AI, just like there is for all matters that affect public safety
+
+🔗 [View original post](https://x.com/EvaFox/status/2130343500851876071)
 
 ---
 
@@ -69,6 +135,14 @@
 > A few days in Tokyo or Dubai will convince you that the crime, dirtiness, and dysfunction seen in American cities is not inevitable - it is a choice.
 
 🔗 [View original post](https://x.com/thatsKAIZEN/status/2130217195422785841)
+
+---
+
+### 🕐 07:06 UTC · @elonmusk
+
+> 🚨SpaceXSI&apos;s data center is paying for a $2 million home repair program in Memphis, up to $25,000 per home. Over 800 residents applied in just 4 days. SpaceXSI is helping the community in Memphis. The Mayor says tax dollars from its data center will help rebuild the neighborhoods around it. MAYOR PAUL YOUNG: “The way that we use those dollars are going to dictate the long-term economic benefit. I want to see areas like Third Street revitalized… I want to see Crystal Palace re-imagined. I want to see the housing and the corridors getting fixed up.” Media
+
+🔗 [View original post](https://x.com/cb_doge/status/2130197241285706200)
 
 ---
 

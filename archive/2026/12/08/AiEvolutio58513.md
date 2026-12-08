@@ -2,7 +2,15 @@
 
 ## 📅 December 08, 2026
 
-> 5 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 19:01 UTC · @AiEvolutio58513
+
+> Waitlist rebooking is the first thing I&apos;m building with Routines. A cancellation comes in, the routine works through the list and calls the next person. Your agents can now remember every customer and keep working after the conversation ends. New in ElevenAgents: Memory and Routines.
+
+🔗 [View original post](https://x.com/ecomchasedimond/status/2130377348050821437)
 
 ---
 
