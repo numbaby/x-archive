@@ -2,7 +2,48 @@
 
 ## 📅 December 08, 2026
 
-> 7 post(s) archived.
+> 12 post(s) archived.
+
+---
+
+### 🕐 05:13 UTC · @elonmusk
+
+> People don’t understand just how sentient Teslas are becoming Tesla Self-Driving 15.0.3 entered a completely full parking lot, but saw someone leaving the store. ... So it waited for them, and took their spot after they pulled out. So cool. 14 would get stuck driving in circles in this situation.
+
+🔗 [View original post](https://x.com/elonmusk/status/2130168905188376904)
+
+---
+
+### 🕐 04:56 UTC · @elonmusk
+
+> Interesting Women in the military. &quot;It is genuinely disturbing that in the service of bringing more women into combat positions people in the military were willing to go with a story that was basically a lie.&quot; ~ Helen Andrews The most impressive women I have had the pleasure of knowing serv…
+
+🔗 [View original post](https://x.com/elonmusk/status/2130164689174983033)
+
+---
+
+### 🕐 04:35 UTC · @elonmusk
+
+> Humanity is disappearing The birthrate decline truly accelerated worldwide starting in 2015. Every region has seen big declines over the last 10 years, with fertility falling more than 40% in China, Mexico, Chile, Argentina and Thailand.
+
+🔗 [View original post](https://x.com/elonmusk/status/2130159198042481128)
+
+---
+
+### 🕐 03:30 UTC · @elonmusk
+
+> 人が目で追えない範囲も、8つのカメラとAIによる強力な処理能力で高い安全性を実現します。 テスラのFSD (Supervised) v15はここまで進化しました。 Tesla Reality View - 走行状況をリアルタイムで可視化する機能を追加。 カメラから得た情報をAIが瞬時に判断しています。標識、動物、路上の障害物、道路の穴、水たまりも高度に認知し、より安全な走行を実現しています。 Safety - 安全上重要な状況への対応が25倍向上しています。 安全への思想は、いま日本で走るテスラにも。 テクノロジーに裏打ちされた高い安全性を、テスラストアで体験できます。 https://www.tesla.com/ja_JP/drive?utm_source=x ※FSD (Supervised) は米国を含む一部の国、地域でのみ展開中です。 Media
+
+🔗 [View original post](https://x.com/teslajapan/status/2130143052757078059)
+
+---
+
+### 🕐 02:16 UTC · @elonmusk
+
+
+![](../../../../assets/images/2026/12/08/2130124231065448854-1.jpg)
+
+🔗 [View original post](https://x.com/GadSaad/status/2130124231065448854)
 
 ---
 

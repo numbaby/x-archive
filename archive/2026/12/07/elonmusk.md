@@ -2,7 +2,15 @@
 
 ## 📅 December 07, 2026
 
-> 66 post(s) archived.
+> 73 post(s) archived.
+
+---
+
+### 🕐 23:43 UTC · @elonmusk
+
+> Christopher Rodriguesz, the same 13-year-old who stomped Jacky to death; was previously arrested for beating a sleeping homeless person. After seeing the video, execution should be on the table for him. 15 priors between 2 of the Juveniles. Media
+
+🔗 [View original post](https://x.com/MatNuclear/status/2130085839896289368)
 
 ---
 
@@ -27,6 +35,34 @@
 > 😂 If you hate Elon or America, better be sure to leave before any more of the unfathomable benefits befall you.
 
 🔗 [View original post](https://x.com/jgebbia/status/2130055938908520621)
+
+---
+
+### 🕐 21:44 UTC · @elonmusk
+
+> The leaders of the censorship industrial complex really give away the game when they demand censorship of their censorship. “Conspiracy-peddlers must not be allowed to continue to smear…”They want the right to smear all to themselves. A federal judge has temporarily blocked the administration from releasing any more of the so-called “USAID Files,” citing the risk of immediate and irreparable harm to those named in the documents. Thank you to @DDFund_, @afsatweets , and the Jacobson Law Group for leading this …
+
+🔗 [View original post](https://x.com/shellenberger/status/2130055934290600141)
+
+---
+
+### 🕐 21:34 UTC · @elonmusk
+
+> I have scanned all USAID files and converted all documents to structured, raw text. Therefore, anyone can now drop this link into a chatbot and seamlessly directly learn about all USAID files&apos; contents: https://github.com/kevinnbass/usaid-files-data I started my analysis of the recently released USAID files Right side- What the public thinks USAID did Left side- What the USAID files shows USAID actually did 🤔
+
+![I have scanned all USAID files and converted all documents to structured, raw text. Therefore, anyone can now drop this link into a chatbot and seamlessly directly learn about all USAID files&apos; co](../../../../assets/images/2026/12/07/2130053344521846821-1.jpg)
+
+🔗 [View original post](https://x.com/kevinnbass/status/2130053344521846821)
+
+---
+
+### 🕐 20:37 UTC · @elonmusk
+
+> Percentages of recorded shooting suspects in NYC based on race: White: 1.8% Asian: 1.1% Black/Hispanic: 81% Other: 16.1% The media doesn’t want you to see this
+
+![Percentages of recorded shooting suspects in NYC based on race: White: 1.8% Asian: 1.1% Black/Hispanic: 81% Other: 16.1% The media doesn’t want you to see this](../../../../assets/images/2026/12/07/2130038960894419249-1.jpg)
+
+🔗 [View original post](https://x.com/libsoftiktok/status/2130038960894419249)
 
 ---
 
@@ -186,6 +222,14 @@
 
 ---
 
+### 🕐 16:23 UTC · @elonmusk
+
+> how unpleasant Media The curious question is why does Gates, who is extremely wealthy and has a massive foundation, need all this taxpayer money? Something fishy about this.
+
+🔗 [View original post](https://x.com/PsyopAnime/status/2129975088350945667)
+
+---
+
 ### 🕐 16:09 UTC · @elonmusk
 
 > X was the only website among the global top 10 to record traffic growth in November 2026, according to Similarweb data. X traffic increased 1.53% to 4.446 billion visits, placing it sixth among the world&apos;s most-visited websites. Other top platforms, including Google, YouTube, Facebook, Instagram, ChatGPT, TikTok, WhatsApp, Bing, and Reddit, all recorded traffic declines. Their reported declines ranged from 0.39% to 3.45%. The figures highlight X&apos;s continued reach as a global platform for news, conversations, and real-time updates.
@@ -216,6 +260,14 @@
 
 ### 🕐 15:22 UTC · @elonmusk
 
+> If these USAID documents are confirmed, this is serious. USAID&apos;s National Security Advisor was forwarding internal documents to his wife, chief of staff to the president of Open Society. Afghanistan evacuation reports. Plans marked &quot;For Official Use Only.&quot; Information he was explicitly told not to share. That&apos;s not lobbying anymore. That&apos;s a back door between the government and a private foundation. Trump has until 2028 to clean house. Not with slogans. With investigations, trials, and convictions where the facts hold up. Until the people who blurred public money, NGOs and privileged access are held accountable, nothing will change. And trust won&apos;t come back. NEW: USAID Official Repeatedly Shared Sensitive Internal Docs with Wife who worked at George Soros’ Open Society Foundations Newly released USAID files highlighted by John Solomon from the White House Government Transparency Task Force reveal that Colin Thomas-Jensen, the agency…
+
+🔗 [View original post](https://x.com/brivael/status/2129959776226254900)
+
+---
+
+### 🕐 15:22 UTC · @elonmusk
+
 > Grok Bot is great I just retired Hermes, stopping all Cron jobs and processes. Rest in peace, my former agent. You were cutting edge for some short time, but you were just too complicated. I loved the power, yet hated the UI. I moved everything over to Grok Bot, which took 15 minutes.
 
 🔗 [View original post](https://x.com/elonmusk/status/2129959710019526757)
@@ -237,6 +289,14 @@
 > Well said In light of the Helen Andrews controversy, let&apos;s be honest about the male/female &amp; sex difference discourse. I have said from the day anyone cared to listen that anyone who seeks to drive a wedge between men and women is the enemy of all things good and productive. To present th…
 
 🔗 [View original post](https://x.com/elonmusk/status/2129954467730571467)
+
+---
+
+### 🕐 14:45 UTC · @elonmusk
+
+> Palmer Luckey warns that China’s 350x shipbuilding advantage could cripple the U.S. Navy and render America’s promises to defend its allies meaningless. 🇺🇸🇨🇳 “China has automated cruise missile production facilities that are capable of turning out more cruise missiles in a week than the entire United States turns out in a year. They have 350 times more shipbuilding capacity than the United States. They are requiring even their civilian vessels to all be military standards compliant because they foresee a world where they’re going to nationalize their entire domestic fleet and use it in a whole-of-China fight against the West. Ship for ship, our ships are better, but quantity has a quality all its own. It’s very easy for us to say, ‘Of course we stand with Japan.’ What’s that going to mean when every single one of our ships is at the bottom of the ocean and we have one new ship coming off the line a month? It’s a meaningless promise.” Media
+
+🔗 [View original post](https://x.com/garrxttt/status/2129950322449907785)
 
 ---
 
