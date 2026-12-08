@@ -177906,6 +177906,19 @@
     "fingerprint": "e077522024ae2a5222b88dbcd86b7735da095a1597d60894a5934f68a42c23a3",
     "media": []
   },
+  "2130305683853906053": {
+    "account": "demishassabis",
+    "date": "2026-12-08",
+    "file": "data/posts/2026/12/2026-12-08.jsonl",
+    "fingerprint": "9fee3ff1af962aee3c3756b2397779301d601240e8afab727a59d13604042793",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/08/2130305683853906053-1.jpg",
+        "sha256": "96f9ac205f8decad93f1d6fb3ecbca320b2c067a3140fc14876ed9db7339d76a",
+        "source_url": "https://pbs.twimg.com/media/HZBdjwBXEAEBmwH.jpg?name=orig"
+      }
+    ]
+  },
   "2130313457052655873": {
     "account": "dair_ai",
     "date": "2026-12-08",
@@ -178095,6 +178108,20 @@
       }
     ]
   },
+  "2130347348953845824": {
+    "account": "demishassabis",
+    "date": "2026-12-08",
+    "file": "data/posts/2026/12/2026-12-08.jsonl",
+    "fingerprint": "68e5349ffd638c33f2bbd2447524425acc0fa3a97d6dfd674ebbbfbb8783ae43",
+    "media": []
+  },
+  "2130348107565293715": {
+    "account": "demishassabis",
+    "date": "2026-12-08",
+    "file": "data/posts/2026/12/2026-12-08.jsonl",
+    "fingerprint": "f457afe8245d190f3f16a3e502fd33f225d2bd2879e38661cf22a6ecbde8f568",
+    "media": []
+  },
   "2130349240996237796": {
     "account": "rasbt",
     "date": "2026-12-08",
@@ -178263,6 +178290,13 @@
         "source_url": "https://pbs.twimg.com/media/HZCannnacAAWhPm.jpg?name=orig"
       }
     ]
+  },
+  "2130374084613829082": {
+    "account": "demishassabis",
+    "date": "2026-12-08",
+    "file": "data/posts/2026/12/2026-12-08.jsonl",
+    "fingerprint": "852dcdbd48f2b28a8a6960bf4e4737dba6ad472ec31abea9ba1a2ae0bd36edab",
+    "media": []
   },
   "2130376195812343966": {
     "account": "omarsar0",
