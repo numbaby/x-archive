@@ -2,7 +2,7 @@
 
 ## 📅 December 08, 2026
 
-> 12 post(s) archived.
+> 13 post(s) archived.
 
 ---
 
@@ -19,6 +19,14 @@
 > Train your own drafter, folks. Speculative decoding uses a small drafter model to guess tokens that the big model then checks. Stock drafters are trained on generic data, so they guess worse on your traffic. SpecFoundry trains the drafter on your own workload. The big model&apos;s outputs stay the same, and it runs up to 30% faster than stock drafters on AMD GPUs. Your model&apos;s drafter has never seen your prompts. Now you can train your own. Excited to launch the Foundry series today. - SpecFoundry is up to 30% faster than the FASTEST stock drafters. - DecisionFoundry trains decision models on your traffic, ready to deploy in production in…
 
 🔗 [View original post](https://x.com/omarsar0/status/2130394278539280779)
+
+---
+
+### 🕐 19:32 UTC · @omarsar0
+
+> Forget writing manual prompts for video generation. It’s time for Vibe Directing. 1.⁠ ⁠Give Fable 5.2 a rough idea and a movie or anime to use as a reference. 2.⁠ ⁠Connect the Higgsfield MCP so it can block out the scene in Blender and animate it with Higgsfield HappyWan. 3.⁠ ⁠Set a /goal to keep generating until the agents have found at least 10 outputs they&apos;d call perfect. 4.⁠ ⁠Look through those 10 and pick the best one. A couple of hours later, you get this. You still need taste, though. Without it, you end up with very expensive slop. Media
+
+🔗 [View original post](https://x.com/mattshumer_/status/2130384945474335173)
 
 ---
 

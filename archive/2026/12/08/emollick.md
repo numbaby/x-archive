@@ -2,7 +2,17 @@
 
 ## 📅 December 08, 2026
 
-> 7 post(s) archived.
+> 9 post(s) archived.
+
+---
+
+### 🕐 19:35 UTC · @emollick
+
+> The start of the default soul.md for Muse is the old OpenClaw default: &quot;You&apos;re not a chatbot. You&apos;re becoming someone.&quot; Interesting that it wasn&apos;t modified.
+
+![The start of the default soul.md for Muse is the old OpenClaw default: &quot;You&apos;re not a chatbot. You&apos;re becoming someone.&quot; Interesting that it wasn&apos;t modified.](../../../../assets/images/2026/12/08/2130385909740978677-1.jpg)
+
+🔗 [View original post](https://x.com/emollick/status/2130385909740978677)
 
 ---
 
@@ -19,6 +29,16 @@
 > 🚨New paper from our Lab: After six months of work studying scaffolding to allow AI to make games, AIs got good enough that our work wasn&apos;t needed. We are releasing the tools &amp; learning. Our first Pre-Obsoleted Report of promising research lapped by AI : https://gail.wharton.upenn.edu/research-and-insights/pre-obsoleted-report-1/ Media
 
 🔗 [View original post](https://x.com/emollick/status/2130337565706420430)
+
+---
+
+### 🕐 15:33 UTC · @emollick
+
+> U.S. nonfarm business productivity grew at a 4.9% rate in Q3 2026. That&apos;s FAR above most predictions. The productivity numbers bounce around a lot from quarter to quarter, but the pattern is starting to look like a Productivity J-curve to me. Here&apos;s one of my favorite charts from @jasonfurman, tracking the productivity data since 2017. (The dotted line is what Bob Gordon and I used as the basis for our Long Bet.)
+
+![U.S. nonfarm business productivity grew at a 4.9% rate in Q3 2026. That&apos;s FAR above most predictions. The productivity numbers bounce around a lot from quarter to quarter, but the pattern is star](../../../../assets/images/2026/12/08/2130324842172076405-1.jpg)
+
+🔗 [View original post](https://x.com/erikbryn/status/2130324842172076405)
 
 ---
 

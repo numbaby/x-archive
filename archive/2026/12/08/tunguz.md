@@ -2,7 +2,25 @@
 
 ## 📅 December 08, 2026
 
-> 23 post(s) archived.
+> 25 post(s) archived.
+
+---
+
+### 🕐 21:36 UTC · @tunguz
+
+> many are saying this Holy shit 🤯
+
+🔗 [View original post](https://x.com/tunguz/status/2130416301004689710)
+
+---
+
+### 🕐 21:36 UTC · @tunguz
+
+> Fund fact: one of my earliest Kaggle successes was the fourth place in the Dogs. Vs. Cats playground competition.
+
+![Fund fact: one of my earliest Kaggle successes was the fourth place in the Dogs. Vs. Cats playground competition.](../../../../assets/images/2026/12/08/2130416175381172593-1.jpg)
+
+🔗 [View original post](https://x.com/tunguz/status/2130416175381172593)
 
 ---
 
