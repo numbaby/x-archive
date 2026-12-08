@@ -2,7 +2,41 @@
 
 ## 📅 December 07, 2026
 
-> 9 post(s) archived.
+> 13 post(s) archived.
+
+---
+
+### 🕐 23:47 UTC · @tunguz
+
+> I blow through my weekly limit in about a day on each one of the plans. :/ When can we get another Neon reset? How about Codex, too? Every plan feels incredibly limited right now.
+
+🔗 [View original post](https://x.com/tunguz/status/2130086834629664807)
+
+---
+
+### 🕐 23:23 UTC · @tunguz
+
+> That’s not Sam. That’s podcasts in general. Which is why I never listened to a single one. i dont dislike Sam but I&apos;m so tired of his podcast appearances Each time, he spends 60 minutes saying nothing of substance, dancing around questions, and just generally wasting my time. &quot;AI demand will increase!&quot; is not an insight. None of this is insightful, really.
+
+🔗 [View original post](https://x.com/tunguz/status/2130080665630826608)
+
+---
+
+### 🕐 23:20 UTC · @tunguz
+
+> It will be like 1492 except AGI is Columbus and we are the natives of the Americas. 2027 will be the year of the singularity, just like 1492 was the year Columbus reached India.
+
+🔗 [View original post](https://x.com/tunguz/status/2130079968558465465)
+
+---
+
+### 🕐 23:17 UTC · @tunguz
+
+> See you later …
+
+![See you later …](../../../../assets/images/2026/12/07/2130079312057417890-1.jpg)
+
+🔗 [View original post](https://x.com/tunguz/status/2130079312057417890)
 
 ---
 
