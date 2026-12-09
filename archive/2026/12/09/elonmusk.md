@@ -2,7 +2,23 @@
 
 ## 📅 December 09, 2026
 
-> 7 post(s) archived.
+> 9 post(s) archived.
+
+---
+
+### 🕐 09:06 UTC · @elonmusk
+
+> Yes Elon Musk says AI and robots will let everyone live better than any billionaire today sounds crazy it&apos;s already happened once.. 100 years ago John D. Rockefeller was the richest man alive he couldn&apos;t → take antibiotics → fly across the world in a day → video call his family → as…
+
+🔗 [View original post](https://x.com/elonmusk/status/2130589922134544720)
+
+---
+
+### 🕐 09:05 UTC · @elonmusk
+
+> Yeah Back in 2017, Elon Musk laid out two possible paths for the future of civilization: the emergence of superintelligence or an event that brings civilization to a halt “We’re headed towards either superintelligence or civilization ending Those are the two things that will happen I…
+
+🔗 [View original post](https://x.com/elonmusk/status/2130589617208574300)
 
 ---
 

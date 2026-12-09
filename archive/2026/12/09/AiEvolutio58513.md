@@ -2,7 +2,15 @@
 
 ## 📅 December 09, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 10:57 UTC · @AiEvolutio58513
+
+> Peter Thiel says the automation panic has the story backwards: &quot;I don&apos;t see the automation happening at all. The question of automation in my mind is identical to this question of productivity growth.&quot; &quot;We&apos;ve been automating for 250 years. The society we have in the early 21st century is one in which most jobs are non-tradable service sector jobs that are not easily automatable. A waiter, a yoga instructor, a nurse, a kindergarten teacher.&quot; &quot;Because they&apos;ve been so resistant to automation, this may be one of the reasons why the productivity numbers are slowing down.&quot; Interested in AI? Follow @AiEvolutio58513 and never fall behind. I track ChatGPT, Claude, and every tool quietly changing how we work and create, then hand you the tested signals. Media
+
+🔗 [View original post](https://x.com/AiEvolutio58513/status/2130617730042884562)
 
 ---
 
