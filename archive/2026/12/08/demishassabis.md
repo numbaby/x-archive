@@ -2,7 +2,7 @@
 
 ## 📅 December 08, 2026
 
-> 6 post(s) archived.
+> 7 post(s) archived.
 
 ---
 
@@ -29,6 +29,14 @@
 ![more info: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/](../../../../assets/images/2026/12/08/2130371551463874683-1.jpg)
 
 🔗 [View original post](https://x.com/demishassabis/status/2130371551463874683)
+
+---
+
+### 🕐 17:06 UTC · @demishassabis
+
+> Nano Banana 3 is here! 🍌🍌🍌 And because it supports transparency, you can make some amazing websites with it. Introducing the nano-banana-parallax skill, which one-shots websites with scroll effects using Nano Banana 3 in any IDE + a Gemini API key. Install commands below! 🧵 Media
+
+🔗 [View original post](https://x.com/genevieve__h/status/2130348417347948565)
 
 ---
 

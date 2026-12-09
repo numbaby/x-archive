@@ -178122,6 +178122,13 @@
     "fingerprint": "f457afe8245d190f3f16a3e502fd33f225d2bd2879e38661cf22a6ecbde8f568",
     "media": []
   },
+  "2130348417347948565": {
+    "account": "demishassabis",
+    "date": "2026-12-08",
+    "file": "data/posts/2026/12/2026-12-08.jsonl",
+    "fingerprint": "5ac63187da73f1fb4dfbcd82c43a27ad358b5319662f71c6f5e523b563c6f5ce",
+    "media": []
+  },
   "2130349240996237796": {
     "account": "rasbt",
     "date": "2026-12-08",
@@ -178461,6 +178468,20 @@
     "date": "2026-12-09",
     "file": "data/posts/2026/12/2026-12-09.jsonl",
     "fingerprint": "84890df2821373b4cc1990ef81c6af2c268908ddb28edf68d86507404a7b459d",
+    "media": []
+  },
+  "2130457096005046686": {
+    "account": "tunguz",
+    "date": "2026-12-09",
+    "file": "data/posts/2026/12/2026-12-09.jsonl",
+    "fingerprint": "edeb6c2a9d7b3bce44dce5ae86bf99eb1670f37799e2b743a9c7d14f04bed139",
+    "media": []
+  },
+  "2130459330499756074": {
+    "account": "tunguz",
+    "date": "2026-12-09",
+    "file": "data/posts/2026/12/2026-12-09.jsonl",
+    "fingerprint": "bf2561d35950563f61da4c83ce2e7a8b8430e391e712a9588571e9db76ee22bf",
     "media": []
   }
 }
