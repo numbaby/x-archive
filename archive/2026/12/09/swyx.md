@@ -2,7 +2,17 @@
 
 ## 📅 December 09, 2026
 
-> 5 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 12:24 UTC · @swyx
+
+> There&apos;s been a big Apple podcasts algo update recently that reranks pods by listening patterns and completion rates - they recently took down their page prioritizing &quot;new follows&quot; which were gamed to shit. This cleared out a lot of obvious junk - &quot;Tomorrow, Today by Shekhar Natarajan&quot; used to be the #1 technology podcast in the US - and even took us down a few notches but overall the new rankings now look much better for a broad based ranking of show quality and influence among tech obsessed people. shoutout to @nlw for consistent daily execution that somehow beat @lexfridman, and kudos to @eriktorenberg for gaining a few points in the top 10, and @TBPN beating @dwarkesh_sp and @lennysan somehow. In the second page, @latentspacepod now beats our friends at @Last_Week_in_AI , @syntaxfm and @ycombinator. All great pods i follow for AI news and interviews! different parts of the elephant So we just found out that @LatentSpacePod just overtook @stephsmithio&apos;s @a16z podcast 👀 Today is the 4th month anniversary of our first episode with @OfficialLoganK! We just recorded Datasets 101, our @AcquiredFM style deep dive series. @gilbert and @djrosent: on your left!
+
+![There&apos;s been a big Apple podcasts algo update recently that reranks pods by listening patterns and completion rates - they recently took down their page prioritizing &quot;new follows&quot; which](../../../../assets/images/2026/12/09/2130639720166404205-1.jpg)
+
+🔗 [View original post](https://x.com/swyx/status/2130639720166404205)
 
 ---
 
