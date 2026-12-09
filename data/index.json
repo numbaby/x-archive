@@ -178298,6 +178298,13 @@
       }
     ]
   },
+  "2130373059668578543": {
+    "account": "omarsar0",
+    "date": "2026-12-08",
+    "file": "data/posts/2026/12/2026-12-08.jsonl",
+    "fingerprint": "6ea1cbe529470b9a1bfa4db8b083e9d6e384d310ef965692023850b6e9e5a58a",
+    "media": []
+  },
   "2130374084613829082": {
     "account": "demishassabis",
     "date": "2026-12-08",
@@ -178456,6 +178463,13 @@
     "fingerprint": "8a05afc4849aa6e2f5aa517bc838b9aace556233d7d2bbc67b157e59afb72e8c",
     "media": []
   },
+  "2130447073271246900": {
+    "account": "elonmusk",
+    "date": "2026-12-08",
+    "file": "data/posts/2026/12/2026-12-08.jsonl",
+    "fingerprint": "60fa603178213c24d3ec8b3da480d9634fce94c47b4fc36d8ffbbc5f88e9a5bd",
+    "media": []
+  },
   "2130450595979080047": {
     "account": "elonmusk",
     "date": "2026-12-08",
@@ -178483,5 +178497,39 @@
     "file": "data/posts/2026/12/2026-12-09.jsonl",
     "fingerprint": "bf2561d35950563f61da4c83ce2e7a8b8430e391e712a9588571e9db76ee22bf",
     "media": []
+  },
+  "2130470882795475291": {
+    "account": "elonmusk",
+    "date": "2026-12-09",
+    "file": "data/posts/2026/12/2026-12-09.jsonl",
+    "fingerprint": "a577937ec37cab107193185f7d5624423d3eefc9fc37405fda768dadd8eb75b1",
+    "media": []
+  },
+  "2130472336487031143": {
+    "account": "elonmusk",
+    "date": "2026-12-09",
+    "file": "data/posts/2026/12/2026-12-09.jsonl",
+    "fingerprint": "a8d06435eb086146e3768d93f9d19e96dcc7084a1a96daee094ec4d83b552dad",
+    "media": []
+  },
+  "2130477797194055803": {
+    "account": "emollick",
+    "date": "2026-12-09",
+    "file": "data/posts/2026/12/2026-12-09.jsonl",
+    "fingerprint": "c9361eb67bc6ffa9a487ecb30aebb85c887b657971f49bcbf5ec4b92a2bc3886",
+    "media": []
+  },
+  "2130486239854047346": {
+    "account": "simonw",
+    "date": "2026-12-09",
+    "file": "data/posts/2026/12/2026-12-09.jsonl",
+    "fingerprint": "9df8870b42c683d2ccbd5eb82f87ca13e3ef6db3e46a795fc0cd59ad2d71bfad",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/09/2130486239854047346-1.jpg",
+        "sha256": "598b52e96232c6003a0a9a79f97b5e7de8a8d841b3daa1b8467549b53cb44ead",
+        "source_url": "https://pbs.twimg.com/card_img/2130485612591640576/jJmU0HJf?format=jpg&name=800x419"
+      }
+    ]
   }
 }

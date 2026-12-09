@@ -2,7 +2,7 @@
 
 ## 📅 December 08, 2026
 
-> 13 post(s) archived.
+> 14 post(s) archived.
 
 ---
 
@@ -35,6 +35,14 @@
 > Agents need oversight that runs while they act, outside the model. @whitecircle builds supervision models that check every message and tool call against a company&apos;s own rules as the agent runs. Lovable already uses it to supervise its agent. Congrats to them on their $60M Series A! Excited to announce that White Circle has raised a $60M Series A at a $500M valuation, led by DST Global Partners. We&apos;re an independent AI alignment lab building a family of real-time supervision models that steer AI in both training and production. Our team of 35 works across P…
 
 🔗 [View original post](https://x.com/omarsar0/status/2130376195812343966)
+
+---
+
+### 🕐 18:44 UTC · @omarsar0
+
+> ANTI AI SLOP COMBO Nano Banana 3 + Higgsfield HappyWan Media Introducing HappyWan, the next gen of AI video. Debuted at #1 on Higgsfield Arena as Black Falcon. &gt; Up to 45 sec and 70 inputs &gt; Context-aware editing with frame continuity &gt; Realistic camera work, physics and CGI &gt; Next-level detail and sharp image Now live on Higgsfield.
+
+🔗 [View original post](https://x.com/adilinthewild/status/2130373059668578543)
 
 ---
 
