@@ -2,7 +2,17 @@
 
 ## 📅 December 09, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 23:14 UTC · @bcherny
+
+> From June to October we merged 7x as many changes across Claude Code and our apps, while our revert rate fell by two thirds. We wrote up how we decide which PRs still need a human review, and how we test that against a year of real incidents and reverts. https://claude.dev/blog/our-prs-doubled-every-45-days/
+
+![From June to October we merged 7x as many changes across Claude Code and our apps, while our revert rate fell by two thirds. We wrote up how we decide which PRs still need a human review, and how we t](../../../../assets/images/2026/12/09/2130803209757458886-1.png)
+
+🔗 [View original post](https://x.com/ClaudeDevs/status/2130803209757458886)
 
 ---
 

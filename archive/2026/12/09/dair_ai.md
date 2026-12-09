@@ -2,7 +2,17 @@
 
 ## 📅 December 09, 2026
 
-> 4 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 22:47 UTC · @dair_ai
+
+> Interesting paper combining harness optimizations and decision models to cut the cost of a production coding agent. They report that a production coding agent finished a real-world benchmark 65% faster than Claude Code on Opus, passing every test. XON measured where the savings came from. The harness controls most of the token bill. Each call&apos;s prompt grows with the previous call&apos;s output (thinking included) and by 0.39 to 0.49 tokens per character of tool output. The authors split harness levers into two kinds. Optimizations are fixed rules like cache layout and digests of tool output. Decisions come from a small model that picks tools, search results, effort level, and model. With the model and tasks held fixed, optimizations cut a twelve-turn session by 51% on Claude Opus 5.5 and 28% on Sonnet 5.5. Dropping effort from high to medium cut cost by 17% to 40%. All decisions together cost under 0.1% of a session. Paper: https://arxiv.org/abs/2612.11850 Chat with Paper: https://academy.dair.ai/papers/where-the-tokens-go-decision-models-and-harness-optimizations-in-a-production-co-2612.11850
+
+![Interesting paper combining harness optimizations and decision models to cut the cost of a production coding agent. They report that a production coding agent finished a real-world benchmark 65% faste](../../../../assets/images/2026/12/09/2130796388065910893-1.png)
+
+🔗 [View original post](https://x.com/dair_ai/status/2130796388065910893)
 
 ---
 
