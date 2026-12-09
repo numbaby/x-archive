@@ -2,7 +2,27 @@
 
 ## 📅 December 09, 2026
 
-> 6 post(s) archived.
+> 8 post(s) archived.
+
+---
+
+### 🕐 14:34 UTC · @swyx
+
+> you think you know what visual perception is and then you see the vision banana examples here where you could honestly make a case for either direction (and more; as open ended as intelligence is) Here&apos;s a helpful guide to using visual perception in Nano Banana 3: https://aistudio.google.com/learn/visual-perception-with-nano-banana-3
+
+![you think you know what visual perception is and then you see the vision banana examples here where you could honestly make a case for either direction (and more; as open ended as intelligence is) Her](../../../../assets/images/2026/12/09/2130672517320949942-1.jpg)
+
+🔗 [View original post](https://x.com/swyx/status/2130672517320949942)
+
+---
+
+### 🕐 14:19 UTC · @swyx
+
+> https://www.orangecrumbs.com/projects/hacker-news-podcasts kind of a cool ranking but we dont do as well as we should given our focus on engineers https://x.com/avkh143/status/2130650174208786513?a=U5ARwxIN9y_N9opCzTE&amp;s=20 @swyx also number 27 overall on hacker news in 2026 (by mentions); dwarkesh now number on hn
+
+![https://www.orangecrumbs.com/projects/hacker-news-podcasts kind of a cool ranking but we dont do as well as we should given our focus on engineers https://x.com/avkh143/status/2130650174208786513?a=U5](../../../../assets/images/2026/12/09/2130668728190894114-1.jpg)
+
+🔗 [View original post](https://x.com/swyx/status/2130668728190894114)
 
 ---
 

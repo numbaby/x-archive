@@ -2,7 +2,15 @@
 
 ## 📅 December 09, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 12:59 UTC · @AiEvolutio58513
+
+> Vinod Khosla says &quot;follow your passion&quot; always came with a condition nobody said out loud: &quot;Follow your passion if you&apos;re willing to starve and not make a living for your family.&quot; &quot;If you bet your life on being the best cricketer and you don&apos;t make it, then you&apos;re a waiter. Are you willing to take a 0.001 probability?&quot; Then he says that trade-off is about to disappear: &quot;I think we will go in a world where you can pursue much more of your passion. AI will free humanity to pursue what they&apos;re interested in.&quot; Interested in AI? Follow @AiEvolutio58513 and never fall behind. I track ChatGPT, Claude, and every tool quietly changing how we work and create, then hand you the tested signals. Media
+
+🔗 [View original post](https://x.com/AiEvolutio58513/status/2130648442070577310)
 
 ---
 

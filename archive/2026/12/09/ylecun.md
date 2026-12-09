@@ -2,7 +2,15 @@
 
 ## 📅 December 09, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 12:19 UTC · @ylecun
+
+> Come check out our poster tomorrow in Sydney 10am-1pm #S4615 We added ImageNet experiments, 2^12 dim latent spaces and a bunch of cool ablations https://neurips.cc/virtual/2026/poster/152207 @randall_balestr @ylecun 🙏 What does JEPA actually learn? We can finally prove it 🌍 So excited to share our theory of identifiable World Models: LeJEPA recovers the latent variables of the world. Plan in the learned World Model as if it were real, same shortest path. 📄: http://klindtlab.github.io/lejepa…
+
+🔗 [View original post](https://x.com/klindt_david/status/2130638463095705822)
 
 ---
 
