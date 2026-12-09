@@ -2,7 +2,7 @@
 
 ## 📅 December 08, 2026
 
-> 7 post(s) archived.
+> 8 post(s) archived.
 
 ---
 
@@ -45,6 +45,14 @@
 > Introducing Nano Banana 3 🍌, our new frontier image model featuring: - editable layers (via SVG) - transparent background support - multi-turn edit consistency - color and font control - adaptive scene effects And so much more! Nano Banana is back : )
 
 🔗 [View original post](https://x.com/OfficialLoganK/status/2130348107565293715)
+
+---
+
+### 🕐 17:04 UTC · @demishassabis
+
+> Introducing Nano Banana 3 🍌🍌🍌 Our best and most precise image model yet, now with: - transparent backgrounds - layer decomposition - hex color &amp; font control - upscaling up to 8K - multi-turn consistency Rolling out now in @GeminiApp, @GoogleAIStudio, and more. Media
+
+🔗 [View original post](https://x.com/NanoBanana/status/2130347878157889653)
 
 ---
 
