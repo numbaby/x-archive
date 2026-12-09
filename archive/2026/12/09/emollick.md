@@ -2,7 +2,43 @@
 
 ## 📅 December 09, 2026
 
-> 9 post(s) archived.
+> 13 post(s) archived.
+
+---
+
+### 🕐 21:40 UTC · @emollick
+
+> Funnily enough, if you give your LLM this post, it won’t do it anymore
+
+🔗 [View original post](https://x.com/emollick/status/2130779600837910970)
+
+---
+
+### 🕐 21:32 UTC · @emollick
+
+> The upper 10% is higher by an order of magnitude. Direct water use also appears lower per query than a couple years ago, but water measurement has a lot of complications. Signs of real efficiency gains. https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf
+
+🔗 [View original post](https://x.com/emollick/status/2130777626004615260)
+
+---
+
+### 🕐 21:25 UTC · @emollick
+
+> New data from OpenAI looking at energy &amp; water use for a sample of actual queries. Surprisingly, the median query of 0.33 Wh is exactly where LLMs were two years ago (&amp; same as doing a Google search back in 2009), despite a lot more inference per query. Some efficiency gains.
+
+![New data from OpenAI looking at energy &amp; water use for a sample of actual queries. Surprisingly, the median query of 0.33 Wh is exactly where LLMs were two years ago (&amp; same as doing a Google ](../../../../assets/images/2026/12/09/2130775776727335120-1.jpg)
+
+🔗 [View original post](https://x.com/emollick/status/2130775776727335120)
+
+---
+
+### 🕐 20:40 UTC · @emollick
+
+> A potentially serious &amp; subtle failure mode of current models doing research discovered by @danshapiro: &quot;search smuggling&quot; where the AI includes its beliefs about its answer in the search it is conducting, returning biased answers that support its point. https://www.danshapiro.com/blog/2026/12/search-smuggling/
+
+![A potentially serious &amp; subtle failure mode of current models doing research discovered by @danshapiro: &quot;search smuggling&quot; where the AI includes its beliefs about its answer in the searc](../../../../assets/images/2026/12/09/2130764603239870561-1.jpg)
+
+🔗 [View original post](https://x.com/emollick/status/2130764603239870561)
 
 ---
 

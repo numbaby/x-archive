@@ -2,7 +2,15 @@
 
 ## 📅 December 09, 2026
 
-> 5 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 20:45 UTC · @AiEvolutio58513
+
+> “Looks good. Can we change the headline?” A small request that shouldn’t mean generating a whole new design. Cora, @canva’s new AI assistant, can create social posts, landing pages, emails, and more as editable designs. The workflow we’d try: give it one product launch brief and build the campaign from there. Then rewrite a headline, swap an image, or adjust a layout directly in Canva. That’s what interests us: getting help with the first draft while keeping control over all the edits that follow. Meet Cora. The most powerful creative assistant we’ve ever built 🚀 Turn one idea into a landing page, customer email, pitch deck, event flyers, and a month of social content in one conversation. All in minutes, not weeks. Everything Cora creates is editable, collaborative, and …
+
+🔗 [View original post](https://x.com/AiEvolutio58513/status/2130765743113617603)
 
 ---
 

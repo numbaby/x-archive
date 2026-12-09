@@ -2,7 +2,17 @@
 
 ## 📅 December 09, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 20:57 UTC · @simonw
+
+> The Python Software Foundation&apos;s annual fundraiser page has a fun snake avatar builder this year, I made myself as a karaoke snake! Great work by Cristián Maureira-Fredes, Georgi Ker, and Marie Nordin Make your own (and donate to the PSF!) at https://donate.python.org/
+
+![The Python Software Foundation&apos;s annual fundraiser page has a fun snake avatar builder this year, I made myself as a karaoke snake! Great work by Cristián Maureira-Fredes, Georgi Ker, and Marie N](../../../../assets/images/2026/12/09/2130768751650054626-1.jpg)
+
+🔗 [View original post](https://x.com/simonw/status/2130768751650054626)
 
 ---
 
