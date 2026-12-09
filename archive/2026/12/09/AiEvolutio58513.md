@@ -2,7 +2,15 @@
 
 ## 📅 December 09, 2026
 
-> 3 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 16:24 UTC · @AiEvolutio58513
+
+> I&apos;ve spent 10 years telling brands the same thing: own your list, own your customer data. Giga&apos;s Envoy applies that to AI shopping. The agent runs inside your own app and site, uses the cart and checkout you already have, and the conversations stream into your own warehouse. Better than renting your shoppers out to someone else&apos;s chatbot. Introducing Envoy, the shopping agent for every retailer. Amazon says shoppers who use its AI assistant are 60% more likely to buy. Envoy brings that to your app and website. Get early access: https://giga.ai/envoy
+
+🔗 [View original post](https://x.com/ecomchasedimond/status/2130700189958852670)
 
 ---
 

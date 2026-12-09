@@ -2,7 +2,23 @@
 
 ## 📅 December 09, 2026
 
-> 1 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 17:55 UTC · @rasbt
+
+> Is it still worthwhile to learn how to code even though the agent can/will write it? I still believe you will get more out of the agent if you understand both the tool and the subject matter. So, I suggest a two-pronged approach: 1. Understand code &amp; fundamentals to ask the right questions, develop taste, and nudge the agent in the right direction. 2. Understand how to develop with agents. This is important for automating the tedious parts, moving faster, and not getting left behind.
+
+🔗 [View original post](https://x.com/rasbt/status/2130723116418818238)
+
+---
+
+### 🕐 16:07 UTC · @rasbt
+
+> chart of the day @geron_labs Ah yes, that&apos;s a good call. That makes the jump even clearer.
+
+🔗 [View original post](https://x.com/ilovebatteries/status/2130695763147505990)
 
 ---
 
