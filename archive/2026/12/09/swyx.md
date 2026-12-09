@@ -2,7 +2,15 @@
 
 ## 📅 December 09, 2026
 
-> 8 post(s) archived.
+> 10 post(s) archived.
+
+---
+
+### 🕐 17:53 UTC · @swyx
+
+> Expanding your engineering vocabulary expands what you can build with coding agents. We collected 13 terms from @poteto, @swyx, and others: UI/UX - Nine-patch: resize images without distorting their corners. - Coyote time: give users a small grace period during interactions. - Rice the design: make your terminal UI visually distinctive and stylish. Backend &amp; architecture - Blue-green deployment: upgrade services with minimal downtime and fast rollback. - Feature flags: ship features without exposing them to everyone. - Preemptive pluralization: anticipate where one-to-many relationships might save you a major rewrite later. Verification &amp; optimization - Bit-for-bit identical: demand exact equivalence when porting or rewriting something. - Test oracle: use a trusted implementation as your source of truth. - Hill climbing: continuously experiment, benchmark, and keep improvements. - Golden testing: capture known-good outputs to detect regressions. - Tautological tests: identify and remove tests that don&apos;t meaningfully test behavior. Engineering principles - Make impossible states unrepresentable: structure your data so entire classes of bugs become impossible. - Parse, don&apos;t validate: turn raw inputs into structured, trustworthy types instead of repeatedly checking their validity. 👉 In the full conversation, we walk through each term with examples and prompts. 👉 We also share two skills for learning new engineering concepts and a prompt for discovering impactful terms in your own coding agent history. 00:00 Nine-patch 04:42 Bit-for-bit identical 07:47 Coyote time 10:06 Rice the design 12:00 Blue-green deployment 13:54 Feature flags 15:48 Preemptive pluralization 18:20 Test oracle 19:09 Hill climbing 20:20 Golden testing 22:21 Tautological tests 23:20 Make impossible states unrepresentable 27:50 Parse, don’t validate 30:22 Where engineering principles belong in your project 32:50 Learn new terms with Socratic Tutor and Reframe 37:29 Find useful terms in your own prompt history 🧵👇 Links to YouTube, Apple Podcasts, and Spotify below. What engineering terms do you find yourself using over and over with your coding agents? We&apos;d love to steal yours too. 😉 Media
+
+🔗 [View original post](https://x.com/superlinear_fm/status/2130722441203012027)
 
 ---
 
@@ -59,6 +67,16 @@
 > https://x.com/ethansunshine_/status/2130262554366578745?a=55JdfXSo98WOWa5ZklE&amp;s=46 I saw EVERY poster at the first day of NeurIPS (~2000). Here’s my takeaways: 🧵
 
 🔗 [View original post](https://x.com/swyx/status/2130552525241962907)
+
+---
+
+### 🕐 05:45 UTC · @swyx
+
+> My AIE Code talk is live and passed 100,000 views in the first 24 hours. 🙌 Learn what happened when I deleted 90% of my agent harness. Every time we get a more intelligent model, half the scaffolding we built becomes not needed. I stripped my agent down to 1 bash tool and 574 tokens SI. Watch to learn what happened. https://www.youtube.com/watch?v=AnUH-wLTizU
+
+![My AIE Code talk is live and passed 100,000 views in the first 24 hours. 🙌 Learn what happened when I deleted 90% of my agent harness. Every time we get a more intelligent model, half the scaffolding ](../../../../assets/images/2026/12/09/2130539342699667668-1.jpg)
+
+🔗 [View original post](https://x.com/_philschmid/status/2130539342699667668)
 
 ---
 

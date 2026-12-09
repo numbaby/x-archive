@@ -2,7 +2,25 @@
 
 ## 📅 December 09, 2026
 
-> 10 post(s) archived.
+> 12 post(s) archived.
+
+---
+
+### 🕐 19:08 UTC · @elonmusk
+
+> Well said The Democrats on the CNN panel didn’t like hearing it but it needed to be said. They were attempting to turn the brutal murder of NYC chef Jacky Liang into a story about just adding a few more cops on subways... But Scott Jennings cut through it all with a line that sums up ever…
+
+🔗 [View original post](https://x.com/elonmusk/status/2130741417173721393)
+
+---
+
+### 🕐 19:08 UTC · @elonmusk
+
+> &quot;groups lower in the racial hierarchy&quot; If racism is back, we have the media to blame
+
+![&quot;groups lower in the racial hierarchy&quot; If racism is back, we have the media to blame](../../../../assets/images/2026/12/09/2130741353525228003-1.jpg)
+
+🔗 [View original post](https://x.com/TheRabbitHole/status/2130741353525228003)
 
 ---
 

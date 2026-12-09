@@ -2,7 +2,23 @@
 
 ## 📅 December 09, 2026
 
-> 2 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 16:27 UTC · @dair_ai
+
+> One of the findings I find particularly interesting: Our minimal 0.5M-parameter cosine head performs on par with a 27M-parameter joint-schema head, while taking half the inference time. We systematically compared five readout architectures under a controlled setup, keeping the backbone, training data, recipe and seed fixed. This raises an interesting question: how much complexity do decision models actually need in their readout architectures? Our new work with @omarsar0: https://x.com/i/article/2130671586915082240
+
+🔗 [View original post](https://x.com/RitvikRastogi19/status/2130700933571170729)
+
+---
+
+### 🕐 15:57 UTC · @dair_ai
+
+> If you see anyone shout &quot;evals are dead&quot;, be extremely careful of what you are being sold. Evals are notoriously hard for a reason. LLMs aren&apos;t great at judging complex, real-world information. That requires painful iteration and domain expertise. Human-in-the-loop is critical to ensure the quality of evals. I have been building automation loops for evals over the past couple of years, and I can assure you this is a very hard problem for agents and LLMs, unlike other types of automations. But it&apos;s not just LLM judges (evaluators) that are the problem. You also find lots of biases and issues regarding metrics, dataset composition, etc when using agents for evals. LLM agents are extremely &quot;dumb&quot; at this stuff. Issues compound as data complexity increases. Don&apos;t get me wrong. I would love more automation too. But with evals, you simply cannot afford poor judgment and failures. Evals directly affect your product and users&apos; experience. So be extremely careful about relying on automated loops claiming to generate and maintain evals on your behalf.
+
+🔗 [View original post](https://x.com/omarsar0/status/2130693415792742404)
 
 ---
 

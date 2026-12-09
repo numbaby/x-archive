@@ -2,7 +2,23 @@
 
 ## 📅 December 09, 2026
 
-> 3 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 18:51 UTC · @rasbt
+
+> The shorter version: learn how to do the work, so then you’ll be better at automating the work.
+
+🔗 [View original post](https://x.com/rasbt/status/2130737193488359613)
+
+---
+
+### 🕐 18:45 UTC · @rasbt
+
+> I think learning to code is still important, maybe even more than before. AI can write the code, but understanding how things work helps you catch mistakes, make better architectural decisions, debug issues and know when the agent is going in the wrong direction. The goal shouldn&apos;t be to compete with AI at writing code. It should be to understand enough to build better things with it. Knowing the fundamentals and knowing how to work with agents are two skills that complement each other. Is it still worthwhile to learn how to code even though the agent can/will write it? I still believe you will get more out of the agent if you understand both the tool and the subject matter. So, I suggest a two-pronged approach: 1. Understand code &amp; fundamentals to ask the righ…
+
+🔗 [View original post](https://x.com/yajat_ai/status/2130735713977249981)
 
 ---
 

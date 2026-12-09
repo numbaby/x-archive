@@ -2,7 +2,17 @@
 
 ## 📅 December 09, 2026
 
-> 4 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 19:19 UTC · @AiEvolutio58513
+
+> Quick exercise: open your next scheduled campaign and count the versions. I asked a founder to do this on a call recently, and the answer was one. One email for the whole list. The repeat buyer, the person who was on a product page an hour ago, and the new subscriber who hasn&apos;t bought anything all get the same hero and the same product. That&apos;s how most brands run campaigns. Nobody has time to build 10 versions of every email when the calendar&apos;s already behind. This is why I keep pointing brands at @getallanai. Allan finds every scheduled campaign, picks the blocks that matter, and generates up to 100 variations. At send time, it picks one for each subscriber based on the product they&apos;re most likely to buy next or what they just looked at on your site. So the person who was eyeing the jacket last night gets the jacket. The repeat buyer gets the product they&apos;re most likely to reorder. It sits on top of Omnisend or Klaviyo, so there&apos;s nothing to migrate, and you still only build one email. See what Allan does with your next campaign → https://getallan.com
+
+![Quick exercise: open your next scheduled campaign and count the versions. I asked a founder to do this on a call recently, and the answer was one. One email for the whole list. The repeat buyer, the p](../../../../assets/images/2026/12/09/2130744261176070183-1.jpg)
+
+🔗 [View original post](https://x.com/ecomchasedimond/status/2130744261176070183)
 
 ---
 

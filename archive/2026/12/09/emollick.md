@@ -2,7 +2,39 @@
 
 ## 📅 December 09, 2026
 
-> 5 post(s) archived.
+> 9 post(s) archived.
+
+---
+
+### 🕐 18:33 UTC · @emollick
+
+> Supports my contention that it was o3 that should have been called GPT-5. @geron_labs Ah yes, that&apos;s a good call. That makes the jump even clearer.
+
+🔗 [View original post](https://x.com/emollick/status/2130732477883056439)
+
+---
+
+### 🕐 18:01 UTC · @emollick
+
+> This was a fun interview! New @MachineGodsPod: The AI Encryption Scare + Tales of AI Workplace Drama With @emollick YouTube: https://www.youtube.com/watch?v=lz_7g9xS-NU Spotify: https://open.spotify.com/episode/1Qq9bGpReIeK3dfQgvXftW Apple Podcasts: https://podcasts.apple.com/us/podcast/the-ai-encryption…
+
+🔗 [View original post](https://x.com/emollick/status/2130724475415273652)
+
+---
+
+### 🕐 17:57 UTC · @emollick
+
+> You can choose to build things with AI that will help the world. We have evidence that, if properly deployed, AI can tutor, help with development, support healthcare, etc. And we also need new ways AI can be used to augment, rather than automate, work Make your time worthwhile Introducing Intelligent Media by Perfect™ We&apos;ve raised a $70M seed round from Index, Sequoia, OpenAI Fund, Argo, BCV, and Petra. We&apos;re a team of researchers, engineers, and founders from OpenAI, Meta (TBD Lab), Kalshi, and Pagaya. Perfect fuses recommendation algorithms with gen…
+
+🔗 [View original post](https://x.com/emollick/status/2130723449656242584)
+
+---
+
+### 🕐 17:02 UTC · @emollick
+
+> As opposed to everything else about AI. I think the X AI crowd may be underestimating the popularity of Muse outside the bubble. I was speaking to a group of retirees (admittedly, very AI-curious retirees) and asked those who tried Muse to raise their hand &amp; 20% of the room did!
+
+🔗 [View original post](https://x.com/emollick/status/2130709587989069968)
 
 ---
 

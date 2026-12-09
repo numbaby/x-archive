@@ -2,7 +2,23 @@
 
 ## 📅 December 09, 2026
 
-> 6 post(s) archived.
+> 8 post(s) archived.
+
+---
+
+### 🕐 16:45 UTC · @tunguz
+
+> Everyone is moving to MLX. Keras has a pluggable MLX backend now. Native Apple Silicon &amp; Metal 4 acceleration on your MacBook. Try it! Keras gives you full portability across JAX/MLX/torch/TF.
+
+🔗 [View original post](https://x.com/tunguz/status/2130705477130428847)
+
+---
+
+### 🕐 15:59 UTC · @tunguz
+
+> Whoa! macOS. On a Raspberry Pi 5. Bare metal. Introducing Project Malum. Native ARM64 execution, hardware-accelerated Metal on Broadcom VideoCore VII, Gigabit Ethernet, and a full Aqua desktop. Not a VM. Not remote desktop. https://github.com/Cam396/ProjectMalum
+
+🔗 [View original post](https://x.com/tunguz/status/2130693782957932664)
 
 ---
 
