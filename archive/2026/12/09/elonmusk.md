@@ -2,7 +2,7 @@
 
 ## 📅 December 09, 2026
 
-> 12 post(s) archived.
+> 14 post(s) archived.
 
 ---
 
@@ -24,11 +24,27 @@
 
 ---
 
+### 🕐 17:05 UTC · @elonmusk
+
+> Wow. Watch this doc on Elon’s Neuralink work and compare it to Commie Madani’s tax the rich struggle session… We&apos;ve spent two years filming with @neuralink and its patients like @ModdedQuad. Today we release the first of two documentary films capturing this journey. This is episode one of The Merge directed by, well, me. The films were made by @corememory in partnership with @LIFE and p…
+
+🔗 [View original post](https://x.com/spencerpratt/status/2130710464740864211)
+
+---
+
 ### 🕐 16:46 UTC · @elonmusk
 
 > Neuralink documentary by Ashlee Vance We&apos;ve spent two years filming with @neuralink and its patients like @ModdedQuad. Today we release the first of two documentary films capturing this journey. This is episode one of The Merge directed by, well, me. The films were made by @corememory in partnership with @LIFE and p…
 
 🔗 [View original post](https://x.com/elonmusk/status/2130705554733682972)
+
+---
+
+### 🕐 16:36 UTC · @elonmusk
+
+> EXCLUSIVE: A woman in California billed Medicaid $12 million for autism services. She bought four houses, ten jet skis, a Rolls-Royce Ghost, and a yacht. But when we investigated, we found no office. No medical credentials. And experts told us it had all the red flags for fraud. Media
+
+🔗 [View original post](https://x.com/christopherrufo/status/2130703200043028549)
 
 ---
 

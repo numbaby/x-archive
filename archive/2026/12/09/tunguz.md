@@ -2,7 +2,17 @@
 
 ## 📅 December 09, 2026
 
-> 8 post(s) archived.
+> 9 post(s) archived.
+
+---
+
+### 🕐 22:04 UTC · @tunguz
+
+> *taps sign* There are many small signs that the top American AI labs will quasi-merge with the U.S. government
+
+![*taps sign* There are many small signs that the top American AI labs will quasi-merge with the U.S. government](../../../../assets/images/2026/12/09/2130785592741081281-1.png)
+
+🔗 [View original post](https://x.com/tunguz/status/2130785592741081281)
 
 ---
 

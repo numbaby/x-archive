@@ -179225,6 +179225,13 @@
     "fingerprint": "78ba51d6ac62bfea9b47f557cc4959f3e556d029da8d6efe05efa6d6bf1d4701",
     "media": []
   },
+  "2130703200043028549": {
+    "account": "elonmusk",
+    "date": "2026-12-09",
+    "file": "data/posts/2026/12/2026-12-09.jsonl",
+    "fingerprint": "6fc94b5a8ee3165b21836a33bef2dab5f2a09af63deda07ee7c6643544c77a7b",
+    "media": []
+  },
   "2130705477130428847": {
     "account": "tunguz",
     "date": "2026-12-09",
@@ -179244,6 +179251,13 @@
     "date": "2026-12-09",
     "file": "data/posts/2026/12/2026-12-09.jsonl",
     "fingerprint": "8e8ac4ef3c26e5443f4c4d66f10f4c297bdf7a35edfa1772e362956bcb3d1b9b",
+    "media": []
+  },
+  "2130710464740864211": {
+    "account": "elonmusk",
+    "date": "2026-12-09",
+    "file": "data/posts/2026/12/2026-12-09.jsonl",
+    "fingerprint": "eb8402da1806cf8c61f7bf24a28ce63143812dacbc7fcd6a6f810b4f5ecb12c0",
     "media": []
   },
   "2130714762329612368": {
@@ -179349,6 +179363,13 @@
       }
     ]
   },
+  "2130763133912522881": {
+    "account": "omarsar0",
+    "date": "2026-12-09",
+    "file": "data/posts/2026/12/2026-12-09.jsonl",
+    "fingerprint": "9604d06ca11d9998b91250121a4335a3cd57475176b78d727670d3ab9bdb6b49",
+    "media": []
+  },
   "2130763936974925866": {
     "account": "omarsar0",
     "date": "2026-12-09",
@@ -179428,5 +179449,25 @@
     "file": "data/posts/2026/12/2026-12-09.jsonl",
     "fingerprint": "7608d200634652854327d81325cb83ef256f179fc3e4c5accea1c51ef0b850ba",
     "media": []
+  },
+  "2130784649144385822": {
+    "account": "omarsar0",
+    "date": "2026-12-09",
+    "file": "data/posts/2026/12/2026-12-09.jsonl",
+    "fingerprint": "adcfbb87e6143e64ebad07393b23b2595cb6e4a35b2398a0b0eb7ee1db1c33fc",
+    "media": []
+  },
+  "2130785592741081281": {
+    "account": "tunguz",
+    "date": "2026-12-09",
+    "file": "data/posts/2026/12/2026-12-09.jsonl",
+    "fingerprint": "1d0cf4eb373520e80ba11df3c9775eb8c6e644839bb8753ab471fb72d90d4b04",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/09/2130785592741081281-1.png",
+        "sha256": "413e34283b7cf7a45b6e035d3818520eb1f957d67d46d4fbd60f2063a8012389",
+        "source_url": "https://pbs.twimg.com/media/HZISLxEXEAAky7d.png?name=orig"
+      }
+    ]
   }
 }
