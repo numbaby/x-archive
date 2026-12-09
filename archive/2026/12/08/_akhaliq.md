@@ -2,7 +2,15 @@
 
 ## 📅 December 08, 2026
 
-> 8 post(s) archived.
+> 9 post(s) archived.
+
+---
+
+### 🕐 22:23 UTC · @_akhaliq
+
+> WorldBind Explicit Correspondence Makes 4D Composition Easy paper: https://huggingface.co/papers/2612.11686 Media
+
+🔗 [View original post](https://x.com/_akhaliq/status/2130428108163719498)
 
 ---
 

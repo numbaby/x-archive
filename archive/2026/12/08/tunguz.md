@@ -2,7 +2,23 @@
 
 ## 📅 December 08, 2026
 
-> 25 post(s) archived.
+> 27 post(s) archived.
+
+---
+
+### 🕐 23:38 UTC · @tunguz
+
+> Whatever this was I want it back. Microsoft’s first staff photo in 1978.
+
+🔗 [View original post](https://x.com/tunguz/status/2130446902433071545)
+
+---
+
+### 🕐 23:30 UTC · @tunguz
+
+> You either die a hero, or live long enough to bemoan AI overtaking your entire field.
+
+🔗 [View original post](https://x.com/tunguz/status/2130444882154000653)
 
 ---
 

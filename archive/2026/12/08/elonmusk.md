@@ -2,7 +2,15 @@
 
 ## 📅 December 08, 2026
 
-> 43 post(s) archived.
+> 44 post(s) archived.
+
+---
+
+### 🕐 23:52 UTC · @elonmusk
+
+> Neuralink Billy, a Neuralink participant, shared how controlling a robotic arm with his mind made his Thanksgiving. “This was the first Thanksgiving in nine years that I was able to feed myself, and my mom was able to sit down next to me and eat her own meal as opposed to feeding me… I al…
+
+🔗 [View original post](https://x.com/elonmusk/status/2130450595979080047)
 
 ---
 
