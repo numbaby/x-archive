@@ -179128,6 +179128,19 @@
     "fingerprint": "5bcc6f5e8f071489b05de394d4fa6678d7ce29956d1b8e0b09c8332bdcc0c05d",
     "media": []
   },
+  "2130684823341560146": {
+    "account": "_akhaliq",
+    "date": "2026-12-09",
+    "file": "data/posts/2026/12/2026-12-09.jsonl",
+    "fingerprint": "d2edf5ce0284f391c7adac52c755756468f3c4c41df6f7fa008805cd04ad6f23",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/09/2130684823341560146-1.png",
+        "sha256": "b9febd61262c7f41ba0f3e4c4231cb9a81c861520ea20938cd43ce1e1d99350a",
+        "source_url": "https://pbs.twimg.com/media/HZG2TZbW4AACJkL.png?name=orig"
+      }
+    ]
+  },
   "2130687540227362953": {
     "account": "ZhouTalks",
     "date": "2026-12-09",

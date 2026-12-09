@@ -2,7 +2,17 @@
 
 ## 📅 December 09, 2026
 
-> 4 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 15:23 UTC · @_akhaliq
+
+> We just made SSH on the @huggingface Hub post-quantum (or post-AI, depending who you ask 👀) ✅ mlkem768x25519 key exchange ✅ ssh-mldsa44-ed25519 keys 🔁 all host keys rotate Dec 9, 09:00 UTC https://huggingface.co/blog/ssh-post-quantum
+
+![We just made SSH on the @huggingface Hub post-quantum (or post-AI, depending who you ask 👀) ✅ mlkem768x25519 key exchange ✅ ssh-mldsa44-ed25519 keys 🔁 all host keys rotate Dec 9, 09:00 UTC https://hug](../../../../assets/images/2026/12/09/2130684823341560146-1.png)
+
+🔗 [View original post](https://x.com/ClementDelangue/status/2130684823341560146)
 
 ---
 
