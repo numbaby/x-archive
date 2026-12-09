@@ -2,7 +2,15 @@
 
 ## 📅 December 09, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 14:18 UTC · @simonw
+
+> Ten days left to submit your talk proposals for PyCon US 2027 - the conference is in Long Beach, California from May 12th to 16th, call for proposals deadline is 19th December https://pycon.blogspot.com/2026/11/pycon-us-2027-call-for-proposals-now.html
+
+🔗 [View original post](https://x.com/simonw/status/2130668383368818898)
 
 ---
 

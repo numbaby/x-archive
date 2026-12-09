@@ -2,7 +2,25 @@
 
 ## 📅 December 09, 2026
 
-> 3 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 15:03 UTC · @emollick
+
+> AI doesn’t need to be able to do a job to reduce hiring for that job. Reconstructing assessment of humans is going to be critical for mitigating negative impacts on hiring. Paper: https://drive.google.com/file/d/1_u30ecKI2NnLjyE7fbSLbcpKF-njASfb/view?usp=drivesdk
+
+🔗 [View original post](https://x.com/emollick/status/2130679853070635509)
+
+---
+
+### 🕐 15:00 UTC · @emollick
+
+> For years, I’ve been writing on how AI collapses our systems for assessing humans. Homework was first, but not the last. This paper shows how AI use by applicants makes assessing junior candidates tougher, leading to harder interviews &amp; less hiring of early career employees.
+
+![For years, I’ve been writing on how AI collapses our systems for assessing humans. Homework was first, but not the last. This paper shows how AI use by applicants makes assessing junior candidates tou](../../../../assets/images/2026/12/09/2130678895225745495-1.jpg)
+
+🔗 [View original post](https://x.com/emollick/status/2130678895225745495)
 
 ---
 

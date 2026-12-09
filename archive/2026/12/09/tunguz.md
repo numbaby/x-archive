@@ -2,7 +2,15 @@
 
 ## 📅 December 09, 2026
 
-> 5 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 14:52 UTC · @tunguz
+
+> We have decision trees in mlx-learn now: up to over 200X speedup over sklearn! pip install -U mlx-learn==0.1.10 mlx-learn 0.1.10 is out. It adds a scikit-learn-compatible DecisionTreeClassifier for Apple silicon, with native CPU and Metal acceleration for training and batch prediction. 1/5
+
+🔗 [View original post](https://x.com/tunguz/status/2130676909990093100)
 
 ---
 
