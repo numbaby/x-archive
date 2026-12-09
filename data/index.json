@@ -178938,5 +178938,33 @@
         "source_url": "https://pbs.twimg.com/media/HZGM5GgawAAuHmj.jpg?name=orig"
       }
     ]
+  },
+  "2130652052795851095": {
+    "account": "ZhouTalks",
+    "date": "2026-12-09",
+    "file": "data/posts/2026/12/2026-12-09.jsonl",
+    "fingerprint": "38728ba8c51a2659c5ab5f1d2be5331b3731b7e468c2068a682e5bf1adaeb62f",
+    "media": []
+  },
+  "2130654850019131774": {
+    "account": "ZhouTalks",
+    "date": "2026-12-09",
+    "file": "data/posts/2026/12/2026-12-09.jsonl",
+    "fingerprint": "9310f4850be8a2656e70061b944d859bc3aa02e12645aa34eca54fc6ade3a16f",
+    "media": []
+  },
+  "2130656126844674164": {
+    "account": "tunguz",
+    "date": "2026-12-09",
+    "file": "data/posts/2026/12/2026-12-09.jsonl",
+    "fingerprint": "b5ed881b3b20b59a1bc384126fa4efbd1e249cf712dca390a437c3414271e247",
+    "media": []
+  },
+  "2130657553658875940": {
+    "account": "tunguz",
+    "date": "2026-12-09",
+    "file": "data/posts/2026/12/2026-12-09.jsonl",
+    "fingerprint": "9b46c7c789e7b1b5d98647f0815390e38ad4c1b32db53793fc2a6ee506271192",
+    "media": []
   }
 }
