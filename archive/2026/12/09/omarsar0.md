@@ -2,7 +2,7 @@
 
 ## 📅 December 09, 2026
 
-> 8 post(s) archived.
+> 10 post(s) archived.
 
 ---
 
@@ -11,6 +11,22 @@
 > 1000%. Learn how to do the work first so you are better equipped to automate the parts that need automating. Evals is where I see this to be even more true. You can&apos;t optimize what you can&apos;t measure, and you can&apos;t measure what you don&apos;t understand. Learn the fundamentals. Is it still worthwhile to learn how to code even though the agent can/will write it? I still believe you will get more out of the agent if you understand both the tool and the subject matter. So, I suggest a two-pronged approach: 1. Understand code &amp; fundamentals to ask the righ…
 
 🔗 [View original post](https://x.com/omarsar0/status/2130784649144385822)
+
+---
+
+### 🕐 20:45 UTC · @omarsar0
+
+> I made my own version of avengers with @higgsfield HappyWan AI will revolutionize filmmaking Media Higgsfield now has the lowest prices for Happy Wan on the market. Up to 60% cheaper than before. &gt; Epic VFX and motion graphics &gt; Contextual editing across camera angles &gt; Insane detail and lighting control For faster generations, try Happy Wan Prime.
+
+🔗 [View original post](https://x.com/madmadhere/status/2130765870523949105)
+
+---
+
+### 🕐 20:42 UTC · @omarsar0
+
+> I just turned my favorite manga into live action anime. No wonder @higgsfield HappyWan is #1 model on Arena Btw, it’s 60% off now Media Higgsfield now has the lowest prices for Happy Wan on the market. Up to 60% cheaper than before. &gt; Epic VFX and motion graphics &gt; Contextual editing across camera angles &gt; Insane detail and lighting control For faster generations, try Happy Wan Prime.
+
+🔗 [View original post](https://x.com/axultan/status/2130764989690683468)
 
 ---
 
