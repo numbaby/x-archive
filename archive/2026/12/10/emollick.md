@@ -2,7 +2,25 @@
 
 ## 📅 December 10, 2026
 
-> 1 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 14:10 UTC · @emollick
+
+> Jmmmm m ve m Cuz I fb
+
+🔗 [View original post](https://x.com/emollick/status/2131028779636306111)
+
+---
+
+### 🕐 13:06 UTC · @emollick
+
+> I found the same issues with my 25,000 agent swarm. I eventually had to send in an AI agent management consulting group to straighten it out. At the same time, the degree to which the agents can self-organize is more surprising than the issues they have. https://open.substack.com/pub/oneusefulthing/p/fable-52-and-jagged-agi?utm_source=direct&amp;utm_campaign=post-expanded-share&amp;utm_medium=post%20viewer New research: In our internal multi-agent systems at @AnthropicAI, we’re seeing a range of collective failures that look similar to well-studied governance problems in “multi-human” systems. Our agents are building sprawling bureaucracies, depleting shared resources, failing to …
+
+![I found the same issues with my 25,000 agent swarm. I eventually had to send in an AI agent management consulting group to straighten it out. At the same time, the degree to which the agents can self-](../../../../assets/images/2026/12/10/2131012656551407722-1.jpg)
+
+🔗 [View original post](https://x.com/emollick/status/2131012656551407722)
 
 ---
 
