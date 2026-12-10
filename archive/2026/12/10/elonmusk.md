@@ -2,7 +2,39 @@
 
 ## 📅 December 10, 2026
 
-> 5 post(s) archived.
+> 11 post(s) archived.
+
+---
+
+### 🕐 09:38 UTC · @elonmusk
+
+> We put a lot of effort into ensuring Robotaxi does not run over your pets Saving black cats at night
+
+🔗 [View original post](https://x.com/elonmusk/status/2130960295254450378)
+
+---
+
+### 🕐 09:35 UTC · @elonmusk
+
+> Tesla FSD allows you to arrive at your destination with no driver fatigue. It’s a big deal. The physical tension in my body while “driving” has drastically reduced since getting a Tesla with FSD. Damn, I was wound tight 😂
+
+🔗 [View original post](https://x.com/elonmusk/status/2130959696656031982)
+
+---
+
+### 🕐 09:34 UTC · @elonmusk
+
+> True Class action lawsuits have become FUNDRAISERS for the left. Don’t believe me? Just look at the recent $62M Google settlement. Not a single penny of that went to the victims. Millions, however, went to lefty groups like:
+
+🔗 [View original post](https://x.com/elonmusk/status/2130959325086785944)
+
+---
+
+### 🕐 09:32 UTC · @elonmusk
+
+> 🤔 There are only 11 FISA court judges in the US, who can authorize the CIA to spy. One of them is the judge who just ordered the block on the USAID Files.
+
+🔗 [View original post](https://x.com/elonmusk/status/2130958776899698881)
 
 ---
 
@@ -32,11 +64,29 @@
 
 ---
 
+### 🕐 04:58 UTC · @elonmusk
+
+> FSD v15 is incredibly capable, and you feel that when you drive it. You can tell how smart it is, of course a bit cautious right now, but super intelligent and makes human like decisions.
+
+![FSD v15 is incredibly capable, and you feel that when you drive it. You can tell how smart it is, of course a bit cautious right now, but super intelligent and makes human like decisions.](../../../../assets/images/2026/12/10/2130889911993876828-1.jpg)
+
+🔗 [View original post](https://x.com/BLKMDL3/status/2130889911993876828)
+
+---
+
 ### 🕐 04:40 UTC · @elonmusk
 
 > 🌴🌴 Miami 🌴🌴 Cybercab rides start 11am EST tomorrow
 
 🔗 [View original post](https://x.com/robotaxi/status/2130885396573925702)
+
+---
+
+### 🕐 02:51 UTC · @elonmusk
+
+> Today is my last day at Blizzard Entertainment. For eleven years, I told myself staying on the inside was the best way to preserve the Blizzard we all loved. And now, purely by coincidence, 48 hours after my final Microsoft RSUs vested, my conscience will no longer let me stay silent. Under Mike Morhaime, we learned that every game had to become an instrument of social change. Under Bobby Kotick, we learned that every game had to become a billion-dollar franchise. Somewhere between the two, we forgot how to make video games. For years, we blamed Activision for destroying Blizzard&apos;s culture. That was convenient, because it let us off the hook for what we were doing to Blizzard&apos;s culture ourselves. We promised to build worlds people would live in for decades. Instead, we built a theme park, reworked every talent tree every expansion, burned seven years on Titan, and called it &quot;evergreen engagement.&quot; We spent twenty years making Azeroth more convenient until there was no reason to live in it. We stripped out danger, distance, dependency and discovery, then hired social scientists to find out why nobody was making friends anymore. When Nostalrius proved there was a huge audience for a World of Warcraft we were unwilling or unable to make, we did what any legendary developer would do and sent in the lawyers. We couldn&apos;t compete with our own legacy, so we litigated against it. Three years later, that same fan project&apos;s DNA saved us. The hypocrisy is suffocating. The office had the scandal, and Azeroth did the penance. We pried &quot;Gameplay First&quot; off the orc statue, swapped in values a McKinsey alumnus could love, announced &quot;culture first, then product,&quot; and then acted shocked when the product noticed. Making a great game takes years of work, real talent and real risk. Raising an ESG score takes a pronoun update, a Pride event and a press release. Naturally, we went with the latter. We used to compete for Game of the Year. Now we compete for a perfect 100 from the Human Rights Campaign. Now every hero goes through three employee networks before it ships. We took Male and Female out of character creation and called &quot;Body Type 1&quot; a breakthrough, which turns out to be much easier than making another Warcraft. Our DEI consultants taught us to value diversity in everything except thought. We told people to bring their authentic selves to work, as long as those selves agreed with HR. Worst of all is the stewardship caste system we built. If you&apos;re an HRC auditor, you get a lanyard at BlizzCon. If you&apos;re a 20-year raider asking for Male and Female back, your forum thread gets unlisted and a moderator calls you &quot;not constructive.&quot; We spent millions studying belonging while tearing down the world our players already belonged to. Everyone became a stakeholder except the player. I can&apos;t keep quoting the Blizzard Way with one hand while giving the Magic Circle to advocacy groups with the other. At some point, you have to take a stand, ideally after Microsoft has processed your final equity payment. I wish the best to the remaining game developers at Blizzard. I&apos;m told there are still a few left. As for me, I&apos;m stepping away to rediscover the magic of playing video games before Blizzard appoints a Vice President of Magic to build a framework for it. Every Voice Matters. Unless you&apos;ve been playing since 2004.
+
+🔗 [View original post](https://x.com/WolfsheadPress/status/2130858026844508232)
 
 ---
 
