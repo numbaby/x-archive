@@ -2,7 +2,7 @@
 
 ## 📅 December 10, 2026
 
-> 16 post(s) archived.
+> 20 post(s) archived.
 
 ---
 
@@ -32,11 +32,31 @@
 
 ---
 
+### 🕐 17:03 UTC · @elonmusk
+
+> If you had invested $10,000 in Apple at their IPO 46 years ago, your investment would now be worth $35.6 million — a 20% annualized return. So why do we see so few millionaires who got rich holding generational companies this way? Why is it far more common to hear stories about people like Ron Wayne, the forgotten Apple cofounder who sold his stake far too early? Because holding a generational company through its highs and lows is hard. Over the years the stock faced numerous pullbacks, including some that took years for shareholders to recover from. If you had invested when the iPhone was unveiled in 2007 for example, you would have seen your stock drop 61% and not recovered for a couple of years, despite Apple introducing world changing technology during that time. In other instances like September 1999 and January 2005, the stock dropped more than 80%. So of course, who would hold a stock through several 77 or 82% drops? Almost no one. But if you average it all out, your money grew by an average of 20% a year. Tesla in my mind is another generational American company. Watching the birth and growth of Tesla has been like watching a new Apple or Google form. If you can&apos;t stomach investing in a company with this much volatility and drama, I can&apos;t blame you. But I think the investors who buy and hold long term will do extremely well.
+
+![If you had invested $10,000 in Apple at their IPO 46 years ago, your investment would now be worth $35.6 million — a 20% annualized return. So why do we see so few millionaires who got rich holding ge](../../../../assets/images/2026/12/10/2131072228322402666-1.png)
+
+🔗 [View original post](https://x.com/wholemars/status/2131072228322402666)
+
+---
+
 ### 🕐 16:55 UTC · @elonmusk
 
 > In 2020, Bill Gates said electric 18-wheelers will never be practical. Today, he refuses to answer when asked how Tesla made electric semi trucks a reality. Media
 
 🔗 [View original post](https://x.com/KatieMiller/status/2131070328637997275)
+
+---
+
+### 🕐 16:43 UTC · @elonmusk
+
+> Quit my job at Bloomberg two years ago to start @corememory. We got a small group of people together to try and build something like the OG Wired - a window into the future and subcultures and the people that will be making headlines tomorrow. Stories you won&apos;t find anywhere else done at a very high level. Wonderful magazine style features, super smart podcasts and beautiful films. Is crazy to me that we&apos;ve pulled this off. Stop by if you haven&apos;t already.
+
+![Quit my job at Bloomberg two years ago to start @corememory. We got a small group of people together to try and build something like the OG Wired - a window into the future and subcultures and the peo](../../../../assets/images/2026/12/10/2131067289600696571-1.jpg)
+
+🔗 [View original post](https://x.com/ashleevance/status/2131067289600696571)
 
 ---
 
@@ -47,6 +67,22 @@
 ![The NYT story claiming SpaceXSI&apos;s Colossus data center is polluting Memphis is absolutely false. The study it cites was done by satellite, and satellites can&apos;t directly detect a power plant&](../../../../assets/images/2026/12/10/2131064771550298170-1.jpg)
 
 🔗 [View original post](https://x.com/cb_doge/status/2131064771550298170)
+
+---
+
+### 🕐 15:45 UTC · @elonmusk
+
+> This is deeply concerning. Ideological journalists at Reuters conducted a year-long “investigation” into ADF, with about 60 interviews, for an upcoming hit piece. All because we fight for free speech and other fundamental freedoms around the world. So much for journalistic integrity. Swiss parents had their daughter taken away because they refused to go along with her ‘gender transition.’ Now Reuters, the world&apos;s largest news agency, is writing a piece targeting @ADFIntl that drags in me and @elonmusk, because my video of those parents got 35 million views a…
+
+🔗 [View original post](https://x.com/ADFIntl/status/2131052618747097165)
+
+---
+
+### 🕐 15:05 UTC · @elonmusk
+
+> 🚨🇩🇪 This is HUGE!!! The new AfD government in Saxony-Anhalt just initiated the cancelation of all STATE MEDIA CONTRACTS! No more taxes for propaganda! Earlier this year, @elonmusk sued the @ZDF after they falsely accused him of calling for a “hunt for migrants”. Sweet KARMA 😎 #EILMELDUNG +++ Sachsen-Anhalt: AfD-Fraktion beantragt Kündigung der Rundfunkstaatsverträge +++ Magdeburg – Die AfD-Fraktion im Landtag von Sachsen-Anhalt hat die Kündigung der Rundfunkstaatsverträge beantragt! Die AfD will den öffentlich-rechtlichen Rundfunk grundlegend umbauen…
+
+🔗 [View original post](https://x.com/NaomiSeibt/status/2131042614388334842)
 
 ---
 

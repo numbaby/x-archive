@@ -2,7 +2,15 @@
 
 ## 📅 December 10, 2026
 
-> 3 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 17:58 UTC · @omarsar0
+
+> Docs are now an agent interface. A year ago, agents were 12% of traffic to docs on Mintlify. Now they&apos;re over 80%. My agents read docs all day, and they treat whatever the page says as true. One stale page can quietly break an agent workflow. @mintlify Autopilot is a proactive agent that drafts the docs PR when code ships. Your team reviews and merges it. A year ago, agents were 12% of traffic to docs on Mintlify. Now, they’re over 80%. We rebuilt Mintlify from the ground up for agents. At the center is Autopilot: a proactive agent built for self-updating documentation. https://mintlify.com/autopilot
+
+🔗 [View original post](https://x.com/omarsar0/status/2131086051892428856)
 
 ---
 
