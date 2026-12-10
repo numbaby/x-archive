@@ -179536,6 +179536,13 @@
       }
     ]
   },
+  "2130831125681693005": {
+    "account": "simonw",
+    "date": "2026-12-10",
+    "file": "data/posts/2026/12/2026-12-10.jsonl",
+    "fingerprint": "55dee940606c508a063a58d2a3c53038f6aa299a755282676f86cd99f51beffc",
+    "media": []
+  },
   "2130838804101837213": {
     "account": "ZhouTalks",
     "date": "2026-12-10",
@@ -179548,5 +179555,12 @@
         "source_url": "https://pbs.twimg.com/media/HZJCl32bQAAXH_m.jpg?name=orig"
       }
     ]
+  },
+  "2130851814669180950": {
+    "account": "ZhouTalks",
+    "date": "2026-12-10",
+    "file": "data/posts/2026/12/2026-12-10.jsonl",
+    "fingerprint": "23640ad44480d233524533fcf9fdc6e7594ab5c00c402cc40ff8a7cb730f2b67",
+    "media": []
   }
 }
