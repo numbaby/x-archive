@@ -180379,6 +180379,19 @@
     "fingerprint": "be68def8830adab65a2836a5bf23114c00d19d0017ce50615d170d5b7751d581",
     "media": []
   },
+  "2131122671383695608": {
+    "account": "swyx",
+    "date": "2026-12-10",
+    "file": "data/posts/2026/12/2026-12-10.jsonl",
+    "fingerprint": "fe48666f7880c7d0c62eb0746fbf8f6337a45eaf9bc3dcb5e9c5270a9ecfc6c2",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/10/2131122671383695608-1.jpg",
+        "sha256": "b88ea0e217e93df708c2b98f4a9ff040b9e41bbcde7eac6543f358b189627031",
+        "source_url": "https://pbs.twimg.com/media/HZNEktEX0AAm2td.jpg?name=orig"
+      }
+    ]
+  },
   "2131125965376094533": {
     "account": "swyx",
     "date": "2026-12-10",
