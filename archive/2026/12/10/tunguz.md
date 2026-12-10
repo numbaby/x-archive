@@ -2,7 +2,39 @@
 
 ## 📅 December 10, 2026
 
-> 1 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 13:14 UTC · @tunguz
+
+> Happy GPT 6.3 Astra day for those who celebrate.
+
+🔗 [View original post](https://x.com/tunguz/status/2131014810061922602)
+
+---
+
+### 🕐 12:47 UTC · @tunguz
+
+> To AI, all of us are just “bunches of cells.”
+
+🔗 [View original post](https://x.com/tunguz/status/2131007982414754287)
+
+---
+
+### 🕐 12:18 UTC · @tunguz
+
+> if they do, you can always fall back on decision trees do not outlaw matrix multiplication 🙏
+
+🔗 [View original post](https://x.com/tunguz/status/2131000549248295354)
+
+---
+
+### 🕐 12:00 UTC · @tunguz
+
+> Nice. Very nice. An hour of audio transcribed in 9 seconds on an M5 Pro. Cohere&apos;s Transcribe 2.0 Nano, rewritten from scratch in Metal: 397x real time, 1.77% WER, same as Cohere&apos;s own code. Parakeet needs 22 seconds, Cohere&apos;s PyTorch version 54. Now with word timestamps and 14 languages.
+
+🔗 [View original post](https://x.com/tunguz/status/2130996021786271850)
 
 ---
 

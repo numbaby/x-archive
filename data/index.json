@@ -179605,6 +179605,13 @@
     "fingerprint": "dde6d5842ccec0c916af9dee70ec9fe46510eda914bbe668b8582273a25a11e3",
     "media": []
   },
+  "2130868295981322472": {
+    "account": "omarsar0",
+    "date": "2026-12-10",
+    "file": "data/posts/2026/12/2026-12-10.jsonl",
+    "fingerprint": "8e1f51a4a71e4dcfccf164c271b83f671a05e5f863510058318c6af4c9f68957",
+    "media": []
+  },
   "2130877885615419540": {
     "account": "ZhouTalks",
     "date": "2026-12-10",
@@ -179841,6 +179848,41 @@
     "date": "2026-12-10",
     "file": "data/posts/2026/12/2026-12-10.jsonl",
     "fingerprint": "261b13730c1a14c5c78c7d49ebe4724dccd85e87edb6998f0de59f04d87b8f09",
+    "media": []
+  },
+  "2130996021786271850": {
+    "account": "tunguz",
+    "date": "2026-12-10",
+    "file": "data/posts/2026/12/2026-12-10.jsonl",
+    "fingerprint": "7e350fa72ed580083ebce0c4fec38b3ec60e2b5cde84b2d8a250325fe9bc497b",
+    "media": []
+  },
+  "2131000549248295354": {
+    "account": "tunguz",
+    "date": "2026-12-10",
+    "file": "data/posts/2026/12/2026-12-10.jsonl",
+    "fingerprint": "017dd96dcb9e202d80fc7137c7838a5e9a45b51dc3f4a5ff818f545f67c59a22",
+    "media": []
+  },
+  "2131007982414754287": {
+    "account": "tunguz",
+    "date": "2026-12-10",
+    "file": "data/posts/2026/12/2026-12-10.jsonl",
+    "fingerprint": "977370ded26ad5b55a0db51c165965e29923f2b454d2e86c37745002135001ed",
+    "media": []
+  },
+  "2131010327395606855": {
+    "account": "AiEvolutio58513",
+    "date": "2026-12-10",
+    "file": "data/posts/2026/12/2026-12-10.jsonl",
+    "fingerprint": "3333908a543780d7352663b574d354c286aec75ce728d59b05f9a110fbc7a6ca",
+    "media": []
+  },
+  "2131014810061922602": {
+    "account": "tunguz",
+    "date": "2026-12-10",
+    "file": "data/posts/2026/12/2026-12-10.jsonl",
+    "fingerprint": "0386b5be89f4107cea5105b5ca7d6306963002a51eabc654b741b5b066264dfd",
     "media": []
   }
 }

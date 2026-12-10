@@ -2,7 +2,15 @@
 
 ## 📅 December 10, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 12:57 UTC · @AiEvolutio58513
+
+> Sundar Pichai was asked what investors got wrong a year ago when they said Google search was cooked: Google was trading around $150 a share at the time. &quot;To me it was very clear in that moment. The Overton window shifted. I felt like the company was built for that moment.&quot; &quot;We were in the seventh version of TPUs. In 2016 at Google I/O we announced the TPUs and spoke about building AI data centers.&quot; &quot;We were behind in terms of frontier LLM models, but we had all the capabilities internally and we had to execute to meet the moment.&quot; Interested in AI? Follow @AiEvolutio58513 and never fall behind. I track ChatGPT, Claude, and every tool quietly changing how we work and create, then hand you the tested signals. Media
+
+🔗 [View original post](https://x.com/AiEvolutio58513/status/2131010327395606855)
 
 ---
 
