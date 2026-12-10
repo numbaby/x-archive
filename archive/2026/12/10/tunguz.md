@@ -2,7 +2,25 @@
 
 ## 📅 December 10, 2026
 
-> 5 post(s) archived.
+> 7 post(s) archived.
+
+---
+
+### 🕐 13:52 UTC · @tunguz
+
+> What a TIME to be alive!
+
+![What a TIME to be alive!](../../../../assets/images/2026/12/10/2131024148130615791-1.jpg)
+
+🔗 [View original post](https://x.com/tunguz/status/2131024148130615791)
+
+---
+
+### 🕐 13:34 UTC · @tunguz
+
+> Even faster Pandas and Polars on Apple Silicon. Try it now: python -m pip install -U metal-arrow Metal Arrow 0.1.1 is out on PyPI. This release speeds up pandas group-by, GPU sorting, warm Polars queries, and Arrow string imports on Apple Silicon. We tested both published wheels side by side on an M4 Max. 1/5
+
+🔗 [View original post](https://x.com/tunguz/status/2131019802357727519)
 
 ---
 

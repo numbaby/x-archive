@@ -2,7 +2,15 @@
 
 ## 📅 December 10, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 13:49 UTC · @_akhaliq
+
+> CROSSBOW Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction paper: https://huggingface.co/papers/2612.15486 Media
+
+🔗 [View original post](https://x.com/_akhaliq/status/2131023470318211377)
 
 ---
 

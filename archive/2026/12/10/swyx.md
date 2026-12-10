@@ -2,7 +2,15 @@
 
 ## 📅 December 10, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 14:03 UTC · @swyx
+
+> obsessed by this @airtreevc neurips “off the record” event for researchers where they had a dj among excellent sushi and printed out custom vinyl records for each of the top papers of every past neurips that look remarkably tasteful 10/10 stealing this thanks @cognition for setting it up Media Media The most fun i&apos;ve had sober, mixing vinyl &amp; AI. Stoked to have @swyx at @latentspacepod, @jeffrey_hawke at @odysseyml, @keeleyhoek at Schematic and Fabio Ramos at @nvidia on stage with us for Off the Record last night. Bring back #NeurIPS2026 next year!
+
+🔗 [View original post](https://x.com/swyx/status/2131026948637999429)
 
 ---
 
