@@ -2,7 +2,15 @@
 
 ## 📅 December 10, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 14:30 UTC · @simonw
+
+> Another example of why agent transparency is so important: agents need to actively make what they&apos;re doing visible to their users, so we can spot things like searches that target a forgone conclusion If you ask your agent to search for data, it will secretly guess, then smuggle its guess into the search, wrecking your data. https://www.danshapiro.com/blog/2026/12/search-smuggling/ All major models, all thinking levels. BUT - if you tell it to read this blog post, it will sto…
+
+🔗 [View original post](https://x.com/simonw/status/2131033941788524745)
 
 ---
 

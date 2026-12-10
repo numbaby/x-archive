@@ -2,7 +2,23 @@
 
 ## 📅 December 10, 2026
 
-> 4 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 16:35 UTC · @swyx
+
+> @pangram https://x.com/miroslavlzicar/status/2130988281768612237 I have seen many posters at neurips and this is what seemed to me like a typical &quot;conference slop&quot; genre: &gt; generic abbreviation (like HERO or ROOT) &gt; followed by a 10-word long title (instead of say 3 words) &gt; begins with {Bayesian, Recursive, Hierarchical} &gt; continues with fan…
+
+🔗 [View original post](https://x.com/swyx/status/2131065225428529346)
+
+---
+
+### 🕐 16:35 UTC · @swyx
+
+> @pangram https://x.com/clemissima/status/2130904699486556616 of the 18 founders i talked to at neurips today, here&apos;s what they do: &gt; 10 build rl environments for frontier labs &gt; 5 raising to build rl environments for frontier labs &gt; 3 in stealth (rl environments for frontier labs)
+
+🔗 [View original post](https://x.com/swyx/status/2131065197804810725)
 
 ---
 

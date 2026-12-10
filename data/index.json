@@ -180001,6 +180001,13 @@
     "fingerprint": "ced743251b0b9c6cf2c0ba7f403fbbb56794b60531a8c1b33c1096e510919204",
     "media": []
   },
+  "2131033941788524745": {
+    "account": "simonw",
+    "date": "2026-12-10",
+    "file": "data/posts/2026/12/2026-12-10.jsonl",
+    "fingerprint": "f633704c5ace710139fbb82312198ab67684682461455e5a287a1b30474bfd8a",
+    "media": []
+  },
   "2131034960857538716": {
     "account": "dair_ai",
     "date": "2026-12-10",
@@ -180061,6 +180068,47 @@
     "date": "2026-12-10",
     "file": "data/posts/2026/12/2026-12-10.jsonl",
     "fingerprint": "2782a38bd37487f8aac1ea306112e3f7657635845e83eaf70cf873157eb6877c",
+    "media": []
+  },
+  "2131064082858127413": {
+    "account": "AiEvolutio58513",
+    "date": "2026-12-10",
+    "file": "data/posts/2026/12/2026-12-10.jsonl",
+    "fingerprint": "1caa0e90173adf37d510339a4fd5181f73a09cbc3fb37a67ee7cd2aeffe4adc9",
+    "media": []
+  },
+  "2131065197804810725": {
+    "account": "swyx",
+    "date": "2026-12-10",
+    "file": "data/posts/2026/12/2026-12-10.jsonl",
+    "fingerprint": "07563eae2273911212d2d529928ffe8f3071c7a1a8897521623a20e0188967d6",
+    "media": []
+  },
+  "2131065225428529346": {
+    "account": "swyx",
+    "date": "2026-12-10",
+    "file": "data/posts/2026/12/2026-12-10.jsonl",
+    "fingerprint": "96596e81f19c07182ce5bf92f98ca51de46443266a24e94edd79788bb2979a1f",
+    "media": []
+  },
+  "2131074118791332121": {
+    "account": "omarsar0",
+    "date": "2026-12-10",
+    "file": "data/posts/2026/12/2026-12-10.jsonl",
+    "fingerprint": "daafa8662da469a0d83d68727c8689033966459ba29008f6a8c21decf0a2bb77",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/10/2131074118791332121-1.jpg",
+        "sha256": "ecea4242a1b6517b5879caecdfd6ab053a5f8d4cb5fd48015fc1a145191643fa",
+        "source_url": "https://pbs.twimg.com/media/HZMYmW0XAAAajQg.jpg?name=orig"
+      }
+    ]
+  },
+  "2131078105901003223": {
+    "account": "omarsar0",
+    "date": "2026-12-10",
+    "file": "data/posts/2026/12/2026-12-10.jsonl",
+    "fingerprint": "18db3b7df11086f7e93f5855f289537142dda8473f336abdb6f17eca973f6770",
     "media": []
   }
 }

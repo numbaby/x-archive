@@ -2,7 +2,25 @@
 
 ## 📅 December 10, 2026
 
-> 1 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 17:26 UTC · @omarsar0
+
+> Specialized proactive agents will be a huge category. A general personal assistant only sees your inbox and calendar. It can&apos;t tell what matters most in your job. @lightfld built its new Assistant on a world model of the business. It knows every email, call, and meeting your company has had with a customer, and it messages sellers first with what matters for their role. Instinct and Muse ping you about irrelevant things because they aren&apos;t deep enough in your work to know what&apos;s important. Today, we&apos;re launching a proactive assistant in Lightfield built specifically for commercial teams. It draws on a world model of your business to help you fo…
+
+🔗 [View original post](https://x.com/omarsar0/status/2131078105901003223)
+
+---
+
+### 🕐 17:10 UTC · @omarsar0
+
+> Been playing with VoxNexus&apos;s new open-weight speech models for a few days. The translation model is 631M params and covers 33 languages and script variants. Their paper says it beats the open-source translation models they tested, up to 2B. Didn&apos;t expect that at this size. There&apos;s also a 4-bit version that stays close to BF16. And the speech recognition models are really small: 24M for English, 28M for Chinese. Size matters on a phone: the 4-bit GGUF translation model is about 363 MB, and the int8 speech recognition models are about 27 MB. Small enough to just live on the device. (early access via their Champions Program) Weights: https://huggingface.co/voxnexusai Apps + code: https://github.com/voxnexusai We got live speech-to-text and translation running on a cheap 2 GB Android phone. Fully offline. Today we&apos;re releasing open weights for English and Mandarin streaming ASR (each under 30M params) and a 631M translator for 33 languages and script variants, plus open-source engines…
+
+![Been playing with VoxNexus&apos;s new open-weight speech models for a few days. The translation model is 631M params and covers 33 languages and script variants. Their paper says it beats the open-sou](../../../../assets/images/2026/12/10/2131074118791332121-1.jpg)
+
+🔗 [View original post](https://x.com/omarsar0/status/2131074118791332121)
 
 ---
 
