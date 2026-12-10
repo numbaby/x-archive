@@ -2,7 +2,23 @@
 
 ## 📅 December 10, 2026
 
-> 2 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 15:04 UTC · @_akhaliq
+
+> SAMTok-v2 A Flexible-Prompt Object Tokenizer with Dense Grounded Data at Scale paper: https://huggingface.co/papers/2612.14240 Media
+
+🔗 [View original post](https://x.com/_akhaliq/status/2131042479155593245)
+
+---
+
+### 🕐 15:03 UTC · @_akhaliq
+
+> Program2Video Visual Programs as a Unified Vocabulary for Controllable Video Generation paper: https://huggingface.co/papers/2612.13678 Media
+
+🔗 [View original post](https://x.com/_akhaliq/status/2131042084656189630)
 
 ---
 

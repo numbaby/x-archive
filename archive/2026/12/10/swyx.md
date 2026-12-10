@@ -2,7 +2,15 @@
 
 ## 📅 December 10, 2026
 
-> 3 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 16:06 UTC · @swyx
+
+> We raised a $90M Series B led by @ICONIQCapital with @KhoslaVentures, @Felicis, and @HeadlineVC Satya Nadella and Mustafa Suleyman both invested. Our third round in 12 months Every company in the future will be self-driving, with agents working alongside humans Today, most companies can&apos;t connect agents to production, see what they do, control how they act, or prove ROI That&apos;s what Runlayer solves Runlayer is the control layer for AI. We help companies deploy AI securely, give agents the context to do work, and make sure they act the way you intend Read more: http://runlayer.com/blog/series-b https://x.com/runlayer/status/2131054852927062451/video/1 Media
+
+🔗 [View original post](https://x.com/berman66/status/2131057861023195532)
 
 ---
 

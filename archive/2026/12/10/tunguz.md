@@ -2,7 +2,23 @@
 
 ## 📅 December 10, 2026
 
-> 7 post(s) archived.
+> 9 post(s) archived.
+
+---
+
+### 🕐 15:59 UTC · @tunguz
+
+> &quot;You have enemies? Good. That means you&apos;ve stood up for something, sometime in your life.&quot; As someone with 1 million followers I can now finally give advice about how to get 1 million followers So I think you should post your radical honest opinion without filter, like you do when you meet friends for coffee or dinner The reason is this distribution If you&apos;re honest y…
+
+🔗 [View original post](https://x.com/tunguz/status/2131056315065585814)
+
+---
+
+### 🕐 14:28 UTC · @tunguz
+
+> There are two kinds of Europeans ... #Hrvatska #Croatia
+
+🔗 [View original post](https://x.com/tunguz/status/2131033340753199413)
 
 ---
 
