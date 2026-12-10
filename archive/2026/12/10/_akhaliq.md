@@ -2,7 +2,41 @@
 
 ## 📅 December 10, 2026
 
-> 4 post(s) archived.
+> 10 post(s) archived.
+
+---
+
+### 🕐 18:01 UTC · @_akhaliq
+
+> Introducing Ivy, your creative assistant. Ivy can operate every creative tool on one infinite canvas. Media
+
+🔗 [View original post](https://x.com/weberwongwong/status/2131086802450526661)
+
+---
+
+### 🕐 17:02 UTC · @_akhaliq
+
+> A year ago, agents were 12% of traffic to docs on Mintlify. Now, they’re over 80%. We rebuilt Mintlify from the ground up for agents. At the center is Autopilot: a proactive agent built for self-updating documentation. https://mintlify.com/autopilot Media
+
+🔗 [View original post](https://x.com/handotdev/status/2131072003339952348)
+
+---
+
+### 🕐 17:00 UTC · @_akhaliq
+
+> Instinct and Muse ping you about irrelevant things because they aren&apos;t deep enough in your work to know what&apos;s important. Today, we&apos;re launching a proactive assistant in Lightfield built specifically for commercial teams. It draws on a world model of your business to help you focus on the next most important thing to do, tailored to your role. Media
+
+🔗 [View original post](https://x.com/hliriani/status/2131071535481868356)
+
+---
+
+### 🕐 16:17 UTC · @_akhaliq
+
+> Alibaba&apos;s Spec2Repo Coding agents get only a behavioral spec and an empty workspace. Across 150 tasks in 5 languages, the best of 12 model-scaffold configs delivers 73.2% of capabilities but fully resolves just 8.7% of tasks.
+
+![Alibaba&apos;s Spec2Repo Coding agents get only a behavioral spec and an empty workspace. Across 150 tasks in 5 languages, the best of 12 model-scaffold configs delivers 73.2% of capabilities but full](../../../../assets/images/2026/12/10/2131060645583806764-1.png)
+
+🔗 [View original post](https://x.com/HuggingPapers/status/2131060645583806764)
 
 ---
 
@@ -27,6 +61,26 @@
 > CROSSBOW Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction paper: https://huggingface.co/papers/2612.15486 Media
 
 🔗 [View original post](https://x.com/_akhaliq/status/2131023470318211377)
+
+---
+
+### 🕐 12:16 UTC · @_akhaliq
+
+> WeMM-Embedding-Omni Tencent WeChat Vision just released on Hugging Face an omnimodal embedding family (0.9B to 35B-A3B) mapping text, images, docs, audio, and video into one shared vector space, hitting SOTA on MMEB-v3, MAEB, and MVEB.
+
+![WeMM-Embedding-Omni Tencent WeChat Vision just released on Hugging Face an omnimodal embedding family (0.9B to 35B-A3B) mapping text, images, docs, audio, and video into one shared vector space, hitti](../../../../assets/images/2026/12/10/2131000006589243414-1.jpg)
+
+🔗 [View original post](https://x.com/HuggingPapers/status/2131000006589243414)
+
+---
+
+### 🕐 12:14 UTC · @_akhaliq
+
+> CausalViT A native causal vision encoder that scales to millions of visual tokens at constant history memory, pruning 60–75% of redundant tokens before they reach the LLM
+
+![CausalViT A native causal vision encoder that scales to millions of visual tokens at constant history memory, pruning 60–75% of redundant tokens before they reach the LLM](../../../../assets/images/2026/12/10/2130999477926588499-1.jpg)
+
+🔗 [View original post](https://x.com/HuggingPapers/status/2130999477926588499)
 
 ---
 

@@ -2,7 +2,17 @@
 
 ## 📅 December 10, 2026
 
-> 5 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 18:16 UTC · @AiEvolutio58513
+
+> I picked three ad concepts for one product to compare. Here’s the one I’d test first: For this example, @triplewhale&apos;s Creative Mode built ads for Madison Braids’ Lulu headband. The brief covered the angles and what each ad should show. Creative Mode used the product photos and brand guidance to build the ads, then handled the crop and layout changes. Each one focuses on a different reason to buy: 1. Ease of use “The braid is already done.” Show the pre-braided headband worn in someone’s hair. 2. Shade matching “A braid that blends in.” Show the braid close up against a complementary hair shade. Help someone picture how it could look on them. 3. Versatility “One braid. More ways to wear it.” Show the same headband with an everyday outfit and a dressed-up look. Creative Mode can draw on your brand, products, connected ad performance, and competitor creative to help shape the ideas. It can make static and video ads, remix your own winning ads, or cut footage you already have into new ads. That means you can build the next batch while your current ads are still working. I’d test shade matching first. Before buying a hair accessory, someone needs to picture how it will look with their own hair. The first shade-matching crop cut off the top of the braid. We moved it up so shoppers could see the full headband against the hair. Then review what Moby produces: Is the message obvious? Does the image support it? Are the product details accurate? Refine the creative before putting it into a test. Before your next creative brief, finish this sentence: “This ad tests whether people care about ______.” Use Moby Creative Mode to turn your existing product photos and brand guidance into ad concepts you can review, refine, and quickly test. Explore the workflow here: https://www.triplewhale.com/moby-ai/creative-mode?utm_source=linkedin&amp;utm_medium=inf&amp;utm_campaign=mkt-chasedecember-affiliate-1226&amp;utm_content=ChaseDecember #triplewhalepartner
+
+![I picked three ad concepts for one product to compare. Here’s the one I’d test first: For this example, @triplewhale&apos;s Creative Mode built ads for Madison Braids’ Lulu headband. The brief covered](../../../../assets/images/2026/12/10/2131090603715018889-1.jpg)
+
+🔗 [View original post](https://x.com/ecomchasedimond/status/2131090603715018889)
 
 ---
 

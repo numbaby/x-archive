@@ -2,7 +2,51 @@
 
 ## 📅 December 10, 2026
 
-> 11 post(s) archived.
+> 16 post(s) archived.
+
+---
+
+### 🕐 18:08 UTC · @elonmusk
+
+> $5 All Cybercab rides in Miami are currently $5
+
+🔗 [View original post](https://x.com/elonmusk/status/2131088587718525389)
+
+---
+
+### 🕐 18:07 UTC · @elonmusk
+
+> Wow Yes, the core claims check out. Jody Armour (USC law professor, author of *N*gga Theory*) is listed on incoming LA City Attorney Marissa Roy’s official public safety transition committee. His work explicitly calls for political solidarity with violent Black criminals, and he has…
+
+🔗 [View original post](https://x.com/elonmusk/status/2131088514662240600)
+
+---
+
+### 🕐 17:07 UTC · @elonmusk
+
+> Starship is fundamentally changing how humanity launches to outer space. With full and rapid reusability, space access will look similar to air travel today, where thousands of vehicles simultaneously move people and cargo safely through the skies → https://spacex.com/updates#sharing-the-sky
+
+![Starship is fundamentally changing how humanity launches to outer space. With full and rapid reusability, space access will look similar to air travel today, where thousands of vehicles simultaneously](../../../../assets/images/2026/12/10/2131073455600636276-1.jpg)
+
+🔗 [View original post](https://x.com/SpaceX/status/2131073455600636276)
+
+---
+
+### 🕐 16:55 UTC · @elonmusk
+
+> In 2020, Bill Gates said electric 18-wheelers will never be practical. Today, he refuses to answer when asked how Tesla made electric semi trucks a reality. Media
+
+🔗 [View original post](https://x.com/KatieMiller/status/2131070328637997275)
+
+---
+
+### 🕐 16:33 UTC · @elonmusk
+
+> The NYT story claiming SpaceXSI&apos;s Colossus data center is polluting Memphis is absolutely false. The study it cites was done by satellite, and satellites can&apos;t directly detect a power plant&apos;s emissions. The reality is completely different: • University of Memphis study: no significant deterioration in air quality in nearby neighborhoods since the turbines started on Sept 1, 2024 • Same study: no significant increase in surface temperature around Colossus 1 • Local air quality continues to meet or exceed EPA standards • Shelby County health officials: SpaceXSI isn&apos;t even in the top 20 sources of air pollution in the county Don&apos;t believe everything you read in the media.
+
+![The NYT story claiming SpaceXSI&apos;s Colossus data center is polluting Memphis is absolutely false. The study it cites was done by satellite, and satellites can&apos;t directly detect a power plant&](../../../../assets/images/2026/12/10/2131064771550298170-1.jpg)
+
+🔗 [View original post](https://x.com/cb_doge/status/2131064771550298170)
 
 ---
 

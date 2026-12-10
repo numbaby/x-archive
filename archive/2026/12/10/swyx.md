@@ -2,7 +2,33 @@
 
 ## 📅 December 10, 2026
 
-> 6 post(s) archived.
+> 9 post(s) archived.
+
+---
+
+### 🕐 17:51 UTC · @swyx
+
+> @sanmikoyejo and @LesterMackey and @mark_riedl i&apos;d be happy to put us at https://ai.engineer forward to host neurips in sf
+
+![@sanmikoyejo and @LesterMackey and @mark_riedl i&apos;d be happy to put us at https://ai.engineer forward to host neurips in sf](../../../../assets/images/2026/11/15/2122032217430032548-1.jpg)
+
+🔗 [View original post](https://x.com/swyx/status/2131084461878235156)
+
+---
+
+### 🕐 17:42 UTC · @swyx
+
+> ok who do i gotta ask to host NeurIPS 2027 satellite in SF? we host good conferences neurips 2027 will be in london! + at least a US satellite
+
+🔗 [View original post](https://x.com/swyx/status/2131082118365319305)
+
+---
+
+### 🕐 17:34 UTC · @swyx
+
+> We need to move past the silo&apos;d, “individual productivity” era for AI. At @sola_ai, we&apos;re on a mission to understand, automate and transform at-scale enterprise processes with agents. Computer use is unlocking that 🧵 Media
+
+🔗 [View original post](https://x.com/jessicawu/status/2131080065190637783)
 
 ---
 

@@ -2,7 +2,35 @@
 
 ## 📅 December 10, 2026
 
-> 3 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 18:25 UTC · @emollick
+
+> Report https://www.swissre.com/reinsurance/insights/waymo-safety.html
+
+![Report https://www.swissre.com/reinsurance/insights/waymo-safety.html](../../../../assets/images/2026/12/10/2131093049547612349-1.jpg)
+
+🔗 [View original post](https://x.com/emollick/status/2131093049547612349)
+
+---
+
+### 🕐 18:22 UTC · @emollick
+
+> At some point, expanding autonomous vehicles in some form as fast as possible has to become a public health issue.
+
+🔗 [View original post](https://x.com/emollick/status/2131092205037297966)
+
+---
+
+### 🕐 18:19 UTC · @emollick
+
+> Waymo is remarkably safe, as insurance giant Swiss Re analysis of 220 million miles of driving finds: “underlying claim frequencies at least 87.5% lower for property damage and 86.6% lower for bodily injury than those of the most stringent selected human-driving benchmark.”
+
+![Waymo is remarkably safe, as insurance giant Swiss Re analysis of 220 million miles of driving finds: “underlying claim frequencies at least 87.5% lower for property damage and 86.6% lower for bodily ](../../../../assets/images/2026/12/10/2131091377408876851-1.jpg)
+
+🔗 [View original post](https://x.com/emollick/status/2131091377408876851)
 
 ---
 
