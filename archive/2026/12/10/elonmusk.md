@@ -2,7 +2,15 @@
 
 ## 📅 December 10, 2026
 
-> 3 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 08:04 UTC · @elonmusk
+
+> Compliment sandwich 😂 More of today’s interview with @herandrews, where she lays out some of the advantages of “feminized” behaviors, and why she thinks institutional feminization can in fact be undone if we only stop forcing it to happen.
+
+🔗 [View original post](https://x.com/elonmusk/status/2130936776105828399)
 
 ---
 
@@ -21,6 +29,14 @@
 ![BREAKING: The Cochise County Planning and Zoning Commission has just voted and approved @SpaceX’s proposed $50+ billion, 6 GW data center in Arizona. This marks a major milestone for what would become](../../../../assets/images/2026/12/10/2130914671821525109-1.jpg)
 
 🔗 [View original post](https://x.com/SawyerMerritt/status/2130914671821525109)
+
+---
+
+### 🕐 04:40 UTC · @elonmusk
+
+> 🌴🌴 Miami 🌴🌴 Cybercab rides start 11am EST tomorrow
+
+🔗 [View original post](https://x.com/robotaxi/status/2130885396573925702)
 
 ---
 
