@@ -2,7 +2,17 @@
 
 ## 📅 December 10, 2026
 
-> 3 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 14:30 UTC · @ylecun
+
+> give Yann LeCun his flowers, you can&apos;t just reason in token space. introducing StepJEPA, llms can now imagine the next logical step in latent space. tiny 19M models get 98.6% on proofs (CoT gets ~50%). 1B models on unseen math: +25 pts over CoT. doesn’t work without jepa 🧵 What they call &quot;test-time compute&quot; which I&apos;ve called &quot;inference by search and optimization&quot; (a feature of &quot;energy-based models&quot; which I&apos;ve been advocating for over 20 years) is one of the things I&apos;ve been advocating for. I opposed it to auto-regressive prediction. There are seve…
+
+![give Yann LeCun his flowers, you can&apos;t just reason in token space. introducing StepJEPA, llms can now imagine the next logical step in latent space. tiny 19M models get 98.6% on proofs (CoT gets ](../../../../assets/images/2026/12/10/2131033941901779447-1.jpg)
+
+🔗 [View original post](https://x.com/ashabrawy201/status/2131033941901779447)
 
 ---
 

@@ -2,7 +2,15 @@
 
 ## 📅 December 10, 2026
 
-> 9 post(s) archived.
+> 10 post(s) archived.
+
+---
+
+### 🕐 20:36 UTC · @swyx
+
+> 🆕 Our first Latent Space × @syntaxfm crossover! https://youtu.be/BSh9_j5MtOA @stolinski joined us to chat with @Lovable cofounder &amp; CTO @FabianHedin on their incredible run to $13B coding platform/cloud/everything else! We also got into: • Why Lovable’s first multi-agent system made the product worse • Forking the entire computer along with the agent • Why so many AI apps look the same • How Lovable lost money charging one credit per message • Orange Juice 🍊 Why @raphamorims rewrote Vite in Rust and cut memory usage from 2.4GB → 288MB on Excalidraw Watch the full conversation with Fabian’s keynote slides 👇
+
+🔗 [View original post](https://x.com/latentspacepod/status/2131125965376094533)
 
 ---
 

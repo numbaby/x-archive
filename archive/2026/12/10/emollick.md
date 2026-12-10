@@ -2,7 +2,31 @@
 
 ## 📅 December 10, 2026
 
-> 6 post(s) archived.
+> 9 post(s) archived.
+
+---
+
+### 🕐 20:04 UTC · @emollick
+
+> Plus, the Labs are focusing on inter-agent communication, so that agents can both delegate and manage others. I think there are still a number of big problems to solve in multiplayer agents, but you can see how it might come together into a world of AIs acting across silos.
+
+🔗 [View original post](https://x.com/emollick/status/2131117915587916005)
+
+---
+
+### 🕐 20:01 UTC · @emollick
+
+> Dot, Duet, Muse, and Grokbot can all connect to large amounts of mostly unstructured data (emails, primarily, but also lots of other stuff) and figure out what to do to solve problems with surprising levels of accuracy and little additional instruction. Better models do more.
+
+🔗 [View original post](https://x.com/emollick/status/2131117039586562182)
+
+---
+
+### 🕐 19:58 UTC · @emollick
+
+> The personal agents like Dot and Duet are a sign of what is coming to organizations The pieces are the same: smart model + context + computer use = AIs that spontaneously engage in actions on your behalf As models get better, they will work with more complex contexts &amp; actions
+
+🔗 [View original post](https://x.com/emollick/status/2131116446688153966)
 
 ---
 
