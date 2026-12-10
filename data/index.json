@@ -178959,6 +178959,13 @@
       }
     ]
   },
+  "2130640471596916778": {
+    "account": "demishassabis",
+    "date": "2026-12-09",
+    "file": "data/posts/2026/12/2026-12-09.jsonl",
+    "fingerprint": "e3c5009c6ad720f2fa45cd6d9613164522d7fdff9b5ab67048cb057bbb31efbe",
+    "media": []
+  },
   "2130648442070577310": {
     "account": "AiEvolutio58513",
     "date": "2026-12-09",
@@ -179362,6 +179369,19 @@
     "file": "data/posts/2026/12/2026-12-09.jsonl",
     "fingerprint": "b5acfe00dfd3da66d8e5c15dd9585af25587fca2219aeeafcdbb6bbd668a11af",
     "media": []
+  },
+  "2130742061485711704": {
+    "account": "demishassabis",
+    "date": "2026-12-09",
+    "file": "data/posts/2026/12/2026-12-09.jsonl",
+    "fingerprint": "f7b512c34740fbfdc0eaf40d7fc2d1176d28d6d5946a9e465308552601f54641",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/09/2130742061485711704-1.jpg",
+        "sha256": "6da00de37d85824dc1601c6c4ebe0041224f36234ee3b0a8652fedef9b6ebed7",
+        "source_url": "https://pbs.twimg.com/media/HZHpKjdWgAAqHrK.jpg?name=orig"
+      }
+    ]
   },
   "2130744261176070183": {
     "account": "AiEvolutio58513",
