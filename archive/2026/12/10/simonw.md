@@ -2,7 +2,17 @@
 
 ## 📅 December 10, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 23:49 UTC · @simonw
+
+> sqlite-utils supports database migrations, so you can create a sequence of migrations and then replay them against different databases - here&apos;s a video demo showing the CLI commands for recording and then executing migrations against SQLite https://www.youtube.com/watch?v=cHWTj4e5B2Q
+
+![sqlite-utils supports database migrations, so you can create a sequence of migrations and then replay them against different databases - here&apos;s a video demo showing the CLI commands for recording](../../../../assets/images/2026/12/10/2131174526633599465-1.jpg)
+
+🔗 [View original post](https://x.com/simonw/status/2131174526633599465)
 
 ---
 

@@ -2,7 +2,25 @@
 
 ## 📅 December 10, 2026
 
-> 20 post(s) archived.
+> 22 post(s) archived.
+
+---
+
+### 🕐 20:56 UTC · @elonmusk
+
+> concerning Softbank CDS going parabolic
+
+🔗 [View original post](https://x.com/Jason/status/2131130960188256349)
+
+---
+
+### 🕐 18:38 UTC · @elonmusk
+
+> Thrilled to be part of the Skydance Family
+
+![Thrilled to be part of the Skydance Family](../../../../assets/images/2026/12/10/2131096313421066594-1.jpg)
+
+🔗 [View original post](https://x.com/JimCameron/status/2131096313421066594)
 
 ---
 

@@ -2,7 +2,37 @@
 
 ## 📅 December 10, 2026
 
-> 9 post(s) archived.
+> 12 post(s) archived.
+
+---
+
+### 🕐 21:05 UTC · @emollick
+
+> Also did this one, and this is an image model!
+
+![Also did this one, and this is an image model!](../../../../assets/images/2026/12/10/2131133349737680998-1.jpg)
+
+🔗 [View original post](https://x.com/emollick/status/2131133349737680998)
+
+---
+
+### 🕐 20:58 UTC · @emollick
+
+> Yowza. Nano banana 3 in a single shot: &quot;a stunning poster for hamlet, made completely out of the text in act 3 scene 1&quot; at 4000x6000 resolution. Its all there there, from opening stage directions to the conclusion of the scene, with the famous monologue in the forehead.
+
+![Yowza. Nano banana 3 in a single shot: &quot;a stunning poster for hamlet, made completely out of the text in act 3 scene 1&quot; at 4000x6000 resolution. Its all there there, from opening stage direc](../../../../assets/images/2026/12/10/2131131371724959961-1.jpg)
+
+🔗 [View original post](https://x.com/emollick/status/2131131371724959961)
+
+---
+
+### 🕐 20:48 UTC · @emollick
+
+> The chain-of-though for the Gemini 3 models was always kind of grim, but the Gemini 4 models just seem to be so happy when things are going well. Is this a purposeful aspect of training, an artifact of CoT summarization, an emergent issue of model personality, or something else?
+
+![The chain-of-though for the Gemini 3 models was always kind of grim, but the Gemini 4 models just seem to be so happy when things are going well. Is this a purposeful aspect of training, an artifact o](../../../../assets/images/2026/12/10/2131128927016133094-1.png)
+
+🔗 [View original post](https://x.com/emollick/status/2131128927016133094)
 
 ---
 
