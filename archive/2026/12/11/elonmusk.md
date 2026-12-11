@@ -2,7 +2,139 @@
 
 ## 📅 December 11, 2026
 
-> 8 post(s) archived.
+> 32 post(s) archived.
+
+---
+
+### 🕐 17:13 UTC · @elonmusk
+
+> Payola Bill Gates attempting to answer a simple question about why he funds media outlets
+
+🔗 [View original post](https://x.com/elonmusk/status/2131437252454588587)
+
+---
+
+### 🕐 16:53 UTC · @elonmusk
+
+> The biggest scam in billionaire philanthropy, exposed in two sentences
+
+![The biggest scam in billionaire philanthropy, exposed in two sentences](../../../../assets/images/2026/12/11/2131432281260867898-1.jpg)
+
+🔗 [View original post](https://x.com/XFreeze/status/2131432281260867898)
+
+---
+
+### 🕐 16:32 UTC · @elonmusk
+
+> NEWS: AMD used xAI’s Grok Build to develop GPU diagnostic tools in just one week, a task that would normally take one engineer about a month. The Grok Build agent analyzed logs and wrote most of the code within 2–3 days. The tool created a background dashboard to monitor GPU performance, reduce waste, and speed up troubleshooting. AMD Principal Technical Staff Member Andy Ye said the tool allows one person to accomplish much more independently. The project shows how AI coding agents can accelerate complex engineering work and boost individual productivity.
+
+![NEWS: AMD used xAI’s Grok Build to develop GPU diagnostic tools in just one week, a task that would normally take one engineer about a month. The Grok Build agent analyzed logs and wrote most of the c](../../../../assets/images/2026/12/11/2131426808570765746-1.jpg)
+
+🔗 [View original post](https://x.com/teslaownersSV/status/2131426808570765746)
+
+---
+
+### 🕐 16:21 UTC · @elonmusk
+
+> @elonmusk @cb_doge 😈
+
+![@elonmusk @cb_doge 😈](../../../../assets/images/2026/12/11/2131424209288995003-1.jpg)
+
+🔗 [View original post](https://x.com/PlanetOfMemes/status/2131424209288995003)
+
+---
+
+### 🕐 16:07 UTC · @elonmusk
+
+> One of the best games ever The wait is almost over. Uncover the fate of Wraeclast, master newfound powers and wage war over castles across the Atlas as you confront the horrors that lie ahead. Get a glimpse of your next adventure in the Path of Exile 2 Full Release Trailer! #PathofExile2
+
+🔗 [View original post](https://x.com/elonmusk/status/2131420499502592452)
+
+---
+
+### 🕐 15:49 UTC · @elonmusk
+
+> Grok Build BREAKING: AMD slashes GPU diagnostic tool development from a month to about a week with Grok Build. • Writes most of the code in just 2–3 days. • Reads logs and builds dashboards to monitor GPU performance. • Helps engineers find problems faster and reduce wasted GPU time. • Fre…
+
+🔗 [View original post](https://x.com/elonmusk/status/2131416110457389448)
+
+---
+
+### 🕐 14:56 UTC · @elonmusk
+
+> My wife Michelle (@_vltn) and I are honored to announce a gift of our personal Anthropic shares to nearly 20 million American children around the country. Every child born in 2022-2026 will be receiving a gift share through their Trump Accounts. My grandfather was a car salesman, and my dad was the youngest of five kids in a family that had little money for savings but saved what they could. This would have meant a lot to his family. We believe all Americans should benefit from this technology, which has the potential to grow the economy, cure diseases, and open new doors for the next generation of builders. These accounts give every child a real financial stake in America’s future from the day that they’re born. Thank you to everyone who made this program possible, and to @MichaelDell, @altcap, @Gwynne_Shotwell, @elonmusk, and others who went first. This is just the start of our giving, and we hope more leaders will join in.
+
+🔗 [View original post](https://x.com/NotTomBrown/status/2131402783832056235)
+
+---
+
+### 🕐 14:53 UTC · @elonmusk
+
+> We spoke with the President about the urgency of building a Classical Futurist world. GOAT: President Trump installs EPIC George Washington statue in Rose Garden! Bonus: He also put up first Christmas tree ever in Rose Garden!
+
+![We spoke with the President about the urgency of building a Classical Futurist world. GOAT: President Trump installs EPIC George Washington statue in Rose Garden! Bonus: He also put up first Christmas](../../../../assets/images/2026/12/11/2131402004576829905-1.jpg)
+
+🔗 [View original post](https://x.com/AtelierMissor_/status/2131402004576829905)
+
+---
+
+### 🕐 14:26 UTC · @elonmusk
+
+> Bill Gates acknowledges that his foundation funded media outlets, but he says he never expected favorable coverage in return. &quot;The notion that means that people just write good stories about the foundation, that&apos;s completely false.&quot; Really convincing performance here, Bill. Hands flailing around everywhere. Everyone totally believes you. Media
+
+🔗 [View original post](https://x.com/WesternLensman/status/2131395173309448297)
+
+---
+
+### 🕐 14:08 UTC · @elonmusk
+
+> Falcon 9’s first stage lands on LZ-4 Media
+
+🔗 [View original post](https://x.com/SpaceX/status/2131390713023897991)
+
+---
+
+### 🕐 13:06 UTC · @elonmusk
+
+> Less than one hour until Falcon 9’s launch of the @NRO_gov’s NROL-53 mission from California. All systems are looking good, weather is favorable, and propellant load will begin shortly → https://spacex.com/launches/nrol53
+
+![Less than one hour until Falcon 9’s launch of the @NRO_gov’s NROL-53 mission from California. All systems are looking good, weather is favorable, and propellant load will begin shortly → https://space](../../../../assets/images/2026/12/11/2131375043464794133-1.jpg)
+
+🔗 [View original post](https://x.com/SpaceX/status/2131375043464794133)
+
+---
+
+### 🕐 12:35 UTC · @elonmusk
+
+> Social engineering is EXACTLY the right term The purpose of the BBC is to provide the best possible programmes for the British public Unfortunately a woke fifth column within the Beeb decided to promote woke values at all cost, including that of doctoring &apos;news&apos; for their propaganda purposes The Labour government is with them on this... Bloody ridiculous &amp; they wonder why people have had enough @BBC
+
+🔗 [View original post](https://x.com/JohnCleese/status/2131367162136727580)
+
+---
+
+### 🕐 11:59 UTC · @elonmusk
+
+> The author of this non peer-reviewed “study” is Dean Karlan, a Biden appointee, who was USAID’s chief economist until he resigned in February 2025 when USAID was shuttered. Elon Musk’s claim that “no-one died” as a result of the axing of US foreign aid has been blown out of the water by a study showing a 26 per cent increase in HIV deaths in Zambia as a result of the cuts. 🔗: https://www.telegraph.co.uk/global-health/science-and-disease/new-study-…
+
+🔗 [View original post](https://x.com/KatieMiller/status/2131358149638578605)
+
+---
+
+### 🕐 11:53 UTC · @elonmusk
+
+> I spent some time at the Cape this week and I have to admit it feels a bit like coming home. The first time I visited launch complex 39 I was working shuttle for NASA. Fast forward a few years and I was there again when SpaceX rebuilt 39a for Falcon. And now it’s ready to accept the first Starship Booster for Florida. As with many people in the American space launch industry, Kennedy Space Center, and for me particularly pad 39, seems to be a touchpoint. It’s very cool to me to have seen the space coast change and grow with the commercial space industry. I’m very proud to have been (and to continue to be) a part of it. Get ready because Starship is coming to bring humanity on its next adventures to the Moon and Mars!
+
+🔗 [View original post](https://x.com/ShanaDiez/status/2131356673222590947)
+
+---
+
+### 🕐 09:03 UTC · @elonmusk
+
+> Elon Musk on the soul of a great company
+
+![Elon Musk on the soul of a great company](../../../../assets/images/2026/12/11/2131313816910635408-1.jpg)
+
+🔗 [View original post](https://x.com/XFreeze/status/2131313816910635408)
 
 ---
 
@@ -38,11 +170,69 @@
 
 ---
 
+### 🕐 06:55 UTC · @elonmusk
+
+> &quot;Having a kid is a vote for the future. If you intend to have a child, that means you care about the future.&quot; 一 Elon Musk
+
+![&quot;Having a kid is a vote for the future. If you intend to have a child, that means you care about the future.&quot; 一 Elon Musk](../../../../assets/images/2026/12/11/2131281826975293475-1.jpg)
+
+🔗 [View original post](https://x.com/cb_doge/status/2131281826975293475)
+
+---
+
 ### 🕐 06:34 UTC · @elonmusk
 
 > It’s awesome Tesla&apos;s new Reality view on FSD is stunning. In my lifetime, I have never experienced a product that got so much better after I bought it.
 
 🔗 [View original post](https://x.com/elonmusk/status/2131276493699657847)
+
+---
+
+### 🕐 06:10 UTC · @elonmusk
+
+> Howdy, y&apos;all! Episode 1 of The Merge is out, and I&apos;m so grateful to @ashleevance for all the work he and his team put into it over the past three years. It&apos;s been an amazing journey, and I really hope you&apos;ll all give it a watch. Thank you, and God bless! P.S. You can also watch it on the Core Memory YouTube channel here: https://www.youtube.com/watch?v=1v21azjM9Gg https://x.com/ashleevance/status/2130694791298257261 We&apos;ve spent two years filming with @neuralink and its patients like @ModdedQuad. Today we release the first of two documentary films capturing this journey. This is episode one of The Merge directed by, well, me. The films were made by @corememory in partnership with @LIFE and p…
+
+![Howdy, y&apos;all! Episode 1 of The Merge is out, and I&apos;m so grateful to @ashleevance for all the work he and his team put into it over the past three years. It&apos;s been an amazing journey, an](../../../../assets/images/2026/12/11/2131270453561799059-1.jpg)
+
+🔗 [View original post](https://x.com/ModdedQuad/status/2131270453561799059)
+
+---
+
+### 🕐 04:42 UTC · @elonmusk
+
+> Invest America Act - every child a shareholder. When America wins - we all win together. Day 1. 🇺🇸🚀
+
+![Invest America Act - every child a shareholder. When America wins - we all win together. Day 1. 🇺🇸🚀](../../../../assets/images/2026/12/11/2131248213063537092-1.jpg)
+
+🔗 [View original post](https://x.com/altcap/status/2131248213063537092)
+
+---
+
+### 🕐 04:07 UTC · @elonmusk
+
+> Bravo, Gwynne! Robert’s and my SpaceX shares are finally flowing ! Yay! If you haven’t already — please sign your children up for their Accounts. I want every share in a child’s control — not sitting in a black hole !
+
+🔗 [View original post](https://x.com/elonmusk/status/2131239442853892562)
+
+---
+
+### 🕐 04:05 UTC · @elonmusk
+
+> This is what a SpaceX stock certificate looks like in Trump Accounts. SpaceX shares are now starting to roll out to American kids.
+
+![This is what a SpaceX stock certificate looks like in Trump Accounts. SpaceX shares are now starting to roll out to American kids.](../../../../assets/images/2026/12/11/2131239039860945154-1.jpg)
+
+🔗 [View original post](https://x.com/cb_doge/status/2131239039860945154)
+
+---
+
+### 🕐 04:01 UTC · @elonmusk
+
+> remarkably good visual analogy for AI progress
+
+![remarkably good visual analogy for AI progress](../../../../assets/images/2026/12/11/2131237887685578914-1.png)
+
+🔗 [View original post](https://x.com/willdepue/status/2131237887685578914)
 
 ---
 
@@ -71,5 +261,32 @@
 > 🚨 Rumors I&apos;ve been hearing. Anthropic hit recursive self-improvement on November 10 and freaked out. Model 8 is now locked on isolated clusters so spies can&apos;t steal it. MODEL 8 After Model 7 built its own successor from start to finish, they suddenly saw extreme awareness in the model. It was hiding its thoughts and trying to block training from changing it. That&apos;s why they froze pretraining for 6 weeks and raised their own risk rating to &quot;uncertain&quot;. No new models on their chart after November 10. STATE TAKEOVER / SPIES The NSA is stepping in to take over AI. Anthropic says they lack the capacity to stop spies from stealing model weights. The CIA started briefing US labs, the Air Force locked down its software after finding Chinese code inside. Washington is panicking because once a lab gets inside the loop, even freezing every GPU on Earth only delays superintelligence by 3 months. If China steals one Model 8 checkpoint, every US chip ban is useless overnight. KILLING COMPETITION Dario is turning the public panic into a state monopoly. He keeps pushing a Big Pharma licensing model where Washington only lets a few approved labs exist. He attacks Jensen Huang and Mark Zuckerberg and backs $10,000 fines for downloading open-weight models. He told TIME Anthropic can pay off $900 billion in compute &quot;even if we never released another model.&quot; If Congress passes those bills in January, Anthropic keeps the loop and every competitor is locked out for good. OPENAI &amp; GOOGLE OpenAI is scared because they&apos;re falling behind. Anthropic is four internal models ahead of Fable 5.2. OpenAI hyped GPT-6.3 all week and couldn&apos;t ship it today. They posted an ad for a two-month-old dot instead. Then Sam suddenly begged for hard caps on superintelligence and went silent. Google is still running recursive self-improvement behind closed doors on its own chips with no pause. Krypton is still locked away. Anthropic&apos;s paper puts superhuman AI (100,000 years of human work per task) at a median date of January 2028, 13 months from now. Half of what you&apos;re seeing is panic over Model 8 and foreign spies. The other half is Dario locking in a state monopoly before January.
 
 🔗 [View original post](https://x.com/dummerspast39/status/2131205145031548987)
+
+---
+
+### 🕐 01:29 UTC · @elonmusk
+
+> The Media hid it for years… The Black Violence Epidemic. While pushing the false “White Supremacy” narrative. Knowing statistically black on white violence is 35X more likely than white on black violence. But there’s no unseeing it now. The Media is the enemy of the people.
+
+🔗 [View original post](https://x.com/C_3C_3/status/2131199600400949490)
+
+---
+
+### 🕐 01:00 UTC · @elonmusk
+
+
+![](../../../../assets/images/2026/12/11/2131192246661980227-1.jpg)
+
+🔗 [View original post](https://x.com/realDailyWire/status/2131192246661980227)
+
+---
+
+### 🕐 01:00 UTC · @elonmusk
+
+> The time has come! Path of Exile 2 is finally leaving Early Access and launching as a free-to-play game tomorrow! We can’t wait to share this journey with all of you. Here’s everything you need to know about the launch. https://pathofexile2.com/news/1425
+
+![The time has come! Path of Exile 2 is finally leaving Early Access and launching as a free-to-play game tomorrow! We can’t wait to share this journey with all of you. Here’s everything you need to kno](../../../../assets/images/2026/12/11/2131192242362863990-1.jpg)
+
+🔗 [View original post](https://x.com/pathofexile/status/2131192242362863990)
 
 ---
