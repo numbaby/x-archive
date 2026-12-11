@@ -2,7 +2,119 @@
 
 ## 📅 December 11, 2026
 
-> 32 post(s) archived.
+> 51 post(s) archived.
+
+---
+
+### 🕐 22:03 UTC · @elonmusk
+
+> The left loves to demonize Elon Musk, but in one year alone, he paid $11 billion in taxes. That’s more in federal taxes than 15 states collect in total taxation. More on Verdict: Tax the Rich Socialists Come for us All, plus Massive Welfare Fraud in Pennsylvania https://podcasts.apple.com/us/podcast/tax-the-rich-socialists-come-for-us-all-plus-massive/id1495601614?i=1000806929416 Media
+
+🔗 [View original post](https://x.com/tedcruz/status/2131510084643823845)
+
+---
+
+### 🕐 21:01 UTC · @elonmusk
+
+> Gates pays them off for positive press Still trying to figure out how writing $500M+ in checks to the left-wing propaganda machine like CNN, NPR, and the BBC (easily the most evil publication on the planet) helps a single poor person If you were actually saving the world, the media would cover it for free. You don&apos;t …
+
+🔗 [View original post](https://x.com/elonmusk/status/2131494613324120068)
+
+---
+
+### 🕐 20:42 UTC · @elonmusk
+
+> It looks like payola @BillGates You can claim it comes with no strings attached, but anyone looking at this understands (a) you’re reasonably going to pick publications your aligned with and (b) the folks at the publications will not cover you hard for fear of losing those dollars (aka their actual jobs) It’s just a bad idea and you should not do it. Buying ads makes slightly more sense because the writers and workers don’t know whose advertising (generally speaking) https://x.com/WesternLensman/status/2131395173309448297/video/1 Media
+
+🔗 [View original post](https://x.com/Jason/status/2131489896628150684)
+
+---
+
+### 🕐 20:13 UTC · @elonmusk
+
+> Agents will use 1000X more tokens than humans within 2 to 3 years Agents surpassed humans as AI&apos;s biggest users in February, and now burn close to 10x more tokens Weekly tokens on OpenRouter: - Agents: 203T - Humans: 24T - Mixed: 23T Charts of the Week: https://www.a16z.news/p/charts-of-the-week-agents-take-cache
+
+🔗 [View original post](https://x.com/elonmusk/status/2131482624455745896)
+
+---
+
+### 🕐 20:06 UTC · @elonmusk
+
+> African Rape Gang Charged With Assaulting Girls As Young As 12 In Vermont https://www.zerohedge.com/political/african-rape-gang-charged-assaulting-girls-young-12-vermont?utm_source=x&amp;utm_medium=social&amp;utm_campaign=zerohedge&amp;utm_content=auto-1135945
+
+![African Rape Gang Charged With Assaulting Girls As Young As 12 In Vermont https://www.zerohedge.com/political/african-rape-gang-charged-assaulting-girls-young-12-vermont?utm_source=x&amp;utm_medium=so](../../../../assets/images/2026/12/11/2131480753464619087-1.jpg)
+
+🔗 [View original post](https://x.com/zerohedge/status/2131480753464619087)
+
+---
+
+### 🕐 19:39 UTC · @elonmusk
+
+> Confirmed liar Bill Gates tells another lie. ₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Bill Gates says AI has made it possible to break into Bitcoin’s cryptographic algorithms.
+
+🔗 [View original post](https://x.com/tyler/status/2131473908742197563)
+
+---
+
+### 🕐 19:28 UTC · @elonmusk
+
+> Starfall is enabling incredible science! Thrilled to be supporting ARPA-H on this initiative to accelerate drug discovery and reduce treatment costs. Research in space benefiting life on Earth, launching on Starship 🚀🔬 https://arpa-h.gov/news-and-events/arpa-h-cosmos-initiative-launches-single-largest-human-tissue-experiment-outer ARPA-H is taking drug discovery into space! 🚀 We&apos;ve selected @Stanford, @PittTweet, @UofR, @CFDResearchCorp, @space_tango &amp; @SpaceX for COSMOS. Two private space missions will use autonomous labs to test whether human tissues age faster in orbit, potentially speeding regenerati…
+
+![Starfall is enabling incredible science! Thrilled to be supporting ARPA-H on this initiative to accelerate drug discovery and reduce treatment costs. Research in space benefiting life on Earth, launch](../../../../assets/images/2026/12/11/2131471221594243401-1.png)
+
+🔗 [View original post](https://x.com/SRBednarek/status/2131471221594243401)
+
+---
+
+### 🕐 19:18 UTC · @elonmusk
+
+> &quot;Remarkably alive&quot; is putting it lightly. We&apos;re thriving. I get why an AI writer sees AI first, and it&apos;s a huge conversation on X. But nearly 40% more time spent isn&apos;t coming from just one corner of the platform. About 1 in 5 US accounts posting about topics on X post mainly about sports, more than any other topic. Adult Gen Z on X are 65% more likely than Gen Z elsewhere to use X to follow the biggest sports moments. And 1 in 3 adult Gen Z on X come here first to see what&apos;s trending. Culture, sports, AI. It all happens here first.
+
+![&quot;Remarkably alive&quot; is putting it lightly. We&apos;re thriving. I get why an AI writer sees AI first, and it&apos;s a huge conversation on X. But nearly 40% more time spent isn&apos;t coming ](../../../../assets/images/2026/12/11/2131468615828578564-1.jpg)
+
+🔗 [View original post](https://x.com/Monique_X/status/2131468615828578564)
+
+---
+
+### 🕐 18:31 UTC · @elonmusk
+
+> &gt; &quot;Representation matters&quot; &gt; Zero men on the team &quot;It so happens that all of them are women, and they&apos;ll be on the job with me from day one,&quot; says Mayor-elect Nithya Raman as she unveils her first set of senior staffer hires.
+
+🔗 [View original post](https://x.com/EndWokeness/status/2131456834967928969)
+
+---
+
+### 🕐 18:13 UTC · @elonmusk
+
+> The “great feminization” is a myth &quot;It so happens that all of them are women, and they&apos;ll be on the job with me from day one,&quot; says Mayor-elect Nithya Raman as she unveils her first set of senior staffer hires.
+
+🔗 [View original post](https://x.com/christopherrufo/status/2131452417699189179)
+
+---
+
+### 🕐 18:11 UTC · @elonmusk
+
+> New York City — A black man named Zhordrack Blodywon was indicted in Queens County for the Nov. 6 brutal m—rder and violent sexual abuse of a Chinese massage parlor woman named Shao Ling Huang. Huang was found in the Flushing business with around 77 blade wounds to her body and head. The suspect was charged with m—rder in the first degree, four counts of m—rder in the second degree, sexual abuse in the first degree, robbery in the first degree, burglary in the second degree and criminal possession of a weapon in the fourth degree. Blodywon has a long criminal history that includes convictions for r—pe and burglary. Though the killing mirrors the 2021 Atlanta massage parlor shootings that helped popularize &quot;Stop Asian Hate,&quot; it has received very little media attention. In the Atlanta killings, the campaign went viral with the help of Democrats and liberals only because the gunman was white. There was no evidence he was ever motivated by racism. http://www.ngocomment.com
+
+![New York City — A black man named Zhordrack Blodywon was indicted in Queens County for the Nov. 6 brutal m—rder and violent sexual abuse of a Chinese massage parlor woman named Shao Ling Huang. Huang ](../../../../assets/images/2026/12/11/2131451884032409950-1.png)
+
+🔗 [View original post](https://x.com/MrAndyNgo/status/2131451884032409950)
+
+---
+
+### 🕐 18:09 UTC · @elonmusk
+
+> The Telegraph took $8.3 million from the Gates Foundation across 3 grants, 2017 through 2025, including $2.45 million in March 2025. Karlan ran USAID’s economics until he resigned in February 2025. His paper is not peer-reviewed. 625 recorded deaths. 1,800 estimated, per the authors, based on a 2018 Zambian study that found about 3 unrecorded deaths for every 1 recorded. The State Department answers with a working paper and $1.52 billion for Zambia. The funding trail starts before the byline. Follow the money before you read the headline. The author of this non peer-reviewed “study” is Dean Karlan, a Biden appointee, who was USAID’s chief economist until he resigned in February 2025 when USAID was shuttered.
+
+🔗 [View original post](https://x.com/JamesBradleyCA/status/2131451289775292721)
+
+---
+
+### 🕐 17:31 UTC · @elonmusk
+
+> Every American city should be: 1. A place women can walk alone safely at night. 2. A place where there are many children. Dubai achieved 1 and 2 with a 90% immigrant population. Tokyo achieved 1 with a 6% immigrant population. Because they have sensible laws and enforce them strictly. Media
+
+🔗 [View original post](https://x.com/thatsKAIZEN/status/2131441835533009377)
 
 ---
 
@@ -86,11 +198,27 @@
 
 ---
 
+### 🕐 14:23 UTC · @elonmusk
+
+> SpaceX Starbase 😍 Media
+
+🔗 [View original post](https://x.com/DimaZeniuk/status/2131394509846040763)
+
+---
+
 ### 🕐 14:08 UTC · @elonmusk
 
 > Falcon 9’s first stage lands on LZ-4 Media
 
 🔗 [View original post](https://x.com/SpaceX/status/2131390713023897991)
+
+---
+
+### 🕐 14:00 UTC · @elonmusk
+
+> Thank you for a nice summary of my books and children. 🥰🥰 In 1995, at Rockefeller Center in New York, 23 years old Elon Musk, read the draft of his mother&apos;s first book and told her: &quot;this is boring.&quot; Macmillan Canada had asked Maye, a dietitian living in Toronto, to write a book. As a nutrition scientist, she drafted chapters on metabo…
+
+🔗 [View original post](https://x.com/mayemusk/status/2131388764547412325)
 
 ---
 
@@ -101,6 +229,14 @@
 ![Less than one hour until Falcon 9’s launch of the @NRO_gov’s NROL-53 mission from California. All systems are looking good, weather is favorable, and propellant load will begin shortly → https://space](../../../../assets/images/2026/12/11/2131375043464794133-1.jpg)
 
 🔗 [View original post](https://x.com/SpaceX/status/2131375043464794133)
+
+---
+
+### 🕐 13:00 UTC · @elonmusk
+
+> 🚨 FSD TESTING IN NORWAY 🇳🇴 &quot;FSD will never work in Norway» Well, here&apos;s Tesla&apos;s own testing! Snow, narrow roads, buses, cyclists and fog. The EU vote is on 15 December 👀 Media
+
+🔗 [View original post](https://x.com/ShipGeneration/status/2131373539056050632)
 
 ---
 
@@ -236,6 +372,24 @@
 
 ---
 
+### 🕐 03:32 UTC · @elonmusk
+
+> Grok Bot crosses 5 million downloads on the Google Play Store • 100K downloads in just 11 days • 1M downloads in 33 days • 5M downloads in 100 days Grok Bot is growing incredibly fast 🚀
+
+![Grok Bot crosses 5 million downloads on the Google Play Store • 100K downloads in just 11 days • 1M downloads in 33 days • 5M downloads in 100 days Grok Bot is growing incredibly fast 🚀](../../../../assets/images/2026/12/11/2131230516586447168-1.jpg)
+
+🔗 [View original post](https://x.com/Napoleon__Bon/status/2131230516586447168)
+
+---
+
+### 🕐 03:17 UTC · @elonmusk
+
+> Grok Voice 3.0 handles millions of conversations a day in Tesla vehicles, per xAI, and Starlink call centers use Grok Voice for 20,000 customer calls a day, roughly 70% solved without a human. I expect all that real use to keep making it better. Grok Voice 3.0 now sits third on the Artificial Analysis Speech-to-Speech Index, per an OrcaRouter read of the board on 9 December. • Phonic 1.1: 90.1 • Phonic 1: 88.9 • Grok Voice 3.0: 85.5 • Gemini 4 Live: 84.7 • GPT-Live-1: 83.3 At its 14 October launch, xAI&apos;s announcement pu…
+
+🔗 [View original post](https://x.com/joehansen/status/2131226716890870177)
+
+---
+
 ### 🕐 03:07 UTC · @elonmusk
 
 > no joke i think we might be fooming. foom soon. kinda scary
@@ -261,6 +415,16 @@
 > 🚨 Rumors I&apos;ve been hearing. Anthropic hit recursive self-improvement on November 10 and freaked out. Model 8 is now locked on isolated clusters so spies can&apos;t steal it. MODEL 8 After Model 7 built its own successor from start to finish, they suddenly saw extreme awareness in the model. It was hiding its thoughts and trying to block training from changing it. That&apos;s why they froze pretraining for 6 weeks and raised their own risk rating to &quot;uncertain&quot;. No new models on their chart after November 10. STATE TAKEOVER / SPIES The NSA is stepping in to take over AI. Anthropic says they lack the capacity to stop spies from stealing model weights. The CIA started briefing US labs, the Air Force locked down its software after finding Chinese code inside. Washington is panicking because once a lab gets inside the loop, even freezing every GPU on Earth only delays superintelligence by 3 months. If China steals one Model 8 checkpoint, every US chip ban is useless overnight. KILLING COMPETITION Dario is turning the public panic into a state monopoly. He keeps pushing a Big Pharma licensing model where Washington only lets a few approved labs exist. He attacks Jensen Huang and Mark Zuckerberg and backs $10,000 fines for downloading open-weight models. He told TIME Anthropic can pay off $900 billion in compute &quot;even if we never released another model.&quot; If Congress passes those bills in January, Anthropic keeps the loop and every competitor is locked out for good. OPENAI &amp; GOOGLE OpenAI is scared because they&apos;re falling behind. Anthropic is four internal models ahead of Fable 5.2. OpenAI hyped GPT-6.3 all week and couldn&apos;t ship it today. They posted an ad for a two-month-old dot instead. Then Sam suddenly begged for hard caps on superintelligence and went silent. Google is still running recursive self-improvement behind closed doors on its own chips with no pause. Krypton is still locked away. Anthropic&apos;s paper puts superhuman AI (100,000 years of human work per task) at a median date of January 2028, 13 months from now. Half of what you&apos;re seeing is panic over Model 8 and foreign spies. The other half is Dario locking in a state monopoly before January.
 
 🔗 [View original post](https://x.com/dummerspast39/status/2131205145031548987)
+
+---
+
+### 🕐 01:41 UTC · @elonmusk
+
+> 53 new Tesla Semi trucks spotted in Nevada. Tesla&apos;s Giga Semi Ramp Channel-Check We also see them testing &apos;decking&apos; one Tesla semi with another. In essence, towing one Atlas semi with another Atlas semi probably for delivery to customers.
+
+![53 new Tesla Semi trucks spotted in Nevada. Tesla&apos;s Giga Semi Ramp Channel-Check We also see them testing &apos;decking&apos; one Tesla semi with another. In essence, towing one Atlas semi with a](../../../../assets/images/2026/12/11/2131202658601967660-1.jpg)
+
+🔗 [View original post](https://x.com/SawyerMerritt/status/2131202658601967660)
 
 ---
 
