@@ -2,7 +2,17 @@
 
 ## 📅 December 11, 2026
 
-> 12 post(s) archived.
+> 13 post(s) archived.
+
+---
+
+### 🕐 19:13 UTC · @tunguz
+
+> GPT-6.3 Astra can build things end to end that no model could before. Including this video. It sets the frontier across coding, visual design, and professional work—and is a better collaborator along the way. Rolling out today, with 3x more usage for Plus, Pro, and Business vs G…
+
+![GPT-6.3 Astra can build things end to end that no model could before. Including this video. It sets the frontier across coding, visual design, and professional work—and is a better collaborator along ](../../../../assets/images/2026/12/11/2131467542111699203-1.jpg)
+
+🔗 [View original post](https://x.com/tunguz/status/2131467542111699203)
 
 ---
 

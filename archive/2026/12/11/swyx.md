@@ -2,7 +2,15 @@
 
 ## 📅 December 11, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 20:07 UTC · @swyx
+
+> Here’s my “cognitive ergonomics” talk I did in San Francisco. (4 ai dog years ago :) If the review agent says there&apos;s a bug, make it reproduce the bug. @lucasmeijer asks for proof a user can actually hit each finding. It helps with imaginary edge cases, though the review still costs time and tokens. Full workshop: https://youtu.be/-ZQHi-OiED0
+
+🔗 [View original post](https://x.com/lucasmeijer/status/2131481042968256563)
 
 ---
 

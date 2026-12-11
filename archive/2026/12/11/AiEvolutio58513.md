@@ -2,7 +2,41 @@
 
 ## 📅 December 11, 2026
 
-> 4 post(s) archived.
+> 8 post(s) archived.
+
+---
+
+### 🕐 20:18 UTC · @AiEvolutio58513
+
+> One of the coolest campaigns we&apos;ve seen You can spend weeks getting a campaign right and still send buyers to a page that doesn’t answer their questions. That’s what interests me about @fibr_ai. It helps marketing and GTM teams personalize website content based on why someone visited, test different experiences, and u…
+
+🔗 [View original post](https://x.com/AiEvolutio58513/status/2131483837691785690)
+
+---
+
+### 🕐 20:17 UTC · @AiEvolutio58513
+
+> So many people are sleeping on this most email campaigns reuse the same 3 product photos for months not because brands don’t want fresh creative. because it used to be expensive that changed every clip in this video cost $1.05 to make (5 sec, sound included) a 4K product photo is about 4 cents so now every send ca…
+
+🔗 [View original post](https://x.com/AiEvolutio58513/status/2131483624331792731)
+
+---
+
+### 🕐 20:11 UTC · @AiEvolutio58513
+
+> Check it out: https://Revana.si
+
+![Check it out: https://Revana.si](../../../../assets/images/2026/12/11/2131482023256809740-1.jpg)
+
+🔗 [View original post](https://x.com/ecomchasedimond/status/2131482023256809740)
+
+---
+
+### 🕐 20:10 UTC · @AiEvolutio58513
+
+> most email campaigns reuse the same 3 product photos for months not because brands don’t want fresh creative. because it used to be expensive that changed every clip in this video cost $1.05 to make (5 sec, sound included) a 4K product photo is about 4 cents so now every send can have its own image and its own product video same clip on fal is $2.37 if you send 3 emails a week, stale creative is a choice now @tryrevana Media
+
+🔗 [View original post](https://x.com/ecomchasedimond/status/2131481829047980349)
 
 ---
 
