@@ -2,7 +2,31 @@
 
 ## 📅 December 12, 2026
 
-> 9 post(s) archived.
+> 12 post(s) archived.
+
+---
+
+### 🕐 19:58 UTC · @emollick
+
+> Side-by-side comparison. Media
+
+🔗 [View original post](https://x.com/emollick/status/2131841253012570436)
+
+---
+
+### 🕐 19:45 UTC · @emollick
+
+> Here is how big the gap in 3D is between GPT-6 and GPT-6.3, just a few months later. I gave GPT-6.3 the same assignment as in the quote tweet, to reconstruct the never-built 1784 Cenotaph for Sir Isaac Newton from the same drawings, just using Blender. A very large improvement. Media Another neat one: I had GPT-6 Astra build a model of a famous never-built building, Boullée’s 1784 Centotaph. There were only a few black and white sketches to work with, along with a description. It built a full Blender model &amp; directed a dramatic narrated walkthrough of it.
+
+🔗 [View original post](https://x.com/emollick/status/2131837838727467199)
+
+---
+
+### 🕐 19:27 UTC · @emollick
+
+> After any existential risk, it feels like how the division of gains is going to be the major driver of how successful AI implementation is for society as a whole, and yet strangely not discussed very much.
+
+🔗 [View original post](https://x.com/emollick/status/2131833239908262152)
 
 ---
 

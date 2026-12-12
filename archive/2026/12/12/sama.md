@@ -2,7 +2,7 @@
 
 ## 📅 December 12, 2026
 
-> 5 post(s) archived.
+> 6 post(s) archived.
 
 ---
 
@@ -19,6 +19,14 @@
 > We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing. Speeds of GPT-6.3 Astra are slightly degraded on both default and fast speed on the plans, and we are shuffling a lot of compute quickly to fix. No issues on the API.
 
 🔗 [View original post](https://x.com/thsottiaux/status/2131814510151516209)
+
+---
+
+### 🕐 05:46 UTC · @sama
+
+> What if you could step inside the Taj Mahal with just two prompts? I put GPT-6.3 to the test by asking it to reconstruct the interior of one of India’s most remarkable architectural landmarks using photographs and historical floor plan references. My second prompt was simple. Turn it into a cinematic walkthrough with smooth camera movements. The result is a 72-second journey through intricate marble latticework, floral inlays, the central octagonal chamber, and the magnificent inner dome, complete with an original instrumental score. My favorite moment is at 0:45, when the camera follows the suspended lantern up toward the dome. Nearly 400 years of architectural history, reimagined through AI. 🇮🇳 Media
+
+🔗 [View original post](https://x.com/Kaushalapexa/status/2131626694653911166)
 
 ---
 

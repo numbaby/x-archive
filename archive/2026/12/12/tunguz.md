@@ -2,7 +2,15 @@
 
 ## 📅 December 12, 2026
 
-> 9 post(s) archived.
+> 10 post(s) archived.
+
+---
+
+### 🕐 19:33 UTC · @tunguz
+
+> Render therefore unto AI the things which are AI’s; and unto humans the things that are human’s.
+
+🔗 [View original post](https://x.com/tunguz/status/2131834917172519415)
 
 ---
 
