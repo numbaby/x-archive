@@ -2,7 +2,15 @@
 
 ## 📅 December 11, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 23:24 UTC · @simonw
+
+> I&apos;m deeply disappointed by every SF billionaire who fails to rebuild the Sutro Baths, so I guess this will have to do for the moment 6.3 Astra recreated the original Sutro Baths in Blender. The bathhouse was destroyed in a fire in 1966 so there&apos;s almost no footage of it. But Astra found historic building plans and hundreds of old photos to create this historically accurate scene:
+
+🔗 [View original post](https://x.com/simonw/status/2131530575043493916)
 
 ---
 

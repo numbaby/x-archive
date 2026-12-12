@@ -2,7 +2,39 @@
 
 ## 📅 December 11, 2026
 
-> 51 post(s) archived.
+> 63 post(s) archived.
+
+---
+
+### 🕐 23:36 UTC · @elonmusk
+
+> Thank you, @NotTomBrown and @_vltn, for pledging to give nearly 20 million kids a stake in Anthropic through @TrumpAccounts. Your generosity is helping raise a generation of owners. My wife Michelle (@_vltn) and I are honored to announce a gift of our personal Anthropic shares to nearly 20 million American children around the country. Every child born in 2022-2026 will be receiving a gift share through their Trump Accounts. My grandfather was a car salesman…
+
+🔗 [View original post](https://x.com/vladtenev/status/2131533727750935016)
+
+---
+
+### 🕐 23:21 UTC · @elonmusk
+
+> As I’ve posted here before: Elon was absolutely right on lidar/sensor-fusion, and I was absolutely wrong. Smart guy… What fascinates me watching this is the story of lidar. For years, Elon was almost alone defending a crazy idea: you can build a self-driving car with cameras only. The whole industry laughed at him. What he understood very early is scaling laws. Lidar is just one more modality …
+
+🔗 [View original post](https://x.com/StephenFleming/status/2131529932576874515)
+
+---
+
+### 🕐 22:40 UTC · @elonmusk
+
+> No, we don’t. Self-driving is here, you are going to be able to take an unsupervised cybercab to your destination well before the first railroad tie will be laid I believe we need a passenger rail line between Charlotte-Wilmington. Stops include- Monroe, Wadesboro, Rockingham, Laurinburg, Pembroke, Lumberton, Whiteville, Leland. #NCPOL
+
+🔗 [View original post](https://x.com/willchamberlain/status/2131519418760843341)
+
+---
+
+### 🕐 22:31 UTC · @elonmusk
+
+> What fascinates me watching this is the story of lidar. For years, Elon was almost alone defending a crazy idea: you can build a self-driving car with cameras only. The whole industry laughed at him. What he understood very early is scaling laws. Lidar is just one more modality to train your model on. Cameras give you images, so video. Lidar gives you a 3D representation of the scene. That&apos;s two modalities. A lot of average engineers looked at that and thought: &quot;More information = easier. With 3D, the car knows more.&quot; Wrong. Two modalities make the model much harder to train. You have to fuse them, align them, and decide which one to trust when they disagree. Every extra sensor also makes each car more expensive. That means fewer cars on the road and less data. Cameras are cheap. Put them on millions of cars and you get the one thing scaling laws reward: massive amounts of data. Then there&apos;s the simplest argument of all. Most humans drive just fine without sonar. We&apos;re not bats. We don&apos;t echolocate. Two eyes and a brain are enough. He kept repeating this against the entire industry. Meanwhile, lidar cars ended up being: extremely expensive extremely ugly (have you seen a Waymo?) extremely dumb, because they cost far more to train and to scale Once again, he was right. Look at Musk&apos;s track record on technology bets over the last 20 years: reusable rockets, EVs, batteries, vision-only autonomy. On superintelligence, we should listen to him. Not to Bill Gates, the guy who kept meeting Epstein after his conviction. https://x.com/teslaeurope/status/2131131404226593175/video/1 Media
+
+🔗 [View original post](https://x.com/brivael/status/2131517208438153349)
 
 ---
 
@@ -11,6 +43,22 @@
 > The left loves to demonize Elon Musk, but in one year alone, he paid $11 billion in taxes. That’s more in federal taxes than 15 states collect in total taxation. More on Verdict: Tax the Rich Socialists Come for us All, plus Massive Welfare Fraud in Pennsylvania https://podcasts.apple.com/us/podcast/tax-the-rich-socialists-come-for-us-all-plus-massive/id1495601614?i=1000806929416 Media
 
 🔗 [View original post](https://x.com/tedcruz/status/2131510084643823845)
+
+---
+
+### 🕐 21:30 UTC · @elonmusk
+
+> SpaceX Super Heavy Booster 23 static fire! 🇺🇸🚀🛰️🧑‍🚀 Media
+
+🔗 [View original post](https://x.com/BoosterTribe/status/2131501871416164757)
+
+---
+
+### 🕐 21:29 UTC · @elonmusk
+
+> Booster 23 Static Fire! Media
+
+🔗 [View original post](https://x.com/RGVaerialphotos/status/2131501605635965157)
 
 ---
 
@@ -27,6 +75,14 @@
 > It looks like payola @BillGates You can claim it comes with no strings attached, but anyone looking at this understands (a) you’re reasonably going to pick publications your aligned with and (b) the folks at the publications will not cover you hard for fear of losing those dollars (aka their actual jobs) It’s just a bad idea and you should not do it. Buying ads makes slightly more sense because the writers and workers don’t know whose advertising (generally speaking) https://x.com/WesternLensman/status/2131395173309448297/video/1 Media
 
 🔗 [View original post](https://x.com/Jason/status/2131489896628150684)
+
+---
+
+### 🕐 20:37 UTC · @elonmusk
+
+> My SpaceX Raptor V3 bell just arrived. It&apos;s really nice. • 7&quot; tall • Weighs 2.6 lbs (1,180g) • Metal • 1:16 scale &quot;Created to celebrate the liftoff of SpaceX&apos;s historic IPO on June 12, 2026, the Raptor Bell commemorates SpaceX&apos;s achievements as the company building the infrastructure of the future-across space, connectivity, and Al-to extend the light of consciousness to the stars and make life multiplanetary.&quot; I ordered it on IPO day, but deliveries of it only started within the last day. Media
+
+🔗 [View original post](https://x.com/SawyerMerritt/status/2131488513979752462)
 
 ---
 
@@ -48,6 +104,14 @@
 
 ---
 
+### 🕐 19:42 UTC · @elonmusk
+
+> Yeah Bill Gates is truly evil. When Microsoft cofounder Paul Allen was fighting cancer and going through radiation therapy, he walked past Gates&apos;s office one night and overheard Gates and Steve Ballmer plotting to dilute his shares down to almost zero. When Allen caught them, Bill Ga…
+
+🔗 [View original post](https://x.com/elonmusk/status/2131474779664486502)
+
+---
+
 ### 🕐 19:39 UTC · @elonmusk
 
 > Confirmed liar Bill Gates tells another lie. ₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Bill Gates says AI has made it possible to break into Bitcoin’s cryptographic algorithms.
@@ -66,6 +130,14 @@
 
 ---
 
+### 🕐 19:21 UTC · @elonmusk
+
+> FSD v15 is the craziest thing I’ve experienced in my life. I love living in the future. Media
+
+🔗 [View original post](https://x.com/allegrajacchia/status/2131469328604373490)
+
+---
+
 ### 🕐 19:18 UTC · @elonmusk
 
 > &quot;Remarkably alive&quot; is putting it lightly. We&apos;re thriving. I get why an AI writer sees AI first, and it&apos;s a huge conversation on X. But nearly 40% more time spent isn&apos;t coming from just one corner of the platform. About 1 in 5 US accounts posting about topics on X post mainly about sports, more than any other topic. Adult Gen Z on X are 65% more likely than Gen Z elsewhere to use X to follow the biggest sports moments. And 1 in 3 adult Gen Z on X come here first to see what&apos;s trending. Culture, sports, AI. It all happens here first.
@@ -73,6 +145,14 @@
 ![&quot;Remarkably alive&quot; is putting it lightly. We&apos;re thriving. I get why an AI writer sees AI first, and it&apos;s a huge conversation on X. But nearly 40% more time spent isn&apos;t coming ](../../../../assets/images/2026/12/11/2131468615828578564-1.jpg)
 
 🔗 [View original post](https://x.com/Monique_X/status/2131468615828578564)
+
+---
+
+### 🕐 19:00 UTC · @elonmusk
+
+> LOGIN!!!!! The Path of Exile 2 Full Release is now live and officially free-to-play! Discover the conclusion of the campaign, master new classes, conquer castles across the Atlas and embark on your next adventure in Wraeclast. Play for free now: https://pathofexile2.com Media
+
+🔗 [View original post](https://x.com/pathofexile/status/2131464093009858721)
 
 ---
 
@@ -123,6 +203,14 @@
 > Payola Bill Gates attempting to answer a simple question about why he funds media outlets
 
 🔗 [View original post](https://x.com/elonmusk/status/2131437252454588587)
+
+---
+
+### 🕐 17:03 UTC · @elonmusk
+
+> trump accounts and the forthcoming culture of direct giving is going to reshape society more than any other policy from the last decade, maybe more astounding execution of a simple idea, bravo to everyone involved My wife Michelle (@_vltn) and I are honored to announce a gift of our personal Anthropic shares to nearly 20 million American children around the country. Every child born in 2022-2026 will be receiving a gift share through their Trump Accounts. My grandfather was a car salesman…
+
+🔗 [View original post](https://x.com/dazzeloid/status/2131434771737886934)
 
 ---
 
@@ -261,6 +349,14 @@
 > I spent some time at the Cape this week and I have to admit it feels a bit like coming home. The first time I visited launch complex 39 I was working shuttle for NASA. Fast forward a few years and I was there again when SpaceX rebuilt 39a for Falcon. And now it’s ready to accept the first Starship Booster for Florida. As with many people in the American space launch industry, Kennedy Space Center, and for me particularly pad 39, seems to be a touchpoint. It’s very cool to me to have seen the space coast change and grow with the commercial space industry. I’m very proud to have been (and to continue to be) a part of it. Get ready because Starship is coming to bring humanity on its next adventures to the Moon and Mars!
 
 🔗 [View original post](https://x.com/ShanaDiez/status/2131356673222590947)
+
+---
+
+### 🕐 10:38 UTC · @elonmusk
+
+> Trust me, this man is who they are afraid of. Media
+
+🔗 [View original post](https://x.com/cb_doge/status/2131337800993972478)
 
 ---
 

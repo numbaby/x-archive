@@ -2,7 +2,23 @@
 
 ## 📅 December 11, 2026
 
-> 13 post(s) archived.
+> 15 post(s) archived.
+
+---
+
+### 🕐 23:49 UTC · @tunguz
+
+> Leap in mathematical capabilities from Astra 6.2 to Astra 6.3 is on par, if not greater, than the leap from 5.6 Sol to 6.0 Astra.
+
+🔗 [View original post](https://x.com/tunguz/status/2131536900016222293)
+
+---
+
+### 🕐 23:16 UTC · @tunguz
+
+> Very impressive breakthrough! We have a machine-verified mathematical proof that materials can break at supersonic speeds - starting from purely atomistic principles, with no continuum approximation and no viscous damping. We derived this result directly from the dynamics of interacting atoms. The proof was …
+
+🔗 [View original post](https://x.com/tunguz/status/2131528703154835708)
 
 ---
 
