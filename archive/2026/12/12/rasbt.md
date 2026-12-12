@@ -2,7 +2,15 @@
 
 ## 📅 December 12, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 15:41 UTC · @rasbt
+
+> I was curious how much latency the extra passes add, so I just tested this on my DGX Spark with vLLM. With a 4,096-token prompt, I got the following decoding speeds. 1 pass: 68.0 tokens/s 2 passes: 48.6 tokens/s 3 passes: 37.8 tokens/s Note that the default is 3 passes. Even with the additional latency, the model still feels snappy enough to use locally at those 37.8 tokens/s.
+
+🔗 [View original post](https://x.com/rasbt/status/2131776486914814394)
 
 ---
 

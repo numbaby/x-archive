@@ -2,7 +2,67 @@
 
 ## 📅 December 12, 2026
 
-> 13 post(s) archived.
+> 22 post(s) archived.
+
+---
+
+### 🕐 16:59 UTC · @elonmusk
+
+> Nothing is sacred to SI 😂 589 year old Gollum is suing Frodo Baggins over a ring. Unfortunately for both of them Judge Judy has read the paperwork
+
+🔗 [View original post](https://x.com/elonmusk/status/2131796049769513259)
+
+---
+
+### 🕐 16:35 UTC · @elonmusk
+
+> Bill Gates attacking DOGE over USAID reminds me of Elon’s PayPal lesson: “Do you know who complained the loudest? Fraudsters.” Media
+
+🔗 [View original post](https://x.com/cb_doge/status/2131790126615540056)
+
+---
+
+### 🕐 16:23 UTC · @elonmusk
+
+> Interesting &quot;Both sexes have virtues and vices. One reason some problematic female tendencies seem especially conspicuous today may be that our institutions have had centuries to develop mechanisms for managing dysfunctional male behaviour but considerably less time to develop mechanisms fo…
+
+🔗 [View original post](https://x.com/elonmusk/status/2131787148231667930)
+
+---
+
+### 🕐 15:21 UTC · @elonmusk
+
+> #Fsd en Chile!! @Tesla @elonmusk probando #Fsd en Chile!!! Media
+
+🔗 [View original post](https://x.com/CesarCidG/status/2131771373445947722)
+
+---
+
+### 🕐 14:00 UTC · @elonmusk
+
+> What happens when you rip up homeless encampments and kick the bums out? Crime goes down. And it doesn&apos;t go anywhere else. It&apos;s a clear win, so cities should just do it.
+
+![What happens when you rip up homeless encampments and kick the bums out? Crime goes down. And it doesn&apos;t go anywhere else. It&apos;s a clear win, so cities should just do it.](../../../../assets/images/2026/12/12/2131750926407074098-1.jpg)
+
+🔗 [View original post](https://x.com/cremieuxrecueil/status/2131750926407074098)
+
+---
+
+### 🕐 12:49 UTC · @elonmusk
+
+> Stoked to see my flight has Starlink so I can play WoW for the next 3 hours
+
+🔗 [View original post](https://x.com/Timcast/status/2131733123138306050)
+
+---
+
+### 🕐 10:16 UTC · @elonmusk
+
+> DEI was intentionally designed to take good jobs away from White men. When White men cannot find solid employment, their value as a potential husband declines, leading to delayed family formation and ultimately having fewer children.
+
+![DEI was intentionally designed to take good jobs away from White men. When White men cannot find solid employment, their value as a potential husband declines, leading to delayed family formation and ](../../../../assets/images/2026/12/12/2131694549655498950-1.png)
+
+🔗 [View original post](https://x.com/WallStreetMav/status/2131694549655498950)
 
 ---
 
@@ -51,6 +111,22 @@
 > How to find out which airlines have Starlink Built a Google Flights clone that only shows Starlink flights! https://starlinkfinder.flocrivello.com/
 
 🔗 [View original post](https://x.com/elonmusk/status/2131600455297892381)
+
+---
+
+### 🕐 03:45 UTC · @elonmusk
+
+> HMD Trucking CEO took delivery of 50 @Tesla Semis. His estimate: about $50,000 a year in savings per truck vs diesel. &quot;This is a dream come true.&quot; $TSLA Media
+
+🔗 [View original post](https://x.com/SuperMariossss/status/2131596350475432017)
+
+---
+
+### 🕐 03:41 UTC · @elonmusk
+
+> @torreydawley Opposite of UBI. UBI creates dependency. 530A accounts - universal capital accounts - create ownership &amp; independence from government. Less dependency not more. Aligned with capitalism - not pitted against it. 🇺🇸🇺🇸
+
+🔗 [View original post](https://x.com/altcap/status/2131595307729228268)
 
 ---
 

@@ -2,7 +2,15 @@
 
 ## 📅 December 12, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 12:59 UTC · @AiEvolutio58513
+
+> Jeff Bezos told Amazon&apos;s first investors there was a 30% chance they would get their money back: &quot;Every startup company is unlikely to work. It&apos;s helpful to be in reality about that. But that doesn&apos;t mean you can&apos;t be optimistic.&quot; &quot;On the one hand you know what the baseline statistics say about startup companies. On the other hand you have to ignore all of that and just be 100% sure it&apos;s going to work.&quot; &quot;You&apos;re doing both things at the same time. You&apos;re holding that contradiction in your head.&quot; Interested in AI? Follow @AiEvolutio58513 and never fall behind. I track ChatGPT, Claude, and every tool quietly changing how we work and create, then hand you the tested signals. Media
+
+🔗 [View original post](https://x.com/AiEvolutio58513/status/2131735592883069271)
 
 ---
 
