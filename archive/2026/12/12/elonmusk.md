@@ -2,7 +2,23 @@
 
 ## 📅 December 12, 2026
 
-> 6 post(s) archived.
+> 8 post(s) archived.
+
+---
+
+### 🕐 04:03 UTC · @elonmusk
+
+> True I think 2027 could be one of the most consequential inflection years in human history. What&apos;s extraordinary is that you don&apos;t need to be running a trillion-dollar company to participate in the discoveries and businesses emerging from it.
+
+🔗 [View original post](https://x.com/elonmusk/status/2131600744344404187)
+
+---
+
+### 🕐 04:02 UTC · @elonmusk
+
+> How to find out which airlines have Starlink Built a Google Flights clone that only shows Starlink flights! https://starlinkfinder.flocrivello.com/
+
+🔗 [View original post](https://x.com/elonmusk/status/2131600455297892381)
 
 ---
 
