@@ -2,7 +2,15 @@
 
 ## 📅 December 12, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 21:34 UTC · @omarsar0
+
+> It’s all pointing at no moat in software building. It’s all in the connections/network, relationships, distribution, and judgement/taste. I now advise founders to take this very seriously and strategize accordingly. I have been working the last decade at the intersection of AI (research and applications) and distribution (marketing and comms) so I have been fortunate enough to think deeply about this and apply it in various successful AI companies and startups. Feel free to DM me if you are a founder and want to pick my brain on this. Always happy to continue building connections here. software is becoming disposable, and taste is becoming the moat
+
+🔗 [View original post](https://x.com/omarsar0/status/2131865249305522572)
 
 ---
 

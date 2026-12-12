@@ -2,7 +2,17 @@
 
 ## 📅 December 12, 2026
 
-> 3 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 20:49 UTC · @swyx
+
+> @bramus try here https://latent.space/search/
+
+![@bramus try here https://latent.space/search/](../../../../assets/images/2026/12/12/2131853860335694292-1.jpg)
+
+🔗 [View original post](https://x.com/swyx/status/2131853860335694292)
 
 ---
 

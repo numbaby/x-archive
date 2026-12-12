@@ -2,7 +2,31 @@
 
 ## 📅 December 12, 2026
 
-> 31 post(s) archived.
+> 35 post(s) archived.
+
+---
+
+### 🕐 20:40 UTC · @elonmusk
+
+> hi everyone, this video is my experience in the Tesla cyber cab. I am totally blind and this is truly life-changing. I have my mobility back. Thank you, Elon and everyone at Tesla for this amazing technology. You are truly making a difference. Media
+
+🔗 [View original post](https://x.com/mindfullmoods24/status/2131851801020236236)
+
+---
+
+### 🕐 20:17 UTC · @elonmusk
+
+> Tesla FSD V15 is next level. Next. Level. Tesla has superhuman vision
+
+🔗 [View original post](https://x.com/kimbal/status/2131845944253743297)
+
+---
+
+### 🕐 20:01 UTC · @elonmusk
+
+> If Bill Gates is so devastated about USAID cuts, why hasn&apos;t he named a single person who died, or written a single check of his own to replace the money?
+
+🔗 [View original post](https://x.com/cb_doge/status/2131841817910079980)
 
 ---
 
@@ -77,6 +101,16 @@
 > Bill Gates attacking DOGE over USAID reminds me of Elon’s PayPal lesson: “Do you know who complained the loudest? Fraudsters.” Media
 
 🔗 [View original post](https://x.com/cb_doge/status/2131790126615540056)
+
+---
+
+### 🕐 16:31 UTC · @elonmusk
+
+> How many doors is AI going to find?
+
+![How many doors is AI going to find?](../../../../assets/images/2026/12/12/2131788958728335839-1.jpg)
+
+🔗 [View original post](https://x.com/SwiftOnSecurity/status/2131788958728335839)
 
 ---
 
