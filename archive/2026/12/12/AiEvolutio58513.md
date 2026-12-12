@@ -2,7 +2,15 @@
 
 ## 📅 December 12, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 10:56 UTC · @AiEvolutio58513
+
+> Mark Zuckerberg says he doesn&apos;t believe in delegation: &quot;There&apos;s this theory that a lot of people have, which is the job of a leader is you hire people and you delegate things to them.&quot; &quot;My theory is there&apos;s so much going on across the company that I can&apos;t possibly get involved in all of it. But fundamentally, if there is a decision that I want to be involved with, I&apos;m going to be involved in it.&quot; &quot;If you&apos;re running the company and you&apos;re on the hook for everything, I don&apos;t get the logic of saying I&apos;m not going to be involved in that.&quot; &quot;You want the cultural expectation that things are not going to be so hierarchical and you&apos;re just going to dive into whatever you want.&quot; Interested in AI? Follow @AiEvolutio58513 and never fall behind. I track ChatGPT, Claude, and every tool quietly changing how we work and create, then hand you the tested signals. Media
+
+🔗 [View original post](https://x.com/AiEvolutio58513/status/2131704644363812893)
 
 ---
 
