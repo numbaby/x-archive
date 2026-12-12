@@ -2,7 +2,47 @@
 
 ## 📅 December 12, 2026
 
-> 2 post(s) archived.
+> 7 post(s) archived.
+
+---
+
+### 🕐 07:31 UTC · @emollick
+
+> Please kill this format before it spreads. _________________________________ | one line of really excited text | | | | website address with no context|
+
+🔗 [View original post](https://x.com/emollick/status/2131653110409900220)
+
+---
+
+### 🕐 07:28 UTC · @emollick
+
+> It is a remarkable thing that we invented a scientific discovery machine just as the era of human scientific discovery was starting to wind down. Fascinating and depressing argument that good ideas are getting harder (and more expensive) to find across many fields, from biotech to computers. The blue lines are the growth rate, the green lines the number of researchers in the field. https://www.google.com/url?sa=t&amp;rct=j&amp;q=…
+
+🔗 [View original post](https://x.com/emollick/status/2131652297524658570)
+
+---
+
+### 🕐 04:37 UTC · @emollick
+
+> Here it is in one video. And the Twigl link: https://twigl.app?ol=true&amp;ss=-P8cXXAb-Q96UOaq0Cz9 Media
+
+🔗 [View original post](https://x.com/emollick/status/2131609238266958286)
+
+---
+
+### 🕐 04:26 UTC · @emollick
+
+> One year later exactly, Astra 6.3 in Persistent mode with the same two prompts: &quot;create a visually interesting shader that can run in twigl-dot-app make it like an infinite city of neo-gothic towers partially drowned in a stormy ocean with large waves&quot; and &quot;make it better&quot; Media Had early access to GPT-5.2. Its an impressive model. Here is GPT 5.2 Pro&apos;s version of &quot;create a visually interesting shader that can run in twigl-dot-app make it like an infinite city of neo-gothic towers partially drowned in a stormy ocean with large waves,&quot; single shot.
+
+🔗 [View original post](https://x.com/emollick/status/2131606595498893821)
+
+---
+
+### 🕐 03:35 UTC · @emollick
+
+> This is not the same thing as the argument that, like electricity, it will take decades before there is real value from AI. In fact, research shows the vast majority of companies have ROI from AI already. But they are getting value out of a small portion of what is now possible.
+
+🔗 [View original post](https://x.com/emollick/status/2131593749520416939)
 
 ---
 
