@@ -2,7 +2,23 @@
 
 ## 📅 December 12, 2026
 
-> 3 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 18:17 UTC · @sama
+
+> enjoy! We made a transcendent update to our math repo. https://github.com/openai/math/blob/main/history.md#december-12-2026
+
+🔗 [View original post](https://x.com/sama/status/2131815797458923800)
+
+---
+
+### 🕐 18:12 UTC · @sama
+
+> We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing. Speeds of GPT-6.3 Astra are slightly degraded on both default and fast speed on the plans, and we are shuffling a lot of compute quickly to fix. No issues on the API.
+
+🔗 [View original post](https://x.com/thsottiaux/status/2131814510151516209)
 
 ---
 

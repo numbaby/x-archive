@@ -2,7 +2,23 @@
 
 ## 📅 December 12, 2026
 
-> 7 post(s) archived.
+> 9 post(s) archived.
+
+---
+
+### 🕐 19:21 UTC · @emollick
+
+> Given how central the distribution of gains was to the conflicts of earlier industrial revolutions, I’m surprised we don’t talk more about how the value created by AI will be divided among the AI labs, the companies deploying it &amp; the workers discovering valuable ways to use it.
+
+🔗 [View original post](https://x.com/emollick/status/2131831937904071090)
+
+---
+
+### 🕐 18:00 UTC · @emollick
+
+> It really is worth a quick click, as you can see from the prompts (in the thread) this was essentially designed by the AI as well, and there is a surprising amount of depth in the simulation (including puppet shows conducted by traveling theater troupes about events in the game). I did some early testing and GPT-6.3 Astra is a big improvement in steerability over GPT-6.2 &amp; is far more pleasant. For a fun example, here it made a procedurally generated evolving fantasy city with an economy, individuals, quests, relationships &amp; more. https://mossmere.netlif…
+
+🔗 [View original post](https://x.com/emollick/status/2131811425643594113)
 
 ---
 

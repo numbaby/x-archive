@@ -2,7 +2,57 @@
 
 ## 📅 December 12, 2026
 
-> 22 post(s) archived.
+> 31 post(s) archived.
+
+---
+
+### 🕐 18:27 UTC · @elonmusk
+
+> Funny 😂 “The rich” are not the ones stomping your head into the pavement
+
+🔗 [View original post](https://x.com/elonmusk/status/2131818281640001606)
+
+---
+
+### 🕐 18:22 UTC · @elonmusk
+
+> @peterrhague Interviewers like this are just actors on a stage. Their questions were written by others and they just read off the teleprompter like Anchorman 😂
+
+🔗 [View original post](https://x.com/elonmusk/status/2131817049139638447)
+
+---
+
+### 🕐 18:21 UTC · @elonmusk
+
+> Most powerful vehicle of any kind ever made by humans Full-duration static fire with Super Heavy Booster 23 in advance of Flight 16
+
+🔗 [View original post](https://x.com/elonmusk/status/2131816697417924914)
+
+---
+
+### 🕐 17:33 UTC · @elonmusk
+
+> Before buying things for your business or home, ask Grok @Bot to research the best products and prices. It will save you thousands of dollars immediately.
+
+🔗 [View original post](https://x.com/elonmusk/status/2131804590106431526)
+
+---
+
+### 🕐 17:29 UTC · @elonmusk
+
+> No one else has ever been allowed to film inside of @neuralink before. Here&apos;s some BTS of the last two years of filming at the company and with its patients as part of our exclusive film series. All done in partnership with @LIFE and presented by @figma. Come see the first episode of The Merge right here - https://www.youtube.com/watch?v=1v21azjM9Gg Media
+
+🔗 [View original post](https://x.com/ashleevance/status/2131803632500891660)
+
+---
+
+### 🕐 17:20 UTC · @elonmusk
+
+> BREAKING: SpaceX’s first annual payment for Starbase Louisiana is nearly 300 TIMES what the undeveloped land would bring in annually through property taxes. • $820+ million committed through 2050 • $20 million already paid in November • $25 million due December 31 Local schools alone are set to receive $17.58 million this year. SpaceX is already making a huge difference in rural Louisiana.
+
+![BREAKING: SpaceX’s first annual payment for Starbase Louisiana is nearly 300 TIMES what the undeveloped land would bring in annually through property taxes. • $820+ million committed through 2050 • $2](../../../../assets/images/2026/12/12/2131801303278129202-1.jpg)
+
+🔗 [View original post](https://x.com/cb_doge/status/2131801303278129202)
 
 ---
 
@@ -11,6 +61,14 @@
 > Nothing is sacred to SI 😂 589 year old Gollum is suing Frodo Baggins over a ring. Unfortunately for both of them Judge Judy has read the paperwork
 
 🔗 [View original post](https://x.com/elonmusk/status/2131796049769513259)
+
+---
+
+### 🕐 16:54 UTC · @elonmusk
+
+> Full-duration static fire with Super Heavy Booster 23 in advance of Flight 16 Media Media
+
+🔗 [View original post](https://x.com/SpaceX/status/2131794819584491979)
 
 ---
 
@@ -38,6 +96,14 @@
 
 ---
 
+### 🕐 15:07 UTC · @elonmusk
+
+> &quot;Tax the rich&quot; somehow only ever means Elon Musk Never George Soros, never Bill Gates, never Reid Hoffman, never Michael Bloomberg Fund the right machine and your net worth magically turns invisible
+
+🔗 [View original post](https://x.com/XFreeze/status/2131767880819904558)
+
+---
+
 ### 🕐 14:00 UTC · @elonmusk
 
 > What happens when you rip up homeless encampments and kick the bums out? Crime goes down. And it doesn&apos;t go anywhere else. It&apos;s a clear win, so cities should just do it.
@@ -45,6 +111,14 @@
 ![What happens when you rip up homeless encampments and kick the bums out? Crime goes down. And it doesn&apos;t go anywhere else. It&apos;s a clear win, so cities should just do it.](../../../../assets/images/2026/12/12/2131750926407074098-1.jpg)
 
 🔗 [View original post](https://x.com/cremieuxrecueil/status/2131750926407074098)
+
+---
+
+### 🕐 13:29 UTC · @elonmusk
+
+> Camp Mode turns your Tesla into a hotel on wheels 🏕️ Media
+
+🔗 [View original post](https://x.com/Tesla_India/status/2131743222972203342)
 
 ---
 
