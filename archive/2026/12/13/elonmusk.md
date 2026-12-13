@@ -2,7 +2,17 @@
 
 ## 📅 December 13, 2026
 
-> 5 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 13:31 UTC · @elonmusk
+
+> Gates is just so full of shit! You see when he talks that he is not believing himself what he is saying! https://www.youtube.com/watch?v=17N1DfNdus0
+
+![Gates is just so full of shit! You see when he talks that he is not believing himself what he is saying! https://www.youtube.com/watch?v=17N1DfNdus0](../../../../assets/images/2026/12/13/2132106244181672335-1.jpg)
+
+🔗 [View original post](https://x.com/BollFILMS/status/2132106244181672335)
 
 ---
 
