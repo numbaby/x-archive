@@ -2,7 +2,15 @@
 
 ## 📅 December 12, 2026
 
-> 4 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 22:56 UTC · @simonw
+
+> It seems notable to me that Astra 6.2 came out on November 17th and Astra 6.3 on December 11th - that&apos;s three and a half weeks between releases 6.3 feels like a HUGE upgrade on 6.2 - any credible commentary out there on how OpenAI may have pulled that off in less than a month?
+
+🔗 [View original post](https://x.com/simonw/status/2131886021113713028)
 
 ---
 

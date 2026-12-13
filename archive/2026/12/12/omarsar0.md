@@ -2,7 +2,15 @@
 
 ## 📅 December 12, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 23:53 UTC · @omarsar0
+
+> Next time someone argues against open-source AI check what their beliefs are on these points. You quickly get a good sense of who you are dealing with.
+
+🔗 [View original post](https://x.com/omarsar0/status/2131900352744112173)
 
 ---
 

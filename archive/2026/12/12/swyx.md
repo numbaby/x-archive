@@ -2,7 +2,23 @@
 
 ## 📅 December 12, 2026
 
-> 4 post(s) archived.
+> 8 post(s) archived.
+
+---
+
+### 🕐 23:47 UTC · @swyx
+
+> https://x.com/matte_ce/status/2131854948530888783 #NeurIPS2026 hearing a lot of takes about how conferences are months (or years) behind the frontier, with lots of incremental work compared to industry. A few points from someone who has been on both sides: 1. If frontier just means what OpenAI, Anthropic, and the SF tech bubble…
+
+🔗 [View original post](https://x.com/swyx/status/2131898680370516135)
+
+---
+
+### 🕐 22:05 UTC · @swyx
+
+> This been a lot of unbelievable stuff that&apos;s been posted related to AI and robotics over the last few years. But for me, this has got to be in the top 10 of the most jarring things that I&apos;ve seen. The low latency backflips are wild.
+
+🔗 [View original post](https://x.com/TheStalwart/status/2131873032016666768)
 
 ---
 
@@ -13,6 +29,14 @@
 ![@bramus try here https://latent.space/search/](../../../../assets/images/2026/12/12/2131853860335694292-1.jpg)
 
 🔗 [View original post](https://x.com/swyx/status/2131853860335694292)
+
+---
+
+### 🕐 17:17 UTC · @swyx
+
+> software factory is the new loop engineering feels like every couple of months in the AI world comes up with a new term to describe the _new optimized way to do agents for software engineering_ couple of months ago it was loops, graphs, “don’t prompt make agents that prompt for you” i know, it is important to always consider new approaches to do better engineering. but this is too much imo we spend way too much time just talking about how to have better agents instead of how to make sure your customers are happier, understanding them, where to put your energy (which i think for the majority of people SHOULD NOT involve optimizing towards the latest trend) but ofc, being on top of these is still a good idea. i try to follow a bunch of thought leaders i think are sharing grounded thoughts in this and are not selling tokens too what i do is set those to notify me, and use my notification feed exclusively (i dislike algorithmic feeds) best ones are @GergelyOrosz @simonw @mipsytipsy @swyx @thorstenball @mitsuhiko @mitchellh @thdxr and theirs newsletters/blogs when applicable (have more but can’t remember on top of my head rn) anyway my point is: go obsess about a problem/domain you care about. ship thoughtfully (you don’t need 1k prs/month lol). talk to your customers! don’t give up when things are hard and stop being obvious also really like @swyx idea from his book a couple of years ago. always keep in mind the list of problems that matter most for you, esp. impossible ones (at that time). when new tech comes out, think: does this help that problem? how can i apply it? it’s not about tech itself imo. it should always be about value and care for your users! this is true software engineering for me (why i got into this field anyway)
+
+🔗 [View original post](https://x.com/onelucasfaria/status/2131800720269582490)
 
 ---
 
@@ -39,5 +63,15 @@
 ![🏁 GPT 6.3 Astra brings OpenAI back to the Frontier At Le Mans you get 24 hours to race. In Persistent Mode, GPT-6.3 Astra gets up to 24 hours on a single prompt. https://l.sc/gpt63astra - @sama — “Ple](../../../../assets/images/2026/12/12/2131620126894227726-1.jpg)
 
 🔗 [View original post](https://x.com/latentspacepod/status/2131620126894227726)
+
+---
+
+### 🕐 03:46 UTC · @swyx
+
+> I am SO excited to have a modern base model I can run on my laptop! shout out Thinky Spent a couple hours cooking up a MLX loom with the help of Gemini Neon. It&apos;s called inky! All the features you&apos;d expect, plus some fun inspection tools for the looped layers. Link below 👇 We’re releasing Inkling 2 Mini Base to enable open research into how model character and alignment are shaped by training. Available on Tinker and @huggingface. https://thinkingmachines.ai/news/inkling-2-mini-base/
+
+![I am SO excited to have a modern base model I can run on my laptop! shout out Thinky Spent a couple hours cooking up a MLX loom with the help of Gemini Neon. It&apos;s called inky! All the features yo](../../../../assets/images/2026/12/12/2131596417621967294-1.jpg)
+
+🔗 [View original post](https://x.com/deepfates/status/2131596417621967294)
 
 ---

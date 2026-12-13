@@ -2,7 +2,39 @@
 
 ## 📅 December 12, 2026
 
-> 10 post(s) archived.
+> 14 post(s) archived.
+
+---
+
+### 🕐 22:58 UTC · @tunguz
+
+> Oh it will certainly exist. In tech titles have been decoupled from reality for decades. My job title for a while was “senior systems software engineer” and to this day I have no idea why. &quot;software engineer&quot; as a job title will not exist in 2028
+
+🔗 [View original post](https://x.com/tunguz/status/2131886482231374104)
+
+---
+
+### 🕐 22:44 UTC · @tunguz
+
+> I did. I could never drive anywhere. Imagine living in a city this big.
+
+🔗 [View original post](https://x.com/tunguz/status/2131883005664809143)
+
+---
+
+### 🕐 22:43 UTC · @tunguz
+
+> 🙏🙏🙏 Croatia offered help to Serbia. The Croatian Directorate of Civil Protection contacted the Department for Emergency Situations of the Serbian Ministry of the Interior and offered help in dealing with the consequences of this morning&apos;s devastating explosions at the Prva Iskra fac…
+
+🔗 [View original post](https://x.com/tunguz/status/2131882747622801567)
+
+---
+
+### 🕐 22:43 UTC · @tunguz
+
+> Feel the RSI. Man GPT-6.3 Astra is really good at video editing. I asked it to watch viral hype videos on TikTok and make one for Jensen. It pulled and downloaded all of these clips itself, fit them to the lyrics, and nailed the pacing. I&apos;ve NEVER had a model be able to do this.
+
+🔗 [View original post](https://x.com/tunguz/status/2131882552273076344)
 
 ---
 
