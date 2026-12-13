@@ -2,7 +2,31 @@
 
 ## 📅 December 13, 2026
 
-> 7 post(s) archived.
+> 10 post(s) archived.
+
+---
+
+### 🕐 21:30 UTC · @tunguz
+
+> Discoveries at scale! i&apos;m a neurosurgeon, not an archaeologist. i had gpt astra comb 400 km² of public lidar in florida for undiscovered Native American earthworks, then emailed the state about 3 odd rings. their reply: not in any record, not surveyed, could be Native American. i&apos;d love a pro to look…
+
+🔗 [View original post](https://x.com/tunguz/status/2132226591698591867)
+
+---
+
+### 🕐 20:30 UTC · @tunguz
+
+> That could explain the 3X usage and no new Sol. GPT-6.3 Astra is actually 6.3 Sol
+
+🔗 [View original post](https://x.com/tunguz/status/2132211654565724349)
+
+---
+
+### 🕐 20:29 UTC · @tunguz
+
+> We are so so so beyond the looking glass. There is no turning back. This feels like one of those moments that will be important to remember when looking back at the history of computing and AI. I plugged a 16 GB USB stick into a real PC with an RTX 3090 and booted Qwen3.5-9B straight from BIOS at 105.4 tok/s without Linux, Windows, or CUDA. No V…
+
+🔗 [View original post](https://x.com/tunguz/status/2132211212645548243)
 
 ---
 
