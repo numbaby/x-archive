@@ -2,7 +2,33 @@
 
 ## 📅 December 13, 2026
 
-> 3 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 22:37 UTC · @swyx
+
+> @Coding_Career we even reference the How to Create Luck chapter in today&apos;s pod https://x.com/latentspacepod/status/2132242644831187451 ⚡ Goodhart&apos;s CogSec: How Silicon Valley startups are posting hyper-inflated numbers to reward-hack everyone from VCs to engineers @goodhartproof joined @swyx for a special Lightning Pod on four ways startups can game the numbers https://x.com/goodhartproof/status/211338863173407…
+
+🔗 [View original post](https://x.com/swyx/status/2132243492831424561)
+
+---
+
+### 🕐 22:34 UTC · @swyx
+
+> weekends are for spilling tea ☕️ on https://latent.space ⚡ Goodhart&apos;s CogSec: How Silicon Valley startups are posting hyper-inflated numbers to reward-hack everyone from VCs to engineers @goodhartproof joined @swyx for a special Lightning Pod on four ways startups can game the numbers https://x.com/goodhartproof/status/211338863173407…
+
+![weekends are for spilling tea ☕️ on https://latent.space ⚡ Goodhart&apos;s CogSec: How Silicon Valley startups are posting hyper-inflated numbers to reward-hack everyone from VCs to engineers @goodhar](../../../../assets/images/2026/12/13/2132242849362326011-1.jpg)
+
+🔗 [View original post](https://x.com/swyx/status/2132242849362326011)
+
+---
+
+### 🕐 18:21 UTC · @swyx
+
+> something i didn&apos;t expect with writing @coding_career 6 years ago is that I accidentally wrote the perfect book about what still remains if you assume that coding is solved. it mattered before, but it REALLY matters more now. book + audiobook is entirely free + human written + narrated online, and print versions available at cost on Amazon (synced, ported and formatted by GPT6 Astra, but otherwise it&apos;s all me) So years back @swyx wrote a book about how to make a career in tech, focusing on NOT the coding parts. On how to get people you look up to respond to you, then collaborate with you, then want to hire you. It used to be paid, but now it&apos;s FREE: https://learninpublic.org It is mor…
+
+🔗 [View original post](https://x.com/swyx/status/2132179190464340183)
 
 ---
 
