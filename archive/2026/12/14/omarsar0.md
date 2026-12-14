@@ -2,7 +2,39 @@
 
 ## 📅 December 14, 2026
 
-> 4 post(s) archived.
+> 8 post(s) archived.
+
+---
+
+### 🕐 19:52 UTC · @omarsar0
+
+> This is a powerful message. You simply don’t need to try to automate everything. It’s worth automating the busywork to make up more time for deeper connections and moments with the people you love. That is what is worth optimizing for. Some jobs only you can do. Let @viktor_com handle the rest. Today, we&apos;d like to pause for a second. And share our mission. We made this video. It may not be perfect, but it captures the idea quite well: &quot;Some jobs only you can do.&quot;
+
+🔗 [View original post](https://x.com/omarsar0/status/2132564464180633914)
+
+---
+
+### 🕐 19:43 UTC · @omarsar0
+
+> Cool, but will this stick? These days, I feel like I need fewer apps, widgets, or whatever comes next—not more of it. IMO, the winning interface is one that lowers the burden between humans and machines. This doesn&apos;t feel like it. Make your own Home Screen widgets with Claude. Describe what you want to see, like notes for your next meeting or a pickleball scoreboard, and Claude builds it. Widgets can pull from an app you connect and stay up to date. Now in beta on iOS and Android.
+
+🔗 [View original post](https://x.com/omarsar0/status/2132562054951108869)
+
+---
+
+### 🕐 18:02 UTC · @omarsar0
+
+> GPT-6.3 Astra + Higgsfield Kling 4.5 = S-tier anime studio Media Kling 4.5 Preview is LIVE on Higgsfield. Next-level animation in anime, 2D and stylized 3D, with hand-drawn timing and impact. &gt; Lowest prices on the market &gt; Up to 45 seconds in one generation &gt; Realistic physics &gt; Expressive acting &gt; Consistent characters Try it now for free i…
+
+🔗 [View original post](https://x.com/adilinthewild/status/2132536691261120653)
+
+---
+
+### 🕐 17:42 UTC · @omarsar0
+
+> so nobody was gonna tell me about kling 4.5? gpt-6.3 astra made the manga, kling animated it. look at the fight, it looks hand drawn we turned it on at @higgsfield today. lowest price on it Media Kling 4.5 Preview is LIVE on Higgsfield. Next-level animation in anime, 2D and stylized 3D, with hand-drawn timing and impact. &gt; Lowest prices on the market &gt; Up to 45 seconds in one generation &gt; Realistic physics &gt; Expressive acting &gt; Consistent characters Try it now for free i…
+
+🔗 [View original post](https://x.com/thewahkeen/status/2132531566698221809)
 
 ---
 
