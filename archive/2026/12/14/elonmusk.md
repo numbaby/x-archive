@@ -2,7 +2,41 @@
 
 ## 📅 December 14, 2026
 
-> 15 post(s) archived.
+> 19 post(s) archived.
+
+---
+
+### 🕐 15:51 UTC · @elonmusk
+
+> This is why SpaceX had to rescue the astronauts NASA commander Butch Wilmore was flying Boeing&apos;s $4.2 billion Starliner by hand outside the space station as five thrusters failed one after another. Before they even docked, he knew they were never coming home on Boeing&apos;s ship, and SpaceX ended up bringing them back. Four of th…
+
+🔗 [View original post](https://x.com/elonmusk/status/2132503881372356832)
+
+---
+
+### 🕐 15:41 UTC · @elonmusk
+
+> Get @Starlink at your home or business hard to overstate how much starlink being on flights has changed the experience on flying.
+
+🔗 [View original post](https://x.com/elonmusk/status/2132501349380001919)
+
+---
+
+### 🕐 14:03 UTC · @elonmusk
+
+> In 1974, Arthur Laffer drew a curve on a napkin that would influence American economic policy for the next fifty years. The premise was simple. At a tax rate of 0%, the government collects no revenue. At a tax rate of 100%, nobody has a financial incentive to work, so the government collects no revenue either. Somewhere in between is a tax rate that maximizes government revenue. We’ve spent the last fifty years arguing about where on that curve we should be. Trump Accounts introduce a third option. What if people are willing to give away significantly more money than they’re willing to pay in taxes? I suspect almost every billionaire in America would answer yes to that question. Many have already committed to giving away the majority of their wealth while employing entire teams of people to minimize their tax liabilities. There’s no contradiction here. They care what happens to their money. When the government taxes someone a billion dollars, it has to figure out what to do with a billion dollars. This is an incredibly difficult problem. It involves thousands of people, competing political interests, appropriations, procurement, administration, and eventually, hopefully, the delivery of something of value to the American people. Michael and Susan Dell recently gave $6.25 billion to 25 million American children. $250 each. How would they have done that two years ago? Seriously. Imagine you have $6.25 billion sitting in your bank account and you want to give $250 to 25 million American children. Where do you even start? This is fundamentally a technological problem. And the federal government is uniquely positioned to solve it. It knows who these children are. It can establish accounts for them, verify their eligibility, and distribute money to them at a scale that would be extraordinarily difficult for any private individual to replicate. And where does the money go? Right back into the American economy, invested in hundreds of its most productive companies. The ownership of that productive capital has changed hands, and the capital remains invested. We’ve accomplished two things that are generally considered to be in tension with one another. We’ve redistributed wealth and preserved the incentives that created it in the first place. The government facilitated the entire transaction without collecting that $6.25 billion as tax revenue or getting to decide how to spend it. Under current law, investment growth is tax-deferred and withdrawals can be taxable. I would go further and make the entire transaction tax-free. Now imagine extending this infrastructure to every American. Imagine being able to give every child in your hometown $100. Every American born in the same year as you a share of your company. Every American citizen a percentage of the proceeds from your IPO. Imagine making it as easy to redistribute wealth as it is to send someone a Venmo. The extraordinary thing about technology is that it can change the underlying economics of a problem that politicians have spent decades trying to negotiate their way through. The Laffer curve asks how much money the government can collect before the disincentive to produce more of it becomes counterproductive. I’m interested in a slightly different question. How much wealth can we redistribute at a tax rate of 0%? We already know the answer is at least $6.25 billion. PS. These are my own opinions and not the opinions of my employer, the IRS.
+
+🔗 [View original post](https://x.com/shl/status/2132476542450073708)
+
+---
+
+### 🕐 13:47 UTC · @elonmusk
+
+> Cleanup is complete at the Starbase supercomputer campus, where portions of the property had been used for unauthorized dumping dating back to the 1960s. We removed and safely disposed of approximately 817 tons of debris and sent more than 13,900 tires and about 8 tons of scrap metal to Texas recyclers. Depending on how they’re sorted, the tires can become rubber mulch for playgrounds and landscaping, crumb rubber for industrial products and synthetic turf, or fuel for cement kilns. The scrap metal will be shredded for reuse in metal processing. There have been some questions about developing this site, but here is what we have already delivered: decades of dumped waste are gone, materials are headed for reuse, and the land will support new investment in South Texas. This is what responsible growth looks like. Development of the Starbase supercompute site is creating an opportunity to address decades of environmental neglect. Portions of the property were used for unauthorized dumping dating back to the 1960s. We&apos;re undertaking cleanup efforts to remove decades of accumulated debris, …
+
+![Cleanup is complete at the Starbase supercomputer campus, where portions of the property had been used for unauthorized dumping dating back to the 1960s. We removed and safely disposed of approximatel](../../../../assets/images/2026/12/14/2132472493109588240-1.jpg)
+
+🔗 [View original post](https://x.com/SpaceX/status/2132472493109588240)
 
 ---
 

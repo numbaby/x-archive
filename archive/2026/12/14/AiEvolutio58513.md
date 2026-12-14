@@ -2,7 +2,15 @@
 
 ## 📅 December 14, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 13:02 UTC · @AiEvolutio58513
+
+> Jeff Bezos says when the data and the anecdotes disagree, the anecdotes are usually right: &quot;It&apos;s usually not that the data is being miscollected. It&apos;s usually that you&apos;re not measuring the right thing.&quot; Amazon&apos;s metrics said customers waited under 60 seconds on the 1-800 line. The complaints said otherwise. &quot;We get to this metric in the deck and I said, okay, let&apos;s call. I picked up the phone and dialed the 1-800 number and we just waited in silence.&quot; How long? &quot;More than 10 minutes.&quot; &quot;It dramatically made the point that something was wrong with the data collection. We weren&apos;t measuring the right thing.&quot; Interested in AI? Follow @AiEvolutio58513 and never fall behind. I track ChatGPT, Claude, and every tool quietly changing how we work and create, then hand you the tested signals. Media
+
+🔗 [View original post](https://x.com/AiEvolutio58513/status/2132461133609177156)
 
 ---
 
