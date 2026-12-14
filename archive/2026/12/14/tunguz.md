@@ -2,7 +2,55 @@
 
 ## 📅 December 14, 2026
 
-> 6 post(s) archived.
+> 12 post(s) archived.
+
+---
+
+### 🕐 17:16 UTC · @tunguz
+
+> Dario lives rent free in his own head. In the past 6 months Dario made 10 posts: - 19 references to his own essays - 0 references to anyone else&apos;s ideas This is not the discourse we need for a better future with AI
+
+🔗 [View original post](https://x.com/tunguz/status/2132525036515000674)
+
+---
+
+### 🕐 15:34 UTC · @tunguz
+
+> Only 23 hours left. In 42 hours, the Internet will shut down.
+
+🔗 [View original post](https://x.com/tunguz/status/2132499386081128824)
+
+---
+
+### 🕐 15:32 UTC · @tunguz
+
+> All right, Astra is still very autistic. I still need Fable to check all the &quot;big picture&quot; thinking. At least for science and research.
+
+🔗 [View original post](https://x.com/tunguz/status/2132499062515474552)
+
+---
+
+### 🕐 15:07 UTC · @tunguz
+
+> I&apos;ve been waiting my whole life for this moment. The best way to conceptualize the next few years will be a computational form of Natural Philosophy, in which the divisions of modern sciences dissolve into a unified whole
+
+🔗 [View original post](https://x.com/tunguz/status/2132492782333997543)
+
+---
+
+### 🕐 12:29 UTC · @tunguz
+
+> If you are a high agency schizo degen with an access to all the latest AI models RIP your sleep.
+
+🔗 [View original post](https://x.com/tunguz/status/2132452974504886671)
+
+---
+
+### 🕐 12:27 UTC · @tunguz
+
+> I am also open to having unlimited tokens. I am open to having unlimited tokens.
+
+🔗 [View original post](https://x.com/tunguz/status/2132452388363698492)
 
 ---
 

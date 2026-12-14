@@ -2,7 +2,15 @@
 
 ## 📅 December 14, 2026
 
-> 4 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 17:49 UTC · @emollick
+
+> There are lots of fields that have become stuck, lots of work that is boring or bad, lots of wicked problems we have given up on. There is going to be bad things that happen as a result of AI &amp; we need to mitigate those &amp; catastrophic risks, but also work hard on good uses, too.
+
+🔗 [View original post](https://x.com/emollick/status/2132533407754408136)
 
 ---
 
