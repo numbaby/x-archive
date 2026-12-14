@@ -2,7 +2,17 @@
 
 ## 📅 December 13, 2026
 
-> 18 post(s) archived.
+> 23 post(s) archived.
+
+---
+
+### 🕐 23:21 UTC · @elonmusk
+
+> Holiday update with FSD 15.1.1 is downloading! The release notes added Home Garage to Arrival Options!
+
+![Holiday update with FSD 15.1.1 is downloading! The release notes added Home Garage to Arrival Options!](../../../../assets/images/2026/12/13/2132254688816812074-1.jpg)
+
+🔗 [View original post](https://x.com/DirtyTesLa/status/2132254688816812074)
 
 ---
 
@@ -11,6 +21,14 @@
 > Humans love mining One TBC engineer simultaneously mining with Prufrock-5 in San Antonio (left) and Prufrock-3 in Las Vegas (right). Video taken in the Global Operations Control Center in Bastrop, TX.
 
 🔗 [View original post](https://x.com/elonmusk/status/2132225010202738769)
+
+---
+
+### 🕐 21:21 UTC · @elonmusk
+
+> @EU_Commission 💯 Ready to contribute Since April, FSD has been over 3x safer than manual driving – across 226 million kilometers in 12 EU countries Recent design updates were made to meet remaining country requirements, making EU-wide approval possible We hope Tesla Assisted Driving can reach all of EU soon 🇪🇺
+
+🔗 [View original post](https://x.com/teslaeurope/status/2132224444852830364)
 
 ---
 
@@ -54,6 +72,14 @@
 
 ---
 
+### 🕐 19:01 UTC · @elonmusk
+
+> Influencer Cybercab reviews are reaching massive audiences 😯🎥📱 Jordan Egbert&apos;s Cybercab review just hit 4.6M views on Instagram 😯 🧐 That’s about 3x his 1.5M followers, reaching well beyond his usual audience 🎥 He also made a video about Zoox, but it only hit about 630k views so far. Showing massive interest in Cybercab vs. some of its competitors The Miami influencer effect is real, and it&apos;s some of the best advertising Tesla could ask for 💸✍️ Media
+
+🔗 [View original post](https://x.com/RobotaxiRadar/status/2132189058394935800)
+
+---
+
 ### 🕐 18:04 UTC · @elonmusk
 
 > Korean Air’s Starlink Wi-Fi handled FOUR video streams at once with ZERO buffering. A newly published onboard review of a Boeing 777-300ER reported: • Three YouTube videos and Netflix playing simultaneously. • ZERO packet loss across three speed tests. • Average download speeds of 94.07 Mbps while all four videos streamed. • FREE Starlink Wi-Fi in every cabin on equipped aircraft. Korean Air aims to equip most of its combined fleet, including Asiana aircraft, by the first half of 2027.
@@ -79,6 +105,14 @@
 ![Every major advancement of Elon’s has been boldly claimed to be impossible by incumbents and the majority of investors: EV inevitability, autonomy with just cameras, reusable rockets, orbital data cen](../../../../assets/images/2026/12/13/2132139050031296658-1.jpg)
 
 🔗 [View original post](https://x.com/FutureJurvetson/status/2132139050031296658)
+
+---
+
+### 🕐 15:25 UTC · @elonmusk
+
+> Starship Super Heavy Booster has made it to Florida. What a sight Media
+
+🔗 [View original post](https://x.com/SawyerMerritt/status/2132134818779459814)
 
 ---
 
@@ -131,6 +165,14 @@
 > Good evening. This is your captain speaking. Some of you have asked if we can really do this. I&apos;M AFRAID WE CAN. Media
 
 🔗 [View original post](https://x.com/tetsuoai/status/2131942345478472065)
+
+---
+
+### 🕐 02:13 UTC · @elonmusk
+
+> This is wild. Marc Andreessen says one Colbert show appearance cracked the entire censorship regime⁣ ⁣ Entrepreneur Marc Andreessen says Jon Stewart&apos;s lab-leak comments were the &quot;key catalyzing moment&quot; that ended tech companies&apos; censorship of the theory⁣ ⁣ &quot;It&apos;s just not plausible that you had the COVID supervirus appear 300 yards down the street from the Wuhan Institute of... lethal coronaviruses&quot; Media
+
+🔗 [View original post](https://x.com/TechEveryDaily/status/2131935413090611540)
 
 ---
 
