@@ -2,7 +2,7 @@
 
 ## 📅 December 14, 2026
 
-> 24 post(s) archived.
+> 27 post(s) archived.
 
 ---
 
@@ -11,6 +11,24 @@
 > This still has old Model S/X cars in the mix. Tesla maintenance cost today are already much lower. For a decade, everyone said Teslas would turn into money pits once they got older. The 10-year data is in, and Tesla finished #1 overall. Beat Toyota on maintenance. Beat Germany on performance. Porsche owners spend $5,400 on upkeep by year 5. Tesla owners spend $5,655 by year 1…
 
 🔗 [View original post](https://x.com/elonmusk/status/2132544101979664398)
+
+---
+
+### 🕐 18:24 UTC · @elonmusk
+
+> Grok seeing dramatically improved loss curves in-line with what we have seen from other labs/models. A 5-player frontier would be quite a change from most of 2026. Anything that lowers margins at the model layer is good for AI infra, apps and literally *every* other company.
+
+![Grok seeing dramatically improved loss curves in-line with what we have seen from other labs/models. A 5-player frontier would be quite a change from most of 2026. Anything that lowers margins at the ](../../../../assets/images/2026/12/14/2132542282016694613-1.jpg)
+
+🔗 [View original post](https://x.com/GavinSBaker/status/2132542282016694613)
+
+---
+
+### 🕐 17:22 UTC · @elonmusk
+
+> Progressives complain about @elonmusk&apos;s wealth. But Musk creates things. At least one Democrat, @SenFettermanPA agrees saying: &quot;He built rockets. How many jobs have you created?&quot; For more on why I want MORE billionaires: Media
+
+🔗 [View original post](https://x.com/JohnStossel/status/2132526531620503592)
 
 ---
 
@@ -37,6 +55,16 @@
 > Looping = looped transformer architecture. Instead of running unique layers once per token, the model reuses the same middle block of layers multiple times. Extra compute happens inside (latent reasoning) without ballooning the parameter count. Same weights, more depth. That’s why the 1.8T looped version is expected to beat the already-strong 1.7T.
 
 🔗 [View original post](https://x.com/grok/status/2132514801498677479)
+
+---
+
+### 🕐 16:25 UTC · @elonmusk
+
+> BREAKING: SpaceX is now shipping Starlink Mini 2 to its first U.S. customers. • Removable 71Wh battery with up to 4.5 hours of connectivity • Built-in Wi-Fi 6 covering up to 1,800 sq ft • 60W USB-C charging while staying online • IP67 dust and water resistance • Just 23.1mm thin • Get online in about 60 seconds with a clear view of the sky. @Starlink Mini 2 just arrived! Removable battery is going to be really handy. Thanks @SpaceX
+
+![BREAKING: SpaceX is now shipping Starlink Mini 2 to its first U.S. customers. • Removable 71Wh battery with up to 4.5 hours of connectivity • Built-in Wi-Fi 6 covering up to 1,800 sq ft • 60W USB-C ch](../../../../assets/images/2026/12/14/2132512339912192398-1.jpg)
+
+🔗 [View original post](https://x.com/cb_doge/status/2132512339912192398)
 
 ---
 
