@@ -1,0 +1,23 @@
+# 🐦 @AiEvolutio58513
+
+## 📅 December 14, 2026
+
+> 2 post(s) archived.
+
+---
+
+### 🕐 11:04 UTC · @AiEvolutio58513
+
+> Elon Musk says people have the wrong idea about who Mars is for: &quot;They think that going to Mars is an escape from Earth, or some place where billionaires would go. But actually Mars will be very dangerous, much more dangerous and much less comfortable than Earth.&quot; &quot;So that&apos;s the sales pitch for Mars. It&apos;s going to be uncomfortable. The food won&apos;t be as good as Earth. You might die. It&apos;s going to be a massive amount of hard work. And it may not succeed.&quot; &quot;Same as when people came to America. You didn&apos;t want to be in Jamestown. People went anyway.&quot; Interested in AI? Follow @AiEvolutio58513 and never fall behind. I track ChatGPT, Claude, and every tool quietly changing how we work and create, then hand you the tested signals. Media
+
+🔗 [View original post](https://x.com/AiEvolutio58513/status/2132431432157159563)
+
+---
+
+### 🕐 08:00 UTC · @AiEvolutio58513
+
+> Sam Altman was asked if he has a bunker like the other tech billionaires: &quot;I have underground concrete heavy reinforced basements, but I don&apos;t have anything I would call...&quot; The host cut him off: &quot;I am going to call that out as a dang bunker, dude. Sam, that&apos;s a bunker.&quot; Altman: &quot;I have been thinking I should really do a good version of one of those. It has been on my mind. Not because of AI, but because people are dropping bombs in the world again.&quot; Interested in AI? Follow @AiEvolutio58513 and never fall behind. I track ChatGPT, Claude, and every tool quietly changing how we work and create, then hand you the tested signals. Media
+
+🔗 [View original post](https://x.com/AiEvolutio58513/status/2132385133080842713)
+
+---
