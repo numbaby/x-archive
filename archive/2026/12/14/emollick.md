@@ -1,0 +1,39 @@
+# 🐦 @emollick
+
+## 📅 December 14, 2026
+
+> 4 post(s) archived.
+
+---
+
+### 🕐 04:32 UTC · @emollick
+
+> It is the &quot;leave the hard stuff to the AI so you can do the fun stuff&quot; dream, for as long as it lasts.
+
+🔗 [View original post](https://x.com/emollick/status/2132332824749387793)
+
+---
+
+### 🕐 04:31 UTC · @emollick
+
+> Kind of nice that we are at Maximum Fun Workflows right now. A good way to use AI is to ramble at it with an interesting idea, go back-and-forth as it makes prototypes while you pick and choose what you want (or tell it to do all of them) &amp; then ask it to make it better a bunch
+
+🔗 [View original post](https://x.com/emollick/status/2132332515264434557)
+
+---
+
+### 🕐 03:38 UTC · @emollick
+
+> It remains shocking that a general purpose model can do this sort of thing. There are a ton of applications for a smart model that can understand the world &amp; help explain it visually. (And yes, we are going to need to think about the negative uses as well as the positive ones.)
+
+🔗 [View original post](https://x.com/emollick/status/2132319262966497652)
+
+---
+
+### 🕐 03:04 UTC · @emollick
+
+> I fed drone footage of a construction site into 6.3 Astra &amp; asked it to determine needed changes to safety policy and annotate the video. The visual understanding was impressively high. And I did not expect it to do things like add inset zooms to illustrate potential problems. Media Media
+
+🔗 [View original post](https://x.com/emollick/status/2132310765893759469)
+
+---
