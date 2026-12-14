@@ -2,7 +2,67 @@
 
 ## 📅 December 14, 2026
 
-> 12 post(s) archived.
+> 19 post(s) archived.
+
+---
+
+### 🕐 21:11 UTC · @tunguz
+
+> it’s over fr fr starting a rumor amongst my ai agents that mass layoffs are coming for low performing agents with high token usage￼
+
+🔗 [View original post](https://x.com/tunguz/status/2132584213274632580)
+
+---
+
+### 🕐 21:07 UTC · @tunguz
+
+> All of this and no state income tax! Florida: the lowest — by far — in-state tuition in the nation. No tuition increases for 8 years!
+
+🔗 [View original post](https://x.com/tunguz/status/2132583286966825336)
+
+---
+
+### 🕐 20:53 UTC · @tunguz
+
+> Too real! 😭😭😭
+
+![Too real! 😭😭😭](../../../../assets/images/2026/12/14/2132579705400267074-1.jpg)
+
+🔗 [View original post](https://x.com/tunguz/status/2132579705400267074)
+
+---
+
+### 🕐 20:16 UTC · @tunguz
+
+> Random Forest and Extra Trees are here in mlx-learn!!! Both classifiers beat the sklearn version by at least 10x on various datasets. Easy install as always: pip install mlx-learn==0.1.11 12.60× faster RandomForest fits. 10.22× faster ExtraTrees fits. mlx-learn 0.1.11 is out. These are median fit speedups against all-core scikit-learn on full MNIST, measured on an Apple M4 Max. 1/4
+
+🔗 [View original post](https://x.com/tunguz/status/2132570470021034486)
+
+---
+
+### 🕐 18:50 UTC · @tunguz
+
+> 🤯 Google really cooked with this one.
+
+![🤯 Google really cooked with this one.](../../../../assets/images/2026/12/14/2132548813000704242-1.png)
+
+🔗 [View original post](https://x.com/tunguz/status/2132548813000704242)
+
+---
+
+### 🕐 18:47 UTC · @tunguz
+
+> Literally no one cares. Not even people who wrote them. It would be like beating a dead horse. Uncovering bogus science papers is just the beginning. Wait till AI turns its attention to papers in the humanities and social sciences. The only thing that has protected them so far is that no one reads them. That is about to change.
+
+🔗 [View original post](https://x.com/tunguz/status/2132548164905222472)
+
+---
+
+### 🕐 18:46 UTC · @tunguz
+
+> This was the peak. Kids growing up with AI will never get it. Throwback to when Elon Musk bought Twitter and, amid rumours of mass layoffs, two guys named “Rahul Ligma” and “Daniel Johnson” showed up outside Twitter HQ with cardboard boxes, convincing the legacy media they’d just been fired. One of the greatest trolls of all time. 😂
+
+🔗 [View original post](https://x.com/tunguz/status/2132547892309053936)
 
 ---
 

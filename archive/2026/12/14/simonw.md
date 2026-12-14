@@ -2,7 +2,15 @@
 
 ## 📅 December 14, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 14:18 UTC · @simonw
+
+> I guess the new DeepSeek Flash can 3D chrome pelican then ✨ Vibe coding, leveled up From a simple idea to a complete project, V4.1-Flash-1214 takes another step forward. With minimal prompting and just a few references, it can now recreate complex, dynamic scenes from videos in 3D. 3/5
+
+🔗 [View original post](https://x.com/simonw/status/2132480399901364253)
 
 ---
 
