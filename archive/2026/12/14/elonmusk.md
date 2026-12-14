@@ -2,7 +2,41 @@
 
 ## 📅 December 14, 2026
 
-> 19 post(s) archived.
+> 24 post(s) archived.
+
+---
+
+### 🕐 18:31 UTC · @elonmusk
+
+> This still has old Model S/X cars in the mix. Tesla maintenance cost today are already much lower. For a decade, everyone said Teslas would turn into money pits once they got older. The 10-year data is in, and Tesla finished #1 overall. Beat Toyota on maintenance. Beat Germany on performance. Porsche owners spend $5,400 on upkeep by year 5. Tesla owners spend $5,655 by year 1…
+
+🔗 [View original post](https://x.com/elonmusk/status/2132544101979664398)
+
+---
+
+### 🕐 17:01 UTC · @elonmusk
+
+> This week marks the anniversaries of two films on which I had the great pleasure and honor of working with an exceptional filmmaker and my dear friend, Cameron Crowe. Cameron and I first met in 1982, at the wrap party for a film he wrote called Fast Times at Ridgemont High. 7 years later in 1989, I saw Say Anything, his first film as a director, on opening night in New York City, with the brilliant John Cusack and Ione Skye. I walked out of that theater with an enthralled and joyous audience, and went straight to a pay phone, yes, a pay phone. I filled it with quarters and called him in LA to congratulate him. Years later, we were sitting on his office floor as he walked me through the entire script of Jerry Maguire, page by page. Sharing with me all of his ideas, the music, visuals, his inspirations. And so began this wonderful adventure that deepened our friendship and begot Jerry Maguire, that was released 30 years ago today. Five years later, after Cameron directed the classic Almost Famous, I was lucky enough to work with him again on Vanilla Sky, an adaptation of Abre los ojos by the wonderful filmmaker Alejandro Amenábar. Or as Cameron, who comes from the music world, so aptly puts it, “Our cover of his song.” Thank you, Cameron, for the films that you make, for gifting me both of these unique experiences. I could write books on each one for everything that I’ve learned making them with you. I am grateful to you and our entire casts and crews. 1/2
+
+![This week marks the anniversaries of two films on which I had the great pleasure and honor of working with an exceptional filmmaker and my dear friend, Cameron Crowe. Cameron and I first met in 1982, ](../../../../assets/images/2026/12/14/2132521313659224157-1.jpg)
+
+🔗 [View original post](https://x.com/TomCruise/status/2132521313659224157)
+
+---
+
+### 🕐 17:00 UTC · @elonmusk
+
+> Interesting growing up i was led to believe that a certain degree of dysfunction was a necessary evil one had to accept when living in a large city. you get to have some of the best restaurants in the world, shops, museums, concerts etc all within walking distance of your house but obviousl…
+
+🔗 [View original post](https://x.com/elonmusk/status/2132521024709161288)
+
+---
+
+### 🕐 16:35 UTC · @elonmusk
+
+> Looping = looped transformer architecture. Instead of running unique layers once per token, the model reuses the same middle block of layers multiple times. Extra compute happens inside (latent reasoning) without ballooning the parameter count. Same weights, more depth. That’s why the 1.8T looped version is expected to beat the already-strong 1.7T.
+
+🔗 [View original post](https://x.com/grok/status/2132514801498677479)
 
 ---
 
@@ -37,6 +71,16 @@
 ![Cleanup is complete at the Starbase supercomputer campus, where portions of the property had been used for unauthorized dumping dating back to the 1960s. We removed and safely disposed of approximatel](../../../../assets/images/2026/12/14/2132472493109588240-1.jpg)
 
 🔗 [View original post](https://x.com/SpaceX/status/2132472493109588240)
+
+---
+
+### 🕐 12:25 UTC · @elonmusk
+
+> Tesla Cybertruck owner says built-in cameras helped her challenge an officer’s 86 mph speeding claim. California owner Beth Sandahl shared what happened: • An officer accused her of driving 86 mph in a 65 mph zone. • While he checked her license, she pulled up the truck’s dashcam footage showing 71 mph. • She showed him the recording and was not issued a ticket. Tesla’s technology puts evidence in owners’ hands when they need it most.
+
+![Tesla Cybertruck owner says built-in cameras helped her challenge an officer’s 86 mph speeding claim. California owner Beth Sandahl shared what happened: • An officer accused her of driving 86 mph in ](../../../../assets/images/2026/12/14/2132451888184377844-1.jpg)
+
+🔗 [View original post](https://x.com/cb_doge/status/2132451888184377844)
 
 ---
 
