@@ -2,7 +2,71 @@
 
 ## 📅 December 14, 2026
 
-> 27 post(s) archived.
+> 36 post(s) archived.
+
+---
+
+### 🕐 23:25 UTC · @elonmusk
+
+> Exactly! Automotive engines have extremely constrained mass &amp; volume compared to giant power plants. Moreover, cars cannot do secondary extraction of work by using the heat of the exhaust gas to drive a steam turbine, making it impossible to get anywhere near the Carnot limit.
+
+🔗 [View original post](https://x.com/elonmusk/status/2132617939639546102)
+
+---
+
+### 🕐 23:15 UTC · @elonmusk
+
+> Almost no one has done the very basic calculations that clearly show a massive power efficiency win for electric vehicles, EVEN IF the whole grid is powered by hydrocarbons! This is because large, stationary electricity generators have far higher thermal efficiency than combustion engine cars. 1 joule of electricity replaces ~8 joules of gas You could power every Cybercab entirely on diesel gens and *still* crater oil demand. Obviously we won&apos;t, because solar is so much cheaper than diesel.
+
+🔗 [View original post](https://x.com/elonmusk/status/2132615448730509378)
+
+---
+
+### 🕐 23:13 UTC · @elonmusk
+
+> The best agent interface, @bot, now supported by the best deployment infrastructure, @vercel. A team of @bot⁠s can now build and operate an end-to-end online business of *any kind*, at *any scale*. From one visitor to billions. Grok Bot can now build and deploy apps, with hosting, a database, and user sign-in built in.
+
+🔗 [View original post](https://x.com/rauchg/status/2132615010811851148)
+
+---
+
+### 🕐 22:43 UTC · @elonmusk
+
+> Many people are still under the false impression that China is increasing power mainly from coal, when it is actually overwhelmingly solar @PhiPho @tphuang New electricity is primarily solar. Coal is flat (down slightly).
+
+🔗 [View original post](https://x.com/elonmusk/status/2132607433767895185)
+
+---
+
+### 🕐 22:25 UTC · @elonmusk
+
+> Next flight will aim to catch both booster &amp; ship One month since the first Starship catch. Flight 16 is targeting to launch as early as Sunday, December 20, pending regulatory approval → https://spacex.com/launches/starship-flight-16
+
+🔗 [View original post](https://x.com/elonmusk/status/2132602904376680898)
+
+---
+
+### 🕐 21:58 UTC · @elonmusk
+
+> @PhiPho @tphuang New electricity is primarily solar. Coal is flat (down slightly). China is rapidly electrifying transport, including heavy trucks. Electricity consumption is also growing rapidly, but coal is falling because solar (and wind) are growing even faster than consumption. This is a good strategy and should be widely implemented.
+
+🔗 [View original post](https://x.com/JessePeltan/status/2132596163870109800)
+
+---
+
+### 🕐 19:06 UTC · @elonmusk
+
+> SpaceX just announced Starship Flight 16 is targeting launch as early as Sunday, December 20, pending regulatory approval. SpaceX will try to catch BOTH Super Heavy and Starship at the launch site. If it works, it would be the first full recovery of an orbital launch system in history. • Launch window opens 3: 00 PM CT and lasts 75 minutes • Backup attempts Dec 21 and 22, then Jan 4 if needed • Super Heavy returns and gets caught by the tower about 6.5 minutes after liftoff • Starship deploys 24 Starlink V3 satellites, each adding 1 Tbps of capacity • 3 of those satellites carry cameras to scan Starship&apos;s heatshield • Starship comes back for a tower catch at Starbase about 22.5 hours after launch • Fixes from Flight 15 include more propellant held in reserve for the boostback and landing burns • Heatshield upgrades include more tile retention and new curved tiles • Live webcast starts about 30 minutes before liftoff on SpaceX X account, with possible hours of live views from orbit via Starlink. Media
+
+🔗 [View original post](https://x.com/cb_doge/status/2132552713984512434)
+
+---
+
+### 🕐 18:47 UTC · @elonmusk
+
+> The Hunt begins here. The Lord of the Rings: The Hunt for Gollum - only in theaters December 17, 2027. Media
+
+🔗 [View original post](https://x.com/davidellison/status/2132547934088786104)
 
 ---
 
@@ -109,6 +173,14 @@
 ![Tesla Cybertruck owner says built-in cameras helped her challenge an officer’s 86 mph speeding claim. California owner Beth Sandahl shared what happened: • An officer accused her of driving 86 mph in ](../../../../assets/images/2026/12/14/2132451888184377844-1.jpg)
 
 🔗 [View original post](https://x.com/cb_doge/status/2132451888184377844)
+
+---
+
+### 🕐 09:48 UTC · @elonmusk
+
+> Robotaxis need a daily charge with dependable, low capex, low opex infrastructure to deliver the lowest cost per mile. We&apos;re building Robotaxi-only hubs that operate like a charging factory line with back-to-back sessions, while also maxing out charging at our cleaning and servicing facilities. Dedicated sites are key as we improve Robotaxi orchestration across our entire network. Vertical integration from grid to charger to Robotaxi. Same talent, trusted tech, and utility &amp; jurisdictional relationships that built the world&apos;s best EV charging network are building the backbone for Robotaxi. New Private Supercharger: Austin, TX (24 stalls Robotaxi Only)
+
+🔗 [View original post](https://x.com/MdeZegher/status/2132412419083231645)
 
 ---
 

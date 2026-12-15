@@ -2,7 +2,15 @@
 
 ## 📅 December 14, 2026
 
-> 4 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 21:11 UTC · @swyx
+
+> @pangram https://x.com/Rosierosiiiie/status/2132277375010533646 Some unsexy takeaways from NeurIPS: 1. The East Coast vs. West Coast vibe gap is still wild. In the Bay Area, dropping out of undergrad/MS/PhD to launch a startup is kinda popular, while on the East Coast, people are still pursuing the academic path. 2. Harbor is now the de fact…
+
+🔗 [View original post](https://x.com/swyx/status/2132584322570076506)
 
 ---
 
@@ -27,6 +35,16 @@
 > @trq212 @thsottiaux @xQc anthropic fires back https://x.com/xQc_dailyy/status/2131729484503994568 🚨 BREAKING: xQc is rumored to be negotiating a $200M deal to exclusively Vibe Code with Claude!
 
 🔗 [View original post](https://x.com/swyx/status/2132545868507361415)
+
+---
+
+### 🕐 18:36 UTC · @swyx
+
+> 🆕 Perplexity CEO @AravSrinivas announces new fundraise led by @nvidia at $35B valuation
+
+![🆕 Perplexity CEO @AravSrinivas announces new fundraise led by @nvidia at $35B valuation](../../../../assets/images/2026/12/14/2132545316767584533-1.jpg)
+
+🔗 [View original post](https://x.com/latentspacepod/status/2132545316767584533)
 
 ---
 

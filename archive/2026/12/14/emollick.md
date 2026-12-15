@@ -2,7 +2,31 @@
 
 ## 📅 December 14, 2026
 
-> 5 post(s) archived.
+> 8 post(s) archived.
+
+---
+
+### 🕐 23:03 UTC · @emollick
+
+> AI worries that used to be a big deal that have shrunk in importance with the latest models and harnesses: managing the context window, RAG, managing memories, hallucinations, knowledge cutoffs, structured outputs... Much of AI expertise was us compensating for weaker models.
+
+🔗 [View original post](https://x.com/emollick/status/2132612411911979127)
+
+---
+
+### 🕐 19:42 UTC · @emollick
+
+> Steam library versus Skydive use.
+
+🔗 [View original post](https://x.com/emollick/status/2132561988043895142)
+
+---
+
+### 🕐 19:36 UTC · @emollick
+
+> As a PC user, I only briefly experimented with Skydive during the preview period so I don&apos;t have anything useful to say!
+
+🔗 [View original post](https://x.com/emollick/status/2132560351816548759)
 
 ---
 

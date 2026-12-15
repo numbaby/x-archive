@@ -2,7 +2,15 @@
 
 ## 📅 December 14, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 17:02 UTC · @demishassabis
+
+> Introducing the new Gemini agent: personal, proactive &amp; powerful, now in one continuous conversation, whether you’re typing or talking. Rolling out starting today, it’s a big step towards our vision of making Gemini a universal AI assistant. What&apos;s new &amp; what’s not changing 👇 Media
+
+🔗 [View original post](https://x.com/GeminiApp/status/2132521556450701476)
 
 ---
 
