@@ -2,7 +2,139 @@
 
 ## 📅 December 15, 2026
 
-> 4 post(s) archived.
+> 20 post(s) archived.
+
+---
+
+### 🕐 19:28 UTC · @tunguz
+
+> 💯 I completely agree. Mathematics has never felt more alive, and if you genuinely want to explore and understand it, this is the best time in history to enter the subject.
+
+🔗 [View original post](https://x.com/tunguz/status/2132920876852969829)
+
+---
+
+### 🕐 19:16 UTC · @tunguz
+
+> As much as it’s possible and feasible, try to get your affairs in order over the next few weeks. It’s going to be one wild bumpy ride. SITUATION DETECTED: Anthropic co-founder Jack Clark told people to &quot;get some sleep&quot; over Christmas, warning 2027 will feel 10x faster than 2026 and people will look back on this as a demarcation point between historical eras and one of the defining moments in human history.
+
+🔗 [View original post](https://x.com/tunguz/status/2132917641165852856)
+
+---
+
+### 🕐 18:35 UTC · @tunguz
+
+> Do you guys remember Corgi Cafe? What was that all about?
+
+🔗 [View original post](https://x.com/tunguz/status/2132907421970616404)
+
+---
+
+### 🕐 18:12 UTC · @tunguz
+
+> Nobel for literature right there. I cessi a Parigi sono abituati alle cacate molli fatte di latticini e carne marcia francesi Si piegano di fronte alla mia cacca mediterranea di semola di grano duro e insalata Belli stronzi duri, lucidi e compatti. I cessi francesi non possono contenerli Li intaso tutti
+
+🔗 [View original post](https://x.com/tunguz/status/2132901612700193003)
+
+---
+
+### 🕐 15:36 UTC · @tunguz
+
+> Social and political singularities will arrive well before the technological one.
+
+🔗 [View original post](https://x.com/tunguz/status/2132862411082195137)
+
+---
+
+### 🕐 15:33 UTC · @tunguz
+
+> Many are seeing this. Opus 6.3 is cutting through my open problems like they were butter.
+
+🔗 [View original post](https://x.com/tunguz/status/2132861697643999311)
+
+---
+
+### 🕐 15:13 UTC · @tunguz
+
+> MetalGraph 0.1.4 is here. Updates to PageRank among other algos. python3 -m pip install -U metal-graph https://github.com/tabulai/metal-graph We just released metal-graph 0.1.4. On M1 Ultra, warm GPU PageRank on a prebuilt 4.2M-edge synthetic graph took a median of 8.6 ms. That&apos;s 60× as fast as igraph and 69× as fast as rustworkx. 1/4
+
+![MetalGraph 0.1.4 is here. Updates to PageRank among other algos. python3 -m pip install -U metal-graph https://github.com/tabulai/metal-graph We just released metal-graph 0.1.4. On M1 Ultra, warm GPU ](../../../../assets/images/2026/12/15/2132856517271466115-1.jpg)
+
+🔗 [View original post](https://x.com/tunguz/status/2132856517271466115)
+
+---
+
+### 🕐 14:50 UTC · @tunguz
+
+> European mind cannot comprehend this. 🇺🇸 True Size of Florida
+
+🔗 [View original post](https://x.com/tunguz/status/2132850904265372159)
+
+---
+
+### 🕐 14:46 UTC · @tunguz
+
+> Honestly, with all sorts of crazy/negative news in the world right now, having access to awesome AI models is one thing that’s keeping me sane.
+
+🔗 [View original post](https://x.com/tunguz/status/2132849902342271379)
+
+---
+
+### 🕐 14:44 UTC · @tunguz
+
+> This is ridiculous. Canadian bodies have the same anatomy as the US bodies. smh BREAKING: UFO files reveal a 2006 email to a White House official claiming the U.S. recovered an “alien body” from a crashed flying saucer near the Canadian border.
+
+🔗 [View original post](https://x.com/tunguz/status/2132849188652392811)
+
+---
+
+### 🕐 14:30 UTC · @tunguz
+
+> Real Western Civilization has never been tried.
+
+🔗 [View original post](https://x.com/tunguz/status/2132845837453529423)
+
+---
+
+### 🕐 13:57 UTC · @tunguz
+
+> Still too long. It needs to fit on a margin of a book. Astra&apos;s attempt to explain how OpenAI&apos;s proof of Fermat&apos;s Last Theorem differs from the Andrew Wiles&apos; one
+
+🔗 [View original post](https://x.com/tunguz/status/2132837525412536377)
+
+---
+
+### 🕐 13:49 UTC · @tunguz
+
+> It&apos;s totally nuts that the AI race essentially boils down to the prisoner&apos;s dilemma.
+
+🔗 [View original post](https://x.com/tunguz/status/2132835346572623976)
+
+---
+
+### 🕐 11:49 UTC · @tunguz
+
+> Only the 80s kids will remember.
+
+![Only the 80s kids will remember.](../../../../assets/images/2026/12/15/2132805179019825275-1.jpg)
+
+🔗 [View original post](https://x.com/tunguz/status/2132805179019825275)
+
+---
+
+### 🕐 09:56 UTC · @tunguz
+
+> The problem with taking advice from and listening to *only* the &quot;most high IQ people&quot; is that almost all of them are totally out of touch with how normies are feeling. And normies are really pissed off, and are only going to be more so when the machine god finally fully arrives and upends all of their lives. The backlash will be brutal. And they will not listen to anything the &quot;most high IQ people&quot; tell them, and will do things out of anger and spite, even if it ends up hurting themselves the most. All I do now is pump all my money into Google, SpaceX, Anthropic, Microsoft (as an OpenAI proxy) and Amazon stock They&apos;ll eat (almost) everything Not that I like it but it&apos;s the most logical investment thesis to me fully shared by most of my high IQ rich friends That and maybe r…
+
+🔗 [View original post](https://x.com/tunguz/status/2132776772928217429)
+
+---
+
+### 🕐 09:46 UTC · @tunguz
+
+> Marginal updates is all you need. We made a marginal update to our math repo. https://github.com/openai/math/blob/main/history.md#december-14-2026
+
+🔗 [View original post](https://x.com/tunguz/status/2132774308569362838)
 
 ---
 

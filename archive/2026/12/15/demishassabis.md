@@ -2,7 +2,27 @@
 
 ## 📅 December 15, 2026
 
-> 2 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 19:04 UTC · @demishassabis
+
+> More on how it works &amp; our artist partnerships in the blog: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/
+
+![More on how it works &amp; our artist partnerships in the blog: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/](../../../../assets/images/2026/12/15/2132914806772367476-1.jpg)
+
+🔗 [View original post](https://x.com/demishassabis/status/2132914806772367476)
+
+---
+
+### 🕐 19:04 UTC · @demishassabis
+
+> Introducing Lyria 4 - our most advance music model yet! - Richer 48kHz tracks up to 5 mins - Advanced editing tools let you build in &amp; rework elements - More expressive vocals - Translate lyrics across languages Try it today in https://flowmusic.google or https://ai.studio Lyria 4 is our newest music model for creators and artists. It maps out a song using your own recordings, so you can rework sections, genres, or stems without starting over.
+
+![Introducing Lyria 4 - our most advance music model yet! - Richer 48kHz tracks up to 5 mins - Advanced editing tools let you build in &amp; rework elements - More expressive vocals - Translate lyrics a](../../../../assets/images/2026/12/15/2132914804335772129-1.jpg)
+
+🔗 [View original post](https://x.com/demishassabis/status/2132914804335772129)
 
 ---
 
