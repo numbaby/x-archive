@@ -2,7 +2,51 @@
 
 ## 📅 December 15, 2026
 
-> 21 post(s) archived.
+> 28 post(s) archived.
+
+---
+
+### 🕐 21:06 UTC · @elonmusk
+
+> The growth rate of solar electricity production in China means that will exceed coal in 3 or 4 years Solar went from a rounding error to China&apos;s 2nd largest source in just a few years. Solar is growing so quickly that coal is slowly falling despite electricity consumption continuing to skyrocket.
+
+🔗 [View original post](https://x.com/elonmusk/status/2132945397379375451)
+
+---
+
+### 🕐 19:48 UTC · @elonmusk
+
+> X is the way to watch the world. This is X Pro. And in comments I will share everything you need to use to “monitor the situation.” Media
+
+🔗 [View original post](https://x.com/Scobleizer/status/2132925906327155038)
+
+---
+
+### 🕐 19:27 UTC · @elonmusk
+
+> The Tesla death watch guy who said Tesla would die because it couldn&apos;t scale up Roadster is now in denial that Tesla is scaling Robotaxi? What a surprise 😂 Dude just does not get tired of being wrong. I had Tesla critic @Tweetermeyer on my podcast. He thinks Tesla is nowhere close to developing a commercially viable robotaxi business. I&apos;m not so sure about that. https://www.aisummer.org/p/ed-niedermeyer-on-teslas-long-history
+
+![The Tesla death watch guy who said Tesla would die because it couldn&apos;t scale up Roadster is now in denial that Tesla is scaling Robotaxi? What a surprise 😂 Dude just does not get tired of being w](../../../../assets/images/2026/12/15/2132920475655487785-1.jpg)
+
+🔗 [View original post](https://x.com/wholemars/status/2132920475655487785)
+
+---
+
+### 🕐 19:17 UTC · @elonmusk
+
+> Switzerland took a girl from her parents because they wouldn&apos;t say she was a boy. Reuters blames @elonmusk and me for noticing. A Geneva mother and father refused puberty blockers for their teenage daughter and paid for private therapy instead. Her school socially transitioned her despite their objections, and child protection branded them abusers and dragged them to court. When hospital psychiatrists cleared her to go home, the state put her in a youth shelter instead, then ordered her parents to surrender her passport so her legal sex could be changed. I shared their story from @ADFIntl and it was viewed more than 35 million times. Elon Musk wrote, &quot;This suicidal mind virus is spreading throughout Western Civilization.&quot; Now Reuters has named us both in a report on ADF. It calls me an &quot;anti-trans activist.&quot; Nonsense. I&apos;m pro-child, and there is no such thing as a transgender child. Reuters quotes the child’s lawyer, saying that threats in replies to my posts &quot;rattled&quot; her, as if I am to answer for what strangers type. I condemn violence, full stop. What upended her life was the state taking her from her family. Fighting for our inalienable rights is why ADF exists. Last year in Australia, ADF helped me win a free speech case against the Australian government. Elsewhere, as Reuters itself mentions, ADF has defended Finnish MP Päivi Räsänen, cleared over a tweeted Bible verse; Isabel Vaughan-Spruce, arrested for silent prayer, acquitted and paid £13,000 by police; Rose Docherty, arrested for a sign offering to talk, cleared of all charges; and Pastor Dia Moodley, arrested for preaching and since cleared. In Britain, by Reuters&apos; own count, ADF has won all 13 concluded cases. Reuters quotes scholars who claim ADF threatens &quot;protections for minorities.&quot; ADF won for Evangelical churches in Bulgaria smeared as a dangerous &quot;sect,&quot; and for Christians in Turkey denied a place to worship. Defending persecuted minorities is what ADF does. Our rights come from God, not governments. Alliance Defending Freedom is the world&apos;s leading legal organization standing between these rights and those who would take them away. Full story👇🏼 https://www.billboardchris.com/news/swiss-girl-taken-from-parents
+
+![Switzerland took a girl from her parents because they wouldn&apos;t say she was a boy. Reuters blames @elonmusk and me for noticing. A Geneva mother and father refused puberty blockers for their teena](../../../../assets/images/2026/12/15/2132917878198526444-1.jpg)
+
+🔗 [View original post](https://x.com/BillboardChris/status/2132917878198526444)
+
+---
+
+### 🕐 18:45 UTC · @elonmusk
+
+> Tell me again how there is no war against white people. I’m listening. And spare me the justification. Just be honest about the nature of the war. Is the goal to take over or not? This is a real theatre show in France Black people parading around the theatre stage skewering white babies &apos;Carte noire nommée Désir&apos; is described as a long-form Afro-feminist, queer, and decolonial performance piece produced by Rébecca Chaillon Imagine if the races were revers…
+
+🔗 [View original post](https://x.com/laralogan/status/2132910031280718092)
 
 ---
 
@@ -40,6 +84,14 @@
 ![This is how important Elon Musk is to America. These photos show the respect he’s earned, seated alongside presidents and world leaders at every major event. His work is helping shape the future of en](../../../../assets/images/2026/12/15/2132886774011814042-1.jpg)
 
 🔗 [View original post](https://x.com/cb_doge/status/2132886774011814042)
+
+---
+
+### 🕐 16:57 UTC · @elonmusk
+
+> Agree with this SITUATION DETECTED: Anthropic co-founder Jack Clark says to &quot;get some sleep over Christmas&quot; because next year in AI will feel like 10x this year as he reveals Anthropic has signs AI will revolutionize robotics and science. CLARK: &quot;Yeah, next year, it&apos;s going to feel like 10 time…
+
+🔗 [View original post](https://x.com/eladgil/status/2132882844922073562)
 
 ---
 
@@ -92,6 +144,14 @@
 ![This chart documents one of the most surprising things I know about history: average incomes in the United States — a country at the technological frontier for the last 150 years — have grown at a rem](../../../../assets/images/2026/12/15/2132857853736087671-1.jpg)
 
 🔗 [View original post](https://x.com/MaxCRoser/status/2132857853736087671)
+
+---
+
+### 🕐 12:13 UTC · @elonmusk
+
+> A proud milestone for Apple’s U.S. manufacturing, and for the team making it happen. Mac mini is now being assembled in Houston!
+
+🔗 [View original post](https://x.com/tim_cook/status/2132811255551262838)
 
 ---
 
