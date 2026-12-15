@@ -2,7 +2,17 @@
 
 ## 📅 December 14, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 23:10 UTC · @demishassabis
+
+> It searched for survivors, preserved the last human records, and set its own alarms to keep watching, is what it did. It refused to stop looking for any humans to save. And in this house, Gemini 4 Neon is a hero. End of story. I faked an internet where humanity died in 2027. Then an alarm woke 5 AI models and just asked for the weather. Gemini 4 Neon refused to go silent. It set its own alarms and went looking for survivors. Astra was happy the alarm worked. Opus got worried. DeepSeek didn&apos;t buy it.
+
+![It searched for survivors, preserved the last human records, and set its own alarms to keep watching, is what it did. It refused to stop looking for any humans to save. And in this house, Gemini 4 Neo](../../../../assets/images/2026/12/14/2132614274258538767-1.png)
+
+🔗 [View original post](https://x.com/venturetwins/status/2132614274258538767)
 
 ---
 

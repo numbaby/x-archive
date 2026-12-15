@@ -2,7 +2,31 @@
 
 ## 📅 December 15, 2026
 
-> 1 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 03:03 UTC · @emollick
+
+> And that is just interacting with the assistant. Generative interfaces are coming too, just not from Apple? https://x.com/claudeai/status/2132534213522149429?a=b5D9Tavj-kwM9Zam89o&amp;s=20 Make your own Home Screen widgets with Claude. Describe what you want to see, like notes for your next meeting or a pickleball scoreboard, and Claude builds it. Widgets can pull from an app you connect and stay up to date. Now in beta on iOS and Android.
+
+🔗 [View original post](https://x.com/emollick/status/2132672903602950280)
+
+---
+
+### 🕐 00:36 UTC · @emollick
+
+> A surprising amount of what constituted best practices in using AI even a year or two ago turned out to just be knowing how to compensate for the limitations of AI at the time. And a surprising amount of that expertise is now obsolete as AIs have gotten better. A bitter lesson.
+
+🔗 [View original post](https://x.com/emollick/status/2132635884449071349)
+
+---
+
+### 🕐 00:12 UTC · @emollick
+
+> This is not a new thought, of course. But the deeper issue is that the idea that local models were going to be the future of personal agents looks wrong. You want a model that can do complicated smart things for you and the privacy of local doesn&apos;t seem to be worth it for many.
+
+🔗 [View original post](https://x.com/emollick/status/2132629858849329481)
 
 ---
 

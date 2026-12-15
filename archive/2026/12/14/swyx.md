@@ -2,7 +2,7 @@
 
 ## 📅 December 14, 2026
 
-> 6 post(s) archived.
+> 7 post(s) archived.
 
 ---
 
@@ -11,6 +11,14 @@
 > @pangram https://x.com/Rosierosiiiie/status/2132277375010533646 Some unsexy takeaways from NeurIPS: 1. The East Coast vs. West Coast vibe gap is still wild. In the Bay Area, dropping out of undergrad/MS/PhD to launch a startup is kinda popular, while on the East Coast, people are still pursuing the academic path. 2. Harbor is now the de fact…
 
 🔗 [View original post](https://x.com/swyx/status/2132584322570076506)
+
+---
+
+### 🕐 20:20 UTC · @swyx
+
+> I’m excited to share what I’ve been working on for the past 5 months! Meet Build Lab, a web app factory I created at @MongoDB and built with Justin LaBreck. After 9 in-person events and 1,500+ apps, we’re going virtual with $30K+ in prizes! https://www.mongodb-build-lab.com/
+
+🔗 [View original post](https://x.com/NinaLopatina/status/2132571499189932505)
 
 ---
 
