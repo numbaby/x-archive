@@ -2,7 +2,15 @@
 
 ## 📅 December 16, 2026
 
-> 15 post(s) archived.
+> 16 post(s) archived.
+
+---
+
+### 🕐 16:19 UTC · @elonmusk
+
+> About Neuralink Prepare to be moved. Here&apos;s Episode Two of our series The Merge on @neuralink and its patients. This is the incredible story of The Smiths (@ALScyborg) and the Neuralink engineers helping them to understand how a brain implant works with someone with ALS. We followed the Smiths …
+
+🔗 [View original post](https://x.com/elonmusk/status/2133235475754500318)
 
 ---
 
