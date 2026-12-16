@@ -2,7 +2,31 @@
 
 ## 📅 December 16, 2026
 
-> 2 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 17:10 UTC · @ylecun
+
+> We&apos;re releasing Hydra 1 Flash, an open-weight research model trained with asynchronous multi-agent reinforcement learning (RL). It generalizes to legal research without further training, ranking #1 among open-weight models on Legal Research Bench v2. https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research Media
+
+🔗 [View original post](https://x.com/perplexity_ai/status/2133248476440117552)
+
+---
+
+### 🕐 15:35 UTC · @ylecun
+
+> The tools we have at our disposal now can only make research and scholarly work more impactful. AI helps us access and disseminate knowledge, it helps us answer questions and solve problems. But the most interesting and impactful aspect of research is to figure out what questions to ask and what problems to solve.
+
+🔗 [View original post](https://x.com/ylecun/status/2133224411905794553)
+
+---
+
+### 🕐 14:35 UTC · @ylecun
+
+> With all that has happened in research and technology over the last year, I do think that academia is one of the most meaningful careers to pursue right now.
+
+🔗 [View original post](https://x.com/Andrea__M/status/2133209306170622430)
 
 ---
 

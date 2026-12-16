@@ -2,7 +2,17 @@
 
 ## 📅 December 16, 2026
 
-> 4 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 19:06 UTC · @omarsar0
+
+> Don’t sleep on meaning-based data processing. Research from Stanford and Berkeley explores expressing data operations through natural-language conditions. That’s why Bivia’s plugin launch interests me. Ask a question across spreadsheet rows or documents. Get structured decisions, evidence checks, and unresolved cases flagged for review. Useful when the task outgrows keyword matching and nested formulas. https://www.articul8.ai/bivia The world is building a trillion-dollar industry to democratize intelligence. We believe the next one will be about making AI reliable enough to act on our behalf. That&apos;s why we built Bivia. Today, we&apos;re introducing Bivia Bits, bringing reliable decision-making into the tools yo…
+
+![Don’t sleep on meaning-based data processing. Research from Stanford and Berkeley explores expressing data operations through natural-language conditions. That’s why Bivia’s plugin launch interests me](../../../../assets/images/2026/12/16/2133277678996434993-1.jpg)
+
+🔗 [View original post](https://x.com/omarsar0/status/2133277678996434993)
 
 ---
 

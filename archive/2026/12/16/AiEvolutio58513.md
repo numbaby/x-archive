@@ -2,7 +2,17 @@
 
 ## 📅 December 16, 2026
 
-> 3 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 17:35 UTC · @AiEvolutio58513
+
+> Some ecommerce brands are earning $20K, $50K, and even $100K+ per month in commissions through QentoPay&apos;s Payment Rewards. Without increasing their ad spend for recovery. QentoPay is an ISO helping ecommerce brands lower processing costs, access better payment solutions, and scale higher. Their Payment Rewards program pays eligible merchants $30 per qualifying referral sale linked to existing declined payment activity. Weekly payouts. Running an ecommerce brand doing $100K+/month? This is worth exploring: https://qentopay.com/payment-rewards?utm_source=twitter&amp;utm_medium=social&amp;utm_campaign=chase_dimond&amp;utm_content=december_2026 Selected merchant results. Actual earnings vary.
+
+![Some ecommerce brands are earning $20K, $50K, and even $100K+ per month in commissions through QentoPay&apos;s Payment Rewards. Without increasing their ad spend for recovery. QentoPay is an ISO helpi](../../../../assets/images/2026/12/16/2133254754314973456-1.jpg)
+
+🔗 [View original post](https://x.com/ecomchasedimond/status/2133254754314973456)
 
 ---
 

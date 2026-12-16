@@ -2,7 +2,15 @@
 
 ## 📅 December 16, 2026
 
-> 4 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 19:22 UTC · @_akhaliq
+
+> What a year for Reachy Mini! If you order a light now, I think there&apos;s a chance to get it before Xmas in the US and Europe. Perfect present for the whole family (and especially AI builders) 🎅🤖🎄 Media
+
+🔗 [View original post](https://x.com/ClementDelangue/status/2133281511097139320)
 
 ---
 
