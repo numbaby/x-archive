@@ -2,7 +2,23 @@
 
 ## 📅 December 15, 2026
 
-> 9 post(s) archived.
+> 12 post(s) archived.
+
+---
+
+### 🕐 21:19 UTC · @ylecun
+
+> CALL TO ACTION: 𝗦𝗶𝗴𝗻 𝘁𝗼𝗱𝗮𝘆. My friends, we can’t sit idly by while the TRACE Act threatens open models and free speech. Andrew Ng, Ion Stoica, DHH, Sebastian Raschka, Eric S. Raymond and I along with others have signed @open_intel_fdn’s letter to protect open models and freedom of speech. https://openintelligence.foundation/protect-open-models/
+
+🔗 [View original post](https://x.com/matthew_d_white/status/2132948665946005574)
+
+---
+
+### 🕐 20:18 UTC · @ylecun
+
+> 把镜头慢慢转向礼堂另一侧。AI 有线索推测房间大致怎么延伸，至于还没入镜的人长什么样，画面里就没有足够的信息了。杨立昆用这个例子解释，为什么他想让 AI 在「表征空间」里学习预测。 这是他在苏黎世联邦理工讲世界模型和 JEPA 的一场完整讲座。约 59 分钟，主线可以从六个问题看起。 1. 为什么要从现实中学？ 人和动物遇到新情况时，往往用很少的试错就能适应。他以婴儿从观察中形成对物体恒存和重力的预期为例，说明视觉经验里包含大量物理信息。他希望 AI 能从连续的感知信号和交互中学到这些规律。 2. 世界模型怎么用于规划？ 给模型一个当前状态和几组候选动作，让它预测每组动作的后果。系统再按任务目标和安全约束给结果打分，选出更合适的动作序列。远期规划还要分层。像从纽约去巴黎，先定下去机场、搭飞机，再处理叫车、下楼这些细节。 3. JEPA 到底在预测什么？ JEPA 是「联合嵌入预测架构」。它把当前观察和目标观察分别编码，再用当前表征预测目标表征。做行动规划时，预测器还可以接收候选动作。礼堂布局、物体运动可以保留在表征里，观众长相这类无从推知的细节可以舍去。杨立昆还用能量模型解释，怎样给多个可能结果打分。 4. 怎么防止模型走捷径？ 如果所有画面都被编码成同一个向量，预测误差也能很小。这就是「表征坍塌」。他介绍了两种应对思路：用较慢更新的目标编码器做蒸馏，或者通过 SIGReg 约束表征的分布，让不同输入保有区分度。 5. 实验里看到了什么？ 球在空中凭空消失时，V-JEPA 的内部预测误差明显上升。V-JEPA 2.1 学到的表征还能用于单张图像的深度估计。讲座也展示了在简单环境里用世界模型规划动作的例子。 ETH Zürich 官方全片：https://www.youtube.com/watch?v=72Xj8k5WQX4 Media 一颗球滚到马路上，司机会想到孩子可能追出来，于是提前减速。而路边每片树叶怎么动，司机不需要预测。 这是杨立坤（Yann LeCun）用来解释世界模型的例子。他关心的是，AI 能不能从经验里学到这种判断，在行动之前先预判后果。 🟡GPT 有价值，但语言流畅只是智能的一部分。 杨立坤认可大语言模型在写作、知识检索和语言推理上的价值。他衡量机器智能时，还看四项能力：理解物理世界、维持长期记忆、推理和规划。尤其重要的是，遇到没见过的情况，系统能不能很快找到办法。 🟡机器需要从观察和行动中学习。 人和动物在与环境互动时，会逐渐学会物体怎么运动、自己的动作会带…
+
+🔗 [View original post](https://x.com/0xMaxs/status/2132933211906822567)
 
 ---
 
@@ -11,6 +27,14 @@
 > The internet can answer almost any question you type. The physical world never could. Until today, with Atlas Ask. Media
 
 🔗 [View original post](https://x.com/ZMGreenb/status/2132838233574899758)
+
+---
+
+### 🕐 13:16 UTC · @ylecun
+
+> 9.5M people just discovered JEPA overnight. I am glad to see this huge mindshare boost. I am excited by the potential of JEPA (and more generally about non LLM based architectures). It&apos;s definitely a path worth exploring. For many reasons, it&apos;s not only about the path to &quot;real human like intelligence&quot; whatever it means, or about better efficiency etc. Another big reason to explore seriously that path is Safety. Specialization is good for that. As well as simpler architectures, instead of giant black boxes that keep increasing in complexity over time, and makes it harder and harder to audit them / verify them. I am looking forward to see the results of the first production grade JEPA models. And it seems that the JEPA space is much more open source aligned. Maybe it wont stay like this and it&apos;s just because of the lack of commercial incentives so far. We&apos;ll see. But the strongest advocate of JEPA, Yann LeCun, is quite an open source maxi and fighting quite a lot against gatekeeping of intelligence. I disagree with him wrt the existential loss of control risks with frontier LLMs, but I am very much supportive about fighting concentration of power. If there is a path that has less natural tension between p(doom) and p(Orwell), there is immense value in exploring it seriously. Anyway, JEPA is cool, promising and exciting. For those interested and following me for a while you probably have noticed that I have been cooking many JEPA projects for the past year: - LeWorldModel in pure Rust, matching PyTorch to 1e-4 - JEPA building blocks in Rust - JEPA from scratch in 10 notebooks - a harness to benchmark world-model planning loops - WMCP: open specs so any planner can query any world model - plain-English constraints for planning, no LLM in the loop - a world model&apos;s surprise as an early verdict on robot rollouts - provable rollouts, checked on a CPU - federated JEPA training (Lensemble) - JEPAs where the actions are code edits (CodeLeWM) and DNA edits (GenoLeWM) Go JEPA!
+
+🔗 [View original post](https://x.com/AbdelStark/status/2132827027065507883)
 
 ---
 

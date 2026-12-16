@@ -2,7 +2,65 @@
 
 ## 📅 December 15, 2026
 
-> 20 post(s) archived.
+> 27 post(s) archived.
+
+---
+
+### 🕐 23:43 UTC · @tunguz
+
+> ASI will be able to correctly pronounce NVIDIA.
+
+🔗 [View original post](https://x.com/tunguz/status/2132984823249784983)
+
+---
+
+### 🕐 23:28 UTC · @tunguz
+
+> Not nearly as exciting as a straight line on a log log plot. Few things are as exciting as a straight line on a log plot
+
+🔗 [View original post](https://x.com/tunguz/status/2132981107469807637)
+
+---
+
+### 🕐 20:00 UTC · @tunguz
+
+> In 2027 the situation will be monitoring you.
+
+🔗 [View original post](https://x.com/tunguz/status/2132928681211523253)
+
+---
+
+### 🕐 19:58 UTC · @tunguz
+
+> Great Leap Forward 2027 will be a leap year.
+
+🔗 [View original post](https://x.com/tunguz/status/2132928411949805885)
+
+---
+
+### 🕐 19:56 UTC · @tunguz
+
+> We had a first draft on September 22 and audited the argument in October. Astra 6.3 built the formal proof. On December 11, Lean 4 checked it using pinned classification libraries. GitHub: https://github.com/tunguz/research/tree/main/math/finite-doro 10/10
+
+🔗 [View original post](https://x.com/tunguz/status/2132927842577166594)
+
+---
+
+### 🕐 19:56 UTC · @tunguz
+
+> Support cannot grow from one to three without passing through two. In the last nonzero layer, the bound forces either a nonzero G-fixed vector or a nonzero G-submodule fixed pointwise by a triality reflection. The action on the loop rules out both. 9/10
+
+🔗 [View original post](https://x.com/tunguz/status/2132927840974983229)
+
+---
+
+### 🕐 19:56 UTC · @tunguz
+
+> In September, J. D. Phillips and I used OpenAI’s Astra 6 to find a proof of the finite case of Doro’s 1978 conjecture. We didn’t publish it then. Our preprint and a formal proof checked in Lean 4 are now public. alphaXiv: https://www.alphaxiv.org/abs/2612.finite-moufang-loop-commutant 1/10
+
+![In September, J. D. Phillips and I used OpenAI’s Astra 6 to find a proof of the finite case of Doro’s 1978 conjecture. We didn’t publish it then. Our preprint and a formal proof checked in Lean 4 are ](../../../../assets/images/2026/12/15/2132927824868835695-1.png)
+
+🔗 [View original post](https://x.com/tunguz/status/2132927824868835695)
 
 ---
 
