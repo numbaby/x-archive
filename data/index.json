@@ -186349,6 +186349,13 @@
     "fingerprint": "380320d9f2ac3aa7be1a0657070c0286339d73cb94d02b32a0453d9c9ab2be61",
     "media": []
   },
+  "2132953920016097406": {
+    "account": "omarsar0",
+    "date": "2026-12-15",
+    "file": "data/posts/2026/12/2026-12-15.jsonl",
+    "fingerprint": "d799b62c56db5586e3efc22145e488ed8a224c78a48b1b3cff8b4031811d3ea7",
+    "media": []
+  },
   "2132955919935824244": {
     "account": "elonmusk",
     "date": "2026-12-15",
@@ -186574,6 +186581,13 @@
     "fingerprint": "20e03daa98f066f77ebdb9a2ef507d436baa641acd6bba6f6f9944a907d2d1bf",
     "media": []
   },
+  "2133041357723664392": {
+    "account": "emollick",
+    "date": "2026-12-16",
+    "file": "data/posts/2026/12/2026-12-16.jsonl",
+    "fingerprint": "95f06a79e1715947c3efc04a68bc717d82da598a428701fa6676f54d1d0a4542",
+    "media": []
+  },
   "2133049126451544567": {
     "account": "simonw",
     "date": "2026-12-16",
@@ -186586,6 +186600,39 @@
     "date": "2026-12-16",
     "file": "data/posts/2026/12/2026-12-16.jsonl",
     "fingerprint": "10a7386b16ac5bdb018c154018e4a04198411ed41f4cd3e3d00ff8beaac78e88",
+    "media": []
+  },
+  "2133051422191071694": {
+    "account": "emollick",
+    "date": "2026-12-16",
+    "file": "data/posts/2026/12/2026-12-16.jsonl",
+    "fingerprint": "bebe011e4232632169650ba73a74175d750c631ea3ef3c40df81b8e338d53e08",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/16/2133051422191071694-1.jpg",
+        "sha256": "3fd82f6f809a9e518fb6d3da64564aebc40547693e3865cb22046f499d1512fd",
+        "source_url": "https://pbs.twimg.com/card_img/2132953306876055552/t8Un2t6q?format=jpg&name=800x419"
+      }
+    ]
+  },
+  "2133056700836126807": {
+    "account": "ZhouTalks",
+    "date": "2026-12-16",
+    "file": "data/posts/2026/12/2026-12-16.jsonl",
+    "fingerprint": "c009c641d9f4ab7cc4e2824218528236c334a32b142576e13de768b7c9b1adb1",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/16/2133056700836126807-1.jpg",
+        "sha256": "8a8ce13ce3c3086354c9506985a2b3464b44818e9a84daa31914c6ff58709779",
+        "source_url": "https://pbs.twimg.com/media/HZojwpIa0AAyr0d.jpg?name=orig"
+      }
+    ]
+  },
+  "2133067577039741004": {
+    "account": "emollick",
+    "date": "2026-12-16",
+    "file": "data/posts/2026/12/2026-12-16.jsonl",
+    "fingerprint": "341eaa8d280e9a4180e5e2cef125667bb272e96f4f5e0a86fd6963b9f840da12",
     "media": []
   }
 }
