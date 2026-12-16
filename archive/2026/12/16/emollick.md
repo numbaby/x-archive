@@ -2,7 +2,15 @@
 
 ## 📅 December 16, 2026
 
-> 3 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 05:25 UTC · @emollick
+
+> But not nearly as good as my CAPTCHA Wrapped. Media
+
+🔗 [View original post](https://x.com/emollick/status/2133071066100576609)
 
 ---
 
