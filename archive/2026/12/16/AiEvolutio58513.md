@@ -2,7 +2,15 @@
 
 ## 📅 December 16, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 13:02 UTC · @AiEvolutio58513
+
+> Sam Altman was asked about reports that OpenAI will go public in late 2026 or 2027: &quot;No, no, no. We don&apos;t have anything that specific. I&apos;m a realist. I assume it will happen someday, but I don&apos;t know why people write these reports.&quot; The host did the math anyway: $100 billion in revenue at a 10x multiple is a trillion-dollar company, and floating 10 to 20% raises $100 to $200 billion. Then he made the case for retail investors who use ChatGPT every day getting to own a piece of it. Altman: &quot;Honestly, that is probably the single most appealing thing about it to me.&quot; Interested in AI? Follow @AiEvolutio58513 and never fall behind. I track ChatGPT, Claude, and every tool quietly changing how we work and create, then hand you the tested signals. Media
+
+🔗 [View original post](https://x.com/AiEvolutio58513/status/2133185910560960846)
 
 ---
 

@@ -2,7 +2,55 @@
 
 ## 📅 December 16, 2026
 
-> 9 post(s) archived.
+> 15 post(s) archived.
+
+---
+
+### 🕐 16:13 UTC · @elonmusk
+
+> I first met Charlie Munger around 2009, when he invited me to lunch at in LA with two other CEOs. At the time, I really admired Charlie. He spent the whole lunch telling me that Tesla would fail and it was a dumb idea. I told him he was probably right, as we were barely surviving from one week to another. Made me very sad. He didn’t mention then that he had already invested in BYD. Former Berkshire Hathaway executive Todd Combs curiously seems to believe Charlie Munger was “very, very, very right” to ignore @elonmusk ’s 2016 advice (to invest in Tesla and/or SpaceX instead of BYD). But time has proven Elon right. Since 2016: $BYDDF is up 5x $TSLA is up 25x…
+
+🔗 [View original post](https://x.com/elonmusk/status/2133234026949595541)
+
+---
+
+### 🕐 16:03 UTC · @elonmusk
+
+> True Walter Isaacson reveals the day Elon Musk bought Twitter he spent two hours on the Raptor engine heat shield &quot;He has an ability to serially task. People sometimes say he multitasks. No, that&apos;s not true. I remember one day when he was buying Twitter. The day the board of Twitter …
+
+🔗 [View original post](https://x.com/elonmusk/status/2133231427001167943)
+
+---
+
+### 🕐 15:57 UTC · @elonmusk
+
+> Agents will drive communication bandwidth requirements up by &gt;1000X. Bodes well for Starlink. New from the Anthropic Institute: How teams of agents are changing the nature of research at Anthropic. Since late 2025, the number of hours worked by AI agents at Anthropic has increased around 500-fold. Our median researcher works with up to 10 agents at once; 38% of agents wo…
+
+🔗 [View original post](https://x.com/elonmusk/status/2133230161286049800)
+
+---
+
+### 🕐 15:51 UTC · @elonmusk
+
+> Cool PSA: If you really need a specific model for a Grok Bot task, you can ask your Bot to use that model in Grok Build. You can even get your Bots to orchestrate swarms of agents in end-to-end Grok Build Projects that get better as you use them- all you have to do is ask!
+
+🔗 [View original post](https://x.com/elonmusk/status/2133228421266522448)
+
+---
+
+### 🕐 15:46 UTC · @elonmusk
+
+> True most people are not ready for this but the vast majority of internet traffic, tokens used, work done, hours of tasks undertaken, words said, things read, thoughts thought - will be agents
+
+🔗 [View original post](https://x.com/elonmusk/status/2133227361999213027)
+
+---
+
+### 🕐 15:03 UTC · @elonmusk
+
+> Today I learned that one of the biggest bottlenecks in studying ancient history is the shortage of people who can actually read the manuscripts we already have. What an exciting application of AI.
+
+🔗 [View original post](https://x.com/luismbat/status/2133216416396718314)
 
 ---
 
