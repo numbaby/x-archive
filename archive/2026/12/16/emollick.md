@@ -2,7 +2,15 @@
 
 ## 📅 December 16, 2026
 
-> 4 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 16:54 UTC · @emollick
+
+> A significant advance in Shakespeare scholarship discovered by a historian using Fable 5.2, just in case you thought sciences were the only field that would have a flow of new innovation. I can now announce a major new Shakespeare find! On Friday, I used Fable 5.2 and a digitized archive to locate a 1593 legal case suing a young William Shakespeare for debt — alongside Richard Burbage, the actor who would later play Hamlet. More here: https://resobscura.substack.…
+
+🔗 [View original post](https://x.com/emollick/status/2133244264406823139)
 
 ---
 
