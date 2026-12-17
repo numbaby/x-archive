@@ -2,7 +2,15 @@
 
 ## 📅 December 16, 2026
 
-> 4 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 21:02 UTC · @AiEvolutio58513
+
+> Remix the voice before you start over. Create voices with more character and control with Voice Design v4 in ElevenCreative. Built for Eleven v4, our most expressive model, Voice Design v4 lets you create voices with nuance, from regional accents to quirks like a whisper or a subtle lisp. Or remix an existing voice t…
+
+🔗 [View original post](https://x.com/ecomchasedimond/status/2133306910325829874)
 
 ---
 
