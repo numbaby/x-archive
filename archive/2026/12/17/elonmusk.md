@@ -2,7 +2,23 @@
 
 ## 📅 December 17, 2026
 
-> 2 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 02:32 UTC · @elonmusk
+
+> @WOLF_Financial Not true
+
+🔗 [View original post](https://x.com/elonmusk/status/2133389870076936305)
+
+---
+
+### 🕐 01:31 UTC · @elonmusk
+
+> @PATCHnHrd Solar is 13% for last 12 months btw. https://x.com/JessePeltan/status/2133371807805624704?a=7ruT_GGwRnwAxqyinH0&amp;s=20 &quot;...but China still builds COAL!&quot; Yes. In fact, China built as much coal-fired capacity in 2025 as it did at its peak. If growth is all solar and coal generation is falling, then why in the world is China still building new coal-fired capacity? (and what should the U.S. be doing…
+
+🔗 [View original post](https://x.com/JessePeltan/status/2133374525811352046)
 
 ---
 

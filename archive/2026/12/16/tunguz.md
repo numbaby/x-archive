@@ -2,7 +2,15 @@
 
 ## 📅 December 16, 2026
 
-> 9 post(s) archived.
+> 10 post(s) archived.
+
+---
+
+### 🕐 20:51 UTC · @tunguz
+
+> If you are not a chemistry geek you are not going to understand Gemini naming conventions. And if you are a chemistry geek, then you will be totally confused with Gemini naming conventions.
+
+🔗 [View original post](https://x.com/tunguz/status/2133304004943720901)
 
 ---
 

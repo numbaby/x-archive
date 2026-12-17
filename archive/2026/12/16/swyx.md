@@ -2,7 +2,27 @@
 
 ## 📅 December 16, 2026
 
-> 3 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 19:47 UTC · @swyx
+
+> nailed it
+
+![nailed it](../../../../assets/images/2026/12/16/2133287901681291461-1.jpg)
+
+🔗 [View original post](https://x.com/jxnlco/status/2133287901681291461)
+
+---
+
+### 🕐 17:51 UTC · @swyx
+
+> let me put you on game - reMarkable (http://remarkable.com) - Tonal (http://tonal.com) - xBloom (http://xbloom.com) - Bee (http://bee.computer) - Orion (http://orionsleep.com) - Matic Robots (http://maticrobots.com) - Oura (http://ouraring.com) - Infinite Machine (http://infinitemachine.com) - Analogue (http://analogue.co) - Feno (http://feno.co) - Even Realities (http://evenrealities.com) What are everyone&apos;s favorites hardware/CPG brand websites? Refresh in the works for Meadow Inspo right now: – Matic – Sunbum – Bang &amp; Olufsen – Oura – Polaroid
+
+![let me put you on game - reMarkable (http://remarkable.com) - Tonal (http://tonal.com) - xBloom (http://xbloom.com) - Bee (http://bee.computer) - Orion (http://orionsleep.com) - Matic Robots (http://m](../../../../assets/images/2026/12/16/2133258702308450522-1.jpg)
+
+🔗 [View original post](https://x.com/ritwikpavan/status/2133258702308450522)
 
 ---
 
