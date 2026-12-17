@@ -2,7 +2,33 @@
 
 ## 📅 December 17, 2026
 
-> 6 post(s) archived.
+> 9 post(s) archived.
+
+---
+
+### 🕐 20:18 UTC · @emollick
+
+> What this implies for how the models are trained is left as an exercise to the reader.
+
+🔗 [View original post](https://x.com/emollick/status/2133658034970980814)
+
+---
+
+### 🕐 19:14 UTC · @emollick
+
+> New paper by Dr. Meincke, a PI at my Lab: the kinds of ideas that AIs generate cluster around similar ideas. The GPT family &amp; Gemini family are distinct areas, but open weights AIs have similar ideas to Claude. Combining models of different clusters helps https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7829959
+
+![New paper by Dr. Meincke, a PI at my Lab: the kinds of ideas that AIs generate cluster around similar ideas. The GPT family &amp; Gemini family are distinct areas, but open weights AIs have similar id](../../../../assets/images/2026/12/17/2133641926641668201-1.png)
+
+🔗 [View original post](https://x.com/emollick/status/2133641926641668201)
+
+---
+
+### 🕐 16:57 UTC · @emollick
+
+> It is worth separating a lot of things we know about businesses into whether it is still relevant or a history of The Before Times. Even the models we have today lead to an Industrial Revolution-level change. Not all old knowledge is out-of-date, but much is. Need a critical eye
+
+🔗 [View original post](https://x.com/emollick/status/2133607559999229958)
 
 ---
 

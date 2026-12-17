@@ -2,7 +2,15 @@
 
 ## 📅 December 17, 2026
 
-> 3 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 15:16 UTC · @ylecun
+
+> I made five predictions about Physical AI in 2027, from smaller robot models to how we test automated drivers. I tried to make each one specific enough that we can come back next December and see where I was right and what I missed. Check them out below. https://x.com/i/article/2133580321496965120
+
+🔗 [View original post](https://x.com/ZMGreenb/status/2133582002603376980)
 
 ---
 
@@ -13,6 +21,14 @@
 ![1/8 We have cracked JEPA for single-cell biology. A new era is coming — the single-cell world model era. 🧬 Introducing Cell-JEPA, our first step toward learning the world of a cell in latent space. We](../../../../assets/images/2026/12/17/2133424960832225483-1.jpg)
 
 🔗 [View original post](https://x.com/WeiminWu1199089/status/2133424960832225483)
+
+---
+
+### 🕐 02:54 UTC · @ylecun
+
+> LeCun 提到的 化学 → 生物 → 神经科学 → 心理学 这个层级链，其实就是诺奖物理学家 Philip Anderson 那篇传世名作 More Is Different（多者异也）的核心思想。 该原论在原则上是对的，但在实践上毫无用处。物理学里有个核心概念叫粗粒化（Coarse-graining）——把微观自由度积分掉，只留下在当前尺度下真正起作用的宏观变量，从而得到一套有效理论（Effective Theory）。 LeCun 把 被忽略的信息 = 熵 点出来也非常精妙：在统计力学（特别是 Jaynes 的信息论视角）里，熵本质上就是我们对系统微观状态的无知程度。我们不是被迫无知，而是主动选择无知——因为只有扔掉微观噪音，宏观规律才会浮现出来 I very, very strongly disagree. Every field of science uses abstract representations of natural phenomena that ignore many details about the underlying state of the system. All of science is based on this precise idea. In principle, chemistry can be reduced to atomic physics. Bu…
+
+🔗 [View original post](https://x.com/noahatwhere/status/2133395505262838062)
 
 ---
 

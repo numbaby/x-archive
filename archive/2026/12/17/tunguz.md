@@ -2,7 +2,41 @@
 
 ## 📅 December 17, 2026
 
-> 24 post(s) archived.
+> 28 post(s) archived.
+
+---
+
+### 🕐 21:29 UTC · @tunguz
+
+> Big if true. if this scheduled post has been sent i have been detained or killed and i need your help. documents will be posted here in one hour. please read them thoroughly and contact the media
+
+🔗 [View original post](https://x.com/tunguz/status/2133676006690930955)
+
+---
+
+### 🕐 21:28 UTC · @tunguz
+
+> Baby Leo is all you need. ❤️ Welcome baby Leo! ❤️
+
+🔗 [View original post](https://x.com/tunguz/status/2133675739702841505)
+
+---
+
+### 🕐 19:36 UTC · @tunguz
+
+> Create a fleet of these. Load Model 7 onto them. Total global air supremacy. BREAKING: Anduril’s autonomous fighter jets flew 1,700 nautical miles nonstop, unescorted and without refueling from Nevada to Florida. Anduril has also confirmed that Fury successfully shot down an airborne test target during the U.S. Air Force’s Emerald Flag exercise.
+
+🔗 [View original post](https://x.com/tunguz/status/2133647564717084696)
+
+---
+
+### 🕐 19:10 UTC · @tunguz
+
+> Super fast tree-based regression algos are now in mlx-learn! Up to over 100X speedups over sklearn, depending on the dataset and settings. Install with pip install -U mlx-learn GitHub repo: https://github.com/tabulai/mlx-learn mlx-learn 0.1.12 is live on PyPI with CPU-accelerated Decision Tree, Extra Trees, and Random Forest regression for Apple silicon. DecisionTreeRegressor is now public in mlxlearn.tree. Install with pip install -U mlx-learn. 1/7
+
+![Super fast tree-based regression algos are now in mlx-learn! Up to over 100X speedups over sklearn, depending on the dataset and settings. Install with pip install -U mlx-learn GitHub repo: https://gi](../../../../assets/images/2026/12/17/2133640893983055985-1.jpg)
+
+🔗 [View original post](https://x.com/tunguz/status/2133640893983055985)
 
 ---
 
