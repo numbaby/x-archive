@@ -187264,5 +187264,26 @@
     "file": "data/posts/2026/12/2026-12-16.jsonl",
     "fingerprint": "492628af46f1e2ebddfb9065c83664318887d5c7b56fa270c549f59d282ee02f",
     "media": []
+  },
+  "2133338789343035612": {
+    "account": "elonmusk",
+    "date": "2026-12-16",
+    "file": "data/posts/2026/12/2026-12-16.jsonl",
+    "fingerprint": "ce60f66e4c3ed46093eee7f75074c317a68d2939777561ea376a24e05f963c61",
+    "media": []
+  },
+  "2133363037746966872": {
+    "account": "elonmusk",
+    "date": "2026-12-17",
+    "file": "data/posts/2026/12/2026-12-17.jsonl",
+    "fingerprint": "6591996d400cf781a3179899d4a27cef7e70e3a950f8712fd1c5db323f869360",
+    "media": []
+  },
+  "2133371382042120486": {
+    "account": "elonmusk",
+    "date": "2026-12-17",
+    "file": "data/posts/2026/12/2026-12-17.jsonl",
+    "fingerprint": "2f58a958f0c3106289e49698e3703e72f9b013bc225490990f09ea7a9bd01223",
+    "media": []
   }
 }
