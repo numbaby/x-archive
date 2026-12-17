@@ -2,7 +2,15 @@
 
 ## 📅 December 17, 2026
 
-> 13 post(s) archived.
+> 14 post(s) archived.
+
+---
+
+### 🕐 14:22 UTC · @tunguz
+
+> Hot take: in 2030 not being able to read will be uncontroversial.
+
+🔗 [View original post](https://x.com/tunguz/status/2133568519631757468)
 
 ---
 
