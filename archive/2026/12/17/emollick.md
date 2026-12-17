@@ -2,7 +2,33 @@
 
 ## 📅 December 17, 2026
 
-> 3 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 05:51 UTC · @emollick
+
+> First, hats off to the authors for including a replication dataset for an interesting paper (which is not that well summarized by the poster&apos;s AI). But I was curious about something the paper didn&apos;t discuss, so I used Astra for help. Was AI code getting better over time? Unsurprisingly, the answer was yes. Even holding the project, AI coding assistant &amp; size of the code change constant, the chance of introducing an issue dropped by 23% in just a few months. And the data ends in mid-February 2026, which was a long time ago in agentic coding time. Researchers published the most uncomfortable paper on vibe coding. They analyzed 302,579 verified AI-authored commits across 6,299 real-world GitHub repositories, covering GitHub Copilot, Claude, Cursor, Gemini, and Devin. Not toy benchmarks. Not synthetic tests. Actual producti…
+
+![First, hats off to the authors for including a replication dataset for an interesting paper (which is not that well summarized by the poster&apos;s AI). But I was curious about something the paper did](../../../../assets/images/2026/12/17/2133439824182857758-1.jpg)
+
+🔗 [View original post](https://x.com/emollick/status/2133439824182857758)
+
+---
+
+### 🕐 04:50 UTC · @emollick
+
+> Also https://x.com/emollick/status/2106111291014234462?a=PPLtDYapUEtyncXGw6k&amp;s=20 People asked for me to upload the Bitter Lesson video from this piece to YouTube, so here you are: https://youtu.be/OAwat51S_Sk
+
+🔗 [View original post](https://x.com/emollick/status/2133424619876913414)
+
+---
+
+### 🕐 04:50 UTC · @emollick
+
+> Yes! https://x.com/nosson_weissman/status/2133397919591997903?a=aWAAgcaA0UMbzTNGXjg&amp;s=20 @emollick And if you don&apos;t know what &quot;The Bitter Lesson&quot; is, buy Coexistence 😉
+
+🔗 [View original post](https://x.com/emollick/status/2133424499672625417)
 
 ---
 
