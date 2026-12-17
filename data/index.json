@@ -187879,6 +187879,13 @@
     "fingerprint": "1c33e2b81e9e0e3d541e1fc3c2df08a326c07607d000518a696157774587b9e4",
     "media": []
   },
+  "2133542310809845831": {
+    "account": "simonw",
+    "date": "2026-12-17",
+    "file": "data/posts/2026/12/2026-12-17.jsonl",
+    "fingerprint": "506dfdc56681263a007e42cf25202a9731dad3246971febcd65883b8c0f63b69",
+    "media": []
+  },
   "2133544997811011592": {
     "account": "tunguz",
     "date": "2026-12-17",
@@ -188320,11 +188327,44 @@
     "fingerprint": "aa8ac4d08b294fb27727652f48fbbb57178a4ad0c4d09275c2230064a082b67c",
     "media": []
   },
+  "2133675858108026985": {
+    "account": "simonw",
+    "date": "2026-12-17",
+    "file": "data/posts/2026/12/2026-12-17.jsonl",
+    "fingerprint": "d04f9ba3f356db2410945cab7e0dc946d089457e5c682286d10949755c07aa35",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/17/2133675858108026985-1.jpg",
+        "sha256": "567389a73f9f590862747ae9a2c68890f7668052894e66846beeea125ae7fcd0",
+        "source_url": "https://pbs.twimg.com/card_img/2133675858330357760/bEfPfSIB?format=jpg&name=800x419"
+      }
+    ]
+  },
   "2133676006690930955": {
     "account": "tunguz",
     "date": "2026-12-17",
     "file": "data/posts/2026/12/2026-12-17.jsonl",
     "fingerprint": "6bb8f486ae2b3f6483551c7fb244ec57ede8a9b39885d3fb28a9718ff1522555",
     "media": []
+  },
+  "2133702879563465154": {
+    "account": "simonw",
+    "date": "2026-12-17",
+    "file": "data/posts/2026/12/2026-12-17.jsonl",
+    "fingerprint": "a98327234cb4c7a5e48db75e2ced22442ddb564e9accfbc965ff07e146f2f8bc",
+    "media": []
+  },
+  "2133703636622647746": {
+    "account": "simonw",
+    "date": "2026-12-17",
+    "file": "data/posts/2026/12/2026-12-17.jsonl",
+    "fingerprint": "378b032cc7d0c5f08b936866f317069c07f83c6430bb19a8f8057c41bb616bf1",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/17/2133703636622647746-1.jpg",
+        "sha256": "43268b52df81e7fc9d1d1be1f960884f1836766058294d0e851178289995ea4e",
+        "source_url": "https://pbs.twimg.com/media/HZxwJQgbIAACud-.jpg?name=orig"
+      }
+    ]
   }
 }
