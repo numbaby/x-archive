@@ -2,7 +2,91 @@
 
 ## 📅 December 17, 2026
 
-> 14 post(s) archived.
+> 24 post(s) archived.
+
+---
+
+### 🕐 18:16 UTC · @tunguz
+
+> This is supermoore’s law. The computing capacity of AI chips sold globally each quarter is doubling every ~9 months, according to @EpochAIResearch.
+
+🔗 [View original post](https://x.com/tunguz/status/2133627389347340312)
+
+---
+
+### 🕐 17:46 UTC · @tunguz
+
+> Insane! GPT-6.3 Astra gives Rainbolt a run for his money. I&apos;ve been testing models on GeoGuessr since the Gemini 2.5 Pro times, and this model is a beast. With solely computer use in Chrome in a 5-round World game, it scored 24,993 out of 25,000. Unbelievable how far we&apos;ve come.
+
+🔗 [View original post](https://x.com/tunguz/status/2133619778611003805)
+
+---
+
+### 🕐 16:51 UTC · @tunguz
+
+> Only true geniuses will figure this one out.
+
+![Only true geniuses will figure this one out.](../../../../assets/images/2026/12/17/2133606066160054276-1.jpg)
+
+🔗 [View original post](https://x.com/tunguz/status/2133606066160054276)
+
+---
+
+### 🕐 16:47 UTC · @tunguz
+
+> Makes sense. SITUATION DETECTED: Sergey Brin’s relentless pursuit of recursive self-improvement at Google led to the departures of both Jeff Dean and Noam Shazeer after compute from their projects was redirected toward RSI, per the FT. Brin believes whoever reaches RSI first will dominate.
+
+🔗 [View original post](https://x.com/tunguz/status/2133604930459955296)
+
+---
+
+### 🕐 16:40 UTC · @tunguz
+
+> That’s how much top hyperscalers spend every day. Croatia to invest almost €1 billion in artificial intelligence... https://www.croatiaweek.com/croatia-artificial-intelligence-plan-2032-2/
+
+🔗 [View original post](https://x.com/tunguz/status/2133603150921605625)
+
+---
+
+### 🕐 16:34 UTC · @tunguz
+
+> I mean ... 🤷‍♂️ 🙂 https://www.ft.com/content/caba8381-995f-4172-9af9-b5953913eb25
+
+![I mean ... 🤷‍♂️ 🙂 https://www.ft.com/content/caba8381-995f-4172-9af9-b5953913eb25](../../../../assets/images/2026/12/17/2133601696488054898-1.png)
+
+🔗 [View original post](https://x.com/tunguz/status/2133601696488054898)
+
+---
+
+### 🕐 16:26 UTC · @tunguz
+
+> Models come and go. XGBoost is forever.
+
+🔗 [View original post](https://x.com/tunguz/status/2133599786993619296)
+
+---
+
+### 🕐 16:10 UTC · @tunguz
+
+> commit push merge Tell a horror story in 3 words
+
+🔗 [View original post](https://x.com/tunguz/status/2133595635165315267)
+
+---
+
+### 🕐 15:08 UTC · @tunguz
+
+> I am increasingly convinced that this is the main impetus behind academia’s hard ideological drift. Intellectually defending your work is hard. It is infinitely easier if you start brandishing your impeccable ideological credentials and demonizing your critics. @tunguz and if you dare mentioning that science may have a problem then you are a right-wing populist^
+
+🔗 [View original post](https://x.com/tunguz/status/2133580185727602903)
+
+---
+
+### 🕐 14:37 UTC · @tunguz
+
+> She&apos;s a ten but she is Slovenian.
+
+🔗 [View original post](https://x.com/tunguz/status/2133572386209305069)
 
 ---
 
