@@ -2,7 +2,15 @@
 
 ## 📅 December 17, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 02:44 UTC · @bcherny
+
+> Another possible name for this: tech deflation
+
+🔗 [View original post](https://x.com/bcherny/status/2133392876956704898)
 
 ---
 
