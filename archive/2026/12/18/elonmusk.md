@@ -2,7 +2,23 @@
 
 ## 📅 December 18, 2026
 
-> 8 post(s) archived.
+> 10 post(s) archived.
+
+---
+
+### 🕐 04:41 UTC · @elonmusk
+
+> Try it out! @Bot Not sure where to start with Grok Bot? Give it access to your email and text messages, then ask what it can do to make your workflow more productive. It&apos;ll quickly learn about you and proactively guide you through it.
+
+🔗 [View original post](https://x.com/elonmusk/status/2133784622580527429)
+
+---
+
+### 🕐 04:37 UTC · @elonmusk
+
+> At the G20 G20 // Mar-a-Lago 2026 Behind the Scenes
+
+🔗 [View original post](https://x.com/elonmusk/status/2133783773720330638)
 
 ---
 

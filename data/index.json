@@ -187830,11 +187830,25 @@
       }
     ]
   },
+  "2133488597382648103": {
+    "account": "elonmusk",
+    "date": "2026-12-17",
+    "file": "data/posts/2026/12/2026-12-17.jsonl",
+    "fingerprint": "1eb8db81252a2f6a64a510ddbfa6cf561a7640b2774448437abbc192e5367559",
+    "media": []
+  },
   "2133499247727358227": {
     "account": "_akhaliq",
     "date": "2026-12-17",
     "file": "data/posts/2026/12/2026-12-17.jsonl",
     "fingerprint": "a73b77a0ea3055d81a94bebcddc08c7e0d095ac586cf5ecec37bc65e45995698",
+    "media": []
+  },
+  "2133517505021055241": {
+    "account": "ylecun",
+    "date": "2026-12-17",
+    "file": "data/posts/2026/12/2026-12-17.jsonl",
+    "fingerprint": "3f3c83f7ddad1b20b10216caafd2f1d6ec6e525bc631ddd45ef89ce9c228b79d",
     "media": []
   },
   "2133525849806712994": {
@@ -187912,6 +187926,13 @@
     "date": "2026-12-17",
     "file": "data/posts/2026/12/2026-12-17.jsonl",
     "fingerprint": "dda22ff59f1b1c0373f5ebf1a64fae3835a1ee56130238d21438bafeaec50ed9",
+    "media": []
+  },
+  "2133548444417446035": {
+    "account": "ylecun",
+    "date": "2026-12-17",
+    "file": "data/posts/2026/12/2026-12-17.jsonl",
+    "fingerprint": "2d21b7492785b97ccd8f6ce9d23e7387b0c463d6793a8d4f8fa92b1fa0654b2e",
     "media": []
   },
   "2133548771132776953": {
@@ -188420,6 +188441,19 @@
     "fingerprint": "3d3afbc20f992ecfca55a20aa78326dbda3de1e29d121811be2cb215e5105252",
     "media": []
   },
+  "2133657717047013743": {
+    "account": "ylecun",
+    "date": "2026-12-17",
+    "file": "data/posts/2026/12/2026-12-17.jsonl",
+    "fingerprint": "919574b392ec857663a159a5d5afbbc2fb425066cb85e1ff9b1a0fe3e3247c4b",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/17/2133657717047013743-1.jpg",
+        "sha256": "cbd51638f63ab89faaf46bfd18f3b332abc028676698720ad31d4e463fd10a35",
+        "source_url": "https://pbs.twimg.com/media/HZxGYrCbUAE7ZEi.jpg?name=orig"
+      }
+    ]
+  },
   "2133658034970980814": {
     "account": "emollick",
     "date": "2026-12-17",
@@ -188813,6 +188847,20 @@
     "date": "2026-12-18",
     "file": "data/posts/2026/12/2026-12-18.jsonl",
     "fingerprint": "c407a86df9acae9a0646febacba970890b4027e6fb86647bb07ed7281f9fb9a8",
+    "media": []
+  },
+  "2133783773720330638": {
+    "account": "elonmusk",
+    "date": "2026-12-18",
+    "file": "data/posts/2026/12/2026-12-18.jsonl",
+    "fingerprint": "0efc1c295fbaa85b7878a2183a8fe5cef1c9a538bea8653732437ed37e6972ef",
+    "media": []
+  },
+  "2133784622580527429": {
+    "account": "elonmusk",
+    "date": "2026-12-18",
+    "file": "data/posts/2026/12/2026-12-18.jsonl",
+    "fingerprint": "0aba9258c946b55a52a9fa55ce818583a995b9d1d9c3b60f8f5ed6d4d6b78731",
     "media": []
   }
 }

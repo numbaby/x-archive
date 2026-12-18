@@ -2,7 +2,17 @@
 
 ## 📅 December 17, 2026
 
-> 5 post(s) archived.
+> 8 post(s) archived.
+
+---
+
+### 🕐 20:16 UTC · @ylecun
+
+> Dear friends, What we are experiencing now will go down as the most consequential time in history for the fight to protect open-source AI. I anticipated this would take place several years ago which is why I led the development of the Model Openness Framework and the OpenMDW license while at the Linux Foundation. In the last 30 months I have done over 200 conference talks, panels, workshops, podcasts, meetups and public appearances on every continent to ensure that open-source AI wins! I am here to serve you, the people, this is why we started the Open Intelligence Foundation (@open_intel_fdn) to give you a voice, a home to grow your projects and knowledge, a place to build together, a commons to bring the open-source AI community together. I look forward to continuing to work with everyone in the open-source AI community and with legislators to ensure that we protect our right to use open models and to grow the ecosystem to give everyone choice, knowledge and opportunity. Intelligence is for everyone! https://openintelligence.foundation 𝗧𝗵𝗲 𝗽𝗲𝗼𝗽𝗹𝗲 𝗮𝗿𝗲 𝘀𝗽𝗲𝗮𝗸𝗶𝗻𝗴. 𝗪𝗮𝘀𝗵𝗶𝗻𝗴𝘁𝗼𝗻 𝗻𝗲𝗲𝗱𝘀 𝘁𝗼 𝗹𝗶𝘀𝘁𝗲𝗻. Protect open models. Protect free speech. Protect our freedom to innovate. A heartfelt thank you to everyone who has signed our open letter to Congress thus far, including some of the…
+
+![Dear friends, What we are experiencing now will go down as the most consequential time in history for the fight to protect open-source AI. I anticipated this would take place several years ago which i](../../../../assets/images/2026/12/17/2133657717047013743-1.jpg)
+
+🔗 [View original post](https://x.com/matthew_d_white/status/2133657717047013743)
 
 ---
 
@@ -11,6 +21,22 @@
 > I made five predictions about Physical AI in 2027, from smaller robot models to how we test automated drivers. I tried to make each one specific enough that we can come back next December and see where I was right and what I missed. Check them out below. https://x.com/i/article/2133580321496965120
 
 🔗 [View original post](https://x.com/ZMGreenb/status/2133582002603376980)
+
+---
+
+### 🕐 13:02 UTC · @ylecun
+
+> We learned a few lessons at 6D that we brought into Primate Intelligence. Building AR products exposes you to a different type of real-world data than traditional robotics companies usually see (ie lots of controlled factories) or academics and even AVs (roads and highways) work with. You see the data that general purpose robots need to live in the real world (AR glasses are just robot systems with biological limbs ;) 1) the real world is messier and more random than you can believe. Everything is a corner case and everything. Is always changing and unpredictable. We don’t believe it can all be simulated or captured in a VLM/VLA style model. Your use-case domain becomes limited to the size of your data set. 2) the important things are not the most probable things. Those are background. The outliers are what matter 3) controlled environments are easy to build demos for, uncontrolled environments are where deployments die 4) running on real-time on edge hardware is fundamental to perception and actions 5) regular people need a user experience that is familiar and robust. The system needs to adapt to how we communicate not the other way around. I’m not talking about consumer home robots, I’m referring to not needing FDEs and weird equipment on the deployment site for the customer to be able to get the robot to do a task 6) the map is not the territory. Reality will always diverge from the model. Biological Intelligence has evolved so we update the model in our brain of how the world works when we encounter something new. Today’s robots are the opposite of that. The prior overrides the observation, and deployments fail At 6D we focused on taking emergent research and “backing in” to how the problem needed to be solved A JEPA style model, we believe, is by far the best approach to build a system that unlocks solutions to the problems we’ve been working on for the last 10–15yrs
+
+🔗 [View original post](https://x.com/mattmiesnieks/status/2133548444417446035)
+
+---
+
+### 🕐 10:59 UTC · @ylecun
+
+> I strongly agree with my friend Yann — the brain (everyone’s brain, including the scientist’s) is a compressor of information. It finds minimal expressions in the language of thought that capture the gist of phenomena. This science of patterns, we call it mathematics ! I very, very strongly disagree. Every field of science uses abstract representations of natural phenomena that ignore many details about the underlying state of the system. All of science is based on this precise idea. In principle, chemistry can be reduced to atomic physics. Bu…
+
+🔗 [View original post](https://x.com/StanDehaene/status/2133517505021055241)
 
 ---
 
