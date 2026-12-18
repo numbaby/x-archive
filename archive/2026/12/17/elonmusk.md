@@ -2,7 +2,133 @@
 
 ## 📅 December 17, 2026
 
-> 12 post(s) archived.
+> 27 post(s) archived.
+
+---
+
+### 🕐 23:16 UTC · @elonmusk
+
+> Another survivor of Muslim rape gangs told the panel that she was gang raped at taxi offices and takeaways at 14yrs old and &quot;authorities&quot; ignored it. Make no bones about it, this is mirrored in every town and city and still ongoing. Media
+
+🔗 [View original post](https://x.com/TRobinsonNewEra/status/2133702809589538830)
+
+---
+
+### 🕐 23:04 UTC · @elonmusk
+
+> Congratulations, Tesla Megapack team! We produced our 30,000th Megapack 2 XL out of Megafactory California last week. In 4 years, that&apos;s over 117 GWh of energy storage
+
+🔗 [View original post](https://x.com/elonmusk/status/2133699885652447513)
+
+---
+
+### 🕐 22:58 UTC · @elonmusk
+
+> I was criticized in 2004 for warning that Muslim immigration and Europe’s declining birth rate would transform the Continent. Now that transformation is well underway. 1/5
+
+🔗 [View original post](https://x.com/nfergus/status/2133698286142054815)
+
+---
+
+### 🕐 22:32 UTC · @elonmusk
+
+> starting a new cult called effective optimism
+
+🔗 [View original post](https://x.com/DavidSHolz/status/2133691787747393778)
+
+---
+
+### 🕐 20:46 UTC · @elonmusk
+
+> So much is happening in AI. Some random musings, many probably wrong https://x.com/i/article/2133660391771426816
+
+🔗 [View original post](https://x.com/eladgil/status/2133665154470683001)
+
+---
+
+### 🕐 20:13 UTC · @elonmusk
+
+> In my past career in biology, I was struck by how much more progress we could make if only we were better at spotting patterns in the vast amount of biological data that scientists have collected. AI has made this pattern-spotting far easier—in fact, it has now reached a point where it is good enough at spotting patterns that it can arrive at genuinely good ideas for scientific research. Our life sciences team has been working with Claude agents to dig through DNA and other data, and they’ve uncovered tens of thousands of new ideas for scientists to explore. We’re sharing some of the most well-supported (and potentially impactful) ones today as Claude Conjectures. All of these ideas still need confirmation, usually by lab experiment. We’ve started testing a few of them in our own lab, but we want the scientific community to join us. So we’re providing up to $100 million in grants and Claude credits to support scientists to explore these conjectures independently. The Claude Conjectures project is itself an experiment. We don’t know for sure if this is the right way to work with the scientific community, and we’re very open to feedback on how we could do it in ways that would, ultimately, lead to better science. In my essay Machines of Loving Grace, I wrote about how some discoveries have had a disproportionate impact on scientific progress—for example, those that allow us to flexibly yet precisely intervene in biological systems, such as gene editing. Some of the conjectures we’re sharing today have the potential to be such techniques. One is a new family of RNA-guided enzymes that cut DNA (which our researchers have named FRIDGE)—after the Claude agents described it, our team experimentally validated it in just two weeks. We don’t yet know if this will be a useful tool, but this work shows that Claude can help us identify and characterize these systems quickly. Biology is, to me, the most obvious area where AI can have major benefits for humanity. It is already being applied to several stages of the research process (from helping write grant applications to operating lab machinery), but until now it has only made modest contributions to generating research ideas. These are early days, but we hope that reading Claude Conjectures will convince scientists that this has begun to change. We’ve worked with Claude to produce tens of thousands of candidate discoveries in molecular biology. We’re now sharing the first several hundred of these Claude Conjectures—and providing up to $100m in grant funding for scientists to test them. https://www.anthropic.com/conjectu…
+
+🔗 [View original post](https://x.com/DarioAmodei/status/2133656852638634030)
+
+---
+
+### 🕐 20:00 UTC · @elonmusk
+
+> SpaceX shares will be distributed a few days before Christmas Parents can claim their kid&apos;s account now, to receive one of @elonmusk&apos;s shares in SpaceX as soon as next week. Download the app, or visit the website. Reply to this thread with any issues. iOS: https://apps.apple.com/us/app/trump-accounts-official-app/id6767364919 Android: http…
+
+🔗 [View original post](https://x.com/elonmusk/status/2133653537037099196)
+
+---
+
+### 🕐 19:24 UTC · @elonmusk
+
+> Dario Amodei says Anthropic could have used Mythos to crush its competitors &quot;That thing would have been minting money, and we could have crushed our competitors with it. We chose not to&quot; Media Dario Amodei says powerful AI is &quot;like a hot potato, it&apos;s dangerous in anyone&apos;s hands&quot; He wouldn&apos;t trust any one government with it any more than Anthropic, and &quot;the UN includes lots of countries I wouldn&apos;t trust at all&quot;
+
+🔗 [View original post](https://x.com/alexmichael/status/2133644464610758722)
+
+---
+
+### 🕐 18:26 UTC · @elonmusk
+
+> BREAKING: Southaven Mayor Darren Musselwhite says SpaceX builds “faster than anybody in the history of the world.” “As you all know, they move faster than anybody in the history of the world with a construction project.” Media
+
+🔗 [View original post](https://x.com/cb_doge/status/2133629882743808322)
+
+---
+
+### 🕐 18:00 UTC · @elonmusk
+
+> How many of them are going up in flames, compared with churches ? Counter-terror police investigate email threats to mosques and Islamic schools https://bbc.in/4liptoP
+
+🔗 [View original post](https://x.com/JohnCleese/status/2133623503815426529)
+
+---
+
+### 🕐 17:47 UTC · @elonmusk
+
+> Transporting Super Heavy Booster 24 to Launch Complex 39A (LC-39A) at NASA’s Kennedy Space Center in Florida. The booster will undergo initial checkouts today before the first propellant loading operation, which is targeted to take place on Friday
+
+![Transporting Super Heavy Booster 24 to Launch Complex 39A (LC-39A) at NASA’s Kennedy Space Center in Florida. The booster will undergo initial checkouts today before the first propellant loading opera](../../../../assets/images/2026/12/17/2133620207138586924-1.jpg)
+
+🔗 [View original post](https://x.com/SpaceX/status/2133620207138586924)
+
+---
+
+### 🕐 17:07 UTC · @elonmusk
+
+> Used Tesla prices are continuing to rise, more than any other major automaker on the market. Self-Driving is becoming a major factor in what people are willing to pay. YoY increases: • Cybertruck: 19.7% • Model 3: 19% • Model S: 6.8% • Model X: 21% • Model Y: 19.5%
+
+![Used Tesla prices are continuing to rise, more than any other major automaker on the market. Self-Driving is becoming a major factor in what people are willing to pay. YoY increases: • Cybertruck: 19.](../../../../assets/images/2026/12/17/2133610168818479279-1.jpg)
+
+🔗 [View original post](https://x.com/niccruzpatane/status/2133610168818479279)
+
+---
+
+### 🕐 17:00 UTC · @elonmusk
+
+> The computing capacity of AI chips sold globally each quarter is doubling every ~9 months, according to @EpochAIResearch.
+
+![The computing capacity of AI chips sold globally each quarter is doubling every ~9 months, according to @EpochAIResearch.](../../../../assets/images/2026/12/17/2133608222623703544-1.png)
+
+🔗 [View original post](https://x.com/MIT_CSAIL/status/2133608222623703544)
+
+---
+
+### 🕐 15:06 UTC · @elonmusk
+
+> Grok Bot made this call for real. It got through the menu, turned down three upsells, and when it was asked about the weather it said it doesn&apos;t have eyes on the sky. The bill went from $84 to $45 a month on a faster plan. It took about 25 minutes. Media
+
+🔗 [View original post](https://x.com/tetsuoai/status/2133579685892342272)
+
+---
+
+### 🕐 12:02 UTC · @elonmusk
+
+> A migrant boy named Omar Badreddin was part of a gang who tortured, repeatedly raped and threatened to murder a 13-year-old girl The BBC produced a completely biased documentary which painted the girl as a racist and the migrant gang rapists as potential victims The BBC editor didn&apos;t challenge any of the smears the gang made up about the girl, they simply published them A member of parliament described the documentary as &quot;Fawning&quot; over the migrant gang She was just 13 years old Not only did she endure this brutality, she then had to watch as the BBC claimed she was more &quot;Sexually Experienced&quot; than the boys who raped her live on national television This is just one more example of how evil the BBC are I cannot wait for the day they are defunded entirely Media
+
+🔗 [View original post](https://x.com/BasilTheGreat/status/2133533305861500929)
 
 ---
 
