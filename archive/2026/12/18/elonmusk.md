@@ -2,7 +2,55 @@
 
 ## 📅 December 18, 2026
 
-> 10 post(s) archived.
+> 17 post(s) archived.
+
+---
+
+### 🕐 07:53 UTC · @elonmusk
+
+> Here’s what the new snow effects look like in @Tesla’s updated Santa Mode in FSD V15.1.3 It&apos;s awesome ❄️ Media
+
+🔗 [View original post](https://x.com/SawyerMerritt/status/2133833086345359448)
+
+---
+
+### 🕐 06:02 UTC · @elonmusk
+
+> Cybercab is something special Lead Cybercab engineer @EricETesla discusses the history of the product development prior to the Miami launch. Eric; you’ve got a winner. 2027 going to be insane.
+
+🔗 [View original post](https://x.com/elonmusk/status/2133805106453770650)
+
+---
+
+### 🕐 06:00 UTC · @elonmusk
+
+> Winter wonderland mode in the Christmas release Media
+
+🔗 [View original post](https://x.com/elonmusk/status/2133804453341868472)
+
+---
+
+### 🕐 05:45 UTC · @elonmusk
+
+> Prompt: “Let it snow” Flake it till you make it ❄️
+
+🔗 [View original post](https://x.com/aelluswamy/status/2133800750971330887)
+
+---
+
+### 🕐 05:21 UTC · @elonmusk
+
+> Tesla has added snow in Reality View with Santa Mode in FSD V15.1.3. Optimus also sits on the back of the sleigh and points in the direction you&apos;re signaling to turn, the arrows in Reality View are red and green and the sleigh has rocket thrusters. Media
+
+🔗 [View original post](https://x.com/SawyerMerritt/status/2133794716106002525)
+
+---
+
+### 🕐 05:13 UTC · @elonmusk
+
+> Tesla Reality View turns any scene into a winter wonderland Flake it till you make it ❄️
+
+🔗 [View original post](https://x.com/elonmusk/status/2133792828463489118)
 
 ---
 
@@ -19,6 +67,14 @@
 > At the G20 G20 // Mar-a-Lago 2026 Behind the Scenes
 
 🔗 [View original post](https://x.com/elonmusk/status/2133783773720330638)
+
+---
+
+### 🕐 04:32 UTC · @elonmusk
+
+> Flake it till you make it ❄️ Media
+
+🔗 [View original post](https://x.com/Tesla/status/2133782370855911829)
 
 ---
 

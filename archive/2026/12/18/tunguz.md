@@ -2,7 +2,49 @@
 
 ## 📅 December 18, 2026
 
-> 7 post(s) archived.
+> 12 post(s) archived.
+
+---
+
+### 🕐 13:25 UTC · @tunguz
+
+> 80 hours. 94 hours.
+
+🔗 [View original post](https://x.com/tunguz/status/2133916479578136592)
+
+---
+
+### 🕐 12:29 UTC · @tunguz
+
+> I just heard even more things. Wow. I&apos;m hearing even more things now.
+
+🔗 [View original post](https://x.com/tunguz/status/2133902592493404175)
+
+---
+
+### 🕐 12:29 UTC · @tunguz
+
+> It&apos;s happening. If the rumors I’m hearing are true it’s about to be extremely over. Literally within weeks the year is going to be completely over.
+
+🔗 [View original post](https://x.com/tunguz/status/2133902452290191397)
+
+---
+
+### 🕐 12:14 UTC · @tunguz
+
+> I let my agents do that you should rewrite that code
+
+🔗 [View original post](https://x.com/tunguz/status/2133898663860842650)
+
+---
+
+### 🕐 12:02 UTC · @tunguz
+
+> Be careful what you wish for. I hope robotics takes off faster than we could’ve ever expected
+
+![Be careful what you wish for. I hope robotics takes off faster than we could’ve ever expected](../../../../assets/images/2026/12/18/2133895611975954632-1.jpg)
+
+🔗 [View original post](https://x.com/tunguz/status/2133895611975954632)
 
 ---
 

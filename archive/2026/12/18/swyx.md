@@ -2,7 +2,15 @@
 
 ## 📅 December 18, 2026
 
-> 4 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 15:46 UTC · @swyx
+
+> My history with Atlassian goes all the way back to the 2015 IPO, when I wrote my then biggest-ever bull case thesis for why $TEAM was one of the most enduring SaaS businesses of all time, with an unstoppable revenue engine at $300m and growing. Now with $7.8B ARR in sight, their AI story is both new and surprisingly timeless — Context is king, Collaboration is still the solution, Teamwork (between humans and agents) is how we orchestrate, plan, and deliver the most important work of our lives. one of my favorite learnings is how deeply they are dogfooding the entire AI native engineering process internally —* @eduardo_sonnino built a Story Factory that runs all of Atlassian&apos;s content creation, including a COMPLETE VIBE CLONE of @loom just for presentation purposes (because you can just do that now) The problems are the same, but the solutions are new: @Jira now connects specs and team decisions to Claude Code/Codex/Cursor and tracks every session and loop, Teamwork Graph helps pull in context for 44% better quality with 48% fewer tokens, Rovo agents turn all that context into search and chat available on every surface. I&apos;m honored to finally have @mcannonbrookes on the pod and to have him cosign @dexhorthy&apos;s No AI Slop manifesto for a better approach to AI Engineering, software quality, and teamwork between humans and agents! *yes, that&apos;s a human written emdash, screw the haters, i used it before it was slop and i will use it in defiance... with disclaimers Media 🆕 Why Software Factories still need Human Teams Many people have been sold on towering stacks of agents that only produced slop. @Atlassian CEO @mcannonbrookes saw @dexhorthy&apos;s Anti Slop Manifesto and agrees: &quot;Dark Factories are Total Bullshit&quot; https://youtu.be/5AC_gIAjrtg DX h…
+
+🔗 [View original post](https://x.com/swyx/status/2133952036786110841)
 
 ---
 

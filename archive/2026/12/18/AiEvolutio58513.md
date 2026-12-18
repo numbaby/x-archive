@@ -1,0 +1,43 @@
+# 🐦 @AiEvolutio58513
+
+## 📅 December 18, 2026
+
+> 4 post(s) archived.
+
+---
+
+### 🕐 13:01 UTC · @AiEvolutio58513
+
+> Source: each company&apos;s IPO filing, as reported by CNBC, Fortune, TechCrunch and others. The 15% median is from Blossom Street Ventures (178 tech IPOs).
+
+🔗 [View original post](https://x.com/AiEvolutio58513/status/2133910423703622030)
+
+---
+
+### 🕐 13:01 UTC · @AiEvolutio58513
+
+> how much of their company famous founders owned at IPO:
+
+![how much of their company famous founders owned at IPO:](../../../../assets/images/2026/12/18/2133910410717987143-1.jpg)
+
+🔗 [View original post](https://x.com/AiEvolutio58513/status/2133910410717987143)
+
+---
+
+### 🕐 10:57 UTC · @AiEvolutio58513
+
+> Jensen Huang on why he wishes you pain and suffering:
+
+![Jensen Huang on why he wishes you pain and suffering:](../../../../assets/images/2026/12/18/2133879203502371130-1.jpg)
+
+🔗 [View original post](https://x.com/AiEvolutio58513/status/2133879203502371130)
+
+---
+
+### 🕐 08:03 UTC · @AiEvolutio58513
+
+> Elon Musk was asked what he&apos;d do if he had to start over with only $1,000: &quot;I did originally come to North America with like, I don&apos;t know, 2,500 bucks Canadian... one bag of books and one bag of clothes in Montreal at age 17. So that is how I started out.&quot; &quot;Either something truly catastrophic has happened, like civilization has melted, or I will be able to ask people to just give me money with the promise that I will have a high return.&quot; &quot;If you give me a dollar, you will get back much more than a dollar.&quot; Interested in AI? Follow @AiEvolutio58513 and never fall behind. I track ChatGPT, Claude, and every tool quietly changing how we work and create, then hand you the tested signals. Media
+
+🔗 [View original post](https://x.com/AiEvolutio58513/status/2133835435801772344)
+
+---
