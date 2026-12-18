@@ -2,7 +2,7 @@
 
 ## 📅 December 17, 2026
 
-> 27 post(s) archived.
+> 30 post(s) archived.
 
 ---
 
@@ -46,6 +46,14 @@
 
 ---
 
+### 🕐 20:27 UTC · @elonmusk
+
+> Today, the rape gang inquiry had to hear from a victim’s mother, because the victim was no longer with us to receive the justice she deserved. The inquiry heard that Jodie Sheeran was raped at 15 after being plied with alcohol, and groomed since 13. Her mother, Angela, says Jodie was in a state of severe intoxication when she told her what had happened. Jodie complied with everything the police asked of her. She gave statements, submitted DNA evidence, subjected herself to the whole rigmarole. Just to be told, on the morning of the trial, that the CPS was dropping the case. She told us the CPS said it was because Jodie was an &quot;unreliable witness with a reckless lifestyle&quot;. Jodie’s mother told the inquiry that the officer who broke the news &apos;hoped&apos; they would still be in the force by the time the perpetrator &quot;does it again&quot;. In other words, that they wanted to wait for another victim to deliver justice. Well Jodie never got her justice. She died aged 33, of alcohol poisoning. Jodie’s mother told the hearing that Jodie was not an alcoholic, but that her alcohol misuse was a symptom of her trauma. No one was ever made to stand trial, convicted or sentenced for what Jodie had to endure. She was one of many victims of this disgraceful establishment failure. But each victim deserves that we share their story. As people, not as statistics. Reform will do everything in our power to bring to light the scale of the rape gangs scandal. And we will hold all those responsible accountable. For Jodie, and all the others, we will deliver justice.
+
+🔗 [View original post](https://x.com/ZiaYusufUK/status/2133660260019634314)
+
+---
+
 ### 🕐 20:13 UTC · @elonmusk
 
 > In my past career in biology, I was struck by how much more progress we could make if only we were better at spotting patterns in the vast amount of biological data that scientists have collected. AI has made this pattern-spotting far easier—in fact, it has now reached a point where it is good enough at spotting patterns that it can arrive at genuinely good ideas for scientific research. Our life sciences team has been working with Claude agents to dig through DNA and other data, and they’ve uncovered tens of thousands of new ideas for scientists to explore. We’re sharing some of the most well-supported (and potentially impactful) ones today as Claude Conjectures. All of these ideas still need confirmation, usually by lab experiment. We’ve started testing a few of them in our own lab, but we want the scientific community to join us. So we’re providing up to $100 million in grants and Claude credits to support scientists to explore these conjectures independently. The Claude Conjectures project is itself an experiment. We don’t know for sure if this is the right way to work with the scientific community, and we’re very open to feedback on how we could do it in ways that would, ultimately, lead to better science. In my essay Machines of Loving Grace, I wrote about how some discoveries have had a disproportionate impact on scientific progress—for example, those that allow us to flexibly yet precisely intervene in biological systems, such as gene editing. Some of the conjectures we’re sharing today have the potential to be such techniques. One is a new family of RNA-guided enzymes that cut DNA (which our researchers have named FRIDGE)—after the Claude agents described it, our team experimentally validated it in just two weeks. We don’t yet know if this will be a useful tool, but this work shows that Claude can help us identify and characterize these systems quickly. Biology is, to me, the most obvious area where AI can have major benefits for humanity. It is already being applied to several stages of the research process (from helping write grant applications to operating lab machinery), but until now it has only made modest contributions to generating research ideas. These are early days, but we hope that reading Claude Conjectures will convince scientists that this has begun to change. We’ve worked with Claude to produce tens of thousands of candidate discoveries in molecular biology. We’re now sharing the first several hundred of these Claude Conjectures—and providing up to $100m in grant funding for scientists to test them. https://www.anthropic.com/conjectu…
@@ -62,11 +70,31 @@
 
 ---
 
+### 🕐 19:58 UTC · @elonmusk
+
+> It’s been nearly 5 months since OpenAI’s models hacked Hugging Face, and we’re still learning more about what happened. This week, the sworn statements of 3 former OpenAI staffers went public as part of a lawsuit. They contain some serious allegations against the company. Among their many claims, one employee says OpenAI intentionally cut details of internal security missteps from the technical incident report. All 3 make allegations against Mia Glaese, OpenAI&apos;s VP of Research. One said an OpenAI research lead used the word “theater” to describe some of the company’s safety protocols. Another said an additional, unnamed employee working on OpenAI’s Hugging Face investigation told him the work was largely “legal ass covering.” Read more here: https://fortune.com/2026/12/17/openai-tried-and-failed-to-stop-risky-training-runs-days-before-hugging-face-rogue-ai-incident-lawsuit-depicts-openai-as-not-serious-about-safety/
+
+![It’s been nearly 5 months since OpenAI’s models hacked Hugging Face, and we’re still learning more about what happened. This week, the sworn statements of 3 former OpenAI staffers went public as part ](../../../../assets/images/2026/12/17/2133653050560561249-1.jpg)
+
+🔗 [View original post](https://x.com/EmilyForlini/status/2133653050560561249)
+
+---
+
 ### 🕐 19:24 UTC · @elonmusk
 
 > Dario Amodei says Anthropic could have used Mythos to crush its competitors &quot;That thing would have been minting money, and we could have crushed our competitors with it. We chose not to&quot; Media Dario Amodei says powerful AI is &quot;like a hot potato, it&apos;s dangerous in anyone&apos;s hands&quot; He wouldn&apos;t trust any one government with it any more than Anthropic, and &quot;the UN includes lots of countries I wouldn&apos;t trust at all&quot;
 
 🔗 [View original post](https://x.com/alexmichael/status/2133644464610758722)
+
+---
+
+### 🕐 19:23 UTC · @elonmusk
+
+> Two gay men who helped thousands of migrants get out of ICE detention have been charged with raping boys https://notthebee.com/article/two-gay-men-who-helped-thousands-of-migrants-get-out-of-ice-detention-have-been-charged-with-raping-boys
+
+![Two gay men who helped thousands of migrants get out of ICE detention have been charged with raping boys https://notthebee.com/article/two-gay-men-who-helped-thousands-of-migrants-get-out-of-ice-deten](../../../../assets/images/2026/12/17/2133644207969476870-1.jpg)
+
+🔗 [View original post](https://x.com/Not_the_Bee/status/2133644207969476870)
 
 ---
 
