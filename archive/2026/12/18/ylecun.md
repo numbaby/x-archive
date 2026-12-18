@@ -2,7 +2,17 @@
 
 ## 📅 December 18, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 18:52 UTC · @ylecun
+
+> Too many people are RTing and discussing this paper, apparently without opening it, so I have to respond. You can make ANY lossy representation look useless by constructing a downstream task around the information it discards. 28 pages, Lean 4 verification, ZERO training experiments. https://arxiv.org/abs/2612.26987 The construction is simple. Take two independent variables, make one slightly more predictable than the other, constrain the embedding to one dimension, and evaluate exclusively on the less predictable variable. The paper proves that every global optimum discards that variable. The mathematical result is correct, but the gap between what is formally established and what is being inferred about JEPAs is substantial. The evaluation also misses a fundamental motivation behind general-purpose representations and world models: generalization across a space of downstream tasks. Evaluating a representation on a single, deliberately misaligned task tells us very little about its overall utility. See e.g. https://openreview.net/pdf?id=NhYAjAAdQT https://arxiv.org/abs/2507.09871 This is a beautiful example of what I think will become increasingly common in research. With AI assisting mathematical derivations and Lean 4 verifying proofs, producing mathematically correct theorems is becoming increasingly easy. The real challenge is formulating conjectures whose resolution actually teaches us something nontrivial about the problem we care about. Mathematical correctness and scientific relevance are two very different things.
+
+![Too many people are RTing and discussing this paper, apparently without opening it, so I have to respond. You can make ANY lossy representation look useless by constructing a downstream task around th](../../../../assets/images/2026/09/16/2100234069543940320-1.jpg)
+
+🔗 [View original post](https://x.com/randall_balestr/status/2133998738184011891)
 
 ---
 

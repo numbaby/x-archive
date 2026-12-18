@@ -2,7 +2,15 @@
 
 ## 📅 December 18, 2026
 
-> 4 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 18:23 UTC · @AiEvolutio58513
+
+> You send a new subscriber a 10% off code. They don’t buy. What do you send them next? I’d use @gethookdai to pull ads from your top 5 competitors. Then I’d ask Claude to compare them with your last 100 product reviews. “What do our customers rave about that these ads barely mention?” Say you sell sheets. All 5 brands talk about how soft their sheets are. Your customers keep mentioning that the corners actually stay put all night. The subject line I’d test for email #2? “Still fixing that one corner every morning?” In 2026, the world figured out how to use AI to create ads at scale. And it’s never been harder to stand out. In 2027, we’re betting on the brands that build the systems to understand their market and know what’s worth scaling. Thanks for a great year &lt;3
+
+🔗 [View original post](https://x.com/ecomchasedimond/status/2133991469853839569)
 
 ---
 
