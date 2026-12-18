@@ -2,7 +2,23 @@
 
 ## 📅 December 18, 2026
 
-> 12 post(s) archived.
+> 14 post(s) archived.
+
+---
+
+### 🕐 18:03 UTC · @tunguz
+
+> General-purpose fully verifiable coding is here. It&apos;s happening/it&apos;s over. Wow, Anthropic just released its own programming language Rattle, which allows you to write fully verifiable programs proven correct down to x86 bytes with extremely low latency from code change to build (100ms from edit to binary, 10x faster than Rust). I am unreasonably excite…
+
+🔗 [View original post](https://x.com/tunguz/status/2133986563327729695)
+
+---
+
+### 🕐 18:01 UTC · @tunguz
+
+> It&apos;s happening/it&apos;s so over. &quot;This week, we blocked all access for external experts/freelancers and terminated all related contracts. The laptops are currently being sent back. Whether SAP, Navision or Oracle. We simply no longer need these experts. The AI resolved all outstanding questions this week. 1/2
+
+🔗 [View original post](https://x.com/tunguz/status/2133986064733737401)
 
 ---
 

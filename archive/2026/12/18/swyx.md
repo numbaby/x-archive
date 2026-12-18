@@ -2,7 +2,15 @@
 
 ## 📅 December 18, 2026
 
-> 5 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 17:23 UTC · @swyx
+
+> you think clandestine intelligence services are all like james bond when really it is more like johnny english multiple US intel sources speaking on condition of anonymity say you are chopped, you are clapped, you are unc, you are not batting in the smokeshow league https://nypost.com/2026/12/17/us-news/hot-israeli-spy-sparks-white-house-espionage-scare-after-10-10-honeypot-flirted-with-…
+
+🔗 [View original post](https://x.com/swyx/status/2133976448570634696)
 
 ---
 

@@ -2,7 +2,15 @@
 
 ## 📅 December 18, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 17:12 UTC · @emollick
+
+> In my early tests Gemini Helium was very impressive, amazing how far smaller models have come. I pointed it at a video I made months ago of a fake &quot;Piranesi City Builder&quot; and it one-shotted it into reality. You can see both video &amp; results below Play: https://capriccio-vestigia.netlify.app Media
+
+🔗 [View original post](https://x.com/emollick/status/2133973655617150994)
 
 ---
 
