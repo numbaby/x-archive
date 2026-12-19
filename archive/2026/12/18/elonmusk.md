@@ -2,7 +2,115 @@
 
 ## 📅 December 18, 2026
 
-> 40 post(s) archived.
+> 61 post(s) archived.
+
+---
+
+### 🕐 22:56 UTC · @elonmusk
+
+> Neuralink is helping people who have lost the connection from their mind to their body Alex, a Neuralink clinical trial participant, shares how he uses his implant to design and build things with his mind.
+
+🔗 [View original post](https://x.com/elonmusk/status/2134060384978186638)
+
+---
+
+### 🕐 22:35 UTC · @elonmusk
+
+> Starlink Mini V2 with integrated battery is awesome for any travel or hiking around the world We wish you a Mini Christmas The first Mini 2s are being delivered, and we can’t wait to see where you take yours → https://starlink.com/mini-2
+
+🔗 [View original post](https://x.com/elonmusk/status/2134054864523051380)
+
+---
+
+### 🕐 22:09 UTC · @elonmusk
+
+> NEIL DEGRASSE TYSON SAYS BEFORE ELON MUSK&apos;S SPACEX, GOING TO SPACE WAS LIKE PUSHING A 747 OFF A CLIFF AFTER EVERY FLIGHT &quot;If every time you flew to Europe in a 747, they pushed it off the cliff and rolled out a brand new one to fly back to the United States, it would be really expensive to fly to Europe&quot; &quot;So, that&apos;s what we were doing up through SpaceX.&quot; Tyson credited Elon&apos;s reusable boosters, saying &quot;it works every time&quot; and &quot;Some of them have flown 30, 40 times.&quot; &quot;so he&apos;s brought down the launch cost&quot; Media
+
+🔗 [View original post](https://x.com/WOLF_Financial/status/2134048527613415803)
+
+---
+
+### 🕐 21:45 UTC · @elonmusk
+
+> Prices for used Teslas are rising fast. My guess is that a Model S or X with AI4, since they are no longer in production, will ultimately exceed their original price when they were new. An original Tesla Roadster in good condition costs more than it did new. Something Is Happening To Used Tesla Prices. Is This Why? https://www.zerohedge.com/technology/something-happening-used-tesla-prices-and-we-think-we-know-why
+
+🔗 [View original post](https://x.com/elonmusk/status/2134042361693143042)
+
+---
+
+### 🕐 21:37 UTC · @elonmusk
+
+> Driving next to a lake at sunset with Tesla’s new snowy Santa Mode in FSD V15.1.3 Media
+
+🔗 [View original post](https://x.com/SawyerMerritt/status/2134040401988227159)
+
+---
+
+### 🕐 20:31 UTC · @elonmusk
+
+> Dario Amodei says Anthropic already waits 14 days before using a new AI model to build the next one. &quot;I have V5 of my model and I use it to make V6, and then V6 makes V7, and out pops V15 at 10 iterations of that process. And I don&apos;t have a clue how V15 works or how it was made &apos;cause it was made by 10 iterations of machines.&quot; Source: Cleo Abram https://www.youtube.com/watch?v=GZ5yON9Bhpk&amp;t=3015s Media Anthropic and OpenAI should commit to publicly deploy any new model before using it for RSI. This is the single most valuable thing they could do to help us have a sane public conversation, iterate on alignment, prevent some crazy concentration of power, and dismantle the Fausti…
+
+🔗 [View original post](https://x.com/vitrupo/status/2134023688869888477)
+
+---
+
+### 🕐 20:26 UTC · @elonmusk
+
+> Cool In 48 hrs, thousands of parents made their first $50 deposit into over 10k kids 530A | Trump Accts &amp; I matched their $50 with an AI assist from @bot! And all this $$ is already compounding in the S&amp;P 500. Start now! 💰🇺🇸
+
+🔗 [View original post](https://x.com/elonmusk/status/2134022440145560008)
+
+---
+
+### 🕐 19:49 UTC · @elonmusk
+
+> And don’t forget: employers can also contribute to their employees’ children’s Trump Accounts - up to $2,500 per year, per employee. Visit: https://employer.trumpaccount.com/ Parents can claim their kid&apos;s account now, to receive one of @elonmusk&apos;s shares in SpaceX as soon as next week. Download the app, or visit the website. Reply to this thread with any issues. iOS: https://apps.apple.com/us/app/trump-accounts-official-app/id6767364919 Android: http…
+
+🔗 [View original post](https://x.com/SBA_Kelly/status/2134013203524759921)
+
+---
+
+### 🕐 19:34 UTC · @elonmusk
+
+> Ford was the most recalled automaker in the US in 2026 so far, while @Tesla was one of the least. Tesla’s recall count in 2026 is down 45% from 2025, and its lowest annual total in 6 years. Total recalls (including physical &amp; software update recalls): • Ford: 99 • FCA: 53 • Toyota: 30 • GM: 28 • Hyundai: 24 • BMW: 20 • Honda: 18 • JLR: 15 • Nissan: 14 • Mercedes: 13 • Kia: 9 • Lucid: 7 • Rivian: 7 • Tesla: 6 • Volvo: 5 • Subaru: 4 • Porsche: 2 • Mazda: 1 (according to NHTSA data)
+
+![Ford was the most recalled automaker in the US in 2026 so far, while @Tesla was one of the least. Tesla’s recall count in 2026 is down 45% from 2025, and its lowest annual total in 6 years. Total reca](../../../../assets/images/2026/12/18/2134009407730295123-1.jpg)
+
+🔗 [View original post](https://x.com/SawyerMerritt/status/2134009407730295123)
+
+---
+
+### 🕐 19:16 UTC · @elonmusk
+
+> Alex, a Neuralink clinical trial participant, shares how he uses his implant to design and build things with his mind. Media
+
+🔗 [View original post](https://x.com/neuralink/status/2134004912187171196)
+
+---
+
+### 🕐 19:10 UTC · @elonmusk
+
+> Konstantin Kisin defends Elon Musk’s takeover of Twitter, condemning the suppression of the Hunter Biden laptop story as damaging to American democracy. 🇺🇸 “I’m a big fan of Elon Musk. I know that he’s not perfect. Nobody is. But who else is articulating any vision for what human beings should be reaching for, aspiring to, moving towards?” “With Twitter specifically, I think that the previous regime had the Overton window shut very tight.” “I woke up in the morning, I opened my phone and I saw that Twitter had suspended the account of the New York Post and prevented the sharing of the Hunter Biden laptop story. People talk about election interference. What could be more dishonest and damaging to American democracy than that? A group of hoodie-wearing billionaires getting together and going, ‘You know what, we actually can put our thumb on the scales now, and because we feel this is the right thing to do, let’s suppress this.’ I don’t think you had to be a right-winger or a fan of Donald Trump to see that as a huge problem.” “I think you’d have to be lying to pretend that the result of opening up the Overton window has not been that there’s been more offensive speech on Twitter, including things like antisemitism and other forms of racism.” “People are unwilling to recognize the trade-off between safety and freedom. I am happy to accept more unpleasant speech on Twitter as a price for opening up the conversations that need to be had. And if that’s the way that trade-off works, I don’t mind. I’m comfortable with that.” Media
+
+🔗 [View original post](https://x.com/garrxttt/status/2134003440183660888)
+
+---
+
+### 🕐 18:49 UTC · @elonmusk
+
+> Joe Rogan reveals he&apos;s become a HUGE fan of Elon Musk&apos;s Tesla self-driving technology after initially resisting it, explaining how he now uses it all the time when travelling home from his comedy club. Biggers: &quot;Well, so the electric car, I&apos;ve been seeing the Cybercabs everywhere. I feel like I&apos;m living in the future here.&quot; Rogan: &quot;I know, they&apos;re crazy.&quot; Biggers: &quot;They&apos;re crazy. But I think that the way Tesla and the electric car has been rolled out is, to me, the perfect climate solution, where it&apos;s a free market. People choose it because it&apos;s a sick car. Like, he reinvented the car.&quot; Rogan: &quot;Yeah.&quot; Biggers: &quot;And I think that&apos;s where I see all of this stuff moving. Create the best product and people will adopt it.&quot; Rogan: &quot;People buy it that hate Elon.&quot; Biggers: &quot;I know. Well, they&apos;re like, &apos;Listen, I just have to say I hate him, but also I&apos;m not using my hands right now and it&apos;s amazing.&apos;&quot; Rogan: &quot;Oh, I use it all the time now. I resisted it for so long, but now when I&apos;m coming home from the club, it&apos;s so nice. I go, &apos;Boop, boop.&apos; And then I call my friends and I have conversations while I&apos;m just sitting there chilling. I&apos;m just sitting there chilling and my car just does everything. I love it. It&apos;s great.&quot; Media
+
+🔗 [View original post](https://x.com/HKFinalThird/status/2133998126377709804)
+
+---
+
+### 🕐 18:39 UTC · @elonmusk
+
+> Super Heavy moved to the pad at Starbase ahead of Starship Flight 16
+
+![Super Heavy moved to the pad at Starbase ahead of Starship Flight 16](../../../../assets/images/2026/12/18/2133995501670592889-1.jpg)
+
+🔗 [View original post](https://x.com/SpaceX/status/2133995501670592889)
 
 ---
 
@@ -14,11 +122,45 @@
 
 ---
 
+### 🕐 18:21 UTC · @elonmusk
+
+> Joe Rogan responds to Lewis Hamilton&apos;s criticism of Elon Musk&apos;s enormous wealth, explaining why he&apos;d rather see Musk invest his money in innovative companies than simply give it away. &quot;Shut the f*** up and drive fast.&quot; Rogan: &quot;Wasn&apos;t Lewis Hamilton, the uber-rich race car driver, talking about how Elon has too much money? Wasn&apos;t that something that came up recently?&quot; &quot;Somebody showed it to me on Instagram and I couldn&apos;t look at it. I&apos;m like, I don&apos;t want to look at that. Lucy: I&apos;d rather have Elon have his money and make cool stuff and cool industries than to have, what, you give it to a charity? Who&apos;s on the charity? Who&apos;s on the board? It&apos;s like these government officials who don&apos;t know what they&apos;re doing. I guarantee you Elon knows how to spend money better than anyone in the government.&quot; Rogan: &quot;Well, it&apos;s just when you give the incentive to the private sector to have them accomplish results, you get stuff like SpaceX, especially with the right people behind it. When you don&apos;t, you get bureaucracy and bloat and nothing gets done. And the difference between what he&apos;s been able to do with SpaceX ...it&apos;s not even close. Like, he&apos;s doing things that are just completely revolutionary.&quot; Lucy: &quot;Remember when he went up and saved people from the space station?&quot; They&apos;re like, &apos;No, we don&apos;t need you.&apos; And then they&apos;re like, &apos;Actually, you can come save us.&apos;&quot; Rogan: &quot;They needed him and he got no credit for it. He literally rescued those people. They were stuck up there for six months.&quot; Lucy: &quot;And he just gave all of the kids in America, like, a SpaceX share, and everyone&apos;s like, &apos;Eat the rich.&apos;&quot; Joe Rogan: &quot;Hamilton questioned why children are starving while enormous fortunes exist. Musk called him a hypocrite because Hamilton is wealthy himself. Hamilton&apos;s response is essentially, &apos;Scrutinise my wealth too, but that doesn&apos;t invalidate the issue.&apos; Which is true. So what did he say? He said, &apos;There are kids that are starving today where there&apos;s a trillionaire out there today. There&apos;s clearly plenty of money, but in all the wrong places.&apos; Like, okay, just drive fast, dude. Shut the f* up. Drive fast. Shut the f*** up.**&quot; Lucy: &quot;This doesn&apos;t make sense. I&apos;m like, it&apos;s just showing me, like, oh, you have a low IQ. That&apos;s not how this works.&quot; Rogan: &quot;I think he just got ahead of his skis and he&apos;s just talking. And the problem is you&apos;re worth an insane amount of money and you have Ferraris and you drive 200 miles an hour. Shut the f*** up, dude. Right. And also, you&apos;ve got a watch that&apos;s worth a house.&quot; Media
+
+🔗 [View original post](https://x.com/HKFinalThird/status/2133991100767412493)
+
+---
+
+### 🕐 17:57 UTC · @elonmusk
+
+> SpaceXSI has added 6 new Grok Bot guides, bringing the total to 47 guides across 9 categories The latest 6 guides show you how to use Grok Bot to: • Prepare for sales meetings with detailed research • Monitor advertising spending across Google, Meta and LinkedIn • Find potential customers and draft personalized outreach • Prepare competitive comparisons and technical answers • Identify buying signals and prioritize potential customers • Analyze sales calls and improve your performance The full library covers: • Engineering • Design • Product • Marketing • Sales • Recruiting • Customer support • Legal • Getting started Each guide walks you through practical workflows, with prompts and templates to help you get started SpaceXSI is making it easier for anyone to build their own team of SI agents Explore all 47 guides here: https://grok.com/guides/bot
+
+![SpaceXSI has added 6 new Grok Bot guides, bringing the total to 47 guides across 9 categories The latest 6 guides show you how to use Grok Bot to: • Prepare for sales meetings with detailed research •](../../../../assets/images/2026/12/18/2133984923099046205-1.png)
+
+🔗 [View original post](https://x.com/XFreeze/status/2133984923099046205)
+
+---
+
 ### 🕐 17:53 UTC · @elonmusk
 
 > Another day and another two invaders jailed for sex attacks on our people. Another day and another two invaders convicted of sex attacks on our people. Baryalai Rahimi, 25, and Mirebadurahman Sadat, 29, abused the 14-year-old on the Southeastern service from Kent to London Bridge. Rahimi attacked the girl first, before he took her into a toilet where he raped her. Later, Rahimi walked down the carriage and left the girl alone with Sadat, who carried out a sustained sex attack. The attack took place as passengers stared at their phones! Media
 
 🔗 [View original post](https://x.com/TRobinsonNewEra/status/2133984103548723359)
+
+---
+
+### 🕐 17:41 UTC · @elonmusk
+
+> I love my new Tesla YL Media
+
+🔗 [View original post](https://x.com/jasoncrandall96/status/2133980865218621661)
+
+---
+
+### 🕐 17:25 UTC · @elonmusk
+
+> &quot;As long as you&apos;re white, you&apos;re not human (to us)!&quot; There is only one race in the West that it is acceptable to attack, dehumanize, and openly call for the genocide of, without being harassed by the government, fired from your job, ostracized, or facing any social or legal consequences whatsoever. In any other context, it is hate speech, some variation of a phobia, and “shit must burn.” But because this has been normalized and continues to be, should it escalate into more aggressive action in the future, it will not be met with resistance from a demoralized population. Many will accept that they deserve it, and many will join the aggressors, as they often have. 🔴 Louisa Yousfi : &quot;Tant que vous êtes blanc, vous n&apos;êtes pas un humain (pour nous) !&quot; ✅ Face à une assemblée de blancs ethnomasochistes, @LouYou62 prend plaisir à dérouler son discours de déshumanisation des caucasiens : &quot;Moi si j&apos;étais blanche, je trouverais ça dramatique en v…
+
+🔗 [View original post](https://x.com/Rothmus/status/2133977041099759980)
 
 ---
 
@@ -75,6 +217,16 @@
 > New York City judges release two teens who carved a sleeping 62-year-old&apos;s face with a scalpel just 6 days after Jacky Liang was murdered. The teens, Jayden Burgess, 18, and Tyren Brooks, 16, allegedly tried to rob the man. When he woke up, Brooks allegedly slashed his face, which needed 18 stitches. The teens were seen giggling on camera as they ran away. Despite the horrific crime, the teens were released by judges William Kendall and Craig Walker, according to the Daily Mail. They were let out on &quot;non-monetary conditions.&quot; Judges like this need to be publicly shamed and thrown in prison. Media
 
 🔗 [View original post](https://x.com/CollinRugg/status/2133966426822385873)
+
+---
+
+### 🕐 16:19 UTC · @elonmusk
+
+> Grok Bot can now see your screen, no more screenshots. Just press Option + Space, hover over what you want it to see (or drag to select part of your screen), and start chatting with your bot.
+
+![Grok Bot can now see your screen, no more screenshots. Just press Option + Space, hover over what you want it to see (or drag to select part of your screen), and start chatting with your bot.](../../../../assets/images/2026/12/18/2133960240316215521-1.jpg)
+
+🔗 [View original post](https://x.com/Texas_Twins_Dad/status/2133960240316215521)
 
 ---
 
@@ -157,6 +309,14 @@
 > BREAKING: United’s Starlink rollout just reached 788 aircraft, covering 52% of its fleet. • 355 regional jets • 419 narrowbody aircraft • 14 widebodies • 56% of daily flights now offer Starlink Full fleet rollout remains on track for the end of 2027. Media
 
 🔗 [View original post](https://x.com/cb_doge/status/2133916736936460599)
+
+---
+
+### 🕐 13:22 UTC · @elonmusk
+
+> Grok @bot in the car doing work. So let me get this straight… You have a full-time chauffeur along with a group of digital workers completing tasks at light speed. You don’t have to be the CEO of a multinational company to need a little bit of help once in a while. Sometimes you just need to get that order in at @dunkindonuts Media
+
+🔗 [View original post](https://x.com/Cyber_Trailer/status/2133915933064520111)
 
 ---
 
@@ -257,6 +417,14 @@
 
 ---
 
+### 🕐 02:38 UTC · @elonmusk
+
+> Elad Gil (@eladgil) says every year in AI is now 3 to 5 years in a normal cycle &amp; most of the impact hasn’t even hit yet: “We’ve just gone through 1 of the most accelerated runs from a technology adoption perspective in human history.” “We’re seeing acceleration into agentic swarms &amp; cyber. All these things that we’re talking about day to day now didn’t exist in reality a year ago, &amp; 5 years ago, there was nothing, because literally 1 of the main companies didn’t exist.” “Multiple companies that didn’t exist are suddenly massive. We still haven’t seen most of that impact &amp; most of the adoption &amp; most of the change. That’s all coming in the future.” “Even in the last year, we’ve probably seen a decade of what normally would be normal technology progress. Every year in AI is 3 to 5 years in a normal cycle. It’s just so accelerated.” Media So much is happening in AI. Some random musings, many probably wrong https://x.com/i/article/2133660391771426816
+
+🔗 [View original post](https://x.com/MollySOShea/status/2133753617429807239)
+
+---
+
 ### 🕐 02:35 UTC · @elonmusk
 
 > SO AWESOME. Parents were worried that if they didn&apos;t activate their kid&apos;s Trump Account before next week, their child would miss out on the free SpaceX share. Elon Musk just answered that. SpaceX and Elon will donate more shares EVERY MONTH as more parents activate their kids&apos; accounts. Miss the first drop? Your kid can still get in. So parents, claim that account. America&apos;s kids deserve a real stake in the company building the future. SpaceX and I will donate incremental shares every month as more parents activate their kids’ accounts
@@ -304,6 +472,14 @@
 > Any subsidies for connectivity should go directly to the households that need them! In 2023, Democrats revoked an $885 million award to Starlink, arguing that it would be wrong for the company to take those subsidies to provide Internet service. Now, in 2026, Democrats argue that Starlink is wrong for *not* taking $738 million in taxpayer subsidies to provide I…
 
 🔗 [View original post](https://x.com/michaelnicollsx/status/2133742489047884059)
+
+---
+
+### 🕐 01:47 UTC · @elonmusk
+
+> 大骗子Sam Altman被自己的AI检测到98.7%的概率在说谎！😂 Scam Altman之前国会证词：“我的薪水只够支付医疗保险，我在OpenAI没有股权，我搞OpenAI是因为我热爱它”。 这和马斯克采访的测试是鲜明对比啊！ Media 不愧是老马！ 现在好多人拿GPT-6.3 Astra测谎去看富豪采访，马斯克这次DealBook采访结果：欺骗率0.0%，心率58BPM。 他确实经常画大饼，但那些是他发自内心相信的目标，是他当下真的认定能做成的事，和纯粹为了圈钱的完全不是一回事。不是像贾跃亭那样很明显的只是为了框钱
+
+🔗 [View original post](https://x.com/XieJackie/status/2133741028733837392)
 
 ---
 

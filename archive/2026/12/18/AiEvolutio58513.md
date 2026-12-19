@@ -2,7 +2,15 @@
 
 ## 📅 December 18, 2026
 
-> 5 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 19:18 UTC · @AiEvolutio58513
+
+> Most of us would rather clean out our garage than migrate our email flows. At least the garage might have a bike in it, lol. If you&apos;ve done it, you know. You copy an email, paste it, fix whatever broke, rebuild the delay, feel good about yourself for four seconds, and then remember you&apos;ve got 20 more to go. So when we moved all of our flows to @omnisend, I was ready for a miserable few weeks. I&apos;d mentally cancelled plans. The build took about a day or so. We connected Claude to our account through Omnisend&apos;s MCP and told it what we needed, pretty much the way you&apos;d explain it to a coworker. Here&apos;s what it did: → Built six flows and 21 emails, with the triggers, delays, and splits already in place → Set up the tags and segments, so buyers didn&apos;t get pitched something they&apos;d already bought → Rewrote all 21 emails when we decided they didn&apos;t sound enough like us → Checked every link and found a dead one we&apos;d been sending people to for who knows how long → Gave every email a new look in one afternoon, while the flows were still running I put that move off for way too long, and the part I was dreading was done in a day or so. Your flows aren&apos;t going to migrate themselves. But you can get pretty close. Connect Claude or ChatGPT to Omnisend and hand over the first flow today → https://omnisend.com/ Media
+
+🔗 [View original post](https://x.com/ecomchasedimond/status/2134005318921371821)
 
 ---
 

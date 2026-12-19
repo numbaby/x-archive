@@ -2,7 +2,23 @@
 
 ## 📅 December 18, 2026
 
-> 3 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 23:59 UTC · @_akhaliq
+
+> WorldAtlas A Unified Large-Scale Benchmark for World Generation toward World Intelligence paper: https://huggingface.co/papers/2612.29238 Media
+
+🔗 [View original post](https://x.com/_akhaliq/status/2134076031200039158)
+
+---
+
+### 🕐 23:54 UTC · @_akhaliq
+
+> Cardea Learning How Much Robot Policies Should Rely on Imagination paper: https://huggingface.co/papers/2612.27229 Media
+
+🔗 [View original post](https://x.com/_akhaliq/status/2134074884494106852)
 
 ---
 
