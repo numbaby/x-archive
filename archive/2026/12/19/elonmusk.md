@@ -2,7 +2,39 @@
 
 ## 📅 December 19, 2026
 
-> 9 post(s) archived.
+> 15 post(s) archived.
+
+---
+
+### 🕐 07:14 UTC · @elonmusk
+
+> Yeah David Sacks on why Warren Buffett leaked his will: “he was obituary maxing. He cared way too much about what the New York Times thought.” &quot;Buffett made all these left-wing contributions and he cared enormously about his portrayal in the mainstream media. It seems like he was giv…
+
+🔗 [View original post](https://x.com/elonmusk/status/2134185595442270462)
+
+---
+
+### 🕐 07:11 UTC · @elonmusk
+
+> Yes, this is the way Started treating Grok Bot like an actual person instead of a search bar and the answers got ten times better
+
+🔗 [View original post](https://x.com/elonmusk/status/2134184809169829960)
+
+---
+
+### 🕐 06:46 UTC · @elonmusk
+
+> @Dogetothemoon @Sam_McCandlish @TimSweeneyEpic Seriously. Just “training”, it’s cleaner. How can you have pre-training and post-training, but never actually train 🤡
+
+🔗 [View original post](https://x.com/elonmusk/status/2134178619870396676)
+
+---
+
+### 🕐 03:40 UTC · @elonmusk
+
+> 🚨 The Grok team led by the awesome @aidan_bau resolved the complaint with Grok’s responses being too long while texting in your Tesla Here’s a Before and After. Grok’s responses are much quicker; the entire texting process is streamlined! Thanks Aidan and the Grok team! Media Media @Teslarati On it! Will improve by tonight and DM you when fixed.
+
+🔗 [View original post](https://x.com/Teslarati/status/2134131830034940349)
 
 ---
 
@@ -51,6 +83,24 @@
 > Tesla self-driving is incredible Tesla FSD has officially gone mainstream. Joe Rogan in a new podcast episode with guest Lucy Biggers on @Tesla’s Cybercab and FSD: Lucy: “I’ve been seeing Cybercabs everywhere, I feel like I’m living in the future here. They&apos;re crazy, but I think that the way Tesla and the elect…
 
 🔗 [View original post](https://x.com/elonmusk/status/2134094124638928985)
+
+---
+
+### 🕐 01:07 UTC · @elonmusk
+
+> Used Tesla Cybertrucks are already selling for more than their original price. It has begun. Used prices are up 21% in the last 90 days. Prices for used Teslas are rising fast. My guess is that a Model S or X with AI4, since they are no longer in production, will ultimately exceed their original price when they were new. An original Tesla Roadster in good condition costs more than it did new.
+
+![Used Tesla Cybertrucks are already selling for more than their original price. It has begun. Used prices are up 21% in the last 90 days. Prices for used Teslas are rising fast. My guess is that a Mode](../../../../assets/images/2026/12/19/2134093338487775444-1.jpg)
+
+🔗 [View original post](https://x.com/niccruzpatane/status/2134093338487775444)
+
+---
+
+### 🕐 00:24 UTC · @elonmusk
+
+> Thrilled to be partnering with @elonmusk and @neuralink here at @BarrowNeuro …. Neuralink is helping people who have lost the connection from their mind to their body
+
+🔗 [View original post](https://x.com/mtlawton/status/2134082371028992045)
 
 ---
 
