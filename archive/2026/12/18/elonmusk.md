@@ -2,7 +2,7 @@
 
 ## 📅 December 18, 2026
 
-> 61 post(s) archived.
+> 63 post(s) archived.
 
 ---
 
@@ -19,6 +19,14 @@
 > Starlink Mini V2 with integrated battery is awesome for any travel or hiking around the world We wish you a Mini Christmas The first Mini 2s are being delivered, and we can’t wait to see where you take yours → https://starlink.com/mini-2
 
 🔗 [View original post](https://x.com/elonmusk/status/2134054864523051380)
+
+---
+
+### 🕐 22:21 UTC · @elonmusk
+
+> Big Balls said one of the biggest lessons he learned from Elon Musk was to do what he believed was right. He described Musk&apos;s mindset as seeking the truth rather than simply following what everyone else thinks. Media
+
+🔗 [View original post](https://x.com/ResisttheMS/status/2134051329052233887)
 
 ---
 
@@ -119,6 +127,16 @@
 > In case you’re wondering why Starship is made of stainless steel, which most people normally think of as too heavy for flying objects If you want a detailed explanation of why Elon Musk switched Starship from carbon fiber to stainless steel.
 
 🔗 [View original post](https://x.com/elonmusk/status/2133993902692548961)
+
+---
+
+### 🕐 18:30 UTC · @elonmusk
+
+> Only 6% of US households are paying for AI Spend per 100 households is $178 per month, up from $67 in January Charts of the Week: https://www.a16z.news/p/charts-of-the-break-peering-into
+
+![Only 6% of US households are paying for AI Spend per 100 households is $178 per month, up from $67 in January Charts of the Week: https://www.a16z.news/p/charts-of-the-break-peering-into](../../../../assets/images/2026/12/18/2133993223169380440-1.jpg)
+
+🔗 [View original post](https://x.com/a16z/status/2133993223169380440)
 
 ---
 
