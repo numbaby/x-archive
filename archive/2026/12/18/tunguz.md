@@ -2,7 +2,39 @@
 
 ## 📅 December 18, 2026
 
-> 16 post(s) archived.
+> 20 post(s) archived.
+
+---
+
+### 🕐 23:45 UTC · @tunguz
+
+> ow, too bad ... 😢 The end of the Nevera: The record-breaking Croatian electric hypercar bows out... https://www.croatiaweek.com/rimac-nevera-production-ends/
+
+🔗 [View original post](https://x.com/tunguz/status/2134072616994705846)
+
+---
+
+### 🕐 23:43 UTC · @tunguz
+
+> Remember when we used to treat AI overtaking the world as a sci-fi trope. LOL
+
+🔗 [View original post](https://x.com/tunguz/status/2134072128433455241)
+
+---
+
+### 🕐 20:57 UTC · @tunguz
+
+> “chose” 🙄🙄🙄🙄 🇺🇸 Dario Amodei says Anthropic could have been &apos;minting money&apos; and &apos;crushed&apos; its competitors with its Mythos AI model, but chose to hold back its commercial release over cybersecurity concerns.
+
+🔗 [View original post](https://x.com/tunguz/status/2134030427153387782)
+
+---
+
+### 🕐 20:56 UTC · @tunguz
+
+> When I lived in California, no one wanted to come visit me. Once I moved to Gary, Indiana, there were all these people clamoring to come and stay with me. Really makes you think.
+
+🔗 [View original post](https://x.com/tunguz/status/2134029946872053907)
 
 ---
 

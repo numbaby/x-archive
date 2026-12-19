@@ -2,7 +2,25 @@
 
 ## 📅 December 18, 2026
 
-> 6 post(s) archived.
+> 8 post(s) archived.
+
+---
+
+### 🕐 21:12 UTC · @swyx
+
+> another departure https://x.com/NeelNanda5/status/2134011578966216936?a=EzQUpnQ3BPXiDOImgkg&amp;s=20 I resigned from Google today. I ran the interpretability team for 3 years. I don’t think the field is on track to solve AI safety or interpretability in time. AI is going too fast. We urgently need to slow AI development and speed up safety. I’m shifting focus to buying us time
+
+🔗 [View original post](https://x.com/swyx/status/2134034142061011122)
+
+---
+
+### 🕐 18:07 UTC · @swyx
+
+> Ontologies have never been sexier. This week @databricks open-sourced Unity Ontology, with CEO @alighodsi saying their customers wanted &quot;an open ontology for ALL of their enterprise, feeding all their agents and AI,&quot; and CTO @matei_zaharia adding that &quot;context layers are increasingly the bottleneck for enterprise AI&quot;. We talk to Databricks&apos; Genie lead Ken Wong about how Unity Ontology and Genie work together, and also look at the wider context layer market — including Snowflake, Palantir, Microsoft and NVIDIA. https://latent.space/p/databricks-unity-ontology/
+
+![Ontologies have never been sexier. This week @databricks open-sourced Unity Ontology, with CEO @alighodsi saying their customers wanted &quot;an open ontology for ALL of their enterprise, feeding all ](../../../../assets/images/2026/12/18/2133987586263924748-1.jpg)
+
+🔗 [View original post](https://x.com/latentspacepod/status/2133987586263924748)
 
 ---
 

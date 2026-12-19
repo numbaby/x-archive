@@ -2,7 +2,15 @@
 
 ## 📅 December 18, 2026
 
-> 3 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 21:06 UTC · @omarsar0
+
+> Arena Zero 2 is our first short film made on Seedance 2.6. We spent 7,314,632 credits across 39,934 generations. Claude broke down the script, checked references and generated shots through Higgsfield MCP. We’re open-sourcing the full pipeline, prompt by prompt. How we made the opening 5 minutes ↓ Media
+
+🔗 [View original post](https://x.com/higgsfield_ai/status/2134032667264131125)
 
 ---
 
