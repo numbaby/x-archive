@@ -2,7 +2,23 @@
 
 ## 📅 December 22, 2026
 
-> 1 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 11:16 UTC · @tunguz
+
+> In 2027 you will be able to build ANYTHING. As long as it has absolutely no value.
+
+🔗 [View original post](https://x.com/tunguz/status/2135333775072723010)
+
+---
+
+### 🕐 11:09 UTC · @tunguz
+
+> Wrong, that is Hoosier National Forest just outside of Gary. Minnesota is beautiful this time of year
+
+🔗 [View original post](https://x.com/tunguz/status/2135331970075001191)
 
 ---
 

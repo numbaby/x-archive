@@ -2,7 +2,17 @@
 
 ## 📅 December 22, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 11:03 UTC · @AiEvolutio58513
+
+> Jeff Bezos on how to make decisions:
+
+![Jeff Bezos on how to make decisions:](../../../../assets/images/2026/12/22/2135330265195225598-1.jpg)
+
+🔗 [View original post](https://x.com/AiEvolutio58513/status/2135330265195225598)
 
 ---
 
