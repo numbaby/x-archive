@@ -2,7 +2,25 @@
 
 ## 📅 December 23, 2026
 
-> 1 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 11:01 UTC · @AiEvolutio58513
+
+> Placement is our judgment, based on typical deal terms. Which one did we get wrong?
+
+🔗 [View original post](https://x.com/AiEvolutio58513/status/2135692161702392302)
+
+---
+
+### 🕐 11:01 UTC · @AiEvolutio58513
+
+> how expensive is your startup&apos;s money (yes, daddy&apos;s money counts):
+
+![how expensive is your startup&apos;s money (yes, daddy&apos;s money counts):](../../../../assets/images/2026/12/23/2135692148712567208-1.jpg)
+
+🔗 [View original post](https://x.com/AiEvolutio58513/status/2135692148712567208)
 
 ---
 
