@@ -2,7 +2,15 @@
 
 ## 📅 December 23, 2026
 
-> 7 post(s) archived.
+> 8 post(s) archived.
+
+---
+
+### 🕐 19:23 UTC · @swyx
+
+> i may be the last person in the world to find out that skydive is run with a gpt 6.1 terra model, not some fancy new jalapeño astra codesigned thingy (don’t get me wrong its great and world is much better off with it!!) jev is suspected to be a 35BA3B MoE not surprised (50% of ai engineering is “hey idiot you don’t need a frontier llm for that”) but also feels a little bit of a letdown everytime “fast ai” just turns out to be various ways of hoping you don’t realize that its a tiny llm (“small” llm are &gt;100B these days) and so you get ultra hype in the demo and then it is not agi you actually really try to use it for everything, because surprise surprise you didn’t read the fine print at least thinky’s inky is 410BA12B, honestly this might be slowly becoming a thinky shill account at this rate for the work that they are doing. i am going to become the american @teortaxesTex true fast ai is fast without compromises. look at @Etched @cerebras @MatXComputing (disclosure am invested) and even @GroqLLC / NVDA @taalas_inc /AMD. everyone is ante-ing up for the real 2027 fast ai battle.
+
+🔗 [View original post](https://x.com/swyx/status/2135818653023256763)
 
 ---
 

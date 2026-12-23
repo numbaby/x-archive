@@ -2,7 +2,23 @@
 
 ## 📅 December 23, 2026
 
-> 32 post(s) archived.
+> 38 post(s) archived.
+
+---
+
+### 🕐 18:39 UTC · @elonmusk
+
+> Be sure to claim accounts for your kids! A record 2.3 M accounts claimed in the last 48 hours! Parents &amp; kids are loving seeing their shares of @SpaceX! Every state. Every rural street &amp; city block. EVERY child a shareholder in the upside of America forevermore. When America wins - we all will win together. 🇺🇸❤️🚀
+
+🔗 [View original post](https://x.com/elonmusk/status/2135807600482742397)
+
+---
+
+### 🕐 18:30 UTC · @elonmusk
+
+> Just three Starship early production flights, carrying about half standard load, exceeded payload to orbit of all other rockets, apart from Falcon With only 3 launches Starship has already launched more mass to orbit than his year than any other rocket (except Falcon 9)
+
+🔗 [View original post](https://x.com/elonmusk/status/2135805341401329983)
 
 ---
 
@@ -40,6 +56,14 @@
 
 ---
 
+### 🕐 17:18 UTC · @elonmusk
+
+> Cybercab delivering itself to its owner. Beginning of a new era. Congratulations and Merry Christmas! Arrived!
+
+🔗 [View original post](https://x.com/aelluswamy/status/2135787140839551427)
+
+---
+
 ### 🕐 17:11 UTC · @elonmusk
 
 > It delivered itself, naturally
@@ -53,6 +77,16 @@
 > First Cybercab delivery to an external customer Arrived!
 
 🔗 [View original post](https://x.com/elonmusk/status/2135784277367533998)
+
+---
+
+### 🕐 17:01 UTC · @elonmusk
+
+> Sergey Brin, GG, Jamie, Miyuki and I saw Starship&apos;s Flight 15 ship catch at Starbase. Honestly, we all teared up when ship was caught by the launch tower. Yesterday, SpaceX caught the ship and the booster - putting humanity on the path to becoming an interplanetary species. I don&apos;t think people realize 1) how insane of an engineering achievement this is and 2) the long term impact it will have. In 100 years we will look back and know. Congratulations to my friends at SpaceX. You made history. P.S Photo is taken inside of HLS (Human Landing System) which is the Starship Moon lander capsule.
+
+![Sergey Brin, GG, Jamie, Miyuki and I saw Starship&apos;s Flight 15 ship catch at Starbase. Honestly, we all teared up when ship was caught by the launch tower. Yesterday, SpaceX caught the ship and th](../../../../assets/images/2026/12/23/2135782738401591785-1.jpg)
+
+🔗 [View original post](https://x.com/parisingh/status/2135782738401591785)
 
 ---
 
@@ -134,6 +168,14 @@
 
 ---
 
+### 🕐 15:31 UTC · @elonmusk
+
+> Of the five vice presidents leading different parts of SpaceX&apos;s Starship and Raptor programmes, you might expect at least some to have spent decades at NASA or Boeing. Instead, their backgrounds are in college racing, the automotive industry and manufacturing. Bill Riley and Mark Juncosa both came through Cornell University&apos;s Formula SAE team, where students design, build and race their own cars. Riley joined the team for the 1997 competition year, working on suspension and the drivetrain. The following year, he became drivetrain team lead, and in his senior year he was chassis team leader. Juncosa came along a few years later. He studied economics and earned a master&apos;s degree in systems engineering while learning to weld and build parts for the team&apos;s cars. He eventually led the Cornell team to victory at the international Formula SAE championship in 2004. After college, Riley worked as a stress engineer with Jaguar&apos;s Formula 1 team, followed by roughly five years at Ford and three years at General Motors. He joined SpaceX in 2010 and is now VP of Starship Engineering. Juncosa joined SpaceX in 2005. He is now VP of Vehicle Engineering, leading a major part of Starship and Super Heavy development. Building a stainless-steel rocket as large as Starship required people who knew how to manufacture at scale. SpaceX found two of them in hires who joined in 2012. Joe Petrzelka had previously interned in manufacturing engineering at John Deere before earning a PhD in mechanical engineering from MIT, where he studied machine design, control and manufacturing processes. At SpaceX, he worked on Falcon and Dragon before taking on a leading role in Super Heavy booster engineering. Phil Alden brought more than a decade of automotive experience. He spent around a decade as a general manager at BMW and also worked in advanced manufacturing at Jaguar Land Rover. He later led Starlink production before becoming VP of Starship Production. Then there&apos;s Jacob McKenzie, whose rise to leading the Raptor programme is one of the most interesting stories at SpaceX. McKenzie grew up in Jamaica and later moved to Northern California, where he became interested in cars, rockets and engineering. His family had little money, so he worked in a warehouse while still in high school to save for college. He studied engineering at Santa Rosa Junior College, transferred to UC Berkeley and then went to MIT, where he earned a PhD in mechanical engineering. He joined SpaceX in 2015 and managed the team responsible for delivering the valves used in Raptor engines. His team also made improvements to Starship&apos;s flap actuators, work that caught Elon Musk&apos;s attention. By 2021, SpaceX needed to increase Raptor production. Musk wanted the company producing one engine per day to maintain a decent launch cadence. At the time, it was managing roughly one every three days. Then came the phone call that changed McKenzie&apos;s career. Just after midnight one night in September 2021, Musk texted him: &quot;Are you still up?&quot; McKenzie replied that he was still at work and would be in the office for a few more hours. Musk called and told him he was going to put him in charge of the Raptor programme. At 4:30 a.m., Musk sent a company-wide email announcing that McKenzie would report directly to him. His assignment was to simplify the engine, remove unnecessary parts and make it easier and cheaper to build. McKenzie began applying automotive-style manufacturing methods. He also asked Tesla executive Lars Moravy to walk the SpaceX factory line with him and suggest ways to simplify production. Some redesigned parts ended up costing as much as 90% less. By Thanksgiving 2022, McKenzie and his team were producing more than one Raptor engine per day. The young man who once worked warehouse shifts to pay for college was now leading the team producing the engines that power Starship. All five now hold leadership roles across SpaceX’s Starship and Raptor programmes. Media
+
+🔗 [View original post](https://x.com/anomsiiwa/status/2135760240000065616)
+
+---
+
 ### 🕐 13:25 UTC · @elonmusk
 
 > Elon Musk just pulled off something even harder than catching both stages of Starship He got the entire legacy media to write positive headlines about SpaceX on the same day 😂 Turns out the laws of physics were easier to overcome than media bias
@@ -159,6 +201,14 @@
 > 123 years ago, humanity was figuring out how to leave the ground Today, we’re figuring out how to leave the planet Media
 
 🔗 [View original post](https://x.com/XFreeze/status/2135709083608985849)
+
+---
+
+### 🕐 07:59 UTC · @elonmusk
+
+> One of the greatest short documentaries ever made on South Africa Media
+
+🔗 [View original post](https://x.com/k9_reaper/status/2135646446103691409)
 
 ---
 

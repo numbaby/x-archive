@@ -2,7 +2,15 @@
 
 ## 📅 December 23, 2026
 
-> 11 post(s) archived.
+> 12 post(s) archived.
+
+---
+
+### 🕐 19:18 UTC · @emollick
+
+> Is OpenAI still insisting that we don’t capitalize “dots”?
+
+🔗 [View original post](https://x.com/emollick/status/2135817422703661484)
 
 ---
 

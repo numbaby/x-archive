@@ -2,7 +2,15 @@
 
 ## 📅 December 23, 2026
 
-> 6 post(s) archived.
+> 7 post(s) archived.
+
+---
+
+### 🕐 19:03 UTC · @tunguz
+
+> Contemplating tourism as the top German industry is so ironic considering that for decades it was the German tourist who propped up so much of the southern European economy. Germany is boomer paradise. 60% of all voters are over 50. A third of taxes just goes to pensions. If you want to feel how stagnation feels come spend some time there. No gdp growth to speak of. Tesla is 45x worth what VW is. Anthropic is worth more than the top 40 German
+
+🔗 [View original post](https://x.com/tunguz/status/2135813600166195428)
 
 ---
 
