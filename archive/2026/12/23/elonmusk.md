@@ -2,7 +2,163 @@
 
 ## 📅 December 23, 2026
 
-> 14 post(s) archived.
+> 32 post(s) archived.
+
+---
+
+### 🕐 17:46 UTC · @elonmusk
+
+> Made by humans before digital super intelligence Starship 43 landing burn and catch on Flight 16
+
+🔗 [View original post](https://x.com/elonmusk/status/2135794243004502515)
+
+---
+
+### 🕐 17:33 UTC · @elonmusk
+
+> Someone born in 1925 could have seen a Model T on the road and lived to watch Starship fly. Ray Kurzweil thinks we could see that much progress between 2025 and 2035. What I said to the guys was that even ten years is starting to sound long to me. Media
+
+🔗 [View original post](https://x.com/PeterDiamandis/status/2135790927717273651)
+
+---
+
+### 🕐 17:30 UTC · @elonmusk
+
+> MKBHD said he&apos;d shave his head on camera if Tesla delivered a Cybercab for under $30,000 before 2027. Today, Tesla delivered its first Cybercab to a customer. MKBHD also has his VIN, with delivery scheduled for next week. Never bet against Elon Musk. Media
+
+🔗 [View original post](https://x.com/cb_doge/status/2135790128035737721)
+
+---
+
+### 🕐 17:23 UTC · @elonmusk
+
+> Got my Cybercab VIN for “delivery” next week
+
+![Got my Cybercab VIN for “delivery” next week](../../../../assets/images/2026/12/23/2135788330927165582-1.jpg)
+
+🔗 [View original post](https://x.com/MKBHD/status/2135788330927165582)
+
+---
+
+### 🕐 17:11 UTC · @elonmusk
+
+> It delivered itself, naturally
+
+🔗 [View original post](https://x.com/elonmusk/status/2135785442687795521)
+
+---
+
+### 🕐 17:07 UTC · @elonmusk
+
+> First Cybercab delivery to an external customer Arrived!
+
+🔗 [View original post](https://x.com/elonmusk/status/2135784277367533998)
+
+---
+
+### 🕐 16:43 UTC · @elonmusk
+
+> Amazing. For decades at the various vision &amp; regeneration conferences people would debate if molecular or engineered devices would be first to restore sight to the blind. It is awesome that @neuralink is poised to make restoration of visual perception in humans, a reality. Neuralink Blindsight is ready for the first human implant, just awaiting FDA approval. It is capable of restoring sight to people who are completely blind and has already been working for 5 years in monkeys.
+
+🔗 [View original post](https://x.com/hubermanlab/status/2135778226836570272)
+
+---
+
+### 🕐 16:40 UTC · @elonmusk
+
+> *** THIS IS NOT INVESTMENT ADVICE *** The world has never seen a company like SpaceX. I think you&apos;re underestimating: 1) how EBITDA profitable the company is (profits will be reinvested in these GPUs) 2) how rapidly revenue will ramp in 2027 3) how fast the paybacks on these GPUs will be To unpack this further. SpaceX has huge upfront costs in R&amp;D + CapEx, but all of its business units right now have extremely high EBITDA margins after their payback period a) Connectivity sats have a payback of ~1 year but then are 99% EBITDA b) Terrestrial compute has an ~1 year payback period but then are ~80% EBITDA So what we&apos;re going to see in 2027 is a massive stacking of cash flows that can be used to pay for these GPUs. My personal forecasts (again not investment advice) are that Q4&apos;26 is something like $25B of revenue, Q1&apos;27 is ~$38B, Q2&apos;27 is ~$55B, Q3&apos;27 is ~$85B, Q4&apos;27 is ~$110B So ~$288B of revenue. I think this is ~70% EBITDA margin revenue, so $200B of EBITDA, and ramping rapidly towards the back half of 2027 If SpaceX spent $250B on NVIDIA GPUs next year, think that&apos;s the vast majority of their CapEx. Probably another $100B on everything else, so $350B total That&apos;s $150B of excess spend next year. They have &gt;$40B on their Apollo line. I think they can easily bring that to $100B as some of these numbers materialize. So we&apos;re talking using ~$50B of their cash, but to have a massively improved and expanded balance sheet in 2028 These are round numbers but I personally think they can achieve this without needing to issue new shares. SpaceX has been remarkably capital efficient to date. I think it&apos;s a mistake (not one that you&apos;re making) to comp SpaceX to Tesla Again, this isn&apos;t investment advice. Just me trying to bridge the scenario with a dif perspective. Sequoia is a material SpaceX shareholder and I&apos;m heavily biased.
+
+🔗 [View original post](https://x.com/shaunmmaguire/status/2135777634051383764)
+
+---
+
+### 🕐 16:38 UTC · @elonmusk
+
+> Catching Super Heavy Catching the Super Heavy booster on Starship Flight 16
+
+🔗 [View original post](https://x.com/elonmusk/status/2135777174116589917)
+
+---
+
+### 🕐 16:27 UTC · @elonmusk
+
+> Yup China is replacing oil with solar.
+
+🔗 [View original post](https://x.com/elonmusk/status/2135774321775960291)
+
+---
+
+### 🕐 16:21 UTC · @elonmusk
+
+> Congratulations @elonmusk on creating the world’s first rapid reusable launch vehicle. BTW best boss ever!
+
+![Congratulations @elonmusk on creating the world’s first rapid reusable launch vehicle. BTW best boss ever!](../../../../assets/images/2026/12/23/2135772701713424859-1.jpg)
+
+🔗 [View original post](https://x.com/TimBuzza64/status/2135772701713424859)
+
+---
+
+### 🕐 16:11 UTC · @elonmusk
+
+> Important to clarify 4 years ago this tweet saved the world and no one noticed Truth is the first casualty in war
+
+![Important to clarify 4 years ago this tweet saved the world and no one noticed Truth is the first casualty in war](../../../../assets/images/2026/12/23/2135770241154097272-1.jpg)
+
+🔗 [View original post](https://x.com/OPteemyst/status/2135770241154097272)
+
+---
+
+### 🕐 16:09 UTC · @elonmusk
+
+> Truth is the first casualty in war It’s important to clarify SpaceX’s involvement and support for Ukraine, and to directly address misinformation about Starlink and Starshield in Ukraine. To begin, no corporation in the world has done more to support Ukraine than SpaceX → https://spacex.com/updates#ukraine
+
+🔗 [View original post](https://x.com/elonmusk/status/2135769855626531288)
+
+---
+
+### 🕐 16:04 UTC · @elonmusk
+
+> SpaceX has just released a statement clarifying its involvement and support for Ukraine, and to address misinformation about Starlink and Starshield in Ukraine. Full statement: &quot;To begin, no corporation in the world has done more to support Ukraine than SpaceX. Starlink commercial broadband service has been essential in Ukraine since Russia’s invasion in February 2022. Within days of the Russian attack, SpaceX donated and deployed thousands of kits and waived fees or subsidized service in Ukraine. SpaceX then kept service running, donated more terminals, and with private partners and European allies, supplied tens of thousands more terminals for humanitarian relief and critical communications. That network provided service despite Russian jamming and attacks on Starlink infrastructure – a critical defense capability from the start of the war. Starlink in Ukraine has carried emergency calls, medical care, education, family contact, and basic services through long blackouts and in liberated and frontline areas where fiber and cell towers were gone. Average terminal uptime has stayed above 99 percent in a region where no other terrestrial or satellite system can provide continuous service. Then, in early 2026, at its own expense, SpaceX built for the Ukrainian government a process to whitelist commercial terminals so they can’t be used by bad actors. This process works to prevent Russian forces from using commercially obtained terminals, including on drones, while maintaining maximum connectivity for commercial and other peaceful use by Ukraine. Through November 2026, Ukraine had listed more than 350,000 terminals. Ukraine maintains the list, which has no effect outside Ukraine, does not control speed limits, and does not apply to lines contracted with the Department of War and related entities. STARSHIELD SpaceX owns and operates Starlink for commercial, peaceful use, and prohibits military use of that service. Government-owned Starshield satellites are the backbone of the Space Data Network (SDN), built for U.S. Government uses, including military use. The U.S. Government owns SDN and controls how it is operated. Because SDN is still being built, in discrete, limited cases, SpaceX allowed the U.S. Government onto the Starlink network for carefully defined non-civilian uses, each bought under its own contract. SpaceX called that Starshield Roaming. To cease the need for Starshield Roaming, and to support the U.S. military, SpaceX has, at the Department of War’s request, launched SDN satellites faster than first requested, at a record pace for SpaceX, and accelerated its production of SDN terminals. These SDN launches have displaced SpaceX’s own Starlink launches and other work. SpaceX expects SDN to be fully capable in Ukraine in the coming weeks. Until the SDN system is fully capable, the Air Force Commercial Satellite Communications Office (CSCO) contracted with SpaceX for about 3,500 Starshield Roaming lines for Ukraine. This is called the Ukraine Group Service Plan. By contract, the Air Force manages these lines. The lines are expressly limited to land and sea uses; our contract states explicitly that service “is not available for use on aircraft.” CSCO did not request drone or other aviation use, and SpaceX did not agree to provide it. Drone warfare on those lines – or military use of civilian terminals obtained outside the contract – does not conform to the terms of the contract. In mid-October 2026, SpaceX learned the lines on the Ukraine Group Service Plan could be being used for drone warfare. Again, neither Ukraine nor the U.S. Government had procured any aviation use, and SpaceX had never agreed to provide it. To prevent misuse, SpaceX changed the speed of all Starlink-based communications in Ukraine, setting the default at 80 mph, Ukraine’s highest road speed limit, while making minor adjustments to civilian lines already limited to 35 mph. SpaceX is not aware of any disruption to the land or maritime use that our contract covers. The Air Force, too, has confirmed to SpaceX and lawmakers that these changes were consistent with the contract. These changes also did not affect – and could not have affected – the separate U.S. Government-controlled SDN. Following these changes, SpaceX discovered that unauthorized drone use on the lines had been extensive. Much of that use ran through commercial Starlink “minis” bought at retail stores and not through CSCO-authorized military terminals, which also does not conform to the terms of the contract. SpaceX has never agreed to support that activity, but quickly and voluntarily lifted the 80-mph limit on UGSP lines there, beyond the contract, to protect Ukrainian civilians. The limit remains in Russian-controlled Ukraine to prevent offensive drone operations on the Starlink network. SpaceX has fully briefed members of Congress in both chambers and relevant Committees on a bipartisan basis on this matter.&quot;
+
+![SpaceX has just released a statement clarifying its involvement and support for Ukraine, and to address misinformation about Starlink and Starshield in Ukraine. Full statement: &quot;To begin, no corp](../../../../assets/images/2026/12/23/2135768432905802063-1.jpg)
+
+🔗 [View original post](https://x.com/SawyerMerritt/status/2135768432905802063)
+
+---
+
+### 🕐 15:55 UTC · @elonmusk
+
+> True Yesterday, for the first time in human history, SpaceX recovered an orbital rocket in its entirety. Full reusability opens a new era of space exploration by dramatically reducing the cost of reaching orbit. But how cheap can it get? Here&apos;s the theoretical minimum cost per kg and…
+
+🔗 [View original post](https://x.com/elonmusk/status/2135766137745137863)
+
+---
+
+### 🕐 13:25 UTC · @elonmusk
+
+> Elon Musk just pulled off something even harder than catching both stages of Starship He got the entire legacy media to write positive headlines about SpaceX on the same day 😂 Turns out the laws of physics were easier to overcome than media bias
+
+![Elon Musk just pulled off something even harder than catching both stages of Starship He got the entire legacy media to write positive headlines about SpaceX on the same day 😂 Turns out the laws of ph](../../../../assets/images/2026/12/23/2135728418432151603-1.jpg)
+
+🔗 [View original post](https://x.com/XFreeze/status/2135728418432151603)
+
+---
+
+### 🕐 13:21 UTC · @elonmusk
+
+> 20 of the best shots I captured in Elden Ring. Which 3 are your favorites?
+
+![20 of the best shots I captured in Elden Ring. Which 3 are your favorites?](../../../../assets/images/2026/12/23/2135727531747635499-1.jpg)
+
+🔗 [View original post](https://x.com/LongShotvp/status/2135727531747635499)
+
+---
+
+### 🕐 12:08 UTC · @elonmusk
+
+> 123 years ago, humanity was figuring out how to leave the ground Today, we’re figuring out how to leave the planet Media
+
+🔗 [View original post](https://x.com/XFreeze/status/2135709083608985849)
 
 ---
 

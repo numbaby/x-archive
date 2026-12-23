@@ -2,7 +2,37 @@
 
 ## 📅 December 23, 2026
 
-> 4 post(s) archived.
+> 7 post(s) archived.
+
+---
+
+### 🕐 18:09 UTC · @swyx
+
+> btw @iclr_conf 2027 tix just opened. get them fast because 1) neurips sold out in 5 hours, 2) iclr is in sf next year as a professional conference organizer, trust me when i say dont forget to buy tix for the workshops, the best/most up to date stuff like @lilianweng et al are in the workshops bro there are like 20 people at the lilian weng talk at iclr why do people attend conferences and leave before workshop day workshop day is the freaking best (sub to @latentspace for the best iclr recap for ai engineers)
+
+![btw @iclr_conf 2027 tix just opened. get them fast because 1) neurips sold out in 5 hours, 2) iclr is in sf next year as a professional conference organizer, trust me when i say dont forget to buy tix](../../../../assets/images/2026/12/23/2135799860314144959-1.jpg)
+
+🔗 [View original post](https://x.com/swyx/status/2135799860314144959)
+
+---
+
+### 🕐 15:32 UTC · @swyx
+
+> I really enjoyed this conversation with @OpenAI DevEx lead for EMEA, @reach_vb. He has some very useful tips about how to best use persistent mode in GPT-6.3 Astra, how Skydive might evolve in 2027, and how to turn your dot into the ultimate personal assistant. As one example: VB recommends calling your dot every morning, to get the lay of the land across your projects before you start work. A lot of great tips like that, check out the post: https://latent.space/p/openai-agentic-modes/
+
+![I really enjoyed this conversation with @OpenAI DevEx lead for EMEA, @reach_vb. He has some very useful tips about how to best use persistent mode in GPT-6.3 Astra, how Skydive might evolve in 2027, a](../../../../assets/images/2026/12/23/2135760379498102801-1.jpg)
+
+🔗 [View original post](https://x.com/ricmac/status/2135760379498102801)
+
+---
+
+### 🕐 15:25 UTC · @swyx
+
+> We caught up with @OpenAI DevEx lead @reach_vb to talk about best practices for persistent mode in GPT-6.3, how Skydive might change app development in 2027, and how VB uses his dot every day (he has some excellent tips for devs &amp; their dots!). https://latent.space/p/openai-agentic-modes/
+
+![We caught up with @OpenAI DevEx lead @reach_vb to talk about best practices for persistent mode in GPT-6.3, how Skydive might change app development in 2027, and how VB uses his dot every day (he has ](../../../../assets/images/2026/12/23/2135760379498102801-1.jpg)
+
+🔗 [View original post](https://x.com/LatentSpace/status/2135758652040421424)
 
 ---
 
