@@ -2,7 +2,17 @@
 
 ## 📅 December 22, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 10:46 UTC · @swyx
+
+> Also testing out the new Perplexity harness, including &quot;teammates&quot; (persistent agents). My first is a teammate bot called Mary Meeker, who will be my chief research analyst. This round of tests is for an upcoming Latent Space interview post.
+
+![Also testing out the new Perplexity harness, including &quot;teammates&quot; (persistent agents). My first is a teammate bot called Mary Meeker, who will be my chief research analyst. This round of te](../../../../assets/images/2026/12/22/2135326045897363553-1.jpg)
+
+🔗 [View original post](https://x.com/ricmac/status/2135326045897363553)
 
 ---
 

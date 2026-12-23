@@ -2,7 +2,27 @@
 
 ## 📅 December 22, 2026
 
-> 1 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 09:30 UTC · @omarsar0
+
+> 📚 New Production AI Playbook post from Elvis Saravia (@omarsar0) Extend agents built with n8n&apos;s AI Agent node with native nodes, HTTP requests, and MCP, plus checks they can&apos;t skip. 5 exercises with templates, like an agent that handles refunds but can&apos;t issue one. 👉 Read it here: https://bit.ly/4Aq8vZi
+
+![📚 New Production AI Playbook post from Elvis Saravia (@omarsar0) Extend agents built with n8n&apos;s AI Agent node with native nodes, HTTP requests, and MCP, plus checks they can&apos;t skip. 5 exerci](../../../../assets/images/2026/12/22/2135306861842694428-1.jpg)
+
+🔗 [View original post](https://x.com/n8n_io/status/2135306861842694428)
+
+---
+
+### 🕐 08:09 UTC · @omarsar0
+
+> Quick life update, I will be joining @thoughtfullab as a researcher to work on post-training &amp; evals. The team is filled with diligent and smart people; I am honored to be a part of it. I believe we are at a crucial part in human civilization where our actions with AI can change the world, and I am grateful I get to have first seat at it and hopefully steer it for the betterment of humanity. Introducing CyberWarBench! A new benchmark to measure how well AI agents can compromise and defend realistic enterprise networks, both independently and head-to-head. In one simulated attack, DeepSeek compromised multiple systems for just $0.23.
+
+![Quick life update, I will be joining @thoughtfullab as a researcher to work on post-training &amp; evals. The team is filled with diligent and smart people; I am honored to be a part of it. I believe ](../../../../assets/images/2026/12/22/2135286546550911443-1.jpg)
+
+🔗 [View original post](https://x.com/goyal__pramod/status/2135286546550911443)
 
 ---
 

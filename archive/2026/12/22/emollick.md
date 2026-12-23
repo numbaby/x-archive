@@ -2,7 +2,23 @@
 
 ## 📅 December 22, 2026
 
-> 6 post(s) archived.
+> 8 post(s) archived.
+
+---
+
+### 🕐 19:07 UTC · @emollick
+
+> Here is a thing that I did with Opus 5.6 that is definitely useful research in my field, but not standard Kuhnian normal science, either. To map the jagged frontier, the AI took 5,327 tasks across 806 occupations, invented an everyday and a harder assignment for each, did them, set judges and graders and assessors on them, and provided a dynamic map. In some ways, this is much better than what humans could do (it would have taken over 100 years of human labor) and in some ways worse (I could only spot check, agents did the work of checking other agents). I find the results really valuable (and think other scholars will as well), but it is also probably unpublishable and hard to define in terms of contribution. But anyone can build on it. Site with visualizations: https://jagged-frontier-map.netlify.app Open data: https://github.com/emollick/onet-tasks Media
+
+🔗 [View original post](https://x.com/emollick/status/2135452156765303118)
+
+---
+
+### 🕐 18:35 UTC · @emollick
+
+> My phone is now two things: an &quot;old-fashioned&quot; smartphone with its apps &amp; messaging &amp; social media AND my Star Trek communicator for talking with bunch of smart agents carrying out ongoing tasks on my behalf. The second use case is clearly badly served by current smartphone OS.
+
+🔗 [View original post](https://x.com/emollick/status/2135444090418327563)
 
 ---
 
