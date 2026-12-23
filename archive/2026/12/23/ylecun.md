@@ -2,7 +2,7 @@
 
 ## 📅 December 23, 2026
 
-> 4 post(s) archived.
+> 5 post(s) archived.
 
 ---
 
@@ -11,6 +11,16 @@
 > Training and encoder to produce representations of input samples without reconstruction (AKA joint embedding architectures),and without supervision, is a very, very old idea. There are numerous ways to do this. The mostly differ by how they prevent representation collapse. The old Hérault-Jutten method (1986) finds a linear transform that produces independent variables. A zillion methods followed under the name ICA (Independent Component Analysis), some allowing to train non-linear encoders. Many of them are based on maximizing some measure of information content of the representations, often by minimizing redundancy between variables. Becker and Hinton (1990, 1992) proposed to maximize some measure of mutual information between the outputs of the two encoders. This simultaneously maximizes information content of the two encoders&apos; representations while making them essentially equal (no predictor). Schmidhuber&apos;s PMAX (1992) is inspired by Becker and Hinton and maximizes information by minimizing some form of redundancy (or mutual predictability) between variables. It&apos;s one idea among many that never quite panned out. There is no JEPA-style predictor in PMAX. The predictors in PMAX exist to predict one component of the representation vector from the other. Those predictions errors are MAXIMIZED. In JEPA, the prediction error between the representations produced by the two encoders is MINIMIZED. There are many, many ways to measure information content of representations so as to maximize it to prevent collapse. My own work on Siamese networks (1993, 2005, 2006) proposed to use sample-contrastive methods for this. Such methods are still used to this day. The recent revival of interest in joint embedding was caused by the discovery that various non-contrastive information maximization strategies do work at scale. JEPA is merely an ar hitecture for asymmetric prediction (i.e. with a predictor). It MINIMIZES the prediction error between the representations of one encoder, and the representation of the other encoder after going through the predictor. JEPA can use various strategies to maximize the information content of the representations, including Barlow Twins, VICReg, SIGReg, SVReg, StopGrad+EMA, and many others. JEPA is a class of architectures. Any number of regularizers can be used to prevent representation collapse. PMAX is just one such regularizer among DOZENS. And one that is not particularly scalable and that no one has touched in 24 years. So no, PMAX is not JEPA. PMAX is merely one particular technique to reduce redundancy between components of a representation, which is one particular way to maximize the information content of a representation. There are literally DOZENS. Most of them are better and more scalable. - Schmidhuber did not &quot;invent JEPA&quot; (PMAX doesn&apos;t have a prediction error minimization term, which is the basis of JEPA). - He did not invent information maximization for joint embedding (that would be Hérault and Jutten, Becker and Hinton, and the non-linear ICA crowd). - He did not invent redundancy minimization either (that would be Horace Barlow in 1959, 1961 and 1989, also Ralph Linsker 1986, 1988).
 
 🔗 [View original post](https://x.com/ylecun/status/2135816114085204176)
+
+---
+
+### 🕐 16:55 UTC · @ylecun
+
+> [1/n] Maybe attention is not all we need! 😉 Super excited to share our new paper with Chaohao Yang and Jin Hong Moon! Enjoy — Happy Holidays! 🎄 With ❤️ from academia 😊
+
+![[1/n] Maybe attention is not all we need! 😉 Super excited to share our new paper with Chaohao Yang and Jin Hong Moon! Enjoy — Happy Holidays! 🎄 With ❤️ from academia 😊](../../../../assets/images/2026/12/23/2135781267665039820-1.jpg)
+
+🔗 [View original post](https://x.com/anand_bhattad/status/2135781267665039820)
 
 ---
 

@@ -2,7 +2,15 @@
 
 ## 📅 December 23, 2026
 
-> 7 post(s) archived.
+> 8 post(s) archived.
+
+---
+
+### 🕐 20:35 UTC · @tunguz
+
+> It&apos;s so so over. The old way is over
+
+🔗 [View original post](https://x.com/tunguz/status/2135836679059722323)
 
 ---
 

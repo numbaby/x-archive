@@ -2,7 +2,15 @@
 
 ## 📅 December 23, 2026
 
-> 12 post(s) archived.
+> 13 post(s) archived.
+
+---
+
+### 🕐 20:00 UTC · @emollick
+
+> As AI becomes more ubiquitous &amp; powerful we need to have a much wider view of potential risks and risk mitigation strategies that go beyond model alignment. A lot of focus on 1 &amp; 4 (which makes sense to start), but much less on 2 &amp; 3. worth differentiating: 1) Risk that bad people do bad things with AI on purpose 2) Risk that people do bad things with AI by accident 3) Risk that AI does bad things on its own by accident 4) Risk that AI does bad things on its own on purpose
+
+🔗 [View original post](https://x.com/emollick/status/2135827950323048848)
 
 ---
 

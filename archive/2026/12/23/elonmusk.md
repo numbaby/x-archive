@@ -2,7 +2,15 @@
 
 ## 📅 December 23, 2026
 
-> 38 post(s) archived.
+> 39 post(s) archived.
+
+---
+
+### 🕐 19:07 UTC · @elonmusk
+
+> Joe Rogan celebrates SpaceX catching both the booster and Starship: “This is the thing that no one’s been able to achieve before Elon.” Rogan: “So now they caught both the one that catches the people and the booster. So now they can catch both things… it’s all completely reusable. This is the holy grail of rocket propulsion space travel. No one was able to achieve this catching the boosters, and no one was ever able to achieve the ability to catch the Starship. Look how it catches this Starship like we’re in a movie. And people are still talking sh*t. They were saying, ‘Oh, you’re such a f***tard. His rockets keep blowing up.’ They blow up so that eventually you can get to this, you knuckleheads. He’s achieved a historic double catch. Starship returned to the launch site in Texas and was successfully caught by the launch tower’s giant mechanical chopsticks. Wow. Wild world we’re living in, fellas. Wild.” Media
+
+🔗 [View original post](https://x.com/jayplemons/status/2135814446669066364)
 
 ---
 
