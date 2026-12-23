@@ -2,7 +2,33 @@
 
 ## 📅 December 23, 2026
 
-> 8 post(s) archived.
+> 11 post(s) archived.
+
+---
+
+### 🕐 16:23 UTC · @emollick
+
+> I never touched a mouse the entire time. An impressive bit was when it noticed a weakness in enemy unit composition and figured out how to exploit it by changing strategy. A less impressive bit was it didn&apos;t seem to anticipate potential opponent counters in future rounds.
+
+🔗 [View original post](https://x.com/emollick/status/2135773223123820743)
+
+---
+
+### 🕐 16:13 UTC · @emollick
+
+> There are a lot of exponentials in AI, but there are major area where there seems to be no clear progress over time, let alone exponential progress. Writing is one area and humor is another (some models are funnier than others, but there is no trend towards the Humor Singularity) SITUATION DETECTED: AI isn&apos;t funny (yet). We tracked down winners of the New Yorker Cartoon Caption Contest to judge ChatGPT Astra’s best attempts at New Yorker-style humor. Astra lost to the best humans 75% of the time. 🧵
+
+![There are a lot of exponentials in AI, but there are major area where there seems to be no clear progress over time, let alone exponential progress. Writing is one area and humor is another (some mode](../../../../assets/images/2026/12/23/2135770883444863037-1.jpg)
+
+🔗 [View original post](https://x.com/emollick/status/2135770883444863037)
+
+---
+
+### 🕐 14:51 UTC · @emollick
+
+> I showed OpenAI’s SkyDive my Steam library &amp; asked it to pick a game &amp; it chose a random arena auto battler with a low user count &amp; played it against a live opponent &amp; had a narrow loss while narrating its strategy for me. Every part of that would have been impossible months ago
+
+🔗 [View original post](https://x.com/emollick/status/2135750159606698404)
 
 ---
 

@@ -192903,5 +192903,115 @@
         "source_url": "https://pbs.twimg.com/media/HaOc17NbcAA2GSq.jpg?name=orig"
       }
     ]
+  },
+  "2135744112834007531": {
+    "account": "ZhouTalks",
+    "date": "2026-12-23",
+    "file": "data/posts/2026/12/2026-12-23.jsonl",
+    "fingerprint": "388202b5ab00d130fc17d7297088139ad6600483a61a3a8654a6cbe026d2af13",
+    "media": []
+  },
+  "2135750159606698404": {
+    "account": "emollick",
+    "date": "2026-12-23",
+    "file": "data/posts/2026/12/2026-12-23.jsonl",
+    "fingerprint": "acb7224736e1e6920f9f8fe57448fca501667eb682466bef0b7363744e3bc4ac",
+    "media": []
+  },
+  "2135765773629222985": {
+    "account": "ZhouTalks",
+    "date": "2026-12-23",
+    "file": "data/posts/2026/12/2026-12-23.jsonl",
+    "fingerprint": "9a40f87e59f8185bdbef603583fcac42a55fcfdb3f8eec8123ee7e56f0c4abb4",
+    "media": []
+  },
+  "2135767757417545962": {
+    "account": "ZhouTalks",
+    "date": "2026-12-23",
+    "file": "data/posts/2026/12/2026-12-23.jsonl",
+    "fingerprint": "4947e6db9bdce9e8371a405355f786a25c4464202fb687ca76eb43918035d933",
+    "media": []
+  },
+  "2135768099005641182": {
+    "account": "omarsar0",
+    "date": "2026-12-23",
+    "file": "data/posts/2026/12/2026-12-23.jsonl",
+    "fingerprint": "6aa7377c3ba2980b4a8094d024ff1d99bc316800a7749bfbff847a7cf00aa007",
+    "media": []
+  },
+  "2135770027122901140": {
+    "account": "omarsar0",
+    "date": "2026-12-23",
+    "file": "data/posts/2026/12/2026-12-23.jsonl",
+    "fingerprint": "f6c2858df01267012dcef928b648be3e1691cc6d391f92596e084c24f00fd8fe",
+    "media": []
+  },
+  "2135770883444863037": {
+    "account": "emollick",
+    "date": "2026-12-23",
+    "file": "data/posts/2026/12/2026-12-23.jsonl",
+    "fingerprint": "fbc94366776a0d24bb56a12dc97bd1aa1edc22bd7fc5067f2699d544fba6e0b2",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/23/2135770883444863037-1.jpg",
+        "sha256": "33d23b9043062ba86e4eb66de0ac3bf12ee825adbd8d2cfe18c885f199dda038",
+        "source_url": "https://pbs.twimg.com/media/HaPHuPfXcAEfuTK.jpg?name=orig"
+      }
+    ]
+  },
+  "2135771307081949670": {
+    "account": "tunguz",
+    "date": "2026-12-23",
+    "file": "data/posts/2026/12/2026-12-23.jsonl",
+    "fingerprint": "2423d50195b613f4e0d62d1f6115c491ccfa7b5249fe2625f105ee732c5be88b",
+    "media": []
+  },
+  "2135773115817041951": {
+    "account": "ZhouTalks",
+    "date": "2026-12-23",
+    "file": "data/posts/2026/12/2026-12-23.jsonl",
+    "fingerprint": "401c0b8cc0262a398da9f886b28b90345598f91b7d68e9da72c0bf23e9fac7a3",
+    "media": []
+  },
+  "2135773223123820743": {
+    "account": "emollick",
+    "date": "2026-12-23",
+    "file": "data/posts/2026/12/2026-12-23.jsonl",
+    "fingerprint": "15b1ac1fb22dfa54dd5865ec875498f8f9f13dcde7b56eab96f836792533988e",
+    "media": []
+  },
+  "2135773630110064850": {
+    "account": "ZhouTalks",
+    "date": "2026-12-23",
+    "file": "data/posts/2026/12/2026-12-23.jsonl",
+    "fingerprint": "6f0ac1f3e9b5bf55e69bc4720c54664d051a399884a0f12908f4988c26cbb2ab",
+    "media": []
+  },
+  "2135776845400596546": {
+    "account": "ZhouTalks",
+    "date": "2026-12-23",
+    "file": "data/posts/2026/12/2026-12-23.jsonl",
+    "fingerprint": "477c7c4543e43c57b953f05a8f85a5fdc99d9d47badbbe87bceb1c7d026a1f9f",
+    "media": []
+  },
+  "2135779495403458942": {
+    "account": "omarsar0",
+    "date": "2026-12-23",
+    "file": "data/posts/2026/12/2026-12-23.jsonl",
+    "fingerprint": "a605b44a452b02be21c89c6eca4c3167b6f0e8290fc0f82eb852702c5c08c855",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/23/2135779495403458942-1.jpg",
+        "sha256": "3b56bcb5b58098f7fcea3329ecb18949ed00526a915b0d1619b3d9f98de6ccef",
+        "source_url": "https://pbs.twimg.com/media/HaPQFylWIAIWYXs.jpg?name=orig"
+      }
+    ]
+  },
+  "2135780636510281761": {
+    "account": "ZhouTalks",
+    "date": "2026-12-23",
+    "file": "data/posts/2026/12/2026-12-23.jsonl",
+    "fingerprint": "777415439c7954f1be9ba5c1c8fec46ab538b537ef4c0e659fa2f0a1be86ffe4",
+    "media": []
   }
 }

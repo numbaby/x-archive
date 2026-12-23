@@ -2,7 +2,15 @@
 
 ## 📅 December 23, 2026
 
-> 5 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 16:15 UTC · @tunguz
+
+> Blazing fast Shapley values on Mac Silicon are here! Major improvements for metal-treeshap. 716.7× faster than stock XGBoost 3.4.1 for exact SHAP on Auto MPG. On my M4 Max, metal-treeshap 0.2.0 explained 64,000 rows in 6.417 ms vs. 4.599 s on 16 CPU threads. Now on PyPI, powered by Quadrature-TreeSHAP. https://github.com/tabulai/metal-treeshap 1/6
+
+🔗 [View original post](https://x.com/tunguz/status/2135771307081949670)
 
 ---
 
