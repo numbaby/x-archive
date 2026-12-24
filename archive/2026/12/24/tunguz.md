@@ -2,7 +2,15 @@
 
 ## 📅 December 24, 2026
 
-> 5 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 15:23 UTC · @tunguz
+
+> I&apos;ve decided that the best way to use Antigravity is to leave all interactions with it to Codex.
+
+🔗 [View original post](https://x.com/tunguz/status/2136120534425645269)
 
 ---
 
