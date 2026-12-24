@@ -2,7 +2,35 @@
 
 ## 📅 December 24, 2026
 
-> 1 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 23:11 UTC · @simonw
+
+> Alex Garcia introduces his new service for sharing SQLite databases via the AT Protocol (Bluesky) network, including integration with Datasette Lite https://datasette.io/videos/day-24-dbshare-town
+
+![Alex Garcia introduces his new service for sharing SQLite databases via the AT Protocol (Bluesky) network, including integration with Datasette Lite https://datasette.io/videos/day-24-dbshare-town](../../../../assets/images/2026/12/24/2136238267758673933-1.jpg)
+
+🔗 [View original post](https://x.com/simonw/status/2136238267758673933)
+
+---
+
+### 🕐 23:07 UTC · @simonw
+
+> Here&apos;s a video about Datasette Edit - a new variant of my Datasette Lite (Datasette in Pyodide/WebAssembly) that is designed to provide a free browser-based tool for loading data into SQLite, modifying and cleaning it, and download the resulting file https://www.youtube.com/watch?v=gC27QLuCSAA
+
+![Here&apos;s a video about Datasette Edit - a new variant of my Datasette Lite (Datasette in Pyodide/WebAssembly) that is designed to provide a free browser-based tool for loading data into SQLite, mod](../../../../assets/images/2026/12/24/2136237433247453364-1.jpg)
+
+🔗 [View original post](https://x.com/simonw/status/2136237433247453364)
+
+---
+
+### 🕐 23:07 UTC · @simonw
+
+> You can try it out yourself at https://edit.datasette.io/
+
+🔗 [View original post](https://x.com/simonw/status/2136237435533357173)
 
 ---
 
