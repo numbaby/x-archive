@@ -2,7 +2,15 @@
 
 ## 📅 December 24, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 18:14 UTC · @sama
+
+> Whoa What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models. https://openai.com/index/animating-worlds/
+
+🔗 [View original post](https://x.com/sama/status/2136163636779642958)
 
 ---
 

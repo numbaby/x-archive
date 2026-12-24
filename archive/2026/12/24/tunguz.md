@@ -2,7 +2,15 @@
 
 ## 📅 December 24, 2026
 
-> 6 post(s) archived.
+> 7 post(s) archived.
+
+---
+
+### 🕐 17:50 UTC · @tunguz
+
+> Talking too. Language in general. prediction: typing will soon become a thing of the past
+
+🔗 [View original post](https://x.com/tunguz/status/2136157666900922399)
 
 ---
 

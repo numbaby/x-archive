@@ -2,7 +2,25 @@
 
 ## 📅 December 24, 2026
 
-> 3 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 15:59 UTC · @ylecun
+
+> I disagree in one respect. It is not “very like” a cult. It *is* a cult. &quot;Professor Elke Schwarz...concludes that the AI doom movement is very like a cult, with AI “as a mythical figure onto which Judeo-Christian eschatological tropes of doom and salvation can be attached”.&quot;
+
+🔗 [View original post](https://x.com/perrymetzger/status/2136129553982722443)
+
+---
+
+### 🕐 14:00 UTC · @ylecun
+
+> Looped CNNs just outperformed Looped Vision Transformers across image recognition, self-supervised learning, and image generation at the same param count. How this new Looped ConvNeXt works is that, it repeatedly applies the same convolutional filters to expand its receptive field without adding parameters. At roughly 10 GFLOPs per image, Looped ConvNeXt achieves 81.53% on ImageNet vs 79.50% for the strongest Looped ViT tested. https://www.alphaxiv.org/abs/2612.37755
+
+![Looped CNNs just outperformed Looped Vision Transformers across image recognition, self-supervised learning, and image generation at the same param count. How this new Looped ConvNeXt works is that, i](../../../../assets/images/2026/12/24/2136099582077784297-1.jpg)
+
+🔗 [View original post](https://x.com/askalphaxiv/status/2136099582077784297)
 
 ---
 

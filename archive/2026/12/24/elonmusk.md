@@ -2,7 +2,23 @@
 
 ## 📅 December 24, 2026
 
-> 20 post(s) archived.
+> 22 post(s) archived.
+
+---
+
+### 🕐 18:53 UTC · @elonmusk
+
+> My hot take of the day is Elon is not controversial He’s actually just a nerd who goes to work everyday engineering The media overdramatizes everything to an insane degree
+
+🔗 [View original post](https://x.com/Gfilche/status/2136173398007206365)
+
+---
+
+### 🕐 17:48 UTC · @elonmusk
+
+> First of all, you are a traitor to the United States, by the simple definition of someone who puts the interests of another country above their own. An investigation should be made into who pays you. That won’t be pretty. Second, civilian systems are not meant for offensive military actions. Those have always been the Starlink terms of service and always will be. The terms were deliberately violated. I don’t respect those who break their word. Third, Starshield is a separate system, where the kill decision is in the hands of the Pentagon, as it should be. Congressional delays in funding slowed down bringing Starshield online. You have only yourself to blame for that, traitor.
+
+🔗 [View original post](https://x.com/elonmusk/status/2136157058399695006)
 
 ---
 
