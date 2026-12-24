@@ -2,7 +2,39 @@
 
 ## 📅 December 24, 2026
 
-> 7 post(s) archived.
+> 11 post(s) archived.
+
+---
+
+### 🕐 21:06 UTC · @tunguz
+
+> Wow. Hearing even more things now. I just heard even more things. Wow.
+
+🔗 [View original post](https://x.com/tunguz/status/2136206877939716455)
+
+---
+
+### 🕐 20:57 UTC · @tunguz
+
+> Big picture thinking is your only remaining differentiator. For now. Current agents are terrible at invention, but they are somehow quite good at every sub-task required by invention. They seem to only be missing the big-picture process. Presumably, they will eventually acquire that skillset, too. It does seem trainable.
+
+🔗 [View original post](https://x.com/tunguz/status/2136204728283374077)
+
+---
+
+### 🕐 20:56 UTC · @tunguz
+
+> The Ghost of Christmas Future. “I heard you were thinking about running some local models.”
+
+🔗 [View original post](https://x.com/tunguz/status/2136204488440455304)
+
+---
+
+### 🕐 20:46 UTC · @tunguz
+
+> 2027 will be annus mirabilissimus.
+
+🔗 [View original post](https://x.com/tunguz/status/2136201958276866412)
 
 ---
 
