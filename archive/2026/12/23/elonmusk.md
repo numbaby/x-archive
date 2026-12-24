@@ -2,7 +2,39 @@
 
 ## 📅 December 23, 2026
 
-> 39 post(s) archived.
+> 47 post(s) archived.
+
+---
+
+### 🕐 23:43 UTC · @elonmusk
+
+> In June of 2025, we published an open source SpaceX model with Ark Invest that suggested 2.5T valuation by 2030. People thought we were idiots for modeling a private company and our number was dumb. Funny enough our numbers were proven dumb but in the opposite direction the skeptics assumed. Now both of our 5 numbers look dumb again to the skeptics. Wonder what happens 18 months from now.
+
+🔗 [View original post](https://x.com/aaronburnett/status/2135883989177061387)
+
+---
+
+### 🕐 23:14 UTC · @elonmusk
+
+> It’s intellectually dishonest to discuss CapEx without revenues associated with the investment. It’s how all investments have been underwritten since the dawn of finance. Investment against cash flows. Most skeptic takes asking where the cash will come from postures from minimal to no revenue expectation. They’ve done little to no reasonable review of the revenues from Starlink or AI compute. Shaun does a great job laying out his perspective on these. For context his numbers fall in the p50-p90 part of our simulations. *** THIS IS NOT INVESTMENT ADVICE *** The world has never seen a company like SpaceX. I think you&apos;re underestimating: 1) how EBITDA profitable the company is (profits will be reinvested in these GPUs) 2) how rapidly revenue will ramp in 2027 3) how fast the paybacks on these GPU…
+
+🔗 [View original post](https://x.com/aaronburnett/status/2135876737091158172)
+
+---
+
+### 🕐 22:41 UTC · @elonmusk
+
+> SpaceX launched Falcon 9 165 times in 2025. How many brand-new boosters? 8. How many brand-new upper stages? 165. Now watch Elon Musk and the SpaceX team celebrate when they catch Starship. This is why engineers have spent 60 years chasing the holy grail of rocketry. I’m excited to share a 20-minute documentary I made about SpaceX with you guys! Please give it a watch and subscribe to my YouTube channel! https://youtu.be/M6EtviQYTkQ Media
+
+🔗 [View original post](https://x.com/KanekoaTheGreat/status/2135868358952415408)
+
+---
+
+### 🕐 19:43 UTC · @elonmusk
+
+> Great essay on how oursourcing intellectual work will lead to human disempowerment &gt; doing the work is how we figure out and revise what we are trying to achieve&quot; &gt; We should refuse to delegate when engaging in the deliberative process is likely to change or at least more deeply inform what we want&quot; Read alongside Engel&apos;s account of Anthropic&apos;s internal AI society, and Levent&apos;s account of trying to get work done in it (releasing a proof in human-understandable form) https://x.com/JoshAEngels/status/2135504342455033877 and https://x.com/__alpoge__/status/2134034224642773475 Imagine a country of petty bureaucrat geniuses in a datacenter, creating vast edifices of knowledge without human involvement, enforcing arcane rules whose rationale we don&apos;t understand We must sacrifice growth to keep the sand of human cognition in the wheels. 13/ https://eigenthoughts.substack.com/p/capabilities-replacement-and-power
+
+🔗 [View original post](https://x.com/johnschulman2/status/2135823753384988810)
 
 ---
 
@@ -30,11 +62,27 @@
 
 ---
 
+### 🕐 18:28 UTC · @elonmusk
+
+> Elon on controlling superintelligence: &quot;It would be an exercise in vanity for me to think that I would be controlling the super genius AI that is vastly smarter than me.&quot; &quot;The most important thing for AI safety is to be maximally truth-seeking and curious.&quot; Media
+
+🔗 [View original post](https://x.com/AsFoundX/status/2135804854677180750)
+
+---
+
 ### 🕐 17:46 UTC · @elonmusk
 
 > Made by humans before digital super intelligence Starship 43 landing burn and catch on Flight 16
 
 🔗 [View original post](https://x.com/elonmusk/status/2135794243004502515)
+
+---
+
+### 🕐 17:35 UTC · @elonmusk
+
+> 🚀 冷知识！SpaceX的4号工程师是个德国人，他说自己的口音反而让大家更信他！ Hans Koenigsmann，2002年加入SpaceX，管过电子、软件、控制系统，最后管飞行可靠性——发射前说“能不能飞”的人。 他说自己的德国口音反而是优势：当他说“This will work”，大家莫名就更信了。 但他的工作一点不轻松。猎鹰9号回收、载人龙飞船送宇航员上天，每一次发射前最后点头的人里都有他。 马斯克可以疯狂，Koenigsmann负责让疯狂不爆炸。SpaceX的狠人文化不是只有冲，还有一帮人在后面兜底。 没有兜底的人，星舰炸一次就结束了。 #SpaceX #马斯克 #ElonMusk Media
+
+🔗 [View original post](https://x.com/JoeyStocks/status/2135791294404264163)
 
 ---
 
@@ -122,6 +170,14 @@
 
 ---
 
+### 🕐 16:31 UTC · @elonmusk
+
+> SPACEX: Grok @Bot can now watch the web for you: blog posts, filings, security alerts, price drops and restocks &quot;And then the final thing I wanted to talk about was a bot can now watch the web too. And we found that this was actually one of the biggest use cases for scheduled routines that run very frequently where people were checking for whether there&apos;s, like, you know, someone put out a new blog post. There&apos;s a new version of software.&quot; &quot;It can also watch, like, public docs and filings and security alerts. And so bot can now do this natively by setting up a web watch. And, yeah, it can also look for price drops and restocks on, you know, your favorite products and things like that.&quot; Media
+
+🔗 [View original post](https://x.com/firesidealpha/status/2135775307928138201)
+
+---
+
 ### 🕐 16:27 UTC · @elonmusk
 
 > Yup China is replacing oil with solar.
@@ -173,6 +229,14 @@
 > True Yesterday, for the first time in human history, SpaceX recovered an orbital rocket in its entirety. Full reusability opens a new era of space exploration by dramatically reducing the cost of reaching orbit. But how cheap can it get? Here&apos;s the theoretical minimum cost per kg and…
 
 🔗 [View original post](https://x.com/elonmusk/status/2135766137745137863)
+
+---
+
+### 🕐 15:46 UTC · @elonmusk
+
+> South African blacks tell interviewer that they love hunting down White women to gang r*pe. This is America unless we hurt the feelings of women. Media
+
+🔗 [View original post](https://x.com/jerr_rrej/status/2135763898288812100)
 
 ---
 

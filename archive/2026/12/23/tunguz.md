@@ -2,7 +2,23 @@
 
 ## 📅 December 23, 2026
 
-> 8 post(s) archived.
+> 10 post(s) archived.
+
+---
+
+### 🕐 21:38 UTC · @tunguz
+
+> Honestly looks more and more attractive every day as a career choice. Update.
+
+🔗 [View original post](https://x.com/tunguz/status/2135852672448155720)
+
+---
+
+### 🕐 21:38 UTC · @tunguz
+
+> If &quot;The Invasion&quot; really does happen next year, it actually might end up being one of the more &quot;normal&quot; things about 2027.
+
+🔗 [View original post](https://x.com/tunguz/status/2135852489752920467)
 
 ---
 

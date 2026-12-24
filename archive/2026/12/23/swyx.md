@@ -2,7 +2,17 @@
 
 ## 📅 December 23, 2026
 
-> 8 post(s) archived.
+> 9 post(s) archived.
+
+---
+
+### 🕐 20:55 UTC · @swyx
+
+> i would pay to see venus v serena 1v1 on agent showdown (maybe our next @LatentSpace gameshow?) I’m building a ai agent, stay tuned. I never thought I would be a builder…. But with new tech, even I can build, lol
+
+![i would pay to see venus v serena 1v1 on agent showdown (maybe our next @LatentSpace gameshow?) I’m building a ai agent, stay tuned. I never thought I would be a builder…. But with new tech, even I ca](../../../../assets/images/2026/12/23/2135841676602278335-1.jpg)
+
+🔗 [View original post](https://x.com/swyx/status/2135841676602278335)
 
 ---
 

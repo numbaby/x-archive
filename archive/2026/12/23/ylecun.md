@@ -2,7 +2,17 @@
 
 ## 📅 December 23, 2026
 
-> 5 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 20:57 UTC · @ylecun
+
+> METR: &quot;We used the same agents that we think are scary liars to build our entire report.&quot; And people take these overpaid, hyperventilating lunatics seriously. Dark times.
+
+![METR: &quot;We used the same agents that we think are scary liars to build our entire report.&quot; And people take these overpaid, hyperventilating lunatics seriously. Dark times.](../../../../assets/images/2026/12/23/2135842135060689165-1.jpg)
+
+🔗 [View original post](https://x.com/beenwrekt/status/2135842135060689165)
 
 ---
 
