@@ -2,7 +2,87 @@
 
 ## 📅 December 24, 2026
 
-> 22 post(s) archived.
+> 34 post(s) archived.
+
+---
+
+### 🕐 22:10 UTC · @elonmusk
+
+> China is making a lot of smart moves
+
+🔗 [View original post](https://x.com/elonmusk/status/2136222939192193417)
+
+---
+
+### 🕐 22:08 UTC · @elonmusk
+
+> We decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped. The 1.8T is now in RL and climbing. Will release at least a beta version of it shortly after Christmas. The 3.6T looped model has started training and has a lot more unique training data. About 20 days to completion.
+
+🔗 [View original post](https://x.com/elonmusk/status/2136222634945790377)
+
+---
+
+### 🕐 21:45 UTC · @elonmusk
+
+> Most of China’s incremental energy growth came from solar and coal fell below 50% of power generated in 2026 https://x.com/i/grok/share/bGVnYWN5_8cdc5b2a-00a0-4c1d-bcd1-2ca18b555e6e
+
+🔗 [View original post](https://x.com/elonmusk/status/2136216629285683400)
+
+---
+
+### 🕐 21:39 UTC · @elonmusk
+
+> @elonmusk on why you should reason from first principles rather than by analogy. &quot;I think it&apos;s also important to reason from first principles rather than by analogy. It&apos;s kind of mentally easier to reason by analogy rather than from first principles, but first principles is kind of a physics way of looking at the world, and what that really means is you kind of boil things down to the most fundamental truths and say, okay, what are we sure is true or as sure as possible is true, and then reason up from there. That takes a lot more mental energy.&quot; Video: Kevin Rose (2012) Media
+
+🔗 [View original post](https://x.com/teslaownersSV/status/2136215242614952053)
+
+---
+
+### 🕐 21:22 UTC · @elonmusk
+
+> Welcome to the future! Why I bought a Tesla…
+
+🔗 [View original post](https://x.com/elonmusk/status/2136210994770927956)
+
+---
+
+### 🕐 21:07 UTC · @elonmusk
+
+> Just tap where you want you car to go! Tap anywhere in Reality View &amp; FSD will follow: park in a specific spot, pull over at the curb or get out of a garage A holographic car appears right where you&apos;ll park – tap it to flip which way you face Rolling out shortly with FSD v15.2
+
+🔗 [View original post](https://x.com/elonmusk/status/2136207078473781292)
+
+---
+
+### 🕐 20:26 UTC · @elonmusk
+
+> Professor Mtume Gant (SUNY) says we are &quot;overdue for white genocide&quot; The hour is later than you think Media
+
+🔗 [View original post](https://x.com/EndWokeness/status/2136196736632652103)
+
+---
+
+### 🕐 20:01 UTC · @elonmusk
+
+> My wife and I explained to our five year old over lunch today that he’s now a @SpaceX shareholder. We walked him through what it all means and how it came to be. He thought for a minute, then began to cry. He thinks rockets are the greatest thing in the world. Cheers, @elonmusk.
+
+🔗 [View original post](https://x.com/shawnyeager/status/2136190450205647130)
+
+---
+
+### 🕐 19:15 UTC · @elonmusk
+
+> Can’t wait for people to try this. It is a massive quality of life improvement. Tap anywhere in Reality View &amp; FSD will follow: park in a specific spot, pull over at the curb or get out of a garage A holographic car appears right where you&apos;ll park – tap it to flip which way you face Rolling out shortly with FSD v15.2
+
+🔗 [View original post](https://x.com/UIbyAdam/status/2136179094253633977)
+
+---
+
+### 🕐 19:02 UTC · @elonmusk
+
+> Here we go! You&apos;ll now be able to tap anywhere in Reality View with FSD V15.2 and your Tesla will park in a specific spot, pull over where you want, etc. Here&apos;s what it looks like: Media
+
+🔗 [View original post](https://x.com/SawyerMerritt/status/2136175816736129455)
 
 ---
 
@@ -11,6 +91,22 @@
 > My hot take of the day is Elon is not controversial He’s actually just a nerd who goes to work everyday engineering The media overdramatizes everything to an insane degree
 
 🔗 [View original post](https://x.com/Gfilche/status/2136173398007206365)
+
+---
+
+### 🕐 18:39 UTC · @elonmusk
+
+> Media
+
+🔗 [View original post](https://x.com/art_muse/status/2136169980420931595)
+
+---
+
+### 🕐 18:21 UTC · @elonmusk
+
+> FSD has been the greatest invention of this century so far. AMAZING.
+
+🔗 [View original post](https://x.com/GuntherEagleman/status/2136165489470758923)
 
 ---
 

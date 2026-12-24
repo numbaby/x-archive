@@ -2,7 +2,25 @@
 
 ## 📅 December 24, 2026
 
-> 2 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 22:29 UTC · @swyx
+
+> bro these bots are absolutely thirsty if only real human girls wanted to date me this hard
+
+![bro these bots are absolutely thirsty if only real human girls wanted to date me this hard](../../../../assets/images/2026/12/24/2136227809295265817-1.jpg)
+
+🔗 [View original post](https://x.com/swyx/status/2136227809295265817)
+
+---
+
+### 🕐 20:35 UTC · @swyx
+
+> for mutuals still in sf, hosting a little xmas eve dinner at 7pm tonight with friends. dm/text to join!
+
+🔗 [View original post](https://x.com/swyx/status/2136199002836398310)
 
 ---
 
