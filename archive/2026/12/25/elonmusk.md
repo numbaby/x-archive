@@ -2,7 +2,15 @@
 
 ## 📅 December 25, 2026
 
-> 32 post(s) archived.
+> 35 post(s) archived.
+
+---
+
+### 🕐 21:23 UTC · @elonmusk
+
+> True :) The reason he is posting this is to attract talent There is probably nowhere else you can work on this type of setup
+
+🔗 [View original post](https://x.com/elonmusk/status/2136573696277975253)
 
 ---
 
@@ -31,6 +39,16 @@
 > @elonmusk 20 years later, Robin Ren became a Tesla executive who took Tesla into China. That UPenn-to-Stanford road trip aged well.
 
 🔗 [View original post](https://x.com/XinZhang6068/status/2136535163630715035)
+
+---
+
+### 🕐 18:23 UTC · @elonmusk
+
+> One thing people don’t realize is just how much mass SpaceX has put into orbit. In just ~15 years, SpaceX has put more tonnage to orbit than the rest of the U.S. and Europe put together in their entire history. Today, SpaceX accounts for 28% of all mass ever sent to orbit by humans. And this is with just Falcon. Wait til Starship becomes fully operational. Everything else will very quickly round to zero as SpaceX will account for &gt;99.9% of all mass to orbit. @stats_feed Tonnage to orbit is what matters
+
+![One thing people don’t realize is just how much mass SpaceX has put into orbit. In just ~15 years, SpaceX has put more tonnage to orbit than the rest of the U.S. and Europe put together in their entir](../../../../assets/images/2026/12/25/2136528155233943762-1.jpg)
+
+🔗 [View original post](https://x.com/Big_Picture_89/status/2136528155233943762)
 
 ---
 
@@ -97,6 +115,14 @@
 > To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off. With the clunky old JAX stack, which could not scale beyond ~45k GPUs and had many other issues, it would have taken over 6 months!
 
 🔗 [View original post](https://x.com/elonmusk/status/2136508265571721228)
+
+---
+
+### 🕐 16:07 UTC · @elonmusk
+
+> Dylan Patel says all of @elonmusk&apos;s data centers use less water than 3 In-N-Outs “If done improperly, data centers can use a lot of water, but if done properly, they use very little water.” “All of Elon Musk’s data centers use less water than 3 In-N-Outs.” “I mean, you have to count the supply chain of cows, but, yes.” Media
+
+🔗 [View original post](https://x.com/sourceryy/status/2136493923912892680)
 
 ---
 

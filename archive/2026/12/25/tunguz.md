@@ -2,7 +2,37 @@
 
 ## 📅 December 25, 2026
 
-> 3 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 23:04 UTC · @tunguz
+
+> America’s advantages over Europe include the world’s reserve currency and a growing economy. Europe’s disadvantage can be summed up in one word: France https://www.economist.com/europe/2026/09/03/america-has-a-whopping-debt-but-europe-has-the-whopping-debt-problem?taid=6b2c8ac5e…
+
+![America’s advantages over Europe include the world’s reserve currency and a growing economy. Europe’s disadvantage can be summed up in one word: France https://www.economist.com/europe/2026/09/03/amer](../../../../assets/images/2026/12/25/2136598960412233835-1.jpg)
+
+🔗 [View original post](https://x.com/tunguz/status/2136598960412233835)
+
+---
+
+### 🕐 23:02 UTC · @tunguz
+
+> One certain way of ensuring that I DON’T enjoy the holidays is to get tow back-to-back plenary resets ON TOP OF banked reset that I just used before it expires, right on Christmas, during a weekend … 😭🤬
+
+![One certain way of ensuring that I DON’T enjoy the holidays is to get tow back-to-back plenary resets ON TOP OF banked reset that I just used before it expires, right on Christmas, during a weekend … ](../../../../assets/images/2026/12/25/2136598426309493116-1.jpg)
+
+🔗 [View original post](https://x.com/tunguz/status/2136598426309493116)
+
+---
+
+### 🕐 22:58 UTC · @tunguz
+
+> Me when normies tell me their plans for the next year.
+
+![Me when normies tell me their plans for the next year.](../../../../assets/images/2026/12/25/2136597371899277381-1.jpg)
+
+🔗 [View original post](https://x.com/tunguz/status/2136597371899277381)
 
 ---
 
