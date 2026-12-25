@@ -2,7 +2,17 @@
 
 ## 📅 December 25, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 11:04 UTC · @swyx
+
+> day 2 of visual notes from @swyx&apos;s Coding Career Handbook: learn with people who correct you. studying alone feels safe, until you spend months repeating the same mistake in private... having peers who poke holes in your work compounds way faster. turning ideas from @swyx&apos;s Coding Career Handbook into one visual note a day. day 1: widen your &quot;luck surface area&quot;. doing the work fills the bucket, and sharing what you&apos;re learning makes the bucket wider... (sharing without doing just turns into hype.)
+
+![day 2 of visual notes from @swyx&apos;s Coding Career Handbook: learn with people who correct you. studying alone feels safe, until you spend months repeating the same mistake in private... having pee](../../../../assets/images/2026/12/25/2136417862835183804-1.jpg)
+
+🔗 [View original post](https://x.com/yazinsai/status/2136417862835183804)
 
 ---
 

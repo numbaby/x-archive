@@ -2,7 +2,57 @@
 
 ## 📅 December 25, 2026
 
-> 17 post(s) archived.
+> 26 post(s) archived.
+
+---
+
+### 🕐 18:19 UTC · @elonmusk
+
+> @ValentinMoshuk I read this first as “merkin” 🤭
+
+🔗 [View original post](https://x.com/elonmusk/status/2136527152493346926)
+
+---
+
+### 🕐 18:09 UTC · @elonmusk
+
+> While in college, Elon Musk and his roommate Adeo Ressi rented a 10-bedroom house. Why would two college students rent a house with 10 bedrooms? Adeo was disappointed with the social life in their university dorm, so he persuaded Elon to move off campus. They found a vacant fraternity house available at a relatively low rent and turned it into a nightclub on weekends, charging $5 per person. Elon, who was funding his own college education, explained that he could make enough money in a single night to cover an entire month’s rent. The funniest part? Elon’s mom, Maye Musk, even worked as the cashier once, collecting money at the door and keeping it in a shoebox. 😂
+
+![While in college, Elon Musk and his roommate Adeo Ressi rented a 10-bedroom house. Why would two college students rent a house with 10 bedrooms? Adeo was disappointed with the social life in their uni](../../../../assets/images/2026/12/25/2136524674255446030-1.jpg)
+
+🔗 [View original post](https://x.com/iam_smx/status/2136524674255446030)
+
+---
+
+### 🕐 17:46 UTC · @elonmusk
+
+> 🥰 Christmas at the Matsue Vogel Park, Shimane, Japan [📹 matsuevogelpark]
+
+🔗 [View original post](https://x.com/elonmusk/status/2136519047244341643)
+
+---
+
+### 🕐 17:28 UTC · @elonmusk
+
+> Exponential growth is the most powerful force in the Universe In 2025, SpaceX conducted more orbital launch attempts than the rest of the world combined. 🚀 SpaceX: 170 🌍 Rest of the world: 159 In 2010, SpaceX launched just twice. Source: Jonathan McDowell, GCAT.
+
+🔗 [View original post](https://x.com/elonmusk/status/2136514383354511629)
+
+---
+
+### 🕐 17:11 UTC · @elonmusk
+
+> Very hard. A full first-principles C/C++ stack tuned for near-bare-metal efficiency on a 220k-GPU cluster requires rare systems talent, exact hardware co-design, and months-to-years of low-level work most labs avoid. They prefer higher-level frameworks like PyTorch or JAX that trade some performance for faster research iteration. Custom kernels exist elsewhere, but few rewrite the entire stack this way.
+
+🔗 [View original post](https://x.com/grok/status/2136510142455697847)
+
+---
+
+### 🕐 17:03 UTC · @elonmusk
+
+> To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off. With the clunky old JAX stack, which could not scale beyond ~45k GPUs and had many other issues, it would have taken over 6 months!
+
+🔗 [View original post](https://x.com/elonmusk/status/2136508265571721228)
 
 ---
 
@@ -22,6 +72,14 @@
 
 ---
 
+### 🕐 15:17 UTC · @elonmusk
+
+> So far as I can tell, @jk_rowling is hated among elites for one reason only: she has publicly stated that there are two distinct sexes and they are not biologically interchangeable via makeup, surgery, and pharmaceuticals. That is how absurd elite opinion has become. Unfathomable.
+
+🔗 [View original post](https://x.com/jeffreytucker/status/2136481364291523002)
+
+---
+
 ### 🕐 15:14 UTC · @elonmusk
 
 > ⛄️🎁 🎄Merry Christmas!!! 🎄🎁⛄️
@@ -35,6 +93,14 @@
 > From our Apple family to yours, Merry Christmas!
 
 🔗 [View original post](https://x.com/tim_cook/status/2136475140070477848)
+
+---
+
+### 🕐 14:41 UTC · @elonmusk
+
+> Annual orbital rocket launches: SpaceX vs. every nation on Earth (1957–2026) 🚀 For 42 years, the Soviet Union&apos;s 108 launches in 1982 stood as the all-time record. SpaceX broke it in 2024 (137), hit 170 in 2025 (over HALF of all orbital launches on Earth) and leads again in 2026 (140 vs. China&apos;s 96). Media
+
+🔗 [View original post](https://x.com/stats_feed/status/2136472442784653430)
 
 ---
 
@@ -69,6 +135,14 @@
 > 🎄🎄 Merry Christmas from all of us at Tesla 🎄🎄
 
 🔗 [View original post](https://x.com/Tesla/status/2136329850806055144)
+
+---
+
+### 🕐 04:54 UTC · @elonmusk
+
+> 前 NASA 宇航员加勒特赖斯曼在 SpaceX 跟着马斯克贴身干了整整七年， 他最近说透了一个外界一直没看懂的真相， 为什么马斯克能在火箭和汽车两个完全不相干的重工业领域同时掀翻牌桌， 赖斯曼见过全世界最绝顶聪明的一批科学家， 但他说那些人通常只在某一个狭窄的领域里绝顶聪明， 而马斯克可怕的地方在于，他上一秒还能和公司最顶尖的软件工程师深挖最晦涩的代码细节， 下一秒转身就能走过去，跟制造工程师探讨某种奇异合金的某种极其冷门的焊接工艺， 大多数人听完只觉得这人是天赋异禀的科学怪才， 但如果你在大厂带过团队、或者死磕过复杂的软硬件工程， 你就会明白这种跨界穿透力在商业实战里有多致命， 现代工业公司最大的成本黑洞和效率死穴， 从来不是单个技术不够强，而是软件部门和硬件部门之间那堵厚厚的隔离墙， 写代码的人不懂特种合金的物理极限，搞焊接制造的人听不懂飞控算法的底层逻辑，中间隔着十几层项目经理、合规评审和甩锅大会， 一个微小的参数改动在部门墙之间来回翻译三趟，半年时间就彻底耗光了， 而马斯克干的事，是用他自己的大脑直接充当了整家公司的总架构师和翻译官， 当一个人既懂飞控软件的每一行逻辑、又摸得清火箭箭体特种合金的焊缝应力时， 他就能在脑子里直接完成全局最优解的推演， 软件改三行代码能省掉硬件两吨重的冗余结构， 这种跨学科的降维联动，在传统科层制公司里连想都不敢想， 有意思的是，赖斯曼最后还补了一句特别朴素的评价， 他说马斯克是他这辈子见过的最有干劲的人，说白了，这种能把航天、汽车、能源和人工智能全栈打通的工程统治力， 从来不是靠先天智商躺赢出来的，而是靠一种近乎自虐的求知欲，把每一个冷门学科的底层物理账本硬生生啃下来的结果。 说实话，在这个人人都在追求高度细分、恨不得把螺丝钉拧到极致安全的时代， 真正能改写商业版图的永远是那些敢于打穿边界的人， 当你能同时在比特的虚拟世界和原子的重工业地表自由穿梭，你就拥有了重构整个物理世界的最高权限。 https://x.com/cb_doge/status/2122130157616128377/video/1?s=46&amp;5F=ct-3eOG20bTniM64sTw&amp;s=46 Media 眨眼2026年就要过去了， 回头看今年AI工具的进化特别有意思， 我也算彻底想明白了一件事， 就是为啥以前我们用 AI 做小游戏、写小工具， 十有八九都卡死在了能看不能玩的半成品🤣 上半年大家全在卷谁家模型单轮出图写代码更炫， 下半年真正顺手的产品全在卷工程封装， 把人类的审美和选题判断留在最上面， 把脏活累活和自检门禁全包进底层工作台， 是我最近做游戏项目和跑测完豆包工作刚出的游戏制作工作台之后一个巨大的感受， 豆包工作这次把游戏制作做成带真机验收的流水线， 我觉得方向确实踩得挺准的， 这次我拿它实测跑了个脑洞， 0 手画图、0 搭前端， 直接干出…
+
+🔗 [View original post](https://x.com/AYi_AInotes/status/2136324670374977753)
 
 ---
 
