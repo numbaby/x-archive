@@ -2,7 +2,15 @@
 
 ## 📅 December 25, 2026
 
-> 6 post(s) archived.
+> 7 post(s) archived.
+
+---
+
+### 🕐 00:55 UTC · @elonmusk
+
+> Exactly 🚨 BREAKING: The US Air Force told Congress that SpaceX followed its Ukraine Starlink contract. The letter came from Air Force Secretary Troy Meink himself, per CNN. This comes on the same day SpaceX issued its own public statement pushing back on claims surrounding Starlink ser…
+
+🔗 [View original post](https://x.com/elonmusk/status/2136264520033054794)
 
 ---
 
