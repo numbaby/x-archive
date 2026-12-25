@@ -2,7 +2,15 @@
 
 ## 📅 December 25, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 13:02 UTC · @AiEvolutio58513
+
+> Comedian Jimmy Carr says physics has been stuck since 1972, and AI could be what gets it moving again: &quot;Minus the screens from any room, we&apos;re living in the 1970s, right? So nothing&apos;s happened in physics since &apos;72.&quot; &quot;Physics is the real thing. That gave us everything. Every bit of technology that we have comes from the physics department.&quot; &quot;And what happens when you point AI at that? That feels to me like something that people aren&apos;t really thinking about.&quot; Interested in AI? Follow @AiEvolutio58513 and never fall behind. I track ChatGPT, Claude, and every tool quietly changing how we work and create, then hand you the tested signals. Media
+
+🔗 [View original post](https://x.com/AiEvolutio58513/status/2136447388802019640)
 
 ---
 
