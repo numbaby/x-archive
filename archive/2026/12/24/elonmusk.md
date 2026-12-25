@@ -2,7 +2,7 @@
 
 ## 📅 December 24, 2026
 
-> 34 post(s) archived.
+> 39 post(s) archived.
 
 ---
 
@@ -38,6 +38,16 @@
 
 ---
 
+### 🕐 21:30 UTC · @elonmusk
+
+> Wishing you a Merry Christmas from us 🛷🎄 Thank you to our owners, supporters &amp; employees 💫
+
+![Wishing you a Merry Christmas from us 🛷🎄 Thank you to our owners, supporters &amp; employees 💫](../../../../assets/images/2026/12/24/2136212824724832760-1.jpg)
+
+🔗 [View original post](https://x.com/TeslaAUNZ/status/2136212824724832760)
+
+---
+
 ### 🕐 21:22 UTC · @elonmusk
 
 > Welcome to the future! Why I bought a Tesla…
@@ -70,11 +80,27 @@
 
 ---
 
+### 🕐 19:31 UTC · @elonmusk
+
+> Women love the safety and security of riding in a driverless Tesla Robotaxi Media
+
+🔗 [View original post](https://x.com/shawnwows/status/2136182874269442409)
+
+---
+
 ### 🕐 19:15 UTC · @elonmusk
 
 > Can’t wait for people to try this. It is a massive quality of life improvement. Tap anywhere in Reality View &amp; FSD will follow: park in a specific spot, pull over at the curb or get out of a garage A holographic car appears right where you&apos;ll park – tap it to flip which way you face Rolling out shortly with FSD v15.2
 
 🔗 [View original post](https://x.com/UIbyAdam/status/2136179094253633977)
+
+---
+
+### 🕐 19:12 UTC · @elonmusk
+
+> Dear Tesla, please stop. You are shipping holographic tap to park updates in FSD v15.2 every few days while other automakers still need a dealership visit to fix a laggy Bluetooth menu. You are genuinely making the entire auto industry look helpless. At least pretend to slow down so they can catch their breath. https://x.com/SawyerMerritt/status/2136177400849572074/video/1 Media
+
+🔗 [View original post](https://x.com/TheCaptainEli/status/2136178340167897513)
 
 ---
 
@@ -107,6 +133,14 @@
 > FSD has been the greatest invention of this century so far. AMAZING.
 
 🔗 [View original post](https://x.com/GuntherEagleman/status/2136165489470758923)
+
+---
+
+### 🕐 18:12 UTC · @elonmusk
+
+> Merry Christmas! 🎄 Media
+
+🔗 [View original post](https://x.com/Jason/status/2136163183673135571)
 
 ---
 
@@ -163,6 +197,14 @@
 > Elon has three daughters 🎀 Azure, Exa (Y), and Arcadia. This is Arcadia (born 2024). She’s named after Arcadia Planitia, a region on Mars that Elon has pointed to as a strong candidate for a future settlement Media
 
 🔗 [View original post](https://x.com/gailalfaratx/status/2136095045560443179)
+
+---
+
+### 🕐 10:18 UTC · @elonmusk
+
+> A friend loaned me their @Tesla for four days. FSD’d most the time. I can’t go back. Between high grok bot utilization for our companies and FSD there’s simply no other vehicle that makes sense. Quality of life through the roof - and quality time with my kids way up. @elonmusk is right. Once experienced everything else is a horse and buggy. I pick up my Tesla tomorrow. 🫡
+
+🔗 [View original post](https://x.com/MattDRion/status/2136043783229780139)
 
 ---
 
