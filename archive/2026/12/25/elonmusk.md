@@ -2,7 +2,33 @@
 
 ## 📅 December 25, 2026
 
-> 7 post(s) archived.
+> 11 post(s) archived.
+
+---
+
+### 🕐 05:17 UTC · @elonmusk
+
+> Digital super intelligence will exceed almost all (maybe all) humans at everything in 2027 Holy sh*t. MIT physicist Max Tegmark says people inside the AI companies already told him the year humans lose control: &quot;A lot of people in the companies that I talk with are telling me they think it&apos;s 2027&quot; His reason is simple. AI is now better than us at math and coding, the …
+
+🔗 [View original post](https://x.com/elonmusk/status/2136330436267622853)
+
+---
+
+### 🕐 05:15 UTC · @elonmusk
+
+> 🎄🎄 Merry Christmas from all of us at Tesla 🎄🎄
+
+🔗 [View original post](https://x.com/Tesla/status/2136329850806055144)
+
+---
+
+### 🕐 04:51 UTC · @elonmusk
+
+> Santa&apos;s checking the App Store twice for @TrumpAccounts.
+
+![Santa&apos;s checking the App Store twice for @TrumpAccounts.](../../../../assets/images/2026/12/25/2136323963064340523-1.jpg)
+
+🔗 [View original post](https://x.com/vladtenev/status/2136323963064340523)
 
 ---
 
@@ -51,6 +77,14 @@
 > ⚔️ Kekius Maximus ⚔️
 
 🔗 [View original post](https://x.com/elonmusk/status/2136252029228257632)
+
+---
+
+### 🕐 00:05 UTC · @elonmusk
+
+> What was your favorite product you used in 2026? Mine was GrokBot
+
+🔗 [View original post](https://x.com/austin_rief/status/2136252020021506318)
 
 ---
 
