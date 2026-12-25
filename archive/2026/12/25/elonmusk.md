@@ -2,7 +2,57 @@
 
 ## 📅 December 25, 2026
 
-> 11 post(s) archived.
+> 17 post(s) archived.
+
+---
+
+### 🕐 15:43 UTC · @elonmusk
+
+> Robin and I, who were friends &amp; physics classmates, road-tripped together from UPenn to Stanford, as we had both chosen the same grad school. He continued his studies and I dropped out to start an Internet company (like so many others have done). In this interview, Robin Ren, Elon Musk’s college friend and former Tesla executive, explains why Elon founded his internet startup, Zip2, in 1995 before turning his attention to rockets with the founding of SpaceX in 2002. “His logic was very clear. From the very beginning, he …
+
+🔗 [View original post](https://x.com/elonmusk/status/2136487893002559619)
+
+---
+
+### 🕐 15:39 UTC · @elonmusk
+
+> Media
+
+🔗 [View original post](https://x.com/elonmusk/status/2136486906045030598)
+
+---
+
+### 🕐 15:14 UTC · @elonmusk
+
+> ⛄️🎁 🎄Merry Christmas!!! 🎄🎁⛄️
+
+🔗 [View original post](https://x.com/elonmusk/status/2136480770621358562)
+
+---
+
+### 🕐 14:52 UTC · @elonmusk
+
+> From our Apple family to yours, Merry Christmas!
+
+🔗 [View original post](https://x.com/tim_cook/status/2136475140070477848)
+
+---
+
+### 🕐 06:57 UTC · @elonmusk
+
+> For the first time in history, solar has overtaken coal as China&apos;s largest source of installed electricity generation capacity 🇨🇳 The historic crossover happened in July 2026 • Solar — 1,286 GW • Coal — 1,285 GW Just four months later, China&apos;s installed solar capacity reached 1,340 GW, up 15.7% year over year China now has more than 2 TERAWATTS of combined solar and wind capacity • Solar — 1,340 GW • Wind — 720 GW The world&apos;s largest consumer of coal is also leading the world&apos;s solar revolution Most of China’s incremental energy growth came from solar and coal fell below 50% of power generated in 2026 https://x.com/i/grok/share/bGVnYWN5_8cdc5b2a-00a0-4c1d-bcd1-2ca18b555e6e
+
+![For the first time in history, solar has overtaken coal as China&apos;s largest source of installed electricity generation capacity 🇨🇳 The historic crossover happened in July 2026 • Solar — 1,286 GW •](../../../../assets/images/2026/12/25/2136355718286499943-1.jpg)
+
+🔗 [View original post](https://x.com/XFreeze/status/2136355718286499943)
+
+---
+
+### 🕐 06:25 UTC · @elonmusk
+
+> When Elon Musk was asked what he would wish for if he could have anything for Christmas, his answer was beautiful ❤️ “I’d wish for a bright future for humanity, and one where we are out there among the stars in spaceships and exploring the universe” Of all the things he could have wished for, he wished for a brighter future for all of humanity May that dream become a reality Merry Christmas! 🎄❤️ https://x.com/XFreeze/status/2127793495180239299/video/1 Media
+
+🔗 [View original post](https://x.com/XFreeze/status/2136347661917946152)
 
 ---
 

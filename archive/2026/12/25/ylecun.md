@@ -2,7 +2,7 @@
 
 ## 📅 December 25, 2026
 
-> 5 post(s) archived.
+> 7 post(s) archived.
 
 ---
 
@@ -11,6 +11,22 @@
 > The whole point of JEPA is to find a trade-off between preserving as much information as possible about the observations in the representation while only preserving the part that is predictable. If a part of the information in the input is unpredictable, it cannot be useful. This is why JEPA has two objective functions working against each other: minimizing the prediction error at the representation level and maximizing the information content of the representation. The issue is that there is no objective measure of information content from a finite number of samples. More precisely, there is no lower bound on that information content (which is what we would need to maximize it). So we are reduced to engineering good proxies for information content, all of which require to make some assumption about the underlying distribution and the dependencies between variables in the representation. It&apos;s an engineering design problem for which there is no perfect solution. The same way designing a deep learning architecture or an airplane configuration is a design problem for which there is no perfect solution.
 
 🔗 [View original post](https://x.com/ylecun/status/2136464897282035908)
+
+---
+
+### 🕐 12:32 UTC · @ylecun
+
+> The Most Controversial Christmas present of 1907: 🧸 Media
+
+🔗 [View original post](https://x.com/PessimistsArc/status/2136439913809588576)
+
+---
+
+### 🕐 11:00 UTC · @ylecun
+
+> Yann LeCun: AI doom is overrated, the real danger is centralized control over our information “I think capture and centralized control of AI is the biggest danger because it will mediate all of our information diet.” “Human misuse, yeah, that&apos;s a problem. I&apos;m not overly worried about it. Some of my friends are, but I think it&apos;s just yet another risk, not a particularly existential one.” Media
+
+🔗 [View original post](https://x.com/kerrylegit/status/2136416675121787163)
 
 ---
 
