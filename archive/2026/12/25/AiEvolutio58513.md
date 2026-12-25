@@ -2,7 +2,15 @@
 
 ## 📅 December 25, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 10:56 UTC · @AiEvolutio58513
+
+> Jensen Huang says being good at solving technical problems won&apos;t make you special for much longer, because AI can do it: &quot;I find that that&apos;s a commodity.&quot; &quot;Everybody thought software programming is the ultimate smart profession.&quot; He says coding is the first thing AI is solving. The people he calls smart now: &quot;People who are able to see around corners are truly, truly smart and their value is incredible.&quot; &quot;And that person might actually score horribly on the SAT.&quot; Interested in AI? Follow @AiEvolutio58513 and never fall behind. I track ChatGPT, Claude, and every tool quietly changing how we work and create, then hand you the tested signals. Media
+
+🔗 [View original post](https://x.com/AiEvolutio58513/status/2136415684032913551)
 
 ---
 

@@ -197094,6 +197094,13 @@
     "fingerprint": "c7117a1e2109143fc1692af87ef1234b7ef85b726d05248f454a897e50b679b4",
     "media": []
   },
+  "2136273238481068183": {
+    "account": "ylecun",
+    "date": "2026-12-25",
+    "file": "data/posts/2026/12/2026-12-25.jsonl",
+    "fingerprint": "ed8e500bbe45560f13b38b9b90af747e182f732026d00bf9aa2c7e755bead22d",
+    "media": []
+  },
   "2136273442525884711": {
     "account": "swyx",
     "date": "2026-12-25",
@@ -197211,6 +197218,13 @@
       }
     ]
   },
+  "2136328352130617736": {
+    "account": "ylecun",
+    "date": "2026-12-25",
+    "file": "data/posts/2026/12/2026-12-25.jsonl",
+    "fingerprint": "ff2a04b53d87015f8977a52c878a1c46a400ef5128f0d7424003dbdb07412241",
+    "media": []
+  },
   "2136329850806055144": {
     "account": "elonmusk",
     "date": "2026-12-25",
@@ -197271,6 +197285,20 @@
     "date": "2026-12-25",
     "file": "data/posts/2026/12/2026-12-25.jsonl",
     "fingerprint": "e8451ed42b0282f924262cd5974649705a8ba5d819affce2a08f249fb0a06857",
+    "media": []
+  },
+  "2136402992245182583": {
+    "account": "simonw",
+    "date": "2026-12-25",
+    "file": "data/posts/2026/12/2026-12-25.jsonl",
+    "fingerprint": "2d5afede0b1ee9719f42c49d6817afec41d3000c443cdac7705265bc37202182",
+    "media": []
+  },
+  "2136415684032913551": {
+    "account": "AiEvolutio58513",
+    "date": "2026-12-25",
+    "file": "data/posts/2026/12/2026-12-25.jsonl",
+    "fingerprint": "3c2f7d39771d4f410cb66c029fea215a3301b720d4fc366f2014600f77953799",
     "media": []
   }
 }
