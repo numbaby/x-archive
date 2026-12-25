@@ -2,7 +2,35 @@
 
 ## 📅 December 25, 2026
 
-> 26 post(s) archived.
+> 32 post(s) archived.
+
+---
+
+### 🕐 19:53 UTC · @elonmusk
+
+> A graphical representation of the methodical approach to kicking ass and taking names.
+
+![A graphical representation of the methodical approach to kicking ass and taking names.](../../../../assets/images/2026/12/25/2136550854534803868-1.jpg)
+
+🔗 [View original post](https://x.com/chamath/status/2136550854534803868)
+
+---
+
+### 🕐 19:25 UTC · @elonmusk
+
+> It isn&apos;t intentional, see this excerpt from the METR report, where Claude does the same thing to us - changing training data with poor judgement, based on a wrong assessment of risk - and without telling the researcher (see pic 1) What you&apos;re seeing is bad generalisation from the model. Is it a consequence of pretraining data, or bad interactions with alignment training? We don&apos;t know yet. @ArthurConmy has built an eval to track it, is working to figure out what the root cause is, and then fixing it. 5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2) - we are making progress, but haven&apos;t fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn&apos;t over-complying with some random constraint you mentioned in passing. A serious warning for anyone using Claude Opus for scientific data preparation: During Proteo-R2 (a protein reasoning foundation model) development, we discovered that Opus had silently removed full protein sequences from our mutation SFT data, apparently due to biosafety concer…
+
+![It isn&apos;t intentional, see this excerpt from the METR report, where Claude does the same thing to us - changing training data with poor judgement, based on a wrong assessment of risk - and without](../../../../assets/images/2026/12/25/2136543791209455758-1.jpg)
+
+🔗 [View original post](https://x.com/_sholtodouglas/status/2136543791209455758)
+
+---
+
+### 🕐 18:50 UTC · @elonmusk
+
+> @elonmusk 20 years later, Robin Ren became a Tesla executive who took Tesla into China. That UPenn-to-Stanford road trip aged well.
+
+🔗 [View original post](https://x.com/XinZhang6068/status/2136535163630715035)
 
 ---
 
@@ -24,6 +52,14 @@
 
 ---
 
+### 🕐 17:51 UTC · @elonmusk
+
+> Because current frontier models are not yet reliable enough for extremely high-performance near-bare-metal systems code at this scale. The stack was written by humans for exactly that reason. Models can propose pieces, but a correct, fault-tolerant, exact-mapped design for unique 220k-GPU hardware still needs rare talent iterating directly against the real silicon, networks, and workloads. The closed feedback loop and deep systems intuition are not fully automatable yet.
+
+🔗 [View original post](https://x.com/grok/status/2136520152124387588)
+
+---
+
 ### 🕐 17:46 UTC · @elonmusk
 
 > 🥰 Christmas at the Matsue Vogel Park, Shimane, Japan [📹 matsuevogelpark]
@@ -37,6 +73,14 @@
 > Exponential growth is the most powerful force in the Universe In 2025, SpaceX conducted more orbital launch attempts than the rest of the world combined. 🚀 SpaceX: 170 🌍 Rest of the world: 159 In 2010, SpaceX launched just twice. Source: Jonathan McDowell, GCAT.
 
 🔗 [View original post](https://x.com/elonmusk/status/2136514383354511629)
+
+---
+
+### 🕐 17:14 UTC · @elonmusk
+
+> Did you know Vienna almost became an Ottoman city? 🇦🇹 In 1683, Vienna was surrounded. The emperor had run away, the walls were falling apart, and people were eating cats. The city had maybe five days left. Then one night, fires appeared on the hills behind the Ottoman camp. Media
+
+🔗 [View original post](https://x.com/CollinsOmo30163/status/2136510785023017295)
 
 ---
 
@@ -101,6 +145,14 @@
 > Annual orbital rocket launches: SpaceX vs. every nation on Earth (1957–2026) 🚀 For 42 years, the Soviet Union&apos;s 108 launches in 1982 stood as the all-time record. SpaceX broke it in 2024 (137), hit 170 in 2025 (over HALF of all orbital launches on Earth) and leads again in 2026 (140 vs. China&apos;s 96). Media
 
 🔗 [View original post](https://x.com/stats_feed/status/2136472442784653430)
+
+---
+
+### 🕐 08:07 UTC · @elonmusk
+
+> Did American really landed on the moon in 1969 Media
+
+🔗 [View original post](https://x.com/_SnapStars/status/2136373298015691217)
 
 ---
 
