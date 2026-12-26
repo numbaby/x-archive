@@ -2,7 +2,57 @@
 
 ## 📅 December 26, 2026
 
-> 18 post(s) archived.
+> 25 post(s) archived.
+
+---
+
+### 🕐 18:14 UTC · @elonmusk
+
+> Tesla FSD V15.2 eliminates many of the few remaining reasons people would disengage FSD, including choosing a specific parking spot, whether to back in or pull in forward, where and how to park in their garage, etc. Also, look how quickly the car reacts to my input when flipping the parking orientation below. This release is going to be a game changer for a lot of people. The driving overall on V15.2 has also been very smooth. No complaints so far. Media
+
+🔗 [View original post](https://x.com/SawyerMerritt/status/2136888371507306681)
+
+---
+
+### 🕐 17:56 UTC · @elonmusk
+
+> Join the SpaceX super intelligence team and help build towards a K3 civilization! We still believe in hiring junior engineers who have demonstrated exceptional ability. Grateful to be working with @larsencc 🚀 Come build with exceptional engineers on the most consequential work of our generation here at @SpaceXSI
+
+🔗 [View original post](https://x.com/elonmusk/status/2136883838664200474)
+
+---
+
+### 🕐 17:10 UTC · @elonmusk
+
+> Try the latest Tesla self-driving software! Tesla FSD V15.2 is an absolute game changer. You can now control Self-Driving with just your voice through Grok. You can tell it to speed up, slow down, take a turn, adjust your destination settings, and more. This is the start of something magical.
+
+🔗 [View original post](https://x.com/elonmusk/status/2136872354425024760)
+
+---
+
+### 🕐 17:06 UTC · @elonmusk
+
+> Use your Grok @Bot like a team of employees with specific roles We see 3 levels of Grok Bot adoption: 1. Assistant 2. Employee 3. Team of employees New users gravitate towards level 1, but our biggest power users are sitting on level 3 Here’s how I see engineers using @bot at level 3
+
+🔗 [View original post](https://x.com/elonmusk/status/2136871325927125203)
+
+---
+
+### 🕐 16:28 UTC · @elonmusk
+
+> “Even better was what happened on my phone. Friends and relatives who wouldn’t be caught dead wearing a MAGA hat texted to ask how to activate their children’s accounts. “Even California Gov. Gavin Newsom urged families to claim them, calling the accounts “one of the best things” the president has done. “Politics fades fast when real equity is on the table.”
+
+![“Even better was what happened on my phone. Friends and relatives who wouldn’t be caught dead wearing a MAGA hat texted to ask how to activate their children’s accounts. “Even California Gov. Gavin Ne](../../../../assets/images/2026/12/26/2136861784803811519-1.jpg)
+
+🔗 [View original post](https://x.com/KatieMiller/status/2136861784803811519)
+
+---
+
+### 🕐 14:52 UTC · @elonmusk
+
+> Okay, mom’s turn! Media
+
+🔗 [View original post](https://x.com/MattHolm3/status/2136837502375952874)
 
 ---
 
@@ -37,6 +87,16 @@
 > Given that frontier labs will start taxing more heavily and gatekeeping their most frontier models, Elon doesn&apos;t have a choice but to have his own frontier internally in order to stay at the forefront of space exploration technologies and designs for robotics and cars. Elon will get to AGI on his own. He knows the stakes: without access to AGI, engineering leadership in space tech (rockets, satellites, Mars colony), or even state of the art autonomous vehicles and robotics are simply not possible. Elon is almost always late, stumbles, but neve…
 
 🔗 [View original post](https://x.com/beffjezos/status/2136745128454979976)
+
+---
+
+### 🕐 04:29 UTC · @elonmusk
+
+> 4 drives in with FSD v15.2: Tesla cooked. With grok integration you now don’t have to touch anything, you can just say Hey Grok, start self driving” and it handles the rest totally touchless. Tap to go is awesome as well for picking EXACTLY which spot you want in a lot and which way you want the car to face. BANGER
+
+![4 drives in with FSD v15.2: Tesla cooked. With grok integration you now don’t have to touch anything, you can just say Hey Grok, start self driving” and it handles the rest totally touchless. Tap to g](../../../../assets/images/2026/12/26/2136680664762393012-1.jpg)
+
+🔗 [View original post](https://x.com/BLKMDL3/status/2136680664762393012)
 
 ---
 

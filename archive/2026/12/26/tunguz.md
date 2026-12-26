@@ -2,7 +2,15 @@
 
 ## 📅 December 26, 2026
 
-> 7 post(s) archived.
+> 8 post(s) archived.
+
+---
+
+### 🕐 19:02 UTC · @tunguz
+
+> More Croat stubbornness. Croatia is the only nation to have resisted Charlemagne and never be subjugated or absorbed by him, Croatia stopped the Holy Roman Empire at the Siege of Trsat in 799 where the Frankish forces were completely routed and the Croats saved the Balkans from absorption.
+
+🔗 [View original post](https://x.com/tunguz/status/2136900545768272276)
 
 ---
 
