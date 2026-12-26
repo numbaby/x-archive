@@ -197924,6 +197924,13 @@
     "fingerprint": "80cbca4d782687a271f3e3e4fca91692dd55a8a6520aceecd0580ab5d1cbd1f0",
     "media": []
   },
+  "2136671274571337905": {
+    "account": "ZhouTalks",
+    "date": "2026-12-26",
+    "file": "data/posts/2026/12/2026-12-26.jsonl",
+    "fingerprint": "04505b13c9867397a2b57f0abb7f000921d0af70fbabfbbabf5f8239ab1a5c59",
+    "media": []
+  },
   "2136672549933371831": {
     "account": "tunguz",
     "date": "2026-12-26",
@@ -197937,5 +197944,38 @@
     "file": "data/posts/2026/12/2026-12-26.jsonl",
     "fingerprint": "4c7de4be64037af24e7affb7deaff1305bafbc22a1055fe5eb2c957b017ac2ca",
     "media": []
+  },
+  "2136686768984571905": {
+    "account": "ZhouTalks",
+    "date": "2026-12-26",
+    "file": "data/posts/2026/12/2026-12-26.jsonl",
+    "fingerprint": "bc60bfe7142d7c73bc80aa0d64f97ffe35bcc496d05bea73d061b96bb80f08b8",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/26/2136686768984571905-1.jpg",
+        "sha256": "d0326c943c639beddb4073980f75edf9dfa873cdd5ba12f7a77c5dca91667f3f",
+        "source_url": "https://pbs.twimg.com/media/HacJSZta8AEssIB.jpg?name=orig"
+      }
+    ]
+  },
+  "2136696856327630961": {
+    "account": "ZhouTalks",
+    "date": "2026-12-26",
+    "file": "data/posts/2026/12/2026-12-26.jsonl",
+    "fingerprint": "87e9aa77d01ed17f3f356883bb39c65b99b19e5f3198e29c3a20acf45830dc53",
+    "media": []
+  },
+  "2136702976282567041": {
+    "account": "emollick",
+    "date": "2026-12-26",
+    "file": "data/posts/2026/12/2026-12-26.jsonl",
+    "fingerprint": "a326399b877551a6b2a62f2f5414e9101f5c33d5e34a8c35ba5ddc83c87d95ac",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/26/2136702976282567041-1.jpg",
+        "sha256": "eaad9ea1bed468fe6f38565a3e7b74f7d4a83be42e9d347e945a2b010f5d1275",
+        "source_url": "https://pbs.twimg.com/media/HacYB_yWoAAN_ki.jpg?name=orig"
+      }
+    ]
   }
 }
