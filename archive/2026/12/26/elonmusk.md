@@ -2,7 +2,7 @@
 
 ## 📅 December 26, 2026
 
-> 17 post(s) archived.
+> 18 post(s) archived.
 
 ---
 
@@ -45,6 +45,14 @@
 > Ok wait nah Tesla COOKED with this. Here’s 3 minutes of “go there” abuse without a destination on FSD V15.2. When you have a destination set it shows bias toward destination, but when you don’t, you can see what they did here. Absolutely incredible. Media
 
 🔗 [View original post](https://x.com/mikepat711/status/2136678981957296519)
+
+---
+
+### 🕐 04:06 UTC · @elonmusk
+
+> I LOVE Grok integration with FSD v15.2! I said “Hey Grok, take Highway 90 instead of the Venice Blvd exit” and it instantly changed to the route that I prefer. Media
+
+🔗 [View original post](https://x.com/BLKMDL3/status/2136675021699625146)
 
 ---
 
