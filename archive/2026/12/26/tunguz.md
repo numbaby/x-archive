@@ -2,7 +2,23 @@
 
 ## 📅 December 26, 2026
 
-> 3 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 14:40 UTC · @tunguz
+
+> brain computer interfaces are the opening act for fully offloaded conscience in silico artificial intelligence was the opening act for brain computer interfaces
+
+🔗 [View original post](https://x.com/tunguz/status/2136834573174768004)
+
+---
+
+### 🕐 13:55 UTC · @tunguz
+
+> Nothing ever happens. BREAKING: A U.S. Navy warship is sailing toward Cuba, per ABC.
+
+🔗 [View original post](https://x.com/tunguz/status/2136823319693554012)
 
 ---
 
