@@ -2,7 +2,15 @@
 
 ## 📅 December 26, 2026
 
-> 6 post(s) archived.
+> 7 post(s) archived.
+
+---
+
+### 🕐 16:27 UTC · @tunguz
+
+> Food pyramid? No thanks, I prefer food catacombs.
+
+🔗 [View original post](https://x.com/tunguz/status/2136861350567543285)
 
 ---
 
