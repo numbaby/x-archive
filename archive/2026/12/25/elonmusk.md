@@ -2,7 +2,7 @@
 
 ## 📅 December 25, 2026
 
-> 40 post(s) archived.
+> 42 post(s) archived.
 
 ---
 
@@ -37,6 +37,14 @@
 > True :) The reason he is posting this is to attract talent There is probably nowhere else you can work on this type of setup
 
 🔗 [View original post](https://x.com/elonmusk/status/2136573696277975253)
+
+---
+
+### 🕐 20:42 UTC · @elonmusk
+
+> Here is rockets by tonnage since the start of rocketry. Falcon’s rise was truly ascendant. Media @stats_feed Tonnage to orbit is what matters
+
+🔗 [View original post](https://x.com/Big_Picture_89/status/2136563301261983989)
 
 ---
 
@@ -213,6 +221,16 @@
 > Annual orbital rocket launches: SpaceX vs. every nation on Earth (1957–2026) 🚀 For 42 years, the Soviet Union&apos;s 108 launches in 1982 stood as the all-time record. SpaceX broke it in 2024 (137), hit 170 in 2025 (over HALF of all orbital launches on Earth) and leads again in 2026 (140 vs. China&apos;s 96). Media
 
 🔗 [View original post](https://x.com/stats_feed/status/2136472442784653430)
+
+---
+
+### 🕐 14:22 UTC · @elonmusk
+
+> Merry Christmas 🎄
+
+![Merry Christmas 🎄](../../../../assets/images/2026/12/25/2136467720891990437-1.jpg)
+
+🔗 [View original post](https://x.com/NASAAdmin/status/2136467720891990437)
 
 ---
 
