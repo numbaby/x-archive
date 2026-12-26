@@ -197748,6 +197748,13 @@
       }
     ]
   },
+  "2136604867942821977": {
+    "account": "tunguz",
+    "date": "2026-12-25",
+    "file": "data/posts/2026/12/2026-12-25.jsonl",
+    "fingerprint": "59bffabad8ee662d7cdfb418e609ed58f55664530aa00547d12a2a45bf830128",
+    "media": []
+  },
   "2136610479980126418": {
     "account": "elonmusk",
     "date": "2026-12-25",
@@ -197767,5 +197774,19 @@
         "source_url": "https://pbs.twimg.com/media/HabEH3-XoAENTD0.jpg?name=orig"
       }
     ]
+  },
+  "2136615225256214610": {
+    "account": "tunguz",
+    "date": "2026-12-26",
+    "file": "data/posts/2026/12/2026-12-26.jsonl",
+    "fingerprint": "7b2a1a5a73723c06448d851e091799bc9862e62015bc2c424b7e1c8c3e03e156",
+    "media": []
+  },
+  "2136629675812426200": {
+    "account": "tunguz",
+    "date": "2026-12-26",
+    "file": "data/posts/2026/12/2026-12-26.jsonl",
+    "fingerprint": "ebb6b0b8c6a6f5ff9c89a5db22425fb8dc48baeafadec6706be5d68c585db5aa",
+    "media": []
   }
 }

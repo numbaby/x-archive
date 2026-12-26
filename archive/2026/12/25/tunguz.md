@@ -2,7 +2,15 @@
 
 ## 📅 December 25, 2026
 
-> 6 post(s) archived.
+> 7 post(s) archived.
+
+---
+
+### 🕐 23:27 UTC · @tunguz
+
+> Hear hear. Andrej I know you know me to some degree so I think you can take my position here as earnest. I promise you it is not Twitter that’s changed its your role at anthropic that has changed. they stand against everything you’ve ever publicly stated and why almost everyone who looked …
+
+🔗 [View original post](https://x.com/tunguz/status/2136604867942821977)
 
 ---
 
