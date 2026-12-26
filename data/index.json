@@ -197560,6 +197560,13 @@
     "fingerprint": "be34f33b54dff29da495cfd8c9f73fa23276e3a683f913d2e197920de6b2d1ea",
     "media": []
   },
+  "2136510417522638876": {
+    "account": "elonmusk",
+    "date": "2026-12-25",
+    "file": "data/posts/2026/12/2026-12-25.jsonl",
+    "fingerprint": "05c2cca833005047cbf6bfadbdcb2b9d70e9f15d9521f331be5f9cf3cddf602b",
+    "media": []
+  },
   "2136510785023017295": {
     "account": "elonmusk",
     "date": "2026-12-25",
@@ -197681,11 +197688,25 @@
       }
     ]
   },
+  "2136553813024854368": {
+    "account": "elonmusk",
+    "date": "2026-12-25",
+    "file": "data/posts/2026/12/2026-12-25.jsonl",
+    "fingerprint": "db4a83e0d49221ee25c94d06222d6a20b4da9677dad8367ee3c3fbfb09507d69",
+    "media": []
+  },
   "2136573696277975253": {
     "account": "elonmusk",
     "date": "2026-12-25",
     "file": "data/posts/2026/12/2026-12-25.jsonl",
     "fingerprint": "af929bf915a4d1de04f383e8b665cc9820631109df94d8b773035315f68bcaee",
+    "media": []
+  },
+  "2136587547828494599": {
+    "account": "elonmusk",
+    "date": "2026-12-25",
+    "file": "data/posts/2026/12/2026-12-25.jsonl",
+    "fingerprint": "a784b09733094ee9968bfa1f27e5010603d1b0ef29e1646d270b3c3ea002063e",
     "media": []
   },
   "2136597371899277381": {
@@ -197724,6 +197745,26 @@
         "local_path": "assets/images/2026/12/25/2136598960412233835-1.jpg",
         "sha256": "9fa68c5f044af78a6ac6bfa33f98b965ddee16a79a9f6229dfc47ff2d14a223b",
         "source_url": "https://pbs.twimg.com/tweet_video_thumb/Haa5bbwWMAAY_0F.jpg"
+      }
+    ]
+  },
+  "2136610479980126418": {
+    "account": "elonmusk",
+    "date": "2026-12-25",
+    "file": "data/posts/2026/12/2026-12-25.jsonl",
+    "fingerprint": "ef3eb233bc404fa506619c37cf2065b01f9c0d7086842b997c8fa789ef1b8eab",
+    "media": []
+  },
+  "2136610716605878511": {
+    "account": "elonmusk",
+    "date": "2026-12-25",
+    "file": "data/posts/2026/12/2026-12-25.jsonl",
+    "fingerprint": "5c6d8c791099d84d840eb02573af3e05cc510fc67b8ebd69142bfa709059dcd7",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/25/2136610716605878511-1.jpg",
+        "sha256": "580d87993cf189b5b67e45f67362a9429a991a506a4831a61c143761fa5ba70e",
+        "source_url": "https://pbs.twimg.com/media/HabEH3-XoAENTD0.jpg?name=orig"
       }
     ]
   }

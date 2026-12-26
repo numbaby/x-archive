@@ -2,7 +2,33 @@
 
 ## 📅 December 25, 2026
 
-> 35 post(s) archived.
+> 40 post(s) archived.
+
+---
+
+### 🕐 23:51 UTC · @elonmusk
+
+> SpaceX team has significantly improved power usage of training compute for each successive training run
+
+![SpaceX team has significantly improved power usage of training compute for each successive training run](../../../../assets/images/2026/12/25/2136610716605878511-1.jpg)
+
+🔗 [View original post](https://x.com/elonmusk/status/2136610716605878511)
+
+---
+
+### 🕐 23:50 UTC · @elonmusk
+
+> &quot;Elon v China&quot; visualized: Media
+
+🔗 [View original post](https://x.com/beffjezos/status/2136610479980126418)
+
+---
+
+### 🕐 22:19 UTC · @elonmusk
+
+> The Starlink software team solving flappy satellite links in orbit ended up unlocking the networking layer for a ~2.5e26 FLOP Grok training run on the ground. Cross-company engineering compounding in real time. Lot of room for improvement here. This is with the smallest unit being BF16. An optimally quantized run going down to NVFP4 where possible would be much faster, especially for improving NVLink and Ethernet throughput, which are major limiting factors (we have plenty of excess co…
+
+🔗 [View original post](https://x.com/teslaownersSV/status/2136587547828494599)
 
 ---
 
@@ -11,6 +37,14 @@
 > True :) The reason he is posting this is to attract talent There is probably nowhere else you can work on this type of setup
 
 🔗 [View original post](https://x.com/elonmusk/status/2136573696277975253)
+
+---
+
+### 🕐 20:04 UTC · @elonmusk
+
+> Lot of room for improvement here. This is with the smallest unit being BF16. An optimally quantized run going down to NVFP4 where possible would be much faster, especially for improving NVLink and Ethernet throughput, which are major limiting factors (we have plenty of excess compute). There is also the practical grind of fixing/removing straggler GPUs, which becomes very hard with large runs. Special acknowledgement to the Starlink software team. Their expertise in optimizing large network communication between satellites was invaluable to solve flappy links and reduce packet overhead. This run would not be possible without using Starlink software for the training networking layer. Very big deal.
+
+🔗 [View original post](https://x.com/elonmusk/status/2136553813024854368)
 
 ---
 
@@ -99,6 +133,14 @@
 > Did you know Vienna almost became an Ottoman city? 🇦🇹 In 1683, Vienna was surrounded. The emperor had run away, the walls were falling apart, and people were eating cats. The city had maybe five days left. Then one night, fires appeared on the hills behind the Ottoman camp. Media
 
 🔗 [View original post](https://x.com/CollinsOmo30163/status/2136510785023017295)
+
+---
+
+### 🕐 17:12 UTC · @elonmusk
+
+> 🚀 Why does Starship suddenly lean right before Mechazilla catches it? It&apos;s not losing control! 😮 That dramatic tilt is part of its maneuvering and braking sequence, helping Starship position itself precisely for the tower catch. 🤯🔥 What looks like a crash is actually incredible flight control.🛰️ Credit:whyplusorg Media
+
+🔗 [View original post](https://x.com/Stellarixorine/status/2136510417522638876)
 
 ---
 
