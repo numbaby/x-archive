@@ -2,7 +2,49 @@
 
 ## 📅 December 26, 2026
 
-> 11 post(s) archived.
+> 17 post(s) archived.
+
+---
+
+### 🕐 09:42 UTC · @elonmusk
+
+> Here&apos;s my first 18-minute drive on @Tesla FSD V15.2 tonight. I go over some new features, including parking spot selection, new Grok FSD navigation control, and more. V15.2 is a big upgrade. For the first time ever, your Tesla can now self-drive and navigate through voice only. You don&apos;t have to touch anything. Media
+
+🔗 [View original post](https://x.com/SawyerMerritt/status/2136759466611589575)
+
+---
+
+### 🕐 09:24 UTC · @elonmusk
+
+> SpaceX is now using 91% of its rated rack power while training Grok’s massive 3.6 TRILLION parameter looped model Elon Musk shared a chart revealing how significantly SpaceX has improved power utilization across its main training runs Each rack has a rated power capacity of 136 kW Here’s how median power usage has progressed: • Grok 1.6T — 91 kW (67%) • Grok 1.7T — 100 kW (74%) • Grok 1.8T — 117 kW (86%) • Grok 3.6T — 124 kW (91%) In just two months, SpaceX reduced the gap between median power consumption and rated rack capacity by 73% This comes as SpaceX trains its 3.6T looped model on 220,000 NVIDIA GB300 GPUs, a run Elon expects to take about 20 days SpaceX is building massive computing infrastructure while continuously optimizing how much of that infrastructure it actually puts to work SpaceX team has significantly improved power usage of training compute for each successive training run
+
+![SpaceX is now using 91% of its rated rack power while training Grok’s massive 3.6 TRILLION parameter looped model Elon Musk shared a chart revealing how significantly SpaceX has improved power utiliza](../../../../assets/images/2026/12/26/2136755045752508520-1.jpg)
+
+🔗 [View original post](https://x.com/XFreeze/status/2136755045752508520)
+
+---
+
+### 🕐 09:21 UTC · @elonmusk
+
+> You can now talk to your Tesla as if you had a professional chauffeur I just finished my first voice only drive on FSD V15.2 and it felt like the future. “Hey Grok, take me to the grocery store” Grok then started FSD, the car backed out of the driveway and then we parked at IGA a few minutes later without me having to do a thing. We are living in …
+
+🔗 [View original post](https://x.com/elonmusk/status/2136754199035625669)
+
+---
+
+### 🕐 08:45 UTC · @elonmusk
+
+> Given that frontier labs will start taxing more heavily and gatekeeping their most frontier models, Elon doesn&apos;t have a choice but to have his own frontier internally in order to stay at the forefront of space exploration technologies and designs for robotics and cars. Elon will get to AGI on his own. He knows the stakes: without access to AGI, engineering leadership in space tech (rockets, satellites, Mars colony), or even state of the art autonomous vehicles and robotics are simply not possible. Elon is almost always late, stumbles, but neve…
+
+🔗 [View original post](https://x.com/beffjezos/status/2136745128454979976)
+
+---
+
+### 🕐 04:22 UTC · @elonmusk
+
+> Ok wait nah Tesla COOKED with this. Here’s 3 minutes of “go there” abuse without a destination on FSD V15.2. When you have a destination set it shows bias toward destination, but when you don’t, you can see what they did here. Absolutely incredible. Media
+
+🔗 [View original post](https://x.com/mikepat711/status/2136678981957296519)
 
 ---
 
@@ -11,6 +53,14 @@
 > I studied the American consumer for a long time about their attitudes towards buttons, argued with Mercedes-Benz engineers about buttons, and had many other arguments or discussions about buttons, including with Wassym Bensaid, who used to run software for Rivian. Actually, Phil Beisel @pbeisel told me he tried to get rid of buttons, but there is so much inertia in the auto industry to keep adding buttons. And I&apos;m talking about physical buttons. When you get into a Cybercab, try to find the buttons. There are a few, but they&apos;re hidden well: a couple underneath the screen, and two more in the doors for the handles. I won&apos;t be shocked if Elon figures out how to get rid of every button in new vehicles from now on. He already got rid of the steering wheel. He&apos;s good at getting rid of things. This will be a trend at the Consumer Electronics Show: products will have fewer and fewer buttons. Why do you need a button? There&apos;s no reason for buttons in products anymore. As they get smarter, you all will figure that out. Media
 
 🔗 [View original post](https://x.com/Scobleizer/status/2136674947275907191)
+
+---
+
+### 🕐 03:53 UTC · @elonmusk
+
+> With FSD v15.2 you can now say, “Hey Grok, turn right at the next light/exit” and it will change the navigation to do so. Media
+
+🔗 [View original post](https://x.com/BLKMDL3/status/2136671663030943865)
 
 ---
 
