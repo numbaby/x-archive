@@ -2,7 +2,47 @@
 
 ## 📅 December 26, 2026
 
-> 25 post(s) archived.
+> 30 post(s) archived.
+
+---
+
+### 🕐 22:35 UTC · @elonmusk
+
+> Even more useful: “Hey Grok, find me a public restroom on the way home,” and it routes you to a Starbucks that only adds 2 minutes to the original trip. Hey Grok, drive me home, turn on some chill music, and put the screen to quiet mode. FSD V15.2 is going to blow your mind.
+
+🔗 [View original post](https://x.com/satofishi/status/2136954095797756126)
+
+---
+
+### 🕐 22:30 UTC · @elonmusk
+
+> Give Grok @Bot your hardest tasks I was trying to find a way that @bot could help with my online content flow. I just tried a few things, and it is absolutely amazing. A MASSIVE thank you @elonmusk and the relevant team.
+
+🔗 [View original post](https://x.com/elonmusk/status/2136952730593948051)
+
+---
+
+### 🕐 22:25 UTC · @elonmusk
+
+> You can do this in your Tesla Hey Grok, drive me home, turn on some chill music, and put the screen to quiet mode. FSD V15.2 is going to blow your mind.
+
+🔗 [View original post](https://x.com/elonmusk/status/2136951657540014199)
+
+---
+
+### 🕐 20:34 UTC · @elonmusk
+
+> I am fully blown away with v15.2 🤯 I just asked Grok to make a right turn at the light and go through a neighborhood back way instead to get to my destination. We are now in the twilight zone, entering true Jarvis territory.
+
+🔗 [View original post](https://x.com/vad3rt3sla/status/2136923744828571974)
+
+---
+
+### 🕐 18:40 UTC · @elonmusk
+
+> Liberal NYU professor and podcaster Scott Galloway got ROASTED on CNN when the panel went around the table on the most bizarre moments of 2026. “He POOPED in his own car!” Scott Jennings threw his hands in the air as he brought up Galloway’s viral confession about defecating in the front seat of his own Tesla before selling it — all because he was mad at Elon Musk. Ridiculous. This is EDS; Elon Derangement Syndrome. Even a Galloway fan at the table couldn’t defend it as the panel broke down laughing. JENNINGS: “Well, a few weeks ago, this guy Scott Galloway, who’s this podcaster, announced that he had pooped in his own Tesla in the front seat because he was mad at Elon Musk.” “And I saw this and I thought, surely this very, very smart person couldn’t have possibly said that. But no, he did. He literally went on TV and said he pooped in the front seat before he sold his Tesla ’cause he was mad at Elon.” “And yet, we routinely in our society trot this person out as a very smart person. And I thought... What?!” “He pooped in his own car! He said he pooped in his own car!” Elon Derangement Syndrome reached a whole new low this year. Media
+
+🔗 [View original post](https://x.com/overton_news/status/2136895014437364101)
 
 ---
 
