@@ -2,7 +2,85 @@
 
 ## 📅 December 26, 2026
 
-> 1 post(s) archived.
+> 11 post(s) archived.
+
+---
+
+### 🕐 04:06 UTC · @elonmusk
+
+> I studied the American consumer for a long time about their attitudes towards buttons, argued with Mercedes-Benz engineers about buttons, and had many other arguments or discussions about buttons, including with Wassym Bensaid, who used to run software for Rivian. Actually, Phil Beisel @pbeisel told me he tried to get rid of buttons, but there is so much inertia in the auto industry to keep adding buttons. And I&apos;m talking about physical buttons. When you get into a Cybercab, try to find the buttons. There are a few, but they&apos;re hidden well: a couple underneath the screen, and two more in the doors for the handles. I won&apos;t be shocked if Elon figures out how to get rid of every button in new vehicles from now on. He already got rid of the steering wheel. He&apos;s good at getting rid of things. This will be a trend at the Consumer Electronics Show: products will have fewer and fewer buttons. Why do you need a button? There&apos;s no reason for buttons in products anymore. As they get smarter, you all will figure that out. Media
+
+🔗 [View original post](https://x.com/Scobleizer/status/2136674947275907191)
+
+---
+
+### 🕐 03:23 UTC · @elonmusk
+
+> FSD v15.2 tap to park at a supercharger! You can now pick exactly which spot you want to park in Media
+
+🔗 [View original post](https://x.com/BLKMDL3/status/2136664270108795354)
+
+---
+
+### 🕐 02:58 UTC · @elonmusk
+
+> 🚨 Tesla Full Self-Driving v15.2 Tap to Go feature: -Use Reality View and Tap a Spot -Wait for Spot to be Confirmed -Tap Hologram to change orientation Awesome job @TeslaSI!! Media
+
+🔗 [View original post](https://x.com/Teslarati/status/2136657752382489005)
+
+---
+
+### 🕐 02:53 UTC · @elonmusk
+
+> Happy holidays Elon! I just landed at SFO and saw your wonderful reminiscences. Those were fun times when two college grads drove, no FSD, across America and talked about everything, from electric cars, space travel, energy storage, nano-fabrication, to world languages. We visited many interesting places along the way, including the St. Louis arch, and the newly completed Denver International Airport with its non-working luggage handling system. Robin and I, who were friends &amp; physics classmates, road-tripped together from UPenn to Stanford, as we had both chosen the same grad school. He continued his studies and I dropped out to start an Internet company (like so many others have done).
+
+🔗 [View original post](https://x.com/robinren/status/2136656671414034741)
+
+---
+
+### 🕐 01:56 UTC · @elonmusk
+
+> the thing i appreciate most about elon is that unlike other CEOs, he remains an engineer at heart ive witnessed many times in meetings how he expresses his interest to learn the core details of every issue, leaving no stone unturned @junyuan_shang Average GPU rack power utilization is well above 50% and peaks at ~90% of Nvidia’s MaxP rating. I watch the power fluctuations in real-time on my computer, along with the loss curve progress. Training has massive power fluctuations.
+
+🔗 [View original post](https://x.com/agno_three/status/2136642360574365728)
+
+---
+
+### 🕐 01:52 UTC · @elonmusk
+
+> Tesla FSD V15.2 is now starting to roll out. Downloading now on my Model Y. This version lets you tap on the screen and tell FSD where to park, where to pull over, or exit a garage. You can also choose whether your car backs into a parking spot or pulls in forward.
+
+![Tesla FSD V15.2 is now starting to roll out. Downloading now on my Model Y. This version lets you tap on the screen and tell FSD where to park, where to pull over, or exit a garage. You can also choos](../../../../assets/images/2026/12/26/2136641370169417827-1.jpg)
+
+🔗 [View original post](https://x.com/SawyerMerritt/status/2136641370169417827)
+
+---
+
+### 🕐 01:47 UTC · @elonmusk
+
+> Start self-driving with Grok now rolling out in Tesla Self-Driving 15.2!!! This is too cool.
+
+![Start self-driving with Grok now rolling out in Tesla Self-Driving 15.2!!! This is too cool.](../../../../assets/images/2026/12/26/2136639983557722225-1.jpg)
+
+🔗 [View original post](https://x.com/wholemars/status/2136639983557722225)
+
+---
+
+### 🕐 01:32 UTC · @elonmusk
+
+> Today Elon Musk revealed a ton of details about how SpaceX trains Grok, from the 220,000-GPU cluster to the Starlink software keeping it running Here&apos;s a clear breakdown of what Elon shared earlier today that anyone can understand: Elon Musk explained that SpaceX is training a 3.6 trillion-parameter Grok model on 220,000 GPUs in ~20 days, and the real limit isn&apos;t computing power. It&apos;s the network between the chips 1. What started this On Dec 25, Elon shared that the 3.6T &quot;looped&quot; model had started training, with ~20 days to completion He followed up with the specs: a ~130 trillion token training plan, 220,000 NVIDIA GB300 GPUs, and a new C/C++ software stack. Tokens are the small chunks of text a model learns from. The clunky old JAX stack couldn&apos;t scale beyond ~45k GPUs, had many other issues, and would have taken over 6 months 2. The &quot;~2.5e26&quot; reply A researcher estimated the run at 1 to 2 × 10²⁶ FLOPs. Elon replied: &quot;~2.5e26&quot;, higher than the estimate, without explaining why A FLOP is one basic math operation (a multiply or add). 2.5e26 is 2.5 × 10²⁶, or 250 septillion operations, which is the total math behind this run 3. What &quot;looped&quot; means A looped model reuses some of its layers, passing data through them more than once &quot;k=2&quot; means two passes. As Elon noted, k can be set to 1, 2 or more, letting the model use more or less &quot;effort&quot; per answer On Dec 22, Elon pointed out that 3.6T is &quot;too big to serve efficiently&quot;, but will be &quot;a great teacher / RL evaluator&quot;. RL is reinforcement learning, where a model improves through feedback on its answers 4. BF16 vs NVFP4: the size of the numbers This run uses BF16 as its &quot;smallest unit&quot; • BF16 is a 16-bit number format, a common and stable choice for training. • NVFP4 is NVIDIA&apos;s 4-bit format, where every 16 small values share a scaling factor to keep accuracy Like a rough delivery note taking a quarter of the space of a detailed one, fewer bits mean less data to store and move. An &quot;optimally quantized&quot; run using NVFP4 where possible &quot;would be much faster&quot;. That&apos;s a future upgrade, not used here 5. Why the network is the bottleneck 220,000 GPUs must share results at every step • NVLink is NVIDIA&apos;s ultra-fast link between GPUs inside a rack • Ethernet connects racks across the data center NVLink and Ethernet are &quot;major limiting factors&quot;, even with &quot;plenty of excess compute&quot;. It&apos;s like fast chefs waiting on slow delivery trucks Inside a GB300 rack, NVIDIA quotes ~1.8 TB/s of NVLink bandwidth per GPU, versus ~800 Gb/s (0.1 TB/s) out of each GPU over the network. Traffic leaving the rack moves much more slowly. Smaller numbers mean smaller messages, which is why Elon tied NVFP4 directly to network speed 6. Straggler GPUs Training is synchronized: the cluster moves to the next step only when every GPU finishes A &quot;straggler&quot; is a slower GPU that makes everyone wait. At 220,000 GPUs, finding and fixing or removing slow ones becomes, in Elon&apos;s words, &quot;very hard&quot; 7. The surprise: Starlink software Elon gave &quot;special acknowledgement&quot; to the Starlink software team. Their experience moving data between satellites helped &quot;solve flappy links and reduce packet overhead&quot; • A flappy link is a connection that keeps dropping and coming back. • Packet overhead is the extra data spent on labels and delivery info around the payload As Elon emphasized, the run &quot;would not be possible without using Starlink software for the training networking layer&quot; 8. Why it matters The headline is 20 days. The deeper point is where the limits are: moving data between chips, keeping every GPU healthy, and writing networking software that survives unreliable links Elon summed it up himself: &quot;Lot of room for improvement here&quot;
+
+![Today Elon Musk revealed a ton of details about how SpaceX trains Grok, from the 220,000-GPU cluster to the Starlink software keeping it running Here&apos;s a clear breakdown of what Elon shared earli](../../../../assets/images/2026/12/26/2136636323280847113-1.jpg)
+
+🔗 [View original post](https://x.com/XFreeze/status/2136636323280847113)
+
+---
+
+### 🕐 01:21 UTC · @elonmusk
+
+> I love our cpp trainer To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off. With the clunky old JAX stack, which could not scale beyond ~45k GPUs and had man…
+
+🔗 [View original post](https://x.com/kaipatragnoni1/status/2136633421699104933)
 
 ---
 
@@ -11,5 +89,15 @@
 > Give Grok @Bot your hardest problems and think of your Bots like you just hired super smart, dedicated employees, not chatbots FWIW: I just had GrokBot log into my Amex cards and auto-enroll in all of the temporary rewards offered by different retailers, + send me a list of highest-value rewards I should cash in one each month. Super useful.
 
 🔗 [View original post](https://x.com/elonmusk/status/2136618679265804741)
+
+---
+
+### 🕐 00:09 UTC · @elonmusk
+
+> True 🤣 @AutismCapital @jk_rowling 😂
+
+![True 🤣 @AutismCapital @jk_rowling 😂](../../../../assets/images/2026/12/26/2136615343950848069-1.jpg)
+
+🔗 [View original post](https://x.com/AdamLowisz/status/2136615343950848069)
 
 ---

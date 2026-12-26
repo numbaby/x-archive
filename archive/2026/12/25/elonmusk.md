@@ -2,7 +2,15 @@
 
 ## 📅 December 25, 2026
 
-> 42 post(s) archived.
+> 44 post(s) archived.
+
+---
+
+### 🕐 23:54 UTC · @elonmusk
+
+> @maciekmikula The team vibe and execution has become excellent and you are one of the key reasons why. Much appreciated! Talent density of the core training team is great. We are locked in.
+
+🔗 [View original post](https://x.com/elonmusk/status/2136611598852845871)
 
 ---
 
@@ -81,6 +89,14 @@
 > @elonmusk 20 years later, Robin Ren became a Tesla executive who took Tesla into China. That UPenn-to-Stanford road trip aged well.
 
 🔗 [View original post](https://x.com/XinZhang6068/status/2136535163630715035)
+
+---
+
+### 🕐 18:36 UTC · @elonmusk
+
+> This explains why Grok 4.8 is taking forever to come out, and 4.7 is so old now. They have been spending time making a custom stack that can scale to an insane number of GPUs, which can allow Grok to catch up and leap ahead of the other AI competitors. But compared to things like PyTorch or JAX, which are much slower... a custom stack probably isn&apos;t as flexible. The problem is that when changing the model&apos;s architecture, you have to rewrite a lot of the low-level C++ kernels to make it work, but then what you gain is maximum efficiency that leaves PyTorch in the dust. So, they are betting on this specific model architecture because if a new model design breakthrough happens, they&apos;ll have to rewrite the stack to keep up. But... this also means that SpaceX has rare top-level talent because there really aren&apos;t that many people who can do this, while having a team that can keep up with the eventual bugs and crashes that will happen even from thermal throttling or cores inexplicably underperforming in that many GPUs. The reason why other architectures like PyTorch, or JAX can&apos;t scale to so many GPUs is because of these straggler cores causing hiccups, thermal, logic, bit flips etc... At 20k or so, it can be tolerable, but at over 200k it becomes a massive problem... and routing all that data through a supercluster just isn&apos;t efficient with PyTorch. So potentially, SpaceX can train a new massive model every month as they scale with even more GPUs. Another thing I also wonder is if they are building this stack specifically for the data centers in space? Because things like JAX or PyTorch definitely won&apos;t work with these optical satellite links and compute synchronization lag. To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off. With the clunky old JAX stack, which could not scale beyond ~45k GPUs and had man…
+
+🔗 [View original post](https://x.com/AI_EmeraldApple/status/2136531464196161853)
 
 ---
 
