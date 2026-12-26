@@ -2,7 +2,15 @@
 
 ## 📅 December 26, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 12:59 UTC · @AiEvolutio58513
+
+> Terence Tao, often called the greatest living mathematician, says AI is making him question how smart human thinking really is: &quot;Our idea of what intelligence is, is not really accurate.&quot; &quot;You look at how it&apos;s done and it doesn&apos;t feel like intelligence. Like it&apos;s all some trick.&quot; &quot;A lot of what they&apos;re doing is just predicting the next token, predicting the next word in a sentence.&quot; Then he turned it on us: &quot;Maybe that&apos;s actually a lot of what humans do as well.&quot; Interested in AI? Follow @AiEvolutio58513 and never fall behind. I track ChatGPT, Claude, and every tool quietly changing how we work and create, then hand you the tested signals. Media
+
+🔗 [View original post](https://x.com/AiEvolutio58513/status/2136809017779593410)
 
 ---
 

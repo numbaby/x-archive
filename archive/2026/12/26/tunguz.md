@@ -2,7 +2,15 @@
 
 ## 📅 December 26, 2026
 
-> 5 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 16:10 UTC · @tunguz
+
+> More speedups with Metal Arrow 1.3 - up to 22X faster Pandas and Polars! W just released Metal Arrow 0.1.3. Accelerating Arrow, pandas and Polars workloads on Apple silicon GPUs. One result that stands out? A 16.2× faster Parquet read with zero GPU dispatches. 1/6
+
+🔗 [View original post](https://x.com/tunguz/status/2136857161003061455)
 
 ---
 
