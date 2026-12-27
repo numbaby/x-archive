@@ -198340,6 +198340,13 @@
     "fingerprint": "e8b534a00a3ea09f8c4a91c6f71d08936063590c2a74322e19e5d1358ff5daa3",
     "media": []
   },
+  "2136973225359978832": {
+    "account": "swyx",
+    "date": "2026-12-26",
+    "file": "data/posts/2026/12/2026-12-26.jsonl",
+    "fingerprint": "02c19ebeef84cf9d423d462db1481824854cc6dfd2e3193c85aa2dee7ae4f194",
+    "media": []
+  },
   "2136975538455531859": {
     "account": "emollick",
     "date": "2026-12-27",
@@ -198352,5 +198359,19 @@
         "source_url": "https://pbs.twimg.com/media/HagP7IJW8AA8BEz.jpg?name=orig"
       }
     ]
+  },
+  "2136982002243101156": {
+    "account": "bcherny",
+    "date": "2026-12-27",
+    "file": "data/posts/2026/12/2026-12-27.jsonl",
+    "fingerprint": "b520a62bbe5891af6e79ce90c61fe6b0c109f1b6ac5ec604a47a440ff556ab9b",
+    "media": []
+  },
+  "2136994540103827912": {
+    "account": "elonmusk",
+    "date": "2026-12-27",
+    "file": "data/posts/2026/12/2026-12-27.jsonl",
+    "fingerprint": "a52ef2dd8d13c9da901cdd642978854b2c0ce8ca54d8220192402279ccb59934",
+    "media": []
   }
 }
