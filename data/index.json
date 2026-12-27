@@ -198792,5 +198792,26 @@
     "file": "data/posts/2026/12/2026-12-27.jsonl",
     "fingerprint": "bc635b456c55299d1dbada5020e26c35cad3d050857dcaa8b176fb2387961e1e",
     "media": []
+  },
+  "2137228585941471415": {
+    "account": "ylecun",
+    "date": "2026-12-27",
+    "file": "data/posts/2026/12/2026-12-27.jsonl",
+    "fingerprint": "e1144e92612e16e9724b1d50f0173571d594108eb87977234a04084067194b3d",
+    "media": []
+  },
+  "2137236641685156293": {
+    "account": "ylecun",
+    "date": "2026-12-27",
+    "file": "data/posts/2026/12/2026-12-27.jsonl",
+    "fingerprint": "efdbe9d04ddc3f5b349c674a64cff9b55ed419dd25dab46bb31a0d588732fc64",
+    "media": []
+  },
+  "2137242399823065525": {
+    "account": "tunguz",
+    "date": "2026-12-27",
+    "file": "data/posts/2026/12/2026-12-27.jsonl",
+    "fingerprint": "32f6d1c8030b12984550a5c364fc27efe873d007478c4feeb83dc6d297cd8842",
+    "media": []
   }
 }

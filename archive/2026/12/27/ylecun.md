@@ -2,7 +2,23 @@
 
 ## 📅 December 27, 2026
 
-> 6 post(s) archived.
+> 8 post(s) archived.
+
+---
+
+### 🕐 17:18 UTC · @ylecun
+
+> From Galactica LLaMA to Llama 2, Yann was one of the strongest advocates internally for our LLM work at Meta. I saw firsthand how hard he pushed to get us the resources we needed. Even when we were betting on different ideas, he always had our backs for LLM research. I was *never* in the stochastic parrot camp. I was always cheering for LLMs. There were awesome LLM projects at FAIR that I was very supportive of (for dialog systems, writing aids, mathematics, coding...). You can ask my now-former colleagues @GuillaumeLample, @armandjoulin, @s…
+
+🔗 [View original post](https://x.com/ThomasScialom/status/2137236641685156293)
+
+---
+
+### 🕐 16:46 UTC · @ylecun
+
+> To add my $0.02 here, a lot hinges on what we mean by &quot;intelligence&quot; here. If we take its original meaning, in its biological context, then like all biological concepts it only makes sense in the context of evolution - sensorimotor loops in the first animals - back in the Cambrian era. Two good authors to read for this context: Frans de Waal and Max Bennett. The achievements of the LLM-pilled path are truly remarkable (e.g. in code and math) but there are central aspects of biological intelligence - sensorimotor competence - that this path has not yet solved. In robotics, we do not yet have any systems which can match a 5 year old on dynamic, dexterous tasks. I do believe that one day we will get there; Yann @ylecun and I in our own ways have been working towards this for nearly 40 years. Now, for many people &quot;intelligence&quot; is mainly a cognitive, System 2, kind of capability (e.g. chess, proving theorems). With that definition you are going to pick the LLM path, and that is fine. Arguing about terminology is not so useful. But to get the other point of view, maybe look up &quot;Moravec&apos;s paradox&quot; or Rod Brooks&apos; essay &quot;Elephants don&apos;t play chess&quot;. I was *never* in the stochastic parrot camp. I was always cheering for LLMs. There were awesome LLM projects at FAIR that I was very supportive of (for dialog systems, writing aids, mathematics, coding...). You can ask my now-former colleagues @GuillaumeLample, @armandjoulin, @s…
+
+🔗 [View original post](https://x.com/JitendraMalikCV/status/2137228585941471415)
 
 ---
 
