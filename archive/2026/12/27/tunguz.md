@@ -2,7 +2,31 @@
 
 ## 📅 December 27, 2026
 
-> 3 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 13:58 UTC · @tunguz
+
+> In 2027 we are going to rediscover the difference between a citizen and a subject.
+
+🔗 [View original post](https://x.com/tunguz/status/2137186480262979799)
+
+---
+
+### 🕐 13:13 UTC · @tunguz
+
+> and things will matter even less in 2027 literally nothing matters until 2027 starts . you dont have to do anything
+
+🔗 [View original post](https://x.com/tunguz/status/2137174971986104347)
+
+---
+
+### 🕐 13:09 UTC · @tunguz
+
+> Family is such a blessing.
+
+🔗 [View original post](https://x.com/tunguz/status/2137174107963937042)
 
 ---
 
