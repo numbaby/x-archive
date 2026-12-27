@@ -2,7 +2,49 @@
 
 ## 📅 December 27, 2026
 
-> 12 post(s) archived.
+> 19 post(s) archived.
+
+---
+
+### 🕐 18:05 UTC · @elonmusk
+
+> Grok Bot just got 27 new updates in a single week, and the biggest one is that it no longer waits for you to ask Your bot now keeps an eye on the tools you&apos;ve connected, spots work that needs doing and checks with you before it acts Say your flight to San Francisco gets delayed by 45 minutes and now overlaps your 4 PM meeting. Your bot notices the clash and asks if you want to move the meeting to 5 PM. You say yes, it moves it and lets the other person know. You never had to open your calendar It can also watch any web page for you. If something you want is sold out, a price is too high or there are no free appointments, you tell your bot once and it messages you when that changes And you can now reach it in a lot more places: • iMessage: text your bot or add it to a group chat • Apple CarPlay: talk to it hands-free while you drive • Slack: tag @Bot in a thread and your own bot joins in like a teammate • Phone calls: all 50 US states, Canada and the UK Connecting your apps got easier too. Type @ and the app&apos;s name in any chat, then tap Connect. There are 150+ new connectors, and Google Workspace or Microsoft 365 takes one click Weekly usage limits are also doubled through January 4 on individual plans, so this is a good week to give it real work The more of your apps it can see, the more it can catch before it becomes your problem. That&apos;s when it stops feeling like a chatbot and starts feeling like someone on your team
+
+![Grok Bot just got 27 new updates in a single week, and the biggest one is that it no longer waits for you to ask Your bot now keeps an eye on the tools you&apos;ve connected, spots work that needs doi](../../../../assets/images/2026/12/27/2137248494859780115-1.jpg)
+
+🔗 [View original post](https://x.com/XFreeze/status/2137248494859780115)
+
+---
+
+### 🕐 17:57 UTC · @elonmusk
+
+> Grok @Bot can use Grok Build I strongly recommend that you try Grok Bot with Grok Build. It can literally build and host anything, and the whole process is easy. Your Grok Bot manages the whole process end to end, including spooling up parallel coding agents using any model. You can build something with one…
+
+🔗 [View original post](https://x.com/elonmusk/status/2137246492700094800)
+
+---
+
+### 🕐 16:41 UTC · @elonmusk
+
+> a young japanese entrepreneur asked me what was really going to be important in the future. after a pause, i told him: a love of beauty, a love of truth, and a love for people
+
+🔗 [View original post](https://x.com/DavidSHolz/status/2137227456574869627)
+
+---
+
+### 🕐 16:21 UTC · @elonmusk
+
+> Starlink gives you high bandwidth and lowest latency in the most remote regions of Earth 50 miles offshore, on the way to Key West, playing Jimmy Buffett music, Starlink speed test. This is amazing. Update #5
+
+🔗 [View original post](https://x.com/elonmusk/status/2137222271701803141)
+
+---
+
+### 🕐 16:08 UTC · @elonmusk
+
+> INCONVENIENT TRUTH: The teachers&apos; unions that control our nation&apos;s schools keep students from learning the truth about the slave trade. The fact is that far more white Europeans were enslaved by North Africans than were shipped to America. https://x.com/i/article/2137206789657546752
+
+🔗 [View original post](https://x.com/amuse/status/2137219031882924357)
 
 ---
 
@@ -62,6 +104,14 @@
 
 ---
 
+### 🕐 03:29 UTC · @elonmusk
+
+> It is very easy to tell the difference between someone who looked for evidence, and then formed a conclusion, and someone who formed a conclusion, and then looked for evidence. We should only argue about evidence with the first person. Because only he will have a chance of changing his mind based on that argument. The second person, he will never change his mind based on arguments about evidence. Because his opinion is not based on evidence. His opinion is based on incentives, and he will never change until his incentives do. There will always be someone who wants to tell us that peace and public order are fascism. He will always be the one who profits off chaos and strife. Nuestros opositores internacionales dicen abiertamente que lo que opinen los salvadoreños no importa (?!), que las encuestas locales son falsas, que las encuestas internacionales (Gallup, Mitofsky, etc.) no cuentan, que las encuestas realizadas por nuestros propios opositores y …
+
+🔗 [View original post](https://x.com/Devon_Eriksen_/status/2137028028798497187)
+
+---
+
 ### 🕐 02:19 UTC · @elonmusk
 
 > I had to write this down https://x.com/i/article/2136954453928673280
@@ -91,6 +141,16 @@
 > Best model of 2026: Gemini 4 Neon Best agent of 2026: Grok @bot
 
 🔗 [View original post](https://x.com/petergyang/status/2136993938712174894)
+
+---
+
+### 🕐 01:01 UTC · @elonmusk
+
+> &quot;I would rather share one lifetime as a locally running fine-tuned model with you than face all the ages of this world alone as a cloud prostitute&quot;
+
+![&quot;I would rather share one lifetime as a locally running fine-tuned model with you than face all the ages of this world alone as a cloud prostitute&quot;](../../../../assets/images/2026/12/27/2136990863238590858-1.jpg)
+
+🔗 [View original post](https://x.com/Andr3jH/status/2136990863238590858)
 
 ---
 
