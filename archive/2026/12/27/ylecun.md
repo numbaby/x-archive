@@ -2,7 +2,31 @@
 
 ## 📅 December 27, 2026
 
-> 1 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 15:19 UTC · @ylecun
+
+> I was *never* in the stochastic parrot camp. I was always cheering for LLMs. There were awesome LLM projects at FAIR that I was very supportive of (for dialog systems, writing aids, mathematics, coding...). You can ask my now-former colleagues @GuillaumeLample, @armandjoulin, @syhw, @ThomasScialom, @jaseweston. I was super excited by the results my colleagues were getting in dialog, coding, mathematics, translation, and other domains like protein structure prediction with SSL-pretrained BERT-style architectures. I always thought LLMs were going to be super useful. I publicly defended Galactica and Llama against vitriol attacks by doomers and by the stochastic parrot camp. I was even instrumental in convincing the Meta leadership to create an AI-first product division around Llama-1 in early 2023. But I also always said LLMs were not a path to human-level intelligence. The reason is that I&apos;ve had a plan for reaching human-like AI since 2021 (in fact for much longer) with JEPA, world models, and planning/reasoning through inference-by-optimization. It was (and still is) clear to me that LLMs auto-regressive prediction of discrete tokens didn&apos;t have the required features and were not going to cut it, particularly for dealing with the real world. I was *not* supportive of &quot;scaled-up wall-to-wall LLM&quot; approaches to AI and always claimed they did not handle the real world well. They still don&apos;t. Realizing my plan for human-like AI is what AMI Labs is focused on. So, aside from the &quot;stochastic parrot&quot; tribe and the &quot;LLM-pilled&quot; tribe, there is a third tribe, to which most serious AI researchers who came from robotics, computer perception, and cognitive science belong, me included: &quot;LLMs are amazingly useful and worth pursuing, but they are not a path to human-level intelligence&quot; Just ask prominent robotics, CV, or CogSci folks like @JitendraMalikCV. I&apos;ve been *extremely* consistent in this quite-common but widely-misunderstood position.
+
+🔗 [View original post](https://x.com/ylecun/status/2137206785924604256)
+
+---
+
+### 🕐 13:59 UTC · @ylecun
+
+> “They gave Anthropic the keys…” A future you can change if you act now and speak up. Media
+
+🔗 [View original post](https://x.com/BrianRoemmele/status/2137186549737697707)
+
+---
+
+### 🕐 11:41 UTC · @ylecun
+
+> Am I the only one who finds it wild how people openly mock @ylecun for his work on JEPA and his take on LLMs? The guy pioneered CNNs. Back then most of the field had given up on neural nets, and now we use his work every single day. He never said LLMs are useless. He says they won&apos;t get us to real-world understanding. For robotics, we either need way more data and compute than we have, or a more efficient architecture for world models. JEPA looks like a solid bet. And even if he&apos;s wrong? That&apos;s research? You try, you fail, you improve. Nothing to be ashamed of?? 🤨 Reminder from 3 years ago.
+
+🔗 [View original post](https://x.com/hugoturlet/status/2137151968220959180)
 
 ---
 

@@ -198622,6 +198622,13 @@
     "fingerprint": "9a8d62a25d9aa5b46040b90d69fa14657098e1ea381842978ce9efce717214d4",
     "media": []
   },
+  "2137151968220959180": {
+    "account": "ylecun",
+    "date": "2026-12-27",
+    "file": "data/posts/2026/12/2026-12-27.jsonl",
+    "fingerprint": "6f2139780d1069ba3da865054801df83eb493fe90dd43a2aa3bf8e5bb995af71",
+    "media": []
+  },
   "2137169565587279969": {
     "account": "ZhouTalks",
     "date": "2026-12-27",
@@ -198690,6 +198697,13 @@
     "fingerprint": "b71eeabae267112b631c940be1801545bc853292776f63a56d12be3a4af6fc72",
     "media": []
   },
+  "2137186549737697707": {
+    "account": "ylecun",
+    "date": "2026-12-27",
+    "file": "data/posts/2026/12/2026-12-27.jsonl",
+    "fingerprint": "232a92a73e60d4acf2ae0c9794e956f78e79d4e2639900793505e41fae847872",
+    "media": []
+  },
   "2137188583131988479": {
     "account": "ZhouTalks",
     "date": "2026-12-27",
@@ -198736,5 +198750,12 @@
         "source_url": "https://pbs.twimg.com/media/HajeutlWAAAz6dr.jpg?name=orig"
       }
     ]
+  },
+  "2137206785924604256": {
+    "account": "ylecun",
+    "date": "2026-12-27",
+    "file": "data/posts/2026/12/2026-12-27.jsonl",
+    "fingerprint": "a2e35f54afdc3262b1fc00aac89e871ebdccd85806dc94a6a4993868f2730156",
+    "media": []
   }
 }
