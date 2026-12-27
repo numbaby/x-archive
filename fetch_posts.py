@@ -2,17 +2,19 @@
 import json
 import re
 import sys
+import time
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse
 import urllib.request
+import urllib.error
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parent
 
-# Current date: 2026-12-22. Posts since 2026-12-22 00:00:00 UTC.
+# Current date: 2026-12-27. Posts since 2026-12-27 00:00:00 UTC.
 # UPDATE THIS BEFORE EACH RUN
-CUTOFF = datetime(2026, 12, 22, 0, 0, 0, tzinfo=timezone.utc)
+CUTOFF = datetime(2026, 12, 27, 0, 0, 0, tzinfo=timezone.utc)
 
 PROFILES_URL = "https://raw.githubusercontent.com/numbaby/profile_list_on_x/main/profiles.json"
 
@@ -46,19 +48,44 @@ def fetch_profiles():
             "LimitlessLif3", "voidfeels_1", "Unlockyourlife_"
         ]
 
+MAX_RETRIES = 3
+RETRY_DELAY = 5  # seconds, multiplied by attempt number for backoff
+
 def fetch_feed(username):
-    """Fetch Atom feed from fxtwitter."""
-    url = f"https://fxtwitter.com/{username}/feed.atom.xml"
-    try:
-        req = urllib.request.Request(
-            url,
-            headers={"User-Agent": "Mozilla/5.0 X-Archive/1.0"}
-        )
-        with urllib.request.urlopen(req, timeout=30) as resp:
-            return resp.read()
-    except Exception as e:
-        print(f"ERROR fetching {username}: {e}", file=sys.stderr)
-        return None
+    """Fetch Atom feed from fxtwitter with retry + fallback mirrors."""
+    primary_url = f"https://fxtwitter.com/{username}/feed.atom.xml"
+    fallback_urls = [
+        f"https://fixupx.com/{username}/feed.atom.xml",
+        f"https://vxtwitter.com/{username}/feed.atom.xml",
+    ]
+    urls = [primary_url] + fallback_urls
+
+    last_error = None
+    for attempt in range(1, MAX_RETRIES + 1):
+        for url in urls:
+            try:
+                req = urllib.request.Request(
+                    url,
+                    headers={"User-Agent": "Mozilla/5.0 X-Archive/1.0"}
+                )
+                with urllib.request.urlopen(req, timeout=30) as resp:
+                    if attempt > 1 or url != primary_url:
+                        print(f"  {username}: recovered via {url} (attempt {attempt})", file=sys.stderr)
+                    return resp.read()
+            except urllib.error.HTTPError as e:
+                last_error = f"HTTP {e.code}"
+                # 404/403 on a mirror means the endpoint doesn't exist there; don't retry mirrors
+                if e.code in (404, 403) and url != primary_url:
+                    continue
+                break  # break mirror loop, retry primary on next attempt
+            except Exception as e:
+                last_error = str(e)
+                continue
+        if attempt < MAX_RETRIES:
+            time.sleep(RETRY_DELAY * attempt)
+
+    print(f"ERROR fetching {username}: {last_error} (retried {MAX_RETRIES}x)", file=sys.stderr)
+    return None
 
 def parse_atom_feed(xml_data, username):
     """Parse Atom feed and extract posts since cutoff."""
