@@ -2,7 +2,15 @@
 
 ## 📅 December 27, 2026
 
-> 8 post(s) archived.
+> 9 post(s) archived.
+
+---
+
+### 🕐 21:10 UTC · @ylecun
+
+> +1 on his incredible support. I will add that, back in 2015, he was also advocating for Memory Networks from @jaseweston, @tesatory et al. that pioneered modern llm architectures... when everyone was focusing on recurrent networks From Galactica LLaMA to Llama 2, Yann was one of the strongest advocates internally for our LLM work at Meta. I saw firsthand how hard he pushed to get us the resources we needed. Even when we were betting on different ideas, he always had our backs for LLM research.
+
+🔗 [View original post](https://x.com/armandjoulin/status/2137295053278110057)
 
 ---
 
