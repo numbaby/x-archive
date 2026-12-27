@@ -198339,5 +198339,18 @@
     "file": "data/posts/2026/12/2026-12-26.jsonl",
     "fingerprint": "e8b534a00a3ea09f8c4a91c6f71d08936063590c2a74322e19e5d1358ff5daa3",
     "media": []
+  },
+  "2136975538455531859": {
+    "account": "emollick",
+    "date": "2026-12-27",
+    "file": "data/posts/2026/12/2026-12-27.jsonl",
+    "fingerprint": "7d26ceb409e3735005015d5686213aa85e308030f749fcaa9b620778ba00fa33",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/27/2136975538455531859-1.jpg",
+        "sha256": "63874accd7385e076d8b0cfd7a1cf89d943d8ae44d6751e5990da4546b29f5b1",
+        "source_url": "https://pbs.twimg.com/media/HagP7IJW8AA8BEz.jpg?name=orig"
+      }
+    ]
   }
 }
