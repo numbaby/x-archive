@@ -2,7 +2,15 @@
 
 ## 📅 December 26, 2026
 
-> 30 post(s) archived.
+> 32 post(s) archived.
+
+---
+
+### 🕐 22:54 UTC · @elonmusk
+
+> Getting somewhere is now as simple as asking You don’t even have to tell your Tesla to start self-driving with FSD V15.2 You can now just say something like “Hey, Grok, drive me to the closest grocery store,” and it’ll automatically start driving you.
+
+🔗 [View original post](https://x.com/Tesla/status/2136958956878938359)
 
 ---
 
@@ -35,6 +43,14 @@
 > I am fully blown away with v15.2 🤯 I just asked Grok to make a right turn at the light and go through a neighborhood back way instead to get to my destination. We are now in the twilight zone, entering true Jarvis territory.
 
 🔗 [View original post](https://x.com/vad3rt3sla/status/2136923744828571974)
+
+---
+
+### 🕐 20:05 UTC · @elonmusk
+
+> For the first time ever, @Tesla FSD now parks in my garage in reverse with V15.2! I used to have disengage to reverse because I need it that way to charge. Awesome. Media
+
+🔗 [View original post](https://x.com/niccruzpatane/status/2136916349947654331)
 
 ---
 
