@@ -2,7 +2,17 @@
 
 ## 📅 December 27, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 10:36 UTC · @bcherny
+
+> After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space. https://buff.ly/9ejSRnZ
+
+![After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space. https://buff.ly/9ejSRnZ](../../../../assets/images/2026/12/27/2137135492172742903-1.jpg)
+
+🔗 [View original post](https://x.com/WIRED/status/2137135492172742903)
 
 ---
 
