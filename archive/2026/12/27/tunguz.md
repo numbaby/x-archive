@@ -2,7 +2,15 @@
 
 ## 📅 December 27, 2026
 
-> 6 post(s) archived.
+> 7 post(s) archived.
+
+---
+
+### 🕐 15:18 UTC · @tunguz
+
+> Black pill: the elites who were in control were never really human.
+
+🔗 [View original post](https://x.com/tunguz/status/2137206541266923610)
 
 ---
 

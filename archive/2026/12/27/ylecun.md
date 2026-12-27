@@ -2,7 +2,23 @@
 
 ## 📅 December 27, 2026
 
-> 4 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 16:32 UTC · @ylecun
+
+> @klazizpro @xleaps I rarely insult people, but when I do, it&apos;s always in response to a prior insult. People who proffer gratuitous insults deserve to be insulted and RLHFed into oblivion, particularly when they hide behind an anonymous handle.
+
+🔗 [View original post](https://x.com/ylecun/status/2137225165373128776)
+
+---
+
+### 🕐 16:22 UTC · @ylecun
+
+> I&apos;m not losing anything. I&apos;ve never been in competition with LLMs. My objective is AI for the real world, not just discrete symbol sequences like language, coding, and mathematics. The real world is messy and requires other approaches than LLMs. This has nothing to do with ego. I&apos;ve had more than enough recognition to ignore X trolls. But in order to succeed in making progress towards AI for the real world, I need to convince as many people as possible that this is a valuable path to pursue. Pushing the ideas I&apos;m advocating for requires a vibrant research community, investments, and talents. I&apos;m definitely succeeding on all three: 1. There have been over 4500 research papers on JEPA since I coined the phrase in 2022. 2. My AMI Labs colleagues and I managed to raise $1B to implement the plan. 3. AMI Labs has no trouble recruiting talented people from the fast-growing JEPA/World Model research community. I call that winning.
+
+🔗 [View original post](https://x.com/ylecun/status/2137222707007684619)
 
 ---
 
