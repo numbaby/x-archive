@@ -2,7 +2,15 @@
 
 ## 📅 December 28, 2026
 
-> 15 post(s) archived.
+> 16 post(s) archived.
+
+---
+
+### 🕐 17:37 UTC · @tunguz
+
+> Never underestimate a super high agency degen with nothing to lose.
+
+🔗 [View original post](https://x.com/tunguz/status/2137603858616537467)
 
 ---
 

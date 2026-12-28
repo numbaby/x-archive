@@ -2,7 +2,17 @@
 
 ## 📅 December 28, 2026
 
-> 4 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 17:36 UTC · @emollick
+
+> Oh and there is also this post, which does not seem to be defensible based on any data I have seen.
+
+![Oh and there is also this post, which does not seem to be defensible based on any data I have seen.](../../../../assets/images/2026/12/28/2137603615279698248-1.jpg)
+
+🔗 [View original post](https://x.com/emollick/status/2137603615279698248)
 
 ---
 
