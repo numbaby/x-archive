@@ -2,7 +2,15 @@
 
 ## 📅 December 27, 2026
 
-> 8 post(s) archived.
+> 9 post(s) archived.
+
+---
+
+### 🕐 23:56 UTC · @tunguz
+
+> When you understand how atoms actually work, there is no possible way, in good faith, to believe anything has feelings, emotions, consciousness, experience, awareness, or understanding. When you understand how AI LLMs actually work, there is no possible way, in good faith, to believe it has feelings, emotions, consciousness, experience, awareness, or understanding.
+
+🔗 [View original post](https://x.com/tunguz/status/2137336740159389935)
 
 ---
 
