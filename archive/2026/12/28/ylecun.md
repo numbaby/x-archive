@@ -2,7 +2,15 @@
 
 ## 📅 December 28, 2026
 
-> 3 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 22:12 UTC · @ylecun
+
+> You are just exposing your complete ignorance of how the research and innovation ecosystem works. Technological innovations do not fall out of the sky like a garden-variety Starship. They are built on fundamental research, largely from academia, often published 5, 10, or 20 years earlier. Yes, many papers are flaky, irrelevant, or &quot;not even wrong&quot;. But exploratory research would not be exploratory unless some branches turned out to lead nowhere. And sometimes, a 20 year-old paper thought to be a dead end turns out to contain a key idea whose time has come (ask me how I know).
+
+🔗 [View original post](https://x.com/ylecun/status/2137673002540003332)
 
 ---
 

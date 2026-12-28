@@ -2,7 +2,24 @@
 
 ## 📅 December 28, 2026
 
-> 24 post(s) archived.
+> 26 post(s) archived.
+
+---
+
+### 🕐 22:15 UTC · @tunguz
+
+
+![](../../../../assets/images/2026/12/28/2137670072491524337-1.jpg)
+
+🔗 [View original post](https://x.com/tunguz/status/2137673815417380950)
+
+---
+
+### 🕐 22:13 UTC · @tunguz
+
+> Yes There’s never been a better time to go really deep on any topic you’re interested in.
+
+🔗 [View original post](https://x.com/tunguz/status/2137673208656712109)
 
 ---
 
