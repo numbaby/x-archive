@@ -2,7 +2,17 @@
 
 ## 📅 December 28, 2026
 
-> 3 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 15:16 UTC · @emollick
+
+> Gartner put out this very weird Hype Cycle for AI. So I asked Astra to see if the Hype Cycle is real. It dug up 32 Gartner charts (1,061 dots!) &amp; compared them to Hacker News coverage &amp; UK job ads. Little pattern. And in 32 Hype Cycles, it couldn’t find a single complete cycle
+
+![Gartner put out this very weird Hype Cycle for AI. So I asked Astra to see if the Hype Cycle is real. It dug up 32 Gartner charts (1,061 dots!) &amp; compared them to Hacker News coverage &amp; UK job](../../../../assets/images/2026/12/28/2137568257704165653-1.jpg)
+
+🔗 [View original post](https://x.com/emollick/status/2137568257704165653)
 
 ---
 
