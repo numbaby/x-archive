@@ -199754,5 +199754,32 @@
     "file": "data/posts/2026/12/2026-12-28.jsonl",
     "fingerprint": "05d684526546ea073ece3b0cce10ef41c3ef5ab1887ffff4ad394632efbe8a1f",
     "media": []
+  },
+  "2137639490000920997": {
+    "account": "tunguz",
+    "date": "2026-12-28",
+    "file": "data/posts/2026/12/2026-12-28.jsonl",
+    "fingerprint": "81696aa5fd98ec5deb2a092c33388493e9060ea2e7f71783f6516afc9798700f",
+    "media": []
+  },
+  "2137641977281962233": {
+    "account": "tunguz",
+    "date": "2026-12-28",
+    "file": "data/posts/2026/12/2026-12-28.jsonl",
+    "fingerprint": "f5500a653968c1c8d43ca2c22c973f75bf9694dbe8ec3d767a77d670d783e66b",
+    "media": []
+  },
+  "2137649270526198131": {
+    "account": "tunguz",
+    "date": "2026-12-28",
+    "file": "data/posts/2026/12/2026-12-28.jsonl",
+    "fingerprint": "241c100514c69c3fac789d8a6a83c1f87f1ce96eb09b3b24072a06448eaacb5c",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/28/2137649270526198131-1.jpg",
+        "sha256": "f5339bfe8cf6fe643666c71c391456d251c1ac3705ca05980bbbfdcd67f202c8",
+        "source_url": "https://pbs.twimg.com/media/Hap0rtcXcAERQKq.jpg?name=orig"
+      }
+    ]
   }
 }

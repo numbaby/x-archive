@@ -2,7 +2,33 @@
 
 ## 📅 December 28, 2026
 
-> 19 post(s) archived.
+> 22 post(s) archived.
+
+---
+
+### 🕐 20:37 UTC · @tunguz
+
+> Things seem to be escalating …
+
+![Things seem to be escalating …](../../../../assets/images/2026/12/28/2137649270526198131-1.jpg)
+
+🔗 [View original post](https://x.com/tunguz/status/2137649270526198131)
+
+---
+
+### 🕐 20:08 UTC · @tunguz
+
+> Anthropic is starting to sound more and more Soviet by the hour.
+
+🔗 [View original post](https://x.com/tunguz/status/2137641977281962233)
+
+---
+
+### 🕐 19:59 UTC · @tunguz
+
+> this is my life now too This Tibo reset is actually putting fear in me i spam Codex like mad, then i think to myself what if he doesnt reset tomorrow, im cooked Fml, this is max level mindgame
+
+🔗 [View original post](https://x.com/tunguz/status/2137639490000920997)
 
 ---
 
