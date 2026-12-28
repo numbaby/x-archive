@@ -2,7 +2,15 @@
 
 ## 📅 December 28, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 08:16 UTC · @emollick
+
+> At some point the legal duties of Boards of Directors &amp; independent auditors will require them to have their own AI agents with wide access to all of their company’s data. Though right now there is a legal advantage to Boards not knowing everything &amp; relying on management reports.
+
+🔗 [View original post](https://x.com/emollick/status/2137462722614776066)
 
 ---
 
