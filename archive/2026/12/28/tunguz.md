@@ -2,7 +2,53 @@
 
 ## 📅 December 28, 2026
 
-> 10 post(s) archived.
+> 15 post(s) archived.
+
+---
+
+### 🕐 16:54 UTC · @tunguz
+
+> A few more details from the proof • Uniform convergence through the phase transition • An explicit error bound • No assumed critical exponents • A counterexample proving that the earlier convergence results alone cannot imply mine 5/6
+
+🔗 [View original post](https://x.com/tunguz/status/2137593040747585997)
+
+---
+
+### 🕐 16:54 UTC · @tunguz
+
+> I used AI agents for the literature review, proof development, computational checks and writing. 📄 alphaXiv https://www.alphaxiv.org/abs/2612.cubic-ising-spontaneous-magnetization @askalphaxiv 💻 GitHub https://github.com/tunguz/research/tree/main/physics/Ising3D-Ordinary-Coefficient #IsingModel #AIForScience 6/6
+
+![I used AI agents for the literature review, proof development, computational checks and writing. 📄 alphaXiv https://www.alphaxiv.org/abs/2612.cubic-ising-spontaneous-magnetization @askalphaxiv 💻 GitHu](../../../../assets/images/2026/12/28/2137593042232361266-1.jpg)
+
+🔗 [View original post](https://x.com/tunguz/status/2137593042232361266)
+
+---
+
+### 🕐 16:54 UTC · @tunguz
+
+> Can a single integer capture the collective behavior of an infinite number of interacting particles? I&apos;ve been working on the 3D Ising model, one of the most famous problems in mathematical physics. I think I&apos;ve found a surprisingly simple new result. 🧵 1/6
+
+![Can a single integer capture the collective behavior of an infinite number of interacting particles? I&apos;ve been working on the 3D Ising model, one of the most famous problems in mathematical physi](../../../../assets/images/2026/12/28/2137593029024506024-1.jpg)
+
+🔗 [View original post](https://x.com/tunguz/status/2137593029024506024)
+
+---
+
+### 🕐 16:09 UTC · @tunguz
+
+> Over 10× faster than stock XGBoost would be a striking peak. That’s the median. XGBoost on Apple Silicon is now OVER 10X FASTER than stock XGBoost at the median. I just released xgboost-metal 0.1.5. On my M4 Max MacBook Pro, I&apos;m seeing training speedups of up to 34.56X. Let&apos;s look at the numbers. 🧵 1/7
+
+🔗 [View original post](https://x.com/sanjoxbuilds/status/2137581718047789303)
+
+---
+
+### 🕐 16:01 UTC · @tunguz
+
+> Developing …
+
+![Developing …](../../../../assets/images/2026/12/28/2137579800017747981-1.jpg)
+
+🔗 [View original post](https://x.com/tunguz/status/2137579800017747981)
 
 ---
 
