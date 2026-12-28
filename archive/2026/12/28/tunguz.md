@@ -2,7 +2,25 @@
 
 ## 📅 December 28, 2026
 
-> 22 post(s) archived.
+> 24 post(s) archived.
+
+---
+
+### 🕐 22:00 UTC · @tunguz
+
+> Anthropic is starting to sound more and more Soviet by the hour.
+
+![Anthropic is starting to sound more and more Soviet by the hour.](../../../../assets/images/2026/12/28/2137670072491524337-1.jpg)
+
+🔗 [View original post](https://x.com/tunguz/status/2137670072491524337)
+
+---
+
+### 🕐 21:21 UTC · @tunguz
+
+> Yes Yay Stanford!
+
+🔗 [View original post](https://x.com/tunguz/status/2137660144779755628)
 
 ---
 
