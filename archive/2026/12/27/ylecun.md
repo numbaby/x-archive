@@ -2,7 +2,7 @@
 
 ## 📅 December 27, 2026
 
-> 9 post(s) archived.
+> 10 post(s) archived.
 
 ---
 
@@ -67,6 +67,14 @@
 > Am I the only one who finds it wild how people openly mock @ylecun for his work on JEPA and his take on LLMs? The guy pioneered CNNs. Back then most of the field had given up on neural nets, and now we use his work every single day. He never said LLMs are useless. He says they won&apos;t get us to real-world understanding. For robotics, we either need way more data and compute than we have, or a more efficient architecture for world models. JEPA looks like a solid bet. And even if he&apos;s wrong? That&apos;s research? You try, you fail, you improve. Nothing to be ashamed of?? 🤨 Reminder from 3 years ago.
 
 🔗 [View original post](https://x.com/hugoturlet/status/2137151968220959180)
+
+---
+
+### 🕐 07:08 UTC · @ylecun
+
+> 杨立昆直接把封杀开源的底牌掀了 图灵奖得主杨立昆（Yann LeCun）在巴黎贝尔纳丹学院的一场对谈里直接开火，说现在一帮人天天嚷嚷开源 AI 太危险、必须彻底禁掉 他当场拆穿了美国国会里有人提出来的法案套路，一边规定只要你去下载基本上全是开源的中国模型，就要吃天价罚单，另一边规定你要是自己发布开源模型，将来地球上任何一个角落有人拿它干了坏事，最早开源模型的公司就得背法律责任 这两刀一块砍下来，谁还敢往外发一行开源代码，杨立昆把话说得很重，这等于直接判了开源 AI 死刑，也等于把中美以外全世界所有国家的 AI 自主权全给掐死了 你捋一下这笔账就明白谁最开心，既堵死了大家白用中国开源模型的路，又吓退了本土想做开源的团队，最后全天下只能排着队给那几家闭源巨头交钱调接口 这就像一边重罚买外地工具的人，一边规定谁免费发工具出了事就得担责，摆明了逼大家去大公司按月交租 嘴上喊着防风险保安全，真让这套法案落了地，防住的恐怕不是什么危机，而是把全世界用免费模型的路全给焊死了 https://x.com/rohanpaul_ai/status/2136997996319703265/video/1 Media
+
+🔗 [View original post](https://x.com/qihang_zeng6688/status/2137083055940710402)
 
 ---
 

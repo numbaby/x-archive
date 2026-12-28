@@ -2,7 +2,7 @@
 
 ## 📅 December 27, 2026
 
-> 25 post(s) archived.
+> 28 post(s) archived.
 
 ---
 
@@ -30,11 +30,29 @@
 
 ---
 
+### 🕐 23:30 UTC · @elonmusk
+
+> No idea when this was filmed, I just know I&apos;ve watched it like five times already 🤣 Media
+
+🔗 [View original post](https://x.com/SuperMariossss/status/2137330188039970995)
+
+---
+
 ### 🕐 21:14 UTC · @elonmusk
 
 > “I think our reverence for the truth might have become a bit of a distraction that is preventing us from finding consensus and getting important things done.” — Katherine Maher (NPR CEO) Media
 
 🔗 [View original post](https://x.com/TheRabbitHole/status/2137296178899468517)
+
+---
+
+### 🕐 19:50 UTC · @elonmusk
+
+> Most people don’t have a clear picture of Starlink’s sheer scale and coverage vs. competitors. Starlink has 20x the bandwidth as every other rival constellation COMBINED. Not 20 percent more. 20 TIMES. But that’s not even the crazy part. The v3 Starlink satellites alone, which only started launching on the last 3 Starship test flights at half standard payload, have TWICE the total bandwidth as every other constellation combined. 3 half-load test flights sent up 76 satellites that equal 200% the bandwidth as every other constellation COMBINED. Fully operational Starship is going to be much more transformational than most people realize. Starlink gives you high bandwidth and lowest latency in the most remote regions of Earth
+
+![Most people don’t have a clear picture of Starlink’s sheer scale and coverage vs. competitors. Starlink has 20x the bandwidth as every other rival constellation COMBINED. Not 20 percent more. 20 TIMES](../../../../assets/images/2026/12/27/2137274870819959046-1.jpg)
+
+🔗 [View original post](https://x.com/Big_Picture_89/status/2137274870819959046)
 
 ---
 
@@ -95,6 +113,16 @@
 ![Pretty bad ass. Full metal!](../../../../assets/images/2026/12/27/2137209523710644518-1.jpg)
 
 🔗 [View original post](https://x.com/dhh/status/2137209523710644518)
+
+---
+
+### 🕐 11:37 UTC · @elonmusk
+
+> Here are eleven: https://yann.ml @sidereal111 @Noahpinion Give me one example where you think I was wrong. I&apos;ll tell you how you totally misunderstood what I said.
+
+![Here are eleven: https://yann.ml @sidereal111 @Noahpinion Give me one example where you think I was wrong. I&apos;ll tell you how you totally misunderstood what I said.](../../../../assets/images/2026/12/27/2137150997378269663-1.jpg)
+
+🔗 [View original post](https://x.com/Mihonarium/status/2137150997378269663)
 
 ---
 
