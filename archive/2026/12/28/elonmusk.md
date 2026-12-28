@@ -2,7 +2,7 @@
 
 ## 📅 December 28, 2026
 
-> 21 post(s) archived.
+> 22 post(s) archived.
 
 ---
 
@@ -39,6 +39,14 @@
 ![Self-driving skeptic loves the Cybercab: &quot;After several Cybercab robotaxi rides in Austin recently, I may be a convert. I loved it more than I thought I would: It was novel, fun, relaxing and ine](../../../../assets/images/2026/12/28/2137571778666885277-1.jpg)
 
 🔗 [View original post](https://x.com/SawyerMerritt/status/2137571778666885277)
+
+---
+
+### 🕐 14:40 UTC · @elonmusk
+
+> Jarred of Full Circle Garage says Tesla FSD is “next level sh*t” Media
+
+🔗 [View original post](https://x.com/blueskykites/status/2137559370686972358)
 
 ---
 

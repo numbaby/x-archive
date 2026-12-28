@@ -199466,6 +199466,13 @@
     "fingerprint": "36fb65fdcd06fa079856e2a88dcfdad36fa6ace2f7a9631f4356ca7b426ee532",
     "media": []
   },
+  "2137559370686972358": {
+    "account": "elonmusk",
+    "date": "2026-12-28",
+    "file": "data/posts/2026/12/2026-12-28.jsonl",
+    "fingerprint": "04eb5b76fa1a568c50d98a8ea419e51567dd4ef054c63893465ea7a1db11d3a1",
+    "media": []
+  },
   "2137562319932498005": {
     "account": "rasbt",
     "date": "2026-12-28",
@@ -199725,6 +199732,27 @@
     "date": "2026-12-28",
     "file": "data/posts/2026/12/2026-12-28.jsonl",
     "fingerprint": "b77f79ce5a182d783f4010d6847499c6ca8e0d7cd8f68cf08127ad5cc6a7412f",
+    "media": []
+  },
+  "2137621199169491272": {
+    "account": "tunguz",
+    "date": "2026-12-28",
+    "file": "data/posts/2026/12/2026-12-28.jsonl",
+    "fingerprint": "b355a74fe3452568b405316cd9c2e3256fa054cce81da4302ed6529a94a9f327",
+    "media": []
+  },
+  "2137621743317709035": {
+    "account": "tunguz",
+    "date": "2026-12-28",
+    "file": "data/posts/2026/12/2026-12-28.jsonl",
+    "fingerprint": "3db467286e8580267038c74915d11496456dfc6587226ea6ef7c5bb11457a7fd",
+    "media": []
+  },
+  "2137633305067434251": {
+    "account": "tunguz",
+    "date": "2026-12-28",
+    "file": "data/posts/2026/12/2026-12-28.jsonl",
+    "fingerprint": "05d684526546ea073ece3b0cce10ef41c3ef5ab1887ffff4ad394632efbe8a1f",
     "media": []
   }
 }

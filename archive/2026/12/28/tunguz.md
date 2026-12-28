@@ -2,7 +2,31 @@
 
 ## 📅 December 28, 2026
 
-> 16 post(s) archived.
+> 19 post(s) archived.
+
+---
+
+### 🕐 19:34 UTC · @tunguz
+
+> BTW they are spying on you for your own good. Altruistically. Effectively.
+
+🔗 [View original post](https://x.com/tunguz/status/2137633305067434251)
+
+---
+
+### 🕐 18:48 UTC · @tunguz
+
+> One of the most depressing experiences of my life was seeing how affirmative action hiring worked inside the academia. I thought we were told this never happens?
+
+🔗 [View original post](https://x.com/tunguz/status/2137621743317709035)
+
+---
+
+### 🕐 18:46 UTC · @tunguz
+
+> *5000 2027 is going to be more impactful than the past 5 years combined
+
+🔗 [View original post](https://x.com/tunguz/status/2137621199169491272)
 
 ---
 
