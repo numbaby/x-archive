@@ -2,7 +2,15 @@
 
 ## 📅 December 29, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 18:35 UTC · @rasbt
+
+> Little poll for my end-of-year review. What&apos;s the AI word or phrase of 2026?
+
+🔗 [View original post](https://x.com/rasbt/status/2137980827967660518)
 
 ---
 

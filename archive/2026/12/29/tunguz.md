@@ -2,7 +2,49 @@
 
 ## 📅 December 29, 2026
 
-> 11 post(s) archived.
+> 16 post(s) archived.
+
+---
+
+### 🕐 19:40 UTC · @tunguz
+
+> I’m going for my birthday suit. does anyone know what we’re supposed to wear to the singularity
+
+🔗 [View original post](https://x.com/tunguz/status/2137997253499334858)
+
+---
+
+### 🕐 18:15 UTC · @tunguz
+
+> Now we wait ...
+
+![Now we wait ...](../../../../assets/images/2026/12/29/2137975774535692661-1.png)
+
+🔗 [View original post](https://x.com/tunguz/status/2137975774535692661)
+
+---
+
+### 🕐 18:14 UTC · @tunguz
+
+> Fun fact: I was a citizen of Osijek for a while. TOP 30 SAFEST CITIES IN EUROPE (2026) 1. 🇭🇷 Osijek, Croatia — 83.0 2. 🇳🇱 The Hague, Netherlands — 79.5 3. 🇪🇪 Tallinn, Estonia — 78.6 4. 🇩🇪 Munich, Germany — 78.5 5. 🇭🇷 Zagreb, Croatia — 78.4 6. 🇸🇮 Ljubljana, Slovenia — 78.2 7. 🇳🇱 Eindhoven, Netherlands — 78.1 8. …
+
+🔗 [View original post](https://x.com/tunguz/status/2137975530003877906)
+
+---
+
+### 🕐 18:09 UTC · @tunguz
+
+> This is unironically why I am so glad that we have Grok. I asked a few AIs to guess my wife’s ancestry from photos. Claude and ChatGPT both straight up refused. @grok was the only one that wasn’t too woke to just take a guess.
+
+🔗 [View original post](https://x.com/tunguz/status/2137974282437194138)
+
+---
+
+### 🕐 18:07 UTC · @tunguz
+
+> Big Corps were a low AI phenomenon. @tunguz This is the mission. Always was. Working for Big Corp is a blip in human history.
+
+🔗 [View original post](https://x.com/tunguz/status/2137973853833851334)
 
 ---
 

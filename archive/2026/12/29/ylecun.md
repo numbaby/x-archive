@@ -2,7 +2,31 @@
 
 ## 📅 December 29, 2026
 
-> 6 post(s) archived.
+> 13 post(s) archived.
+
+---
+
+### 🕐 19:00 UTC · @ylecun
+
+> They are activities with different modus operandi that need to preserve their differences to be effective, but also need to interact to be effective. What can you teach me about scientific breakthroughs, technological innovation, and technology transfer that I have not learned in my four decades as a scientist, research manager, lab director, and entrepreneur?
+
+🔗 [View original post](https://x.com/ylecun/status/2137987037844099575)
+
+---
+
+### 🕐 18:56 UTC · @ylecun
+
+> Research involves exploration. You need those 99% papers (or whatever you think the actual number is) with &quot;virtually no practical use&quot; to get the 1% breakthroughs that will revolutionize the world. History shows that it&apos;s very easy to dismiss some of those 99% as having &quot;virtually no practical use&quot;, only to realize they are the key breakthrough that enabled a major technological advance 10 or 20 years later. Just look at deep learning.....
+
+🔗 [View original post](https://x.com/ylecun/status/2137986045236969584)
+
+---
+
+### 🕐 18:23 UTC · @ylecun
+
+> Majeure ou pas, c&apos;est précisément cette reconception dont je parle dans la conférence dont est tirée cette planche. Mais vous ne l&apos;avez probablement pas regardée. Je préconise l&apos;inférence par la recherche et/ou l&apos;optimisation. En fait, c&apos;est un cas particulier d&apos;EBM (Energy-Based Model) que je préconise depuis plus de 20 ans. Dire que des systèmes qui recherchent de bonnes sorties en produisant de nombreux candidats et en sélectionnant les meilleurs sont auto-régressifs, simplement parce que les candidats sont produits de manière auto-régressive, est simplement faux. Ça serait comme dire que la recherche arborescente qui permet aux systèmes qui jouent aux échecs ou au go d&apos;avoir des performances surhumaines ne sert à rien.
+
+🔗 [View original post](https://x.com/ylecun/status/2137977769824747608)
 
 ---
 
@@ -26,11 +50,45 @@
 
 ---
 
+### 🕐 15:13 UTC · @ylecun
+
+> @DhruvNagill @grm_off Because I use these people as useful idiots. I have 1.4 million followers, most of whom are considerably less idiot, who might learn something from my replies.
+
+🔗 [View original post](https://x.com/ylecun/status/2137930110845976996)
+
+---
+
 ### 🕐 15:10 UTC · @ylecun
 
 > Since Shannon (in the 1950s), the very definition of a &quot;language model&quot; is that it *is* an auto-regressive symbol predictor. Current AI assistants use multiple (auto-refressive) LLMs inside harnesses. That makes them non auto-regressive. My critique has always been targetted at two things: - the auto-regressive nature of inference in AR LLMs, which precludes inference-by-search. - the fact that it&apos;s all based on the generative prediction of discrete tokens, which is an extremely crude form of model. Abstract thoughts are not composed of discrete tokens. The JEPA World Model approach my colleagues and I are pursuing is an attempt to lift these limitations.
 
 🔗 [View original post](https://x.com/ylecun/status/2137929339903545795)
+
+---
+
+### 🕐 15:03 UTC · @ylecun
+
+> ESM1 was the very first published protein model to use transformers pre-trained with self-supervised learning. But the architecture was akin to BERT (denoising/masked auto-encoder) not like LLMs which use auto-regressive GPT (causal decoder-only architecture). BERT predict multiple randomly-masked tokens in the input. GPT predicts the next token. So no, ESM1 was not an LLM.
+
+🔗 [View original post](https://x.com/ylecun/status/2137927501934444876)
+
+---
+
+### 🕐 14:54 UTC · @ylecun
+
+> Mes réponses sont rarement destinées aux auteurs. J&apos;utilise leurs tweets pour tenter de corriger des malentendus répandus dans le public. En quelques sorte, j&apos;utilise leur volonté d&apos;exposer publiquement leur ignorance pour les transformer en idiots utiles, surtout si ils sont agressifs, voir insultants. C&apos;est une sorte de judo intellectuel. Il y a beaucoup trop d&apos;insultes gratuites et de tweets agressifs, fallacieux, complotistes, ou sans contenu, particulièrement de la part poltrons anonymes se cachant derrière un pseudo, parce que le coût est zéro. Mes réponses en forme de démantèlement leur donnent un coût de réputation.
+
+🔗 [View original post](https://x.com/ylecun/status/2137925136351101134)
+
+---
+
+### 🕐 08:06 UTC · @ylecun
+
+> 🚨🤖 YANN LECUN : LA PROCHAINE RÉVOLUTION DE L’IA NE VIENDRA PAS DES CHATBOTS ! Le chercheur français, prix Turing et figure majeure de l&apos;intelligence artificielle, remet en question le modèle dominant de l&apos;IA générative. Son constat est limpide : « Le monde réel est beaucoup plus compliqué que le monde du langage. Prédire le prochain mot d&apos;un texte, ce n&apos;est pas si compliqué. » Et il va plus loin : « L&apos;architecture utilisée aujourd&apos;hui pour les LLM et l&apos;IA générative ne s&apos;applique pas au monde réel. » 🔥 Ce qu&apos;il annonce pour la suite : ➡️ Des IA capables de comprendre leur environnement. ➡️ Des modèles capables d&apos;anticiper les conséquences de leurs actions. ➡️ Une intelligence qui apprend par l&apos;observation, l&apos;expérience et l&apos;interaction. ➡️ Des systèmes capables de raisonner, planifier et agir dans le monde physique. C&apos;est le principe des World Models et de l&apos;architecture JEPA défendue par LeCun. LE VÉRITABLE SAUT TECHNOLOGIQUE NE SERA PAS DE PRODUIRE ENCORE PLUS DE TEXTE. CE SERA DE COMPRENDRE LE MONDE POUR POUVOIR AGIR SUR LUI. Et cela ouvre des perspectives immenses pour la robotique, les sciences, l&apos;industrie et l&apos;autonomie des machines. L&apos;IA ne fait que commencer à sortir de l&apos;écran ! 🎥 [Yann LeCun explique la prochaine révolution de l&apos;IA](https://tollbit.forbes.com/sites/johnwerner/2026/01/27/yann-lecun-on-artificial-general-intelligence-and-the-digital-commons/?utm_source=chatgpt.com) 📚 [World Models – publication scientifique de Yann LeCun, novembre 2026](https://onlinelibrary.wiley.com/doi/full/10.1002/aaai.70110?utm_source=chatgpt.com). #IA #OpenSource
+
+![🚨🤖 YANN LECUN : LA PROCHAINE RÉVOLUTION DE L’IA NE VIENDRA PAS DES CHATBOTS ! Le chercheur français, prix Turing et figure majeure de l&apos;intelligence artificielle, remet en question le modèle domi](../../../../assets/images/2026/12/29/2137822466311381373-1.jpg)
+
+🔗 [View original post](https://x.com/brain_stimulus/status/2137822466311381373)
 
 ---
 

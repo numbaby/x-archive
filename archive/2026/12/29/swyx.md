@@ -2,7 +2,37 @@
 
 ## 📅 December 29, 2026
 
-> 5 post(s) archived.
+> 8 post(s) archived.
+
+---
+
+### 🕐 15:45 UTC · @swyx
+
+> i come back to this a few times a year. it’s remarkably easy to forget how much influence you have over your own luck actually https://swyx.io/luck
+
+![i come back to this a few times a year. it’s remarkably easy to forget how much influence you have over your own luck actually https://swyx.io/luck](../../../../assets/images/2026/12/29/2137938091771883886-1.jpg)
+
+🔗 [View original post](https://x.com/whoiskatrin/status/2137938091771883886)
+
+---
+
+### 🕐 13:20 UTC · @swyx
+
+> Tomorrow: I will be on the Latent Space Podcast OR @swyx will be on The Pragmatic Engineer Podcast Only one way to find out which is true! (Two ways, but the second way is to know swyx’s private handle that is a secret at @swyxio)
+
+![Tomorrow: I will be on the Latent Space Podcast OR @swyx will be on The Pragmatic Engineer Podcast Only one way to find out which is true! (Two ways, but the second way is to know swyx’s private handl](../../../../assets/images/2026/12/29/2137901673624518874-1.jpg)
+
+🔗 [View original post](https://x.com/GergelyOrosz/status/2137901673624518874)
+
+---
+
+### 🕐 11:06 UTC · @swyx
+
+> day 6 from @swyx&apos;s essays: test models on your own prompts. public leaderboards rarely match your actual day job... keep a small stack of prompts you&apos;ve seen models fail on (plus one quick visual test like Simon Willison&apos;s pelican on a bicycle) and rerun them on every release. day 5 from @swyx&apos;s essays: take a hard game, make it shorter. tennis takes two hours and months to get decent at, pickleball takes 30 minutes and a couple weekends... same pattern shows up in software onboarding and docs.
+
+![day 6 from @swyx&apos;s essays: test models on your own prompts. public leaderboards rarely match your actual day job... keep a small stack of prompts you&apos;ve seen models fail on (plus one quick v](../../../../assets/images/2026/12/29/2137867933665632733-1.jpg)
+
+🔗 [View original post](https://x.com/yazinsai/status/2137867933665632733)
 
 ---
 
