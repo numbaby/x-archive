@@ -2,7 +2,35 @@
 
 ## 📅 December 29, 2026
 
-> 5 post(s) archived.
+> 8 post(s) archived.
+
+---
+
+### 🕐 05:11 UTC · @elonmusk
+
+> French-Algerian writer Louisa Yousfi: “They [White people] are not connected to what we call generic humanity.” Following outrage over her remarks, the Bouches-du-Rhône Department in southern France suspended a vote on a €90,000 subsidy for Marseille’s Actoral festival, where Yousfi is performed on October 6. Department President Martine Vassal called Yousfi’s remarks “unacceptable” and said no decision on funding would be made until the festival explains its decision to host her. French MPs have also referred Yousfi’s remarks to prosecutors, accusing her of anti-White racism.
+
+![French-Algerian writer Louisa Yousfi: “They [White people] are not connected to what we call generic humanity.” Following outrage over her remarks, the Bouches-du-Rhône Department in southern France s](../../../../assets/images/2026/12/29/2137778387871785199-1.jpg)
+
+🔗 [View original post](https://x.com/visegrad24/status/2137778387871785199)
+
+---
+
+### 🕐 05:03 UTC · @elonmusk
+
+> Back in September 2008, inside a cramped mission control trailer, Elon Musk watched Falcon 1 lift off after three consecutive launch failures On its fourth attempt, SpaceX finally reached orbit, making Falcon 1 the first privately developed liquid-fueled rocket to reach Earth orbit The moment that changed the future of spaceflight forever
+
+![Back in September 2008, inside a cramped mission control trailer, Elon Musk watched Falcon 1 lift off after three consecutive launch failures On its fourth attempt, SpaceX finally reached orbit, makin](../../../../assets/images/2026/12/29/2137776478448505229-1.jpg)
+
+🔗 [View original post](https://x.com/XFreeze/status/2137776478448505229)
+
+---
+
+### 🕐 04:48 UTC · @elonmusk
+
+> Best year ever Catching Super Heavy and Starship on Tower 2 at Starbase on Flight 16
+
+🔗 [View original post](https://x.com/elonmusk/status/2137772820138786909)
 
 ---
 
