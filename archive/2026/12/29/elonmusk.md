@@ -2,7 +2,15 @@
 
 ## 📅 December 29, 2026
 
-> 8 post(s) archived.
+> 9 post(s) archived.
+
+---
+
+### 🕐 06:46 UTC · @elonmusk
+
+> True The Reason Slavery Ended Is Because the British Empire Ended It” — Konstantin Kisin Destroys the Audience at Doha Debates Konstantin Kisin: Let’s be very clear. The reason there is no slavery in the world today. I mean, there’s a lot of slavery in the world today, but in the par…
+
+🔗 [View original post](https://x.com/elonmusk/status/2137802452158263564)
 
 ---
 
