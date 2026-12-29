@@ -2,7 +2,15 @@
 
 ## 📅 December 29, 2026
 
-> 8 post(s) archived.
+> 9 post(s) archived.
+
+---
+
+### 🕐 14:21 UTC · @tunguz
+
+> I would go even further - they should not need even the first job. Americans shouldn&apos;t need a second job in 2027 just to afford the same lifestyle they had in 2019.
+
+🔗 [View original post](https://x.com/tunguz/status/2137916996423655812)
 
 ---
 
