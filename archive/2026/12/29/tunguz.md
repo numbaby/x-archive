@@ -2,7 +2,15 @@
 
 ## 📅 December 29, 2026
 
-> 7 post(s) archived.
+> 8 post(s) archived.
+
+---
+
+### 🕐 13:29 UTC · @tunguz
+
+> The best way to think of Cuba is an island sized concentration camp. I stayed in Havana, Cuba for 1 month in 2017. To this day I&apos;ve never visited a more depressing place, including refugee camps in Sri Lanka or slums in Nairobi. The Cuban people are (somewhat) educated, have access to American TV and media (despite limited to no internet, they ge…
+
+🔗 [View original post](https://x.com/tunguz/status/2137903872785932460)
 
 ---
 
