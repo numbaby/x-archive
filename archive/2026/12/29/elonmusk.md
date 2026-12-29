@@ -2,7 +2,15 @@
 
 ## 📅 December 29, 2026
 
-> 19 post(s) archived.
+> 20 post(s) archived.
+
+---
+
+### 🕐 21:42 UTC · @elonmusk
+
+> All the tweets are right: latest Tesla FSD is remarkable. Leaps and bounds (and smooth turns) better than it was a few years ago. The idea of migrating back to a car that doesn’t drive itself this way feels like the idea of switching to dialup or clambering back up into the trees.
+
+🔗 [View original post](https://x.com/patrickc/status/2138027820828049561)
 
 ---
 

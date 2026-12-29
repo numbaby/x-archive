@@ -2,7 +2,15 @@
 
 ## 📅 December 29, 2026
 
-> 8 post(s) archived.
+> 9 post(s) archived.
+
+---
+
+### 🕐 22:39 UTC · @swyx
+
+> assertion: a necessary AND sufficient condition of AGI is human-level realtime intelligence input-blocking compacting is an antipattern and needs to die in 2027. it&apos;s an embarrassment that Codex/ClaudeCode/etc still have it to this day* slow agi is artificial intelligence but is not artificial life CoT/looping reasoning is getting more efficient every generation, but is a dead end for use by the general population and for deeply focused synchronous live cowork. SkyDive/Thinky Interaction/Gemini Live launches this month were a big swing back towards the right direction. *solved by bot/dot/duet patterns but nobody has committed to it being primary Media 🆕 The Future of Computing Is a Conversation — @DeepgramAI Head of Open Source &amp; Pipecat creator @kwindla 🎧 Audio, chapters &amp; show notes: https://latent.space/p/dailygram/ OpenAI just showed off Skydive playing 2048 while having a conversation with you. What if this is how we u…
+
+🔗 [View original post](https://x.com/swyx/status/2138042198377803999)
 
 ---
 

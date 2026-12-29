@@ -2,7 +2,15 @@
 
 ## 📅 December 29, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 23:29 UTC · @emollick
+
+> I guess AI also solved number theory today but the ape thing is still a bigger deal. I have now formalized it in Lean with Claude. The full proof is 1,040 lines, so I&apos;ve pasted the headline theorems below A real gorilla can&apos;t do it (up to 76.8 km tall; beyond that his hand is already in space) theorem real_gorilla_any_size {M m w μ H : ℝ} (hM : 0 &lt; M) (hm : 0 ≤ m) (hμ : 0 &lt; μ) (best_arm : 2 * w / μ ≤ 47.3 ^ 2) (hH : H ≤ 76800) {T : ℝ} (F : Flight T) (budget : (m + μ * M) * F.v 0 ^ 2 / 2 ≤ w * M) (hz : F.z 0 = release H) : ¬ F.Reaches space := ... An impossibly strong one needs to be 26 km tall, to the nearest kilometre theorem gorilla_answer {A : Atmosphere} (hA : A.IsUSStandard) {H T : ℝ} (hH : 0 &lt; H) (hT : 1000 ≤ T) (F : Flight T) (hF : F.DragIn A tumbling) (hz : F.z 0 = release H) (hv : F.v 0 = apeSpeed H) : (H ≤ 25500 → ¬ F.Reaches space) ∧ (26500 ≤ H → F.Reaches space) := ... From the ground, even a nose-first car needs over 16.9 km/s theorem sea_level {A : Atmosphere} (hA : A.IsUSStandard) {T : ℝ} (F : Flight T) (hF : F.DragIn A noseFirst) (hz : F.z 0 = 0) (h : F.Reaches space) : 16900 &lt; F.v 0 := ... Bing&apos;s energy figure was 1,000 times too small theorem bing_energy : (1500 * 11000 ^ 2 / 2 : ℝ) = 1000 * (90.75 * 10 ^ 6) := by norm_num
+
+🔗 [View original post](https://x.com/emollick/status/2138054752143638907)
 
 ---
 

@@ -2,7 +2,17 @@
 
 ## 📅 December 29, 2026
 
-> 16 post(s) archived.
+> 17 post(s) archived.
+
+---
+
+### 🕐 23:03 UTC · @tunguz
+
+> Probably the most liked/respected person in all of AI right now.
+
+![Probably the most liked/respected person in all of AI right now.](../../../../assets/images/2026/12/29/2138048317624050012-1.jpg)
+
+🔗 [View original post](https://x.com/tunguz/status/2138048317624050012)
 
 ---
 
