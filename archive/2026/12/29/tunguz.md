@@ -2,7 +2,23 @@
 
 ## 📅 December 29, 2026
 
-> 5 post(s) archived.
+> 7 post(s) archived.
+
+---
+
+### 🕐 12:47 UTC · @tunguz
+
+> Bingo Of course Cuba is not about the US being in imminent danger from Havana. It’s about the U.S. reasserting its political and economic dominance in the western hemisphere, continuing to remove Chinese &amp; Russian influence from its backyard, while shoring up needed resources for new …
+
+🔗 [View original post](https://x.com/tunguz/status/2137893238912495832)
+
+---
+
+### 🕐 12:41 UTC · @tunguz
+
+> Yes In the near future, a scientific paper not written with AI will be ... considered unsafe, irresponsible.
+
+🔗 [View original post](https://x.com/tunguz/status/2137891688467329229)
 
 ---
 

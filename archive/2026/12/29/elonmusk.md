@@ -2,7 +2,23 @@
 
 ## 📅 December 29, 2026
 
-> 9 post(s) archived.
+> 12 post(s) archived.
+
+---
+
+### 🕐 11:34 UTC · @elonmusk
+
+> Close to 60% of women aged 30 years old in England are still childless. Meanwhile, around 1 in 3 pregnancies end in abortion. And the birthrates are collapsing to unsustainable levels.
+
+🔗 [View original post](https://x.com/PeterSweden7/status/2137874772960621038)
+
+---
+
+### 🕐 07:25 UTC · @elonmusk
+
+> A truth every young generation must know and be taught in school Britain abolished the slave trade in 1807, slavery in 1833, then sent the Royal Navy to hunt slave ships for decades History isn&apos;t a mood. It&apos;s facts The Reason Slavery Ended Is Because the British Empire Ended It” — Konstantin Kisin Destroys the Audience at Doha Debates Konstantin Kisin: Let’s be very clear. The reason there is no slavery in the world today. I mean, there’s a lot of slavery in the world today, but in the par…
+
+🔗 [View original post](https://x.com/CommentaryNat/status/2137812238035542135)
 
 ---
 
@@ -11,6 +27,14 @@
 > True The Reason Slavery Ended Is Because the British Empire Ended It” — Konstantin Kisin Destroys the Audience at Doha Debates Konstantin Kisin: Let’s be very clear. The reason there is no slavery in the world today. I mean, there’s a lot of slavery in the world today, but in the par…
 
 🔗 [View original post](https://x.com/elonmusk/status/2137802452158263564)
+
+---
+
+### 🕐 06:46 UTC · @elonmusk
+
+> Finalized the FSD v15.2.1 model tonight. Further improvements to speed (especially on YL) and parking. Rolling out before the new year.
+
+🔗 [View original post](https://x.com/pduan/status/2137802391030542642)
 
 ---
 
