@@ -2,7 +2,23 @@
 
 ## 📅 December 29, 2026
 
-> 9 post(s) archived.
+> 11 post(s) archived.
+
+---
+
+### 🕐 17:46 UTC · @tunguz
+
+> I have fortunately been away from the woke and woke adjacent circles for a while now that it never even crossed my mind to think along the lines of what they might find objectionable about this recent research, and was just deeply fascinated with how complex our origins are turning out to be. i am on the record for 25 years for saying politically incorrect things about race, iq, etc. but honestly the recent out-of-africa thing does not have to do with that at all. it&apos;s a whole different issue about the nature of species-genesis and how weird homo sapiens all are
+
+🔗 [View original post](https://x.com/tunguz/status/2137968522751840546)
+
+---
+
+### 🕐 16:34 UTC · @tunguz
+
+> SciMetal 0.1.3 is out! SciMetal 0.1.3 is out! 🚀 SciMetal is a Python library that speeds up selected SciPy functions on Apple Silicon Macs. On my M1 Ultra, it beat both Apple’s MLX and PyTorch MPS in 40 of 41 single-precision tests with NumPy arrays as inputs and outputs. 1/13
+
+🔗 [View original post](https://x.com/tunguz/status/2137950362346865073)
 
 ---
 
