@@ -199953,5 +199953,115 @@
     "file": "data/posts/2026/12/2026-12-29.jsonl",
     "fingerprint": "7238658ded4dc47c26417b750346e334b63aeeeadabac4ae885a631b1456c5b4",
     "media": []
+  },
+  "2137733785227862359": {
+    "account": "ZhouTalks",
+    "date": "2026-12-29",
+    "file": "data/posts/2026/12/2026-12-29.jsonl",
+    "fingerprint": "40b2ac41cda913cd126d7b09bd6de42bd4fad190d22165ff925910089747feec",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/29/2137733785227862359-1.jpg",
+        "sha256": "1a09cf078f86bf117482eac397fcd099e9153631d7f9dd112c405c635e27bba8",
+        "source_url": "https://pbs.twimg.com/media/HarBipna4AAw9Xe.jpg?name=orig"
+      }
+    ]
+  },
+  "2137741781873668447": {
+    "account": "tunguz",
+    "date": "2026-12-29",
+    "file": "data/posts/2026/12/2026-12-29.jsonl",
+    "fingerprint": "a1906b0219f59a3f1ec856021365c5ad7157b224c1e8c6cb4df5b007536ce5d2",
+    "media": []
+  },
+  "2137742919096508443": {
+    "account": "tunguz",
+    "date": "2026-12-29",
+    "file": "data/posts/2026/12/2026-12-29.jsonl",
+    "fingerprint": "4dc3db189d5dac90f1784777e1efd1fea2bd158f12987e1fa20124fbb0f0d394",
+    "media": []
+  },
+  "2137744729043546525": {
+    "account": "ZhouTalks",
+    "date": "2026-12-29",
+    "file": "data/posts/2026/12/2026-12-29.jsonl",
+    "fingerprint": "c9acadcae363a419b9410e096de6fb90a9198b3fe1cb207c45d1ae5fc6b558a5",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/29/2137744729043546525-1.jpg",
+        "sha256": "fda7e1bff17f067b8fe09d33110c4787c95b96484484fb041b479bbe527c93db",
+        "source_url": "https://pbs.twimg.com/media/HarLfsia0AASwt8.jpg?name=orig"
+      }
+    ]
+  },
+  "2137747129817071674": {
+    "account": "elonmusk",
+    "date": "2026-12-29",
+    "file": "data/posts/2026/12/2026-12-29.jsonl",
+    "fingerprint": "4bbde42014e9b6ad9105e9ad2fef2ca4274796dfefcdb3db9e31e68765a3c65e",
+    "media": []
+  },
+  "2137751025071136833": {
+    "account": "leerob",
+    "date": "2026-12-29",
+    "file": "data/posts/2026/12/2026-12-29.jsonl",
+    "fingerprint": "9a434583741ec4bbd593ebfd37d48ca4630f09ca7d28fa96861871acd95a2a04",
+    "media": []
+  },
+  "2137753490890117121": {
+    "account": "ZhouTalks",
+    "date": "2026-12-29",
+    "file": "data/posts/2026/12/2026-12-29.jsonl",
+    "fingerprint": "25203fec9909f5ed62436f6e09dd58ad6c0a62e5d1efe6ab190addfaebe5357e",
+    "media": []
+  },
+  "2137753531646198078": {
+    "account": "ZhouTalks",
+    "date": "2026-12-29",
+    "file": "data/posts/2026/12/2026-12-29.jsonl",
+    "fingerprint": "f372fbaef3270545a399630b22f68afc76bd712296f56e1516196d53f8fb64c4",
+    "media": []
+  },
+  "2137753558883918284": {
+    "account": "ZhouTalks",
+    "date": "2026-12-29",
+    "file": "data/posts/2026/12/2026-12-29.jsonl",
+    "fingerprint": "e31fdbd5cf1c7294a90201d34ab59273e357a0e95db80a835b2ac34e624177c3",
+    "media": []
+  },
+  "2137753635933356496": {
+    "account": "ZhouTalks",
+    "date": "2026-12-29",
+    "file": "data/posts/2026/12/2026-12-29.jsonl",
+    "fingerprint": "0ceece57b0384647b3b29dbfc1a7440458045a550c2c443a56489cc68979e9e0",
+    "media": []
+  },
+  "2137753693705634288": {
+    "account": "ZhouTalks",
+    "date": "2026-12-29",
+    "file": "data/posts/2026/12/2026-12-29.jsonl",
+    "fingerprint": "83a53bf3a7430d180becff91b34b732431562a70cff84a14853ea7052e2427c4",
+    "media": []
+  },
+  "2137753799041368472": {
+    "account": "ZhouTalks",
+    "date": "2026-12-29",
+    "file": "data/posts/2026/12/2026-12-29.jsonl",
+    "fingerprint": "57f916474e038e288aee43cf6a75743f97483f631e166b220c1fdff87023e9a4",
+    "media": []
+  },
+  "2137760380344770781": {
+    "account": "swyx",
+    "date": "2026-12-29",
+    "file": "data/posts/2026/12/2026-12-29.jsonl",
+    "fingerprint": "3a6e54c91eb9d2eb03eeb4035ca4e93c8121d13e04c47e7c6e509c4d6483dcf3",
+    "media": []
+  },
+  "2137764881634066543": {
+    "account": "ZhouTalks",
+    "date": "2026-12-29",
+    "file": "data/posts/2026/12/2026-12-29.jsonl",
+    "fingerprint": "7c351ea75e89bf7edc286505893b053405c08fa8672a7f43a340ef56a3656607",
+    "media": []
   }
 }

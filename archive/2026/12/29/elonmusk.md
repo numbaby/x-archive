@@ -2,7 +2,15 @@
 
 ## 📅 December 29, 2026
 
-> 4 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 03:06 UTC · @elonmusk
+
+> ⛄️ FSD works fine on the snow and ice.
+
+🔗 [View original post](https://x.com/Tesla/status/2137747129817071674)
 
 ---
 

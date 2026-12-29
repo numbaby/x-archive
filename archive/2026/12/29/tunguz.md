@@ -2,7 +2,23 @@
 
 ## 📅 December 29, 2026
 
-> 3 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 02:50 UTC · @tunguz
+
+> Starting to suspect that their problems are not just about &quot;messaging&quot;.
+
+🔗 [View original post](https://x.com/tunguz/status/2137742919096508443)
+
+---
+
+### 🕐 02:45 UTC · @tunguz
+
+> All right, it&apos;s good to know well in advance this time around. @mgeorgi We will reset again tomorrow
+
+🔗 [View original post](https://x.com/tunguz/status/2137741781873668447)
 
 ---
 
