@@ -1,0 +1,31 @@
+# 🐦 @tunguz
+
+## 📅 December 29, 2026
+
+> 3 post(s) archived.
+
+---
+
+### 🕐 01:40 UTC · @tunguz
+
+> Whoa! We are wrong about humanity’s origins: &quot;Out of Africa&quot; seemed plausible at a time when (largely from the influence of Stephen Jay Gould) many scientists (including Gould&apos;s critics) thought that species rapidly emerged in one small region (via drift as much as selection) 50K year…
+
+🔗 [View original post](https://x.com/tunguz/status/2137725338595799392)
+
+---
+
+### 🕐 00:48 UTC · @tunguz
+
+> My money is still on Bayesian optimization for the final boss. In the fullness of time, deep learning (and generally all gradient-based parametric learning) will die out, and symbolic learning will replace it. As a by-product, AI will get many orders of magnitude more data efficient and compute efficient. Symbolic learning is optimal AI.
+
+🔗 [View original post](https://x.com/tunguz/status/2137712417454923782)
+
+---
+
+### 🕐 00:47 UTC · @tunguz
+
+> And no, it&apos;s not primarily about race/ethnicity: in my direct experience in Physics and adjacent fields the worst was always gender-based discrimination.
+
+🔗 [View original post](https://x.com/tunguz/status/2137712049182355724)
+
+---

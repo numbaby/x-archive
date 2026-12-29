@@ -199864,6 +199864,27 @@
     "fingerprint": "268701e3d63a1c1be6bba1a60e0ff1e1635cbf58d08ae6f38b19c7d94ace0869",
     "media": []
   },
+  "2137706455755330039": {
+    "account": "ZhouTalks",
+    "date": "2026-12-29",
+    "file": "data/posts/2026/12/2026-12-29.jsonl",
+    "fingerprint": "b6d9964b87a3dcfc60aac2c93453b50fe11fd4a70f0acc8a8612cd4aef44809e",
+    "media": []
+  },
+  "2137706734512902426": {
+    "account": "ZhouTalks",
+    "date": "2026-12-29",
+    "file": "data/posts/2026/12/2026-12-29.jsonl",
+    "fingerprint": "c8cb746416c9122bca523bb61be6c484bccdb2556e8a9aef2a9d291f9a42bbeb",
+    "media": []
+  },
+  "2137706783078776932": {
+    "account": "ZhouTalks",
+    "date": "2026-12-29",
+    "file": "data/posts/2026/12/2026-12-29.jsonl",
+    "fingerprint": "b11a39124ae7ce0cc9c32f91c9a82badc33e1ba841b25759cf15e6eefba8804a",
+    "media": []
+  },
   "2137708650168992166": {
     "account": "elonmusk",
     "date": "2026-12-29",
@@ -199890,5 +199911,47 @@
         "source_url": "https://pbs.twimg.com/media/HaqsImEaAAAtUie.jpg?name=orig"
       }
     ]
+  },
+  "2137712049182355724": {
+    "account": "tunguz",
+    "date": "2026-12-29",
+    "file": "data/posts/2026/12/2026-12-29.jsonl",
+    "fingerprint": "53681ec335ae4cc9c92788d94789155afb607276af3c599067d05f0bb5dd36e9",
+    "media": []
+  },
+  "2137712417454923782": {
+    "account": "tunguz",
+    "date": "2026-12-29",
+    "file": "data/posts/2026/12/2026-12-29.jsonl",
+    "fingerprint": "887571f401b6678d0371bf23e8682fe0edaa02f94bba6ca44283e00b6307b111",
+    "media": []
+  },
+  "2137715665926795480": {
+    "account": "ZhouTalks",
+    "date": "2026-12-29",
+    "file": "data/posts/2026/12/2026-12-29.jsonl",
+    "fingerprint": "ce9590ef8e6dce816710185d4c84a79f1cb1b77986f136cc2dc0c3a700dc5d47",
+    "media": []
+  },
+  "2137716149328691501": {
+    "account": "ZhouTalks",
+    "date": "2026-12-29",
+    "file": "data/posts/2026/12/2026-12-29.jsonl",
+    "fingerprint": "9ca0f22ba83cbe155d45e8d3b00bef933060aaf72c8c77e23e5eb4c22c949f4e",
+    "media": []
+  },
+  "2137724108427448738": {
+    "account": "ZhouTalks",
+    "date": "2026-12-29",
+    "file": "data/posts/2026/12/2026-12-29.jsonl",
+    "fingerprint": "d346a493788a2261547b22fc1eeead1a4c74c8c5fe3af72eb653c7a528c4ec27",
+    "media": []
+  },
+  "2137725338595799392": {
+    "account": "tunguz",
+    "date": "2026-12-29",
+    "file": "data/posts/2026/12/2026-12-29.jsonl",
+    "fingerprint": "7238658ded4dc47c26417b750346e334b63aeeeadabac4ae885a631b1456c5b4",
+    "media": []
   }
 }
