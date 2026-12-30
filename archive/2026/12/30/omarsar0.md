@@ -2,7 +2,15 @@
 
 ## 📅 December 30, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 16:06 UTC · @omarsar0
+
+> Not sure about the timeline, but I can see this happening soon. As AI gets better at writing, more people will use it, embrace it more, and stop caring about these pangram scores. To be clear, this will only increase the value of human writing, which will probably stand out even more. Great time to be a writer and communicator. i think by the end of year, AI-writing will be widely accepted. people will stop caring about pangram scores.
+
+🔗 [View original post](https://x.com/omarsar0/status/2138305784266064262)
 
 ---
 

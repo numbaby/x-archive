@@ -2,7 +2,31 @@
 
 ## 📅 December 30, 2026
 
-> 5 post(s) archived.
+> 8 post(s) archived.
+
+---
+
+### 🕐 17:52 UTC · @swyx
+
+> the best clout is performance Media
+
+🔗 [View original post](https://x.com/kaisereatsbread/status/2138332461213917666)
+
+---
+
+### 🕐 16:41 UTC · @swyx
+
+> Creating your luck in tech. I just read the accompanying post to this podcast episode of the @Pragmatic_Eng with @GergelyOrosz in conversation with @swyx. This is a great year end read and how to plan for 2027. Sharing a snippet: “You already know that you will never be done learning. But most people “learn in private” and lurk. They consume content without creating any themselves. That’s fine, but we’re talking about being in the top quintile. What you do here is to have a habit of creating “learning exhaust: - Write blogs and tutorials and cheatsheets - Speak at meetups and conferences - Ask and answer things on Stack Overflow or Reddit. Avoid the walled gardens like Slack and Discord, they’re not public - Make YouTube videos or Twitch streams - Start a newsletter - Draw cartoons (people love cartoons!)” I have been the lurker and still am. The key is taking action, making yourself visible, learning in public and expanding your luck surface. Thank you, Gergely and Shawn for the perfect year end gift!
+
+🔗 [View original post](https://x.com/umangv_/status/2138314498989760590)
+
+---
+
+### 🕐 16:17 UTC · @swyx
+
+> Can you engineer luck in tech? Years ago, @swyx had a theory that you can. He wrote down his mental models, followed it, and... succeeded (IMO). With some generational fumbles along the way. We talk about those as well, but mostly about creating your own luck. Timestamps: 00:00 Intro 03:26 From hedge funds to software engineering 07:11 Learning to code at 30 10:56 Netlify, AWS, and The Coding Career Handbook 13:47 Why frontend engineers gravitated to coding agents 15:10 Build a reputation for one thing 17:34 Learning in public 21:50 Getting noticed 24:13 The four kinds of luck 31:34 The rise of the AI engineer 39:43 Treating AI engineering like an investment thesis 46:37 AI engineering bottlenecks 51:53 NeurIPS 1:00:52 Generational career fumbles: Anthropic and Cursor 1:05:52 Cognition 1:09:43 Fireworks AI and the inference opportunity 1:12:26 Temporal 1:14:21 Why swyx never applied to Vercel 1:15:58 What great AI engineers have in common 1:18:33 Ambition as an engineer 1:23:03 Building a community 1:29:05 Advice for engineers worried about AI 1:29:40 Closing takeaways and a year-end note Brought to you by: • @turbopuffer – a vector and full-text search engine built on object storage. It’s fast, cheap, and extremely scalable https://turbopuffer.com/pragmatic • @AntithesisHQ – verify your system’s correctness without human review or traditional integration tests – and avoid bugs or outages. Get a free, 14-day trial till 4 Jan: https://antithesis.com/product/teams/ • @GoEntire – The Git forge for agent-human collaboration. Built for the scale and throughput of agentic coding. http://entire.io/pragmatic And get the free book from @swyx, Learn in Public: https://swyx.io/learn-in-public (it&apos;s very good! Did I say it&apos;s free? And swyx wrote it pre-AI, and feels like it&apos;s even more relevant today!) Media
+
+🔗 [View original post](https://x.com/GergelyOrosz/status/2138308471506219212)
 
 ---
 

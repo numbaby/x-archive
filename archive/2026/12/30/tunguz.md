@@ -2,7 +2,23 @@
 
 ## 📅 December 30, 2026
 
-> 5 post(s) archived.
+> 7 post(s) archived.
+
+---
+
+### 🕐 18:05 UTC · @tunguz
+
+> Reposting because it’s relevant again. No distillation is illegal on stolen data.
+
+🔗 [View original post](https://x.com/tunguz/status/2138335709303898203)
+
+---
+
+### 🕐 18:03 UTC · @tunguz
+
+> You can’t touch grass on Mars.
+
+🔗 [View original post](https://x.com/tunguz/status/2138335201843687707)
 
 ---
 

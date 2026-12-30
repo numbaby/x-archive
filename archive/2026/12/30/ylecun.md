@@ -2,7 +2,15 @@
 
 ## 📅 December 30, 2026
 
-> 5 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 17:37 UTC · @ylecun
+
+> I&apos;m really not attached to titles. There were quite a few people at FAIR, when I was running it, who didn&apos;t have a PhD, yet were doing research and publishing papers as first author, and/or had the Research Scientist title. Some of them did hugely impactful work. That said, when hiring people for research positions, most organizations will look at their track record. Generally, that means open source code and publications. For junior people, their track record is almost always their PhD work. You don&apos;t have to have a PhD to do research, but it certainly helps: you learn how to do research, and you get the opportunity to build your research track record.
+
+🔗 [View original post](https://x.com/ylecun/status/2138328569679929757)
 
 ---
 
