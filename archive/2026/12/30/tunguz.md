@@ -2,7 +2,15 @@
 
 ## 📅 December 30, 2026
 
-> 4 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 15:24 UTC · @tunguz
+
+> This assumes that corporations are very efficient allocators of capital and are unconstrained by political forces. Even NOW most jobs are a form of tax to the government which is EXTREMELY eager to keep high employment. If you think that the government will let corporations just fire everyone, then YOU are extremely deluded. If you don&apos;t think AI is going to bring mass unemployment, then you are completely deluding yourself, and you think you are more special than you are. You&apos;re just simply hoping that all the corporations who employ people for white-collar jobs are just going to look at a superint…
+
+🔗 [View original post](https://x.com/tunguz/status/2138295102959140971)
 
 ---
 
