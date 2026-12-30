@@ -2,7 +2,15 @@
 
 ## 📅 December 29, 2026
 
-> 3 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 23:35 UTC · @emollick
+
+> It is really interesting to consider the gap between what the rest of Microsoft is publicly saying about the future of AI and these 15 predictions https://x.com/i/article/2137920270216126464
+
+🔗 [View original post](https://x.com/emollick/status/2138056263346880609)
 
 ---
 

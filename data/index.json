@@ -200274,6 +200274,13 @@
     "fingerprint": "58807459b92d4e32c389720c3ef273a8a1c945ef3422d6d65d61093737155674",
     "media": []
   },
+  "2137883510648217679": {
+    "account": "ylecun",
+    "date": "2026-12-29",
+    "file": "data/posts/2026/12/2026-12-29.jsonl",
+    "fingerprint": "612475cae9e9e3978f90bb4e4a63494e2cab02d65f39e547b97ca211c212644f",
+    "media": []
+  },
   "2137890160864092233": {
     "account": "ZhouTalks",
     "date": "2026-12-29",
@@ -200689,6 +200696,13 @@
     "date": "2026-12-29",
     "file": "data/posts/2026/12/2026-12-29.jsonl",
     "fingerprint": "3c23c7eccd36a9864b2c469a21b9c4c515deca5949e313dc07add33ede587dff",
+    "media": []
+  },
+  "2138056263346880609": {
+    "account": "emollick",
+    "date": "2026-12-29",
+    "file": "data/posts/2026/12/2026-12-29.jsonl",
+    "fingerprint": "1fe38ecd3be697f00f122213cd2893a4feba5ac8709a7ae18227de53b63a1f4a",
     "media": []
   }
 }

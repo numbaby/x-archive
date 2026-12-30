@@ -2,7 +2,7 @@
 
 ## 📅 December 29, 2026
 
-> 13 post(s) archived.
+> 14 post(s) archived.
 
 ---
 
@@ -79,6 +79,14 @@
 > Mes réponses sont rarement destinées aux auteurs. J&apos;utilise leurs tweets pour tenter de corriger des malentendus répandus dans le public. En quelques sorte, j&apos;utilise leur volonté d&apos;exposer publiquement leur ignorance pour les transformer en idiots utiles, surtout si ils sont agressifs, voir insultants. C&apos;est une sorte de judo intellectuel. Il y a beaucoup trop d&apos;insultes gratuites et de tweets agressifs, fallacieux, complotistes, ou sans contenu, particulièrement de la part poltrons anonymes se cachant derrière un pseudo, parce que le coût est zéro. Mes réponses en forme de démantèlement leur donnent un coût de réputation.
 
 🔗 [View original post](https://x.com/ylecun/status/2137925136351101134)
+
+---
+
+### 🕐 12:08 UTC · @ylecun
+
+> 太狠了！杨立昆跑到巴黎伯纳丁学院跟天主教神父聊 AI 伦理，全程火力全开、一点情面没留：当众点名炮轰 Anthropic 拿末日论游说封杀开源，直接定性成“新型蒙昧主义”；讲到“世界模型”时还顺带把特朗普狠涮了一遍——说一个人要是看不清现实、脑子里的经济模型全是错的（比如吹加关税就能振兴本国制造业）、目标只顾着自己银行账户、执行还拉胯，那就刚好去当大国总统了，把全场直接逗乐。 火药味最足的，是他聊 AI 风险那段。杨立昆压根不信硅谷爱讲的“机器灭绝人类”，觉得聪明和统治欲根本没关系——不然爱因斯坦和费曼早就统治世界了，红毛猩猩那么聪明也没想过称霸，因为人家压根不是社会性动物。真正让他后背发凉的，是当下最强的 AI 全攥在美国西海岸寥寥几家公司的闭源黑箱里：以后普通人不搜引擎、不看信源，全问 AI 助手，全人类的信息入口和文化多样性就等于被这几家捏死在手里。 说到这儿他直接点名 Anthropic 和 Dario Amodei，说他们到处渲染“开源会让人造生化武器、把技术机密送给中国”，纯粹在服务自家商业利益，正拿着这套说辞游说美国国会和欧盟封杀开源。美国国会甚至已经冒出提案，下载中国开源模型要罚天价，开源模型在世界任何地方出了事都要追责发布方。杨立昆直说，这等于彻底杀死开源，也杀死中美以外所有国家的 AI 主权。他拿 15 世纪印刷术打了个挺狠的比方：当年奥斯曼帝国为了控教义、保抄写员行会的饭碗，禁止用印刷术印阿拉伯语，一禁就是两百年，直接拖垮了帝国的竞争力；如今拿子虚乌有的末日论把 AI 锁进黑箱，干的其实是一回事。旁边的神父也很认同，补了一句：工具和权力从来分不开，不光私人大厂垄断危险，监控国家把持工具一样危险，必须靠开源把工具留在公众手里。 两人之所以都坚持把 AI 按在“工具”的位置上，从技术角度看，杨立昆甚至不觉得现在的大模型算真智能。在他眼里，LLM 充其量是升级版的印刷术和搜索引擎，相当于人脑里管语言的韦尼克区、布洛卡区加个存记忆的海马体，压根没有负责规划的前额叶。数学和代码之所以进步神速，只是因为它们能自动验证、闭环自卷；换到研发新药这种真实世界难题，你没法让物理世界跑得比实时更快，光堆算力出不来同等奇迹。真智能离不开在真实世界里行动、预测后果：有种海洋小生物游着游着找到块好石头定居，第一件事就是把自己的大脑消化掉——不用动，就不需要脑子；17 岁少年练 20 小时就能开车，AI 看几十亿小时录像照样开不稳；章鱼父母在它孵化前就死了，一辈子没见过同类，活两年照样聪明绝顶。在他看来，现在靠纯模仿训出来的 Agent 无法预测行动后果，迟早会被淘汰，出路还是在抽象空间里做预测的世界模型。 也正是聊到“智能到底是什么”，科学家和神父真正过起招来，成了整场最好看的部分。杨立昆觉得语言没那么神圣，人脑语言区就那么一小块，人类和黑猩猩的基因差异才 1%，算下来也就 8MB。神父笑着当场顶回去：区域虽小，效应大得惊人——大象有 2500 亿个神经元，人类才 860 亿，可光靠推倒桌上的杯子推不出哲学，也推不出战略和责任。临近尾声，杨立昆说未来装上世界模型和目标机制的 AI 也会生出类似恐惧的“情绪”，决策本身完全能数学化；神父还是半步没让，提醒别掉进拟人化陷阱——人类的恐惧带着肉身激素和胃部翻腾，AI 没有肉身，顶多算模仿，也谈不上自由意志，以后出了事，账终究还得算在造它和用它的人头上。 https://x.com/grm_off/status/2137554841480151048/video/1 Media
+
+🔗 [View original post](https://x.com/tyay2015/status/2137883510648217679)
 
 ---
 
