@@ -2,7 +2,15 @@
 
 ## 📅 December 30, 2026
 
-> 3 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 07:05 UTC · @swyx
+
+> i think the driving thesis of all &quot;new media&quot; outlets like @tbpn, @Pragmatic_Eng and @latentspace is simply the wildly revolutionary concept that tech reporting: - should not deeply hate tech in its guts - should understand context and culture - can hold power accountable but also try to be fair - be technically informed + be informative - should try to surface stories that reflect lasting truths than temporary fads/missteps Hey everyone, I apologize for language I used at a private event last summer. It was totally dumb and wrong and that&apos;s on me. I also understand people might see these statements as confirming all of their worst opinions of me and AI. I was specifically asked to explore provocati…
+
+🔗 [View original post](https://x.com/swyx/status/2138169464818458839)
 
 ---
 
