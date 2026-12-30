@@ -2,7 +2,27 @@
 
 ## 📅 December 30, 2026
 
-> 8 post(s) archived.
+> 10 post(s) archived.
+
+---
+
+### 🕐 20:49 UTC · @swyx
+
+> @Coding_Career @AIE @Anthropic @vercel @cognition @FireworksAI_HQ @temporal on @latentspace has full slides and the talk at aie sydney https://latent.space/p/aisys/
+
+![@Coding_Career @AIE @Anthropic @vercel @cognition @FireworksAI_HQ @temporal on @latentspace has full slides and the talk at aie sydney https://latent.space/p/aisys/](../../../../assets/images/2026/12/07/2130032095095406876-1.jpg)
+
+🔗 [View original post](https://x.com/swyx/status/2138376846370885756)
+
+---
+
+### 🕐 20:46 UTC · @swyx
+
+> come for the TLDR of @coding_career and @AIE, stay for the stories of how I built enough career luck to fumble &gt;$300M in career lifetime value in @anthropic @vercel @cognition @FireworksAI_HQ and @temporal lol Also this is the first place I articulated my &quot;AI Theory of Constraints&quot;, which I later renamed &quot;AI Systems Engineering&quot;: https://latent.space/p/aisys/ The rough idea is prompted by @katelyn_lesse&apos;s essay on what else is left to do in ai engineering - if you think &quot;it&apos;s over&quot; and are just being an NPC counting down days till AGI, you are quite honestly not fucking trying. serious people who are trying are running into 4 bounds: 1 - intelligence bound: ai can solve GRH but still cannot solve a wide swathe of valuable problems 2 - context bound: even if you did have an AGI, you haven&apos;t gathered, organized, postprocessed sufficient context to give it to do what you need 3 - efficiency bound (new): with all the intelligence, and all the context, can you do the job on budget and in time? 4 - throughput bound: can you do EVERYTHING for your team/customers/opportunity in parallel at speed? all frontier ai engineering problems decompose into some combination of the 4, and the standard toolkit is emerging to solve each of them. That&apos;s AI theory of constraints. then (because I always have to go extra mile in my frameworks lol) you go from the mckinsey 2x2 to real systems thinking - which is how you arrive at &quot;AI Systems Engineering&quot; (see chart). I&apos;d advise studying deeply for 2027. Gergely is a fantastic interviewer and got a lot out that I&apos;ve never said publicly before. hope you enjoy and proud to be the last @Pragmatic_Eng guest of 2026. Can you engineer luck in tech? Years ago, @swyx had a theory that you can. He wrote down his mental models, followed it, and... succeeded (IMO). With some generational fumbles along the way. We talk about those as well, but mostly about creating your own luck. Timestamps: 00:00 …
+
+![come for the TLDR of @coding_career and @AIE, stay for the stories of how I built enough career luck to fumble &gt;$300M in career lifetime value in @anthropic @vercel @cognition @FireworksAI_HQ and @](../../../../assets/images/2026/12/30/2138376309608955908-1.jpg)
+
+🔗 [View original post](https://x.com/swyx/status/2138376309608955908)
 
 ---
 

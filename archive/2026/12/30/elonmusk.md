@@ -2,7 +2,68 @@
 
 ## 📅 December 30, 2026
 
-> 29 post(s) archived.
+> 36 post(s) archived.
+
+---
+
+### 🕐 21:31 UTC · @elonmusk
+
+> 💯 The New York Times is captured by the Woke Mind Virus
+
+🔗 [View original post](https://x.com/elonmusk/status/2138387477874213348)
+
+---
+
+### 🕐 20:51 UTC · @elonmusk
+
+> Yeah Elon just set the New York Times story straight. The story the Times told framed it as if some secret copying of code was taking place and SpaceX suddenly shut it down. The size Time mentioned of the Anthropic coding examples made the whole thing irrelevant compared to the scale…
+
+🔗 [View original post](https://x.com/elonmusk/status/2138377405211246993)
+
+---
+
+### 🕐 20:42 UTC · @elonmusk
+
+> On December 30, 2019, Elon Musk shared this animation of SpaceX’s first crewed mission to the International Space Station Exactly 5 MONTHS later, SpaceX turned that animation into reality, launching NASA astronauts Bob Behnken and Doug Hurley aboard Crew Dragon After nearly 9 years, SpaceX had restored America’s ability to launch its own astronauts into orbit from American soil 🇺🇸 Interestingly, Doug Hurley was also the pilot of the very last Space Shuttle mission in 2011 Fast forward to today, SpaceX has launched 21 crewed Dragon missions • 14 missions for NASA • 7 private missions What America went nearly a decade without doing, SpaceX has now made routine Media
+
+🔗 [View original post](https://x.com/XFreeze/status/2138375298072924630)
+
+---
+
+### 🕐 20:36 UTC · @elonmusk
+
+
+![](../../../../assets/images/2026/12/30/2138373654111248439-1.jpg)
+
+🔗 [View original post](https://x.com/cb_doge/status/2138373654111248439)
+
+---
+
+### 🕐 20:07 UTC · @elonmusk
+
+> Open your eyes, New York Times lies.
+
+🔗 [View original post](https://x.com/cb_doge/status/2138366374875660335)
+
+---
+
+### 🕐 19:28 UTC · @elonmusk
+
+> Important context for the @nytimes article about SpaceX and Claude: the Claude tokens constituted circa 0.0001% of Grok’s training data. Utterly immaterial. And quite far from actually having “copied” Anthropic.
+
+![Important context for the @nytimes article about SpaceX and Claude: the Claude tokens constituted circa 0.0001% of Grok’s training data. Utterly immaterial. And quite far from actually having “copied”](../../../../assets/images/2026/12/30/2138356558606024761-1.jpg)
+
+🔗 [View original post](https://x.com/GavinSBaker/status/2138356558606024761)
+
+---
+
+### 🕐 18:18 UTC · @elonmusk
+
+> 2023: The New York Times said 𝕏 was unlikely to survive under Elon Musk. 2026: • New all-time usage records • #1 news app in 150+ countries • World’s 6th most-visited website • Nearly 40% increase in time spent per user in the US this year • Record creator payouts • Empowering citizen journalism worldwide 𝕏 didn’t just survive. It’s thriving. NY Times is truly the worst.
+
+![2023: The New York Times said 𝕏 was unlikely to survive under Elon Musk. 2026: • New all-time usage records • #1 news app in 150+ countries • World’s 6th most-visited website • Nearly 40% increase in ](../../../../assets/images/2026/12/30/2138339024129667287-1.jpg)
+
+🔗 [View original post](https://x.com/cb_doge/status/2138339024129667287)
 
 ---
 

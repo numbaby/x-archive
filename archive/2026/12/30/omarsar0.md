@@ -2,7 +2,15 @@
 
 ## 📅 December 30, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 20:27 UTC · @omarsar0
+
+> Looks like we just got the first non-contact EEG chip. That&apos;s a big deal. They essentially built a chip that reads EEG right through your hair. Bullish on non-invasive BCIs. Today we’re releasing our research blog describing Nimbus-1, world’s first non contact EEG chip, built by Sabi. https://sabi.com/blog/nimbus-1
+
+🔗 [View original post](https://x.com/omarsar0/status/2138371493511803074)
 
 ---
 
