@@ -2,7 +2,15 @@
 
 ## 📅 December 30, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 10:59 UTC · @AiEvolutio58513
+
+> Palantir CEO Alex Karp says AI labs are selling you a future where you lose your job and a tiny group wins: &quot;A future where you have no job, where adversaries win, and everybody who does win is a small tiny group of people living in a tiny place.&quot; He says that group believes &quot;they deserve to have the total means of production of this country.&quot; And everyone else? &quot;The rest of us should just sit back and absorb the cost of that revolution, which we&apos;re paying for.&quot; His warning to companies is that they&apos;re paying the labs to walk off with their know-how. Interested in AI? Follow @AiEvolutio58513 and never fall behind. I track ChatGPT, Claude, and every tool quietly changing how we work and create, then hand you the tested signals. Media
+
+🔗 [View original post](https://x.com/AiEvolutio58513/status/2138228388842381746)
 
 ---
 
