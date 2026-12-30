@@ -2,7 +2,15 @@
 
 ## 📅 December 30, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 05:50 UTC · @swyx
+
+> imagine successfully hacking into google to exfil model weights and grabbing everything BUT neon
+
+🔗 [View original post](https://x.com/swyx/status/2138150729554829402)
 
 ---
 
