@@ -2,7 +2,15 @@
 
 ## 📅 December 30, 2026
 
-> 7 post(s) archived.
+> 8 post(s) archived.
+
+---
+
+### 🕐 18:29 UTC · @tunguz
+
+> I don’t know if you guys have noticed this, but things in AI can change very rapidly.
+
+🔗 [View original post](https://x.com/tunguz/status/2138341714578338170)
 
 ---
 
