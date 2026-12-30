@@ -2,7 +2,15 @@
 
 ## 📅 December 29, 2026
 
-> 20 post(s) archived.
+> 22 post(s) archived.
+
+---
+
+### 🕐 23:54 UTC · @elonmusk
+
+> Important to have Internet &amp; GPS for the Moon civilization! SpaceX has asked the FCC to license hundreds of satellites around the Moon and in high Earth orbit. It&apos;s called Lunarlink. I rebuilt the orbits from the filing to see what&apos;s being proposed. One surprise: the 48 &quot;cyclers&quot; aren&apos;t true cyclers. Details and sources below.
+
+🔗 [View original post](https://x.com/elonmusk/status/2138061014746997185)
 
 ---
 
@@ -11,6 +19,16 @@
 > All the tweets are right: latest Tesla FSD is remarkable. Leaps and bounds (and smooth turns) better than it was a few years ago. The idea of migrating back to a car that doesn’t drive itself this way feels like the idea of switching to dialup or clambering back up into the trees.
 
 🔗 [View original post](https://x.com/patrickc/status/2138027820828049561)
+
+---
+
+### 🕐 19:43 UTC · @elonmusk
+
+> FSD made this owner cry 😭 Just saw the post on Reddit. It&apos;s beautiful, isn&apos;t it? @elonmusk @TeslaSI @aelluswamy @Tesla
+
+![FSD made this owner cry 😭 Just saw the post on Reddit. It&apos;s beautiful, isn&apos;t it? @elonmusk @TeslaSI @aelluswamy @Tesla](../../../../assets/images/2026/12/29/2137998064015261713-1.jpg)
+
+🔗 [View original post](https://x.com/magiicmark95/status/2137998064015261713)
 
 ---
 
