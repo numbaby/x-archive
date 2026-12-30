@@ -2,7 +2,17 @@
 
 ## 📅 December 30, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 13:05 UTC · @emollick
+
+> In 1870 US cities: no toilets, no city plumbing, lamp light, no central heating, little public health, horses for local travel, etc. In 50 years, all of this was solved &amp; the nation was electrified. From the book Rise and Fall of American Growth
+
+![In 1870 US cities: no toilets, no city plumbing, lamp light, no central heating, little public health, horses for local travel, etc. In 50 years, all of this was solved &amp; the nation was electrifie](../../../../assets/images/2026/12/30/2138260188998324596-1.jpg)
+
+🔗 [View original post](https://x.com/emollick/status/2138260188998324596)
 
 ---
 

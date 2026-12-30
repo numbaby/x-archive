@@ -2,7 +2,23 @@
 
 ## 📅 December 30, 2026
 
-> 2 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 13:30 UTC · @tunguz
+
+> Everything worthwhile requires sacrifice.
+
+🔗 [View original post](https://x.com/tunguz/status/2138266383351689516)
+
+---
+
+### 🕐 12:20 UTC · @tunguz
+
+> Careerism in general has been THE dominant ideology in the US for the past 60-70 years, particularly in the middle class and above. It replaced many traditional and time-tested sources of meaning, belonging, and self-identity. It is so deeply ingrained that most holders of that ideology are not even aware of its pervasive impact on all aspects of their lives. The unraveling of the patterns of life and templates that it promoted will be catastrophic for many people, far beyond what an impact on their material well-being will usher. If AI really takes over most white-collar work in the next few years, a lot of people who traded marriage and kids for a career are gonna have a rough 40s
+
+🔗 [View original post](https://x.com/tunguz/status/2138248805753455030)
 
 ---
 
