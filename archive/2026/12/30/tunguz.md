@@ -2,7 +2,15 @@
 
 ## 📅 December 30, 2026
 
-> 8 post(s) archived.
+> 9 post(s) archived.
+
+---
+
+### 🕐 19:50 UTC · @tunguz
+
+> Real reset has never been tried.
+
+🔗 [View original post](https://x.com/tunguz/status/2138362097071477177)
 
 ---
 
