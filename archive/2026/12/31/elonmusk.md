@@ -2,7 +2,106 @@
 
 ## 📅 December 31, 2026
 
-> 23 post(s) archived.
+> 39 post(s) archived.
+
+---
+
+### 🕐 21:50 UTC · @elonmusk
+
+
+![](../../../../assets/images/2026/12/31/2138754646328123829-1.jpg)
+
+🔗 [View original post](https://x.com/elonmusk/status/2138754646328123829)
+
+---
+
+### 🕐 21:45 UTC · @elonmusk
+
+> Beautiful here&apos;s some 3d scenes i made with Grok 5 - everything is rendered in real time at 60 fps or higher, and with 0 dependencies. it wrote its own custom engine tailored to each scene, and everything is made with code only
+
+🔗 [View original post](https://x.com/elonmusk/status/2138753368541589924)
+
+---
+
+### 🕐 21:39 UTC · @elonmusk
+
+> Importantly, Grok 5 is NOT nerfed for helping you with your AI/SI work and scores #1 in the world at doing so. As with Tesla making all its patents open source and SpaceX launching even directly competitive satellite constellations, we believe in helping others in our fields. https://frontier-rsi.org
+
+🔗 [View original post](https://x.com/elonmusk/status/2138751939575746665)
+
+---
+
+### 🕐 21:25 UTC · @elonmusk
+
+> the infra for grok 5 is truly phenomenal. the steps to get a big job run to the finish line: 1. start the job 2. watch the gpus go 🔥 🔥 3. take the checkpoint literally no intervention is needed. https://spacexsi.com/news/grok-5
+
+![the infra for grok 5 is truly phenomenal. the steps to get a big job run to the finish line: 1. start the job 2. watch the gpus go 🔥 🔥 3. take the checkpoint literally no intervention is needed. https](../../../../assets/images/2026/12/31/2138748417400602626-1.jpg)
+
+🔗 [View original post](https://x.com/MalekiSaeed/status/2138748417400602626)
+
+---
+
+### 🕐 21:23 UTC · @elonmusk
+
+> Amazing way to usher in the new year. Our team is just getting started. We continue to improve Grok every day based on real-world feedback! Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis. This brings SpaceX into the top three Super Intelligence companies.
+
+🔗 [View original post](https://x.com/veggie_eric/status/2138747856496537863)
+
+---
+
+### 🕐 21:23 UTC · @elonmusk
+
+> This is all based on the 1.8T looped foundation model, which will improve significantly with continued supplemental training and RL. Our 3.6T looped, which beats the 1.8T in every respect, is now 35% complete in training. Total training (aka pre-training) time for this model will be only 18 days!
+
+🔗 [View original post](https://x.com/elonmusk/status/2138747821062861268)
+
+---
+
+### 🕐 21:15 UTC · @elonmusk
+
+> We rebuilt the training from the ground up. Grok 5 is the first of many. Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis. This brings SpaceX into the top three Super Intelligence companies.
+
+🔗 [View original post](https://x.com/maciekmikula/status/2138745911195161031)
+
+---
+
+### 🕐 21:12 UTC · @elonmusk
+
+> I was able to test Grok 5 beta extensively pre-release on @fx. By a huge margin the best SpaceXSI model ever. It has taste, it’s good at frontend, animation, WebGPU, data analysis… (Unsurprisingly?) great at math and physics simulations. Very fast, daily-driver-class model.
+
+🔗 [View original post](https://x.com/rauchg/status/2138745027358831032)
+
+---
+
+### 🕐 21:07 UTC · @elonmusk
+
+> We’re gonna need tougher evals! This week I presented the Starship Software eval results for Grok 5 to Elon. Grok 5 completely saturated our tasks for identifying Starship hardware-in-the-loop test case failures. None of the previous models came close. As Elon said, we’re going to need a much harder eval This …
+
+🔗 [View original post](https://x.com/elonmusk/status/2138743852102287767)
+
+---
+
+### 🕐 21:04 UTC · @elonmusk
+
+> @theinformation 6 hours later… Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis. This brings SpaceX into the top three Super Intelligence companies.
+
+🔗 [View original post](https://x.com/pduan/status/2138743036469555202)
+
+---
+
+### 🕐 20:59 UTC · @elonmusk
+
+> As @GavinSBaker said, this model has barely even been RL’ed, there’s a ton of room for this base model to run Also, it seems like this model was trained very quickly — it shows how much SpaceX has improved its training infrastructure These are optimistic signs for 2027 🚀 Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis. This brings SpaceX into the top three Super Intelligence companies.
+
+🔗 [View original post](https://x.com/shaunmmaguire/status/2138741976480813294)
+
+---
+
+### 🕐 20:57 UTC · @elonmusk
+
+> 2027 is off to an exciting start! and it&apos;s only going to get better from here. you may be (un)surprised to note that i have always been the biggest user of Claude since last year, and used it for pretty much everything. that is, until Neon, which was the first time i ever switched my daily driver model away from Claude a few months ago. i have also never used Grok models as my daily driver, although i would use them when fanning out large swarms Grok 5 is the first time ever that i&apos;m actually switching my daily driver (and my swarms) to Grok. i don&apos;t want to overhype it, but it is really quite good based on my own private evals on my projects, and i&apos;m super excited that you&apos;ll be able to try it very soon and see for yourself. it&apos;s great at communicating, and exceptional at coding and taking on my delusional prompts of making everything 100x faster and really appreciate everyone&apos;s patience as the team works to make sure we can serve Grok 5 reliably to everyone! happy new year! Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis. This brings SpaceX into the top three Super Intelligence companies.
+
+🔗 [View original post](https://x.com/poteto/status/2138741377047372157)
 
 ---
 
@@ -21,6 +120,32 @@
 ![Grok 5 scores 60 on the Artificial Analysis Intelligence Index, in line with Gemini 4 Neon (xhigh) and behind only Anthropic and OpenAI models Grok 5 moves up 25 points on the Intelligence Index from ](../../../../assets/images/2026/12/31/2138740972381184323-1.jpg)
 
 🔗 [View original post](https://x.com/ArtificialAnlys/status/2138740972381184323)
+
+---
+
+### 🕐 20:43 UTC · @elonmusk
+
+> Grok 5 is built for hard problems in engineering, math, and science, from chip design and vehicle simulation to open research questions. It&apos;s designed to hold firm against serious harm without refusing legitimate work in cybersecurity and biomedical research.
+
+🔗 [View original post](https://x.com/SpaceXSI/status/2138737896547057845)
+
+---
+
+### 🕐 20:43 UTC · @elonmusk
+
+> Grok 5 is also exceptional at creating games, 3D environments, photo realistic scenes, and at solving other difficult tasks Media
+
+🔗 [View original post](https://x.com/SpaceXSI/status/2138737894349029794)
+
+---
+
+### 🕐 20:43 UTC · @elonmusk
+
+> Grok 5 sets a new cost-performance frontier on CodeBench 4.1 at every effort level
+
+![Grok 5 sets a new cost-performance frontier on CodeBench 4.1 at every effort level](../../../../assets/images/2026/12/31/2138737892050514315-1.jpg)
+
+🔗 [View original post](https://x.com/SpaceXSI/status/2138737892050514315)
 
 ---
 
@@ -55,6 +180,14 @@
 > Optimus 3 is a huge step up from every prior generation at Tesla. It has many more degrees of freedom in the torso and hands, which makes it more agile and dexterous. That matters a lot for autonomy. It&apos;s also designed to be manufacturable at a massive scale. We&apos;re just getting started on autonomy. Our goal is an incredibly useful robot that begins with the dangerous, labor-intensive work people do every day. We&apos;ll start with heavy work in industries like manufacturing, construction, and mining, then make our way into people&apos;s homes. As models got better at coding, software is now available on tap for everyone. The same will be true for hard physical labor. Want a shed in your backyard? No problem. With a flick of the wrist, a team of Optimi will build it for you at a fraction of what it costs today. Join us @Tesla_Optimus and let&apos;s usher in the age of abundance. https://x.com/Tesla/status/2138675713834365309/video/1?t=0,47 Media
 
 🔗 [View original post](https://x.com/aelluswamy/status/2138713381699715213)
+
+---
+
+### 🕐 17:06 UTC · @elonmusk
+
+> Photons in, controls out. Join us. Optimus Gen 3 Everything you see is autonomous &amp; no teleop, running fully based on the cameras &amp; the AI compute on the bot itself. Join us @Tesla_Optimus!
+
+🔗 [View original post](https://x.com/DonRonnelly/status/2138683304757092761)
 
 ---
 

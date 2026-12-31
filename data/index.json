@@ -201894,6 +201894,13 @@
       }
     ]
   },
+  "2138478614056468685": {
+    "account": "ylecun",
+    "date": "2026-12-31",
+    "file": "data/posts/2026/12/2026-12-31.jsonl",
+    "fingerprint": "9075bc5306436fd7b1f7b3f7a846f40bd62ee2e79da339562f32b146d50b1077",
+    "media": []
+  },
   "2138480039503208531": {
     "account": "ZhouTalks",
     "date": "2026-12-31",
@@ -202462,6 +202469,13 @@
     "fingerprint": "56d11f69fad3b42a4e540159f09a28967baccd735d82c4c0123eb8bf2a3103df",
     "media": []
   },
+  "2138683304757092761": {
+    "account": "elonmusk",
+    "date": "2026-12-31",
+    "file": "data/posts/2026/12/2026-12-31.jsonl",
+    "fingerprint": "b71541ef63e991dc41f083999eab659236683398bdf10a9e0d1394dfaa115db5",
+    "media": []
+  },
   "2138687492953936318": {
     "account": "tunguz",
     "date": "2026-12-31",
@@ -202644,6 +202658,33 @@
       }
     ]
   },
+  "2138737892050514315": {
+    "account": "elonmusk",
+    "date": "2026-12-31",
+    "file": "data/posts/2026/12/2026-12-31.jsonl",
+    "fingerprint": "d29dd6fa76a5e0efe81bae93d606b9f9a9e51a833e908a6163171adbcc89581f",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/31/2138737892050514315-1.jpg",
+        "sha256": "f80a9b422ce1dfc4cc3e8d313fc77fc636d54ff84029829c4a64ff11fd61fd16",
+        "source_url": "https://pbs.twimg.com/media/Ha5Pw8WWgAEjI0u.jpg?name=orig"
+      }
+    ]
+  },
+  "2138737894349029794": {
+    "account": "elonmusk",
+    "date": "2026-12-31",
+    "file": "data/posts/2026/12/2026-12-31.jsonl",
+    "fingerprint": "7f7f70370c9c40e1fb3410bffaaba123f90652903fe54fbe676a009bee016899",
+    "media": []
+  },
+  "2138737896547057845": {
+    "account": "elonmusk",
+    "date": "2026-12-31",
+    "file": "data/posts/2026/12/2026-12-31.jsonl",
+    "fingerprint": "0ccda8bf6283d3d0b4af4ad3a65806a7040a783837f8b969fec46950060ee7ec",
+    "media": []
+  },
   "2138740972381184323": {
     "account": "elonmusk",
     "date": "2026-12-31",
@@ -202662,6 +202703,13 @@
     "date": "2026-12-31",
     "file": "data/posts/2026/12/2026-12-31.jsonl",
     "fingerprint": "ab8983c2026f1a990fcabd18e759319e88ff7375ee61ae31d8fdb5e5d1b834e9",
+    "media": []
+  },
+  "2138741377047372157": {
+    "account": "elonmusk",
+    "date": "2026-12-31",
+    "file": "data/posts/2026/12/2026-12-31.jsonl",
+    "fingerprint": "ab0c2877ed7a9749b88d144d830ef854944a0114e949d1c6377d560b56b8439c",
     "media": []
   },
   "2138741602416001386": {
@@ -202684,5 +202732,108 @@
     "file": "data/posts/2026/12/2026-12-31.jsonl",
     "fingerprint": "28d1e4a1f10020037df26cc86f540b4a7af4cb5cd024fac728ad99008a4faab5",
     "media": []
+  },
+  "2138741976480813294": {
+    "account": "elonmusk",
+    "date": "2026-12-31",
+    "file": "data/posts/2026/12/2026-12-31.jsonl",
+    "fingerprint": "ad1f6f67936f081f5141d6df821cc02652019e6c51353ae008cd9265ba75c306",
+    "media": []
+  },
+  "2138742876133568988": {
+    "account": "ylecun",
+    "date": "2026-12-31",
+    "file": "data/posts/2026/12/2026-12-31.jsonl",
+    "fingerprint": "84fc9df4b993910d7c36ccb10c6ec1eb4287d0acc968aae146bc618b9ef9af5a",
+    "media": []
+  },
+  "2138743036469555202": {
+    "account": "elonmusk",
+    "date": "2026-12-31",
+    "file": "data/posts/2026/12/2026-12-31.jsonl",
+    "fingerprint": "3a27ae82b7552a6b0121067f58bac1de259afbb2641824fb1440ccd418ea5d31",
+    "media": []
+  },
+  "2138743852102287767": {
+    "account": "elonmusk",
+    "date": "2026-12-31",
+    "file": "data/posts/2026/12/2026-12-31.jsonl",
+    "fingerprint": "24b1845b82b1ef3d40146246c585f05b64b785be38a3978c0c24c8ff37d703d9",
+    "media": []
+  },
+  "2138745027358831032": {
+    "account": "elonmusk",
+    "date": "2026-12-31",
+    "file": "data/posts/2026/12/2026-12-31.jsonl",
+    "fingerprint": "ada9d6e10221273f4f22876762b4d5ed3f0358c867ef76585f14881498ac136f",
+    "media": []
+  },
+  "2138745911195161031": {
+    "account": "elonmusk",
+    "date": "2026-12-31",
+    "file": "data/posts/2026/12/2026-12-31.jsonl",
+    "fingerprint": "c778961294b518f70426ab159a9a2436473f62544f8da07e32250accafe3dd0c",
+    "media": []
+  },
+  "2138745940798251317": {
+    "account": "ylecun",
+    "date": "2026-12-31",
+    "file": "data/posts/2026/12/2026-12-31.jsonl",
+    "fingerprint": "9701ec1d11e6fb39ee8587a67e67e8faa50bc0199f79928b1570915c0e3c7d98",
+    "media": []
+  },
+  "2138747821062861268": {
+    "account": "elonmusk",
+    "date": "2026-12-31",
+    "file": "data/posts/2026/12/2026-12-31.jsonl",
+    "fingerprint": "6c700148410a27014d5ae8098d72332cff2625b61c04387a5a3febd353e2a1a5",
+    "media": []
+  },
+  "2138747856496537863": {
+    "account": "elonmusk",
+    "date": "2026-12-31",
+    "file": "data/posts/2026/12/2026-12-31.jsonl",
+    "fingerprint": "f4cb73c6daba74e7b025425f7dbdc5a3776fe9c5d24b5c6bfe97c53d052f2f5e",
+    "media": []
+  },
+  "2138748417400602626": {
+    "account": "elonmusk",
+    "date": "2026-12-31",
+    "file": "data/posts/2026/12/2026-12-31.jsonl",
+    "fingerprint": "f4c784435d20147929dc436563c87f2fcd4cf39fb7552d24b833a88b678ac8bd",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/31/2138748417400602626-1.jpg",
+        "sha256": "899fcd444340fd05b2061a5025475e5cb7a4854cff44477684b1199c66389e48",
+        "source_url": "https://pbs.twimg.com/card_img/2138737761150459904/tswS_Xr8?format=jpg&name=800x419"
+      }
+    ]
+  },
+  "2138751939575746665": {
+    "account": "elonmusk",
+    "date": "2026-12-31",
+    "file": "data/posts/2026/12/2026-12-31.jsonl",
+    "fingerprint": "dfe83f64bdfa0595405d5d1c671ab3543ae7f166a901e5753d261765c64d2e1a",
+    "media": []
+  },
+  "2138753368541589924": {
+    "account": "elonmusk",
+    "date": "2026-12-31",
+    "file": "data/posts/2026/12/2026-12-31.jsonl",
+    "fingerprint": "03962c0f83bda11cc86c56187bf06345485e932c9be7b8920b371738a32ffc82",
+    "media": []
+  },
+  "2138754646328123829": {
+    "account": "elonmusk",
+    "date": "2026-12-31",
+    "file": "data/posts/2026/12/2026-12-31.jsonl",
+    "fingerprint": "23bb16c1396d2ea24bb553b74c1e60ba0c4489b412762783892582a408586f32",
+    "media": [
+      {
+        "local_path": "assets/images/2026/12/31/2138754646328123829-1.jpg",
+        "sha256": "8f46a7988e8b9c461e76603e3fd22fe6e5d17c11058ba150c3d55bc4a77cefbf",
+        "source_url": "https://pbs.twimg.com/media/Ha5iA8JWYAAqAZr.jpg?name=orig"
+      }
+    ]
   }
 }

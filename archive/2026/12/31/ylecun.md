@@ -2,7 +2,23 @@
 
 ## 📅 December 31, 2026
 
-> 9 post(s) archived.
+> 12 post(s) archived.
+
+---
+
+### 🕐 21:15 UTC · @ylecun
+
+> @GuangyuRobert Lessons: - understanding and manipulating the world of symbols is easier than you think. - understanding and manipulating the real world is harder than you think.
+
+🔗 [View original post](https://x.com/ylecun/status/2138745940798251317)
+
+---
+
+### 🕐 21:03 UTC · @ylecun
+
+> Actually, research and engineering/development were completely separate organizations at Bell Labs. In the late 1980s, all of Bell Labs had about 20,000 employees, while research, known as Area 11, had about 1200. Bringing a development group in the same corridor as a research group was the exception. After our first success with Convolutional Nets, the research group I was in, the Adaptive Systems Research Department under Larry Jackel (Dept BL11315) brought in a development group led by Charlie Stenard in the same corridor. We collaborated to build commercial applications of ConvNets, e.g. for check reading and other things. It worked really well. But the modus operandi of the two groups were very different and were kept that way, and so were the evaluation criteria.
+
+🔗 [View original post](https://x.com/ylecun/status/2138742876133568988)
 
 ---
 
@@ -53,6 +69,14 @@
 > [JEPA basics] JEPA scales along two axes, and we mostly talk about one. Think of training as a graph. Data gives the nodes. Augmentations draw the edges. More nodes: the model sees more. More edges: it ignores more. Connect a green pear to a red one, and color gets pushed out. Stretch a heartbeat in time, and you lose the heart rate. Great if that&apos;s noise for your task. Terrible if it&apos;s the diagnosis. There is no universal lossy compressor. Someone has to decide what to keep and what to throw away, and in JEPA that someone is you. That&apos;s its superpower, and what makes it hard. Media
 
 🔗 [View original post](https://x.com/chemeris/status/2138608749610741854)
+
+---
+
+### 🕐 03:33 UTC · @ylecun
+
+> Reasons to do a PhD: you have long term objectives, you are obsessively passionate about science, you are a deep thinker and you want to go very deep into certain topics, you love independence, you are comfortable with lack of structure, you have strong ownership over what you do, you are risk tolerant, creative, curious, persistent, and self-motivated. Reasons not to do a PhD: you see it as a stepping stone for an industry job, you are prestige-seeking, you want people to think you&apos;re smart, you depend on step by step guidance, you only feel comfortable in teams, you are highly influenced by trends and what other people think, you strongly value short term reward and acknowledgement, you are easily perturbed, you see it as a placeholder because you&apos;re not sure what else you&apos;d do. There is nothing inherently better about doing a PhD vs not; not doing a PhD does not mean you are not smart or curious or whatever else. It is also unnecessary for many objectives, although it can be helpful for some, and practically indispensable for others. An overwhelming majority of people should not do a PhD. I absolutely loved doing a PhD.
+
+🔗 [View original post](https://x.com/andrewgwils/status/2138478614056468685)
 
 ---
 
