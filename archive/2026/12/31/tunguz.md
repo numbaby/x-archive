@@ -2,7 +2,33 @@
 
 ## 📅 December 31, 2026
 
-> 10 post(s) archived.
+> 13 post(s) archived.
+
+---
+
+### 🕐 18:37 UTC · @tunguz
+
+> Why not both? 🤷‍♂️
+
+![Why not both? 🤷‍♂️](../../../../assets/images/2026/12/31/2138706142641434938-1.jpg)
+
+🔗 [View original post](https://x.com/tunguz/status/2138706142641434938)
+
+---
+
+### 🕐 18:23 UTC · @tunguz
+
+> It’s now up to all of you to make sure that 2027 is not 1984.
+
+🔗 [View original post](https://x.com/tunguz/status/2138702701525377448)
+
+---
+
+### 🕐 17:56 UTC · @tunguz
+
+> Generational egomaniac. Never trust someone who follows ZERO people Not even his own company
+
+🔗 [View original post](https://x.com/tunguz/status/2138695757708570952)
 
 ---
 
