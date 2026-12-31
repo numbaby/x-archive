@@ -2,7 +2,23 @@
 
 ## 📅 December 31, 2026
 
-> 2 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 15:58 UTC · @omarsar0
+
+> It&apos;s clear there&apos;s still a ton of work to do with open-weight models. But I am hopeful that we will make progress as an industry in the coming years. That is why open science and models are key to fighting the growing, concerning patterns and abuse of power we are seeing in the industry right now.
+
+🔗 [View original post](https://x.com/omarsar0/status/2138666097289134308)
+
+---
+
+### 🕐 15:52 UTC · @omarsar0
+
+> Trust is the moat! With the declaude movement, it&apos;s clear that people care more about trust than they care about access to frontier intelligence. One thing everyone needs to understand. These companies will not stop here. They will get smarter about hiding these things by cleverly implementing them in models and opinionated classifiers. They want to normalize these things. And we cannot let that happen. But the only way to push back on all is to use open models you can run your own tests on and control. This is the opportunity of a lifetime for open-weight model companies. We still need better tooling around open-weight models that makes it easy to add controls and customize models to keep us safe. I already use local models, but we are still missing something that feels like it&apos;s on the frontier and can run and be modified on standard consumer hardware.
+
+🔗 [View original post](https://x.com/omarsar0/status/2138664710610272606)
 
 ---
 
