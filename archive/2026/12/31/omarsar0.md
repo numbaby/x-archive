@@ -2,7 +2,15 @@
 
 ## 📅 December 31, 2026
 
-> 8 post(s) archived.
+> 9 post(s) archived.
+
+---
+
+### 🕐 22:53 UTC · @omarsar0
+
+> Microsoft relies on Thoughtful’s research to understand the economics of AI cyberattacks. In CyberWarBench, we found that the strongest defender cost 22x as much per run as the best open-weight attacker. Low-cost threats to critical infrastructure continue to grow in sophistication. We&apos;re working with leading American companies to discover and defend against future adversaries. We’re expanding our partnerships, reach out at contact@thoughtfullab.com Media MAI Cyber 2 Flash is now in MDASH. Our focus is making sure going into 27, we continuously deliver models and model systems to defenders that let them stay ahead on the cost-to-outcome frontier! https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-a…
+
+🔗 [View original post](https://x.com/thoughtfullab/status/2138770457067462728)
 
 ---
 
