@@ -2,7 +2,15 @@
 
 ## 📅 December 31, 2026
 
-> 4 post(s) archived.
+> 5 post(s) archived.
+
+---
+
+### 🕐 13:30 UTC · @emollick
+
+> It is interesting how different DeepMind is in its public approaches to issues of alignment, AI consciousness, etc than Anthropic and OpenAI. i think you can see the difference in the models as well.
+
+🔗 [View original post](https://x.com/emollick/status/2138628870614253786)
 
 ---
 

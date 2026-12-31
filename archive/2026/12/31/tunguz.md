@@ -2,7 +2,25 @@
 
 ## 📅 December 31, 2026
 
-> 4 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 13:25 UTC · @tunguz
+
+> My 2027 predictions:
+
+![My 2027 predictions:](../../../../assets/images/2026/12/25/2136597371899277381-1.jpg)
+
+🔗 [View original post](https://x.com/tunguz/status/2138627502566494575)
+
+---
+
+### 🕐 13:23 UTC · @tunguz
+
+> Remember when Anthropic refused to work with Pentagon because they supposedly objected to “broad surveillance of the American people”? LOL, so that turned out to be a lie. 🫠
+
+🔗 [View original post](https://x.com/tunguz/status/2138627158914281851)
 
 ---
 
