@@ -2,7 +2,15 @@
 
 ## 📅 December 31, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 15:47 UTC · @AiEvolutio58513
+
+> Peter Thiel backed Elon Musk&apos;s SpaceX in 2008. Other investors thought it was so crazy, they told him they were glad they&apos;d never given him money: &quot;Anyone who invested in something as crazy as a rocket company shouldn&apos;t be in venture capital.&quot; Thiel had looked closer than they had: &quot;When you actually drill down on SpaceX in &apos;08, they already had half a billion dollars of contracts with NASA.&quot; &quot;It was not a crazy investment. But it might have looked that way.&quot; His rule for finding the next one: &quot;Great investments may look crazy, but really not be.&quot; Interested in AI? Follow @AiEvolutio58513 and never fall behind. I track ChatGPT, Claude, and every tool quietly changing how we work and create, then hand you the tested signals. Media
+
+🔗 [View original post](https://x.com/AiEvolutio58513/status/2138663235792625765)
 
 ---
 

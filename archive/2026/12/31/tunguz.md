@@ -2,7 +2,31 @@
 
 ## 📅 December 31, 2026
 
-> 7 post(s) archived.
+> 10 post(s) archived.
+
+---
+
+### 🕐 17:27 UTC · @tunguz
+
+> If they are doing all of this to you now, just imagine what they’ll pull off once they can crack ANY encryption at will.
+
+🔗 [View original post](https://x.com/tunguz/status/2138688485292691761)
+
+---
+
+### 🕐 17:23 UTC · @tunguz
+
+> Media
+
+🔗 [View original post](https://x.com/tunguz/status/2138687492953936318)
+
+---
+
+### 🕐 16:21 UTC · @tunguz
+
+> Utterly insane. Anthropic is f***ing done.
+
+🔗 [View original post](https://x.com/tunguz/status/2138671950541320693)
 
 ---
 

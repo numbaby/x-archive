@@ -2,7 +2,39 @@
 
 ## 📅 December 31, 2026
 
-> 4 post(s) archived.
+> 8 post(s) archived.
+
+---
+
+### 🕐 17:27 UTC · @omarsar0
+
+> Good related investigation here: https://x.com/leakorsawe/status/2138366715289583872?2N=TIRdcWDXOs6_QaNEEOI&amp;s=20 Just went through Sift&apos;s terms. I&apos;m pretty sure this could be violation of EU data privacy law. Under Sift&apos;s standard contract, Sift is its own controller of the data. It keeps device IDs for four years, and longer while you&apos;re active. It links data across its entire customer ne…
+
+🔗 [View original post](https://x.com/omarsar0/status/2138688418141888853)
+
+---
+
+### 🕐 16:53 UTC · @omarsar0
+
+> When I briefed my partner on everything happening this morning, she said, &quot;This sounds deliberate!&quot; Even though she isn&apos;t technical, doesn&apos;t track the news, or care as much about what is happening in AI as I do, her response surprised me. It&apos;s scary to think that what David Sacks suggests might all be real.
+
+🔗 [View original post](https://x.com/omarsar0/status/2138679899254620654)
+
+---
+
+### 🕐 16:47 UTC · @omarsar0
+
+> Important to really pay attention to what&apos;s happening. https://x.com/DavidSacks/status/2138677741939798250?2N=IVxS8UdZEspQGPtrMUQ&amp;s=20 The significance of Umber Finch and Sift is that Anthropic has already built the machinery for the Orwellian state. Surveillance, censorship, rationing, deception, and sabotage are all part of the core “safety” design. There’s just one problem: consumers don’t want it. That’s wh…
+
+🔗 [View original post](https://x.com/omarsar0/status/2138678323928535341)
+
+---
+
+### 🕐 16:44 UTC · @omarsar0
+
+> The significance of Umber Finch and Sift is that Anthropic has already built the machinery for the Orwellian state. Surveillance, censorship, rationing, deception, and sabotage are all part of the core “safety” design. There’s just one problem: consumers don’t want it. That’s where regulatory capture comes in. Competition is declared unsafe so you won’t have a choice. The power centers that want information control are salivating. This is their quid pro quo for enshrining Anthropic’s monopoly — and why the NYT won’t report on Orwell Finch.
+
+🔗 [View original post](https://x.com/DavidSacks/status/2138677741939798250)
 
 ---
 

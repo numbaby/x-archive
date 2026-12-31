@@ -2,7 +2,15 @@
 
 ## 📅 December 31, 2026
 
-> 5 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 16:52 UTC · @emollick
+
+> In previous industrial revolutions, governments undertook massive public investment projects to realize the potential of new technologies. In the US: transcontinental railroads, land-grant universities, agricultural extension services, rural electrification… Given the current state of AI, this seems like the moment for similarly ambitious national projects in robotics, health-care assistance, re-industrialization, drug discovery, universal tutoring, etc. The focus on regulation of capability &amp; misuse of AI mitigates risk. But we need to do more to ensure public benefit from AI.
+
+🔗 [View original post](https://x.com/emollick/status/2138679786939547915)
 
 ---
 

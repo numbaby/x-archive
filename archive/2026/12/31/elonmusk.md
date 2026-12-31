@@ -2,7 +2,33 @@
 
 ## 📅 December 31, 2026
 
-> 12 post(s) archived.
+> 15 post(s) archived.
+
+---
+
+### 🕐 16:22 UTC · @elonmusk
+
+> Try FSD! I&apos;m begging you to try FSD in 2027. 5 reasons why: 1. I didn&apos;t touch the steering wheel for 467 miles. I didn&apos;t even think that could be possible. 2. I&apos;m probably the most safety-conscious driver you&apos;ll ever meet and I actually felt more safe than if I&apos;d been driving. 3. The hun…
+
+🔗 [View original post](https://x.com/Tesla/status/2138672070682620149)
+
+---
+
+### 🕐 15:15 UTC · @elonmusk
+
+> “The test of friendship is who supports you when the chips are down and the times are tough and everyone’s against you. That’s a real friend, and that’s you, Ron.” That’s @elonmusk on @RonBaronAnalyst, an early backer and one of his most important partners at @Tesla and @SpaceX. To close out 2026, we sat down with Ron. Two generations ago, his family sold shoes from a pushcart on the Lower East Side. Stories like his are why we built @BigShotPodcast. The full episode is out now. Media
+
+🔗 [View original post](https://x.com/harleyf/status/2138655364316876807)
+
+---
+
+### 🕐 12:00 UTC · @elonmusk
+
+> BREAKING 🚨 George Soros is handing control of his $28 BILLION family office to Open Society Foundations Alex Soros gets direct oversight of the money for the first time. It’s Political Action arm is expected to increase funding to Democrats Alex Soros “has repeatedly described himself as ‘more political’ than his father. He said he would continue supporting left-leaning candidates and causes” - In a letter to employees, the 96 year old says he will create a new trust so Soros Fund Management sits directly under Open Society Foundations - The fund will be renamed Quantum Fund Management, with the changes set to take effect in March - It will report straight to the Open Society board, chaired by Alex Soros, with Andrea Soros and Tamiko Bolton also among the directors - George Soros calls it &quot;ongoing estate planning&quot; and stays on as chair - Open Society&apos;s main foundation, the Foundation to Promote Open Society, reported $11.1 BILLION in assets on its 2025 tax return, with $652 million in charitable disbursements that year - Its political arm, Open Society Action Fund, took in $143 MILLION in 2025 and spent $162 million - Open Society says George Soros has given it more than $32 billion since 1984 The hedge fund and the political machine are about to answer to the same board, and Alex Soros will be in charge Democrats are bought and paid for with foreign money
+
+![BREAKING 🚨 George Soros is handing control of his $28 BILLION family office to Open Society Foundations Alex Soros gets direct oversight of the money for the first time. It’s Political Action arm is e](../../../../assets/images/2026/12/31/2138606122592338067-1.jpg)
+
+🔗 [View original post](https://x.com/WallStreetApes/status/2138606122592338067)
 
 ---
 
