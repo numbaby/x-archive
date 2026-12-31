@@ -2,7 +2,33 @@
 
 ## 📅 December 31, 2026
 
-> 1 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 12:52 UTC · @tunguz
+
+> I know that the SV folks find it hard to believe, but most of the economy still runs on physical stuff, and AI has barely made any dent there. AI has clearly been a productivity revolution within a set of tasks but it’s not moving the needle on macroeconomically significant swathes of the economy like housing, health care, electricity transmission, etc
+
+🔗 [View original post](https://x.com/tunguz/status/2138619405613539579)
+
+---
+
+### 🕐 12:47 UTC · @tunguz
+
+> Anthropicgate is getting worse and worse by the hour.
+
+🔗 [View original post](https://x.com/tunguz/status/2138618005772718083)
+
+---
+
+### 🕐 12:08 UTC · @tunguz
+
+> F***!!!!!!!!! I had already stopped using Claude, but I just found a third-party fraud tracker that Claude installed unknown to me - Sift Science - disguised under an anthropic domain (http://s-cdn.anthropic.com). My Mac’s local cache proves that across hundreds of background requests, Sift w…
+
+![F***!!!!!!!!! I had already stopped using Claude, but I just found a third-party fraud tracker that Claude installed unknown to me - Sift Science - disguised under an anthropic domain (http://s-cdn.an](../../../../assets/images/2026/12/31/2138608290993188887-1.jpg)
+
+🔗 [View original post](https://x.com/tunguz/status/2138608290993188887)
 
 ---
 
