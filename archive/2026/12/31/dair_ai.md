@@ -2,7 +2,15 @@
 
 ## 📅 December 31, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 19:00 UTC · @dair_ai
+
+> &quot;The entire project was done by a team of 4 at the company from scratch in 60 days.&quot; Nice little gift from River AI. New 2.66T open-weight model with a 1M-token context. Incredible efficiency! We&apos;re closing out 2026 with something BIG: Meet River-1-Base: a 2.66T-parameter open-weight model (52.8B active, 1M context) that we pretrained from scratch at River AI. It beats any other open model that we&apos;ve tested. In order to achieve this with a limited budget of 2,304 NVID…
+
+🔗 [View original post](https://x.com/omarsar0/status/2138711801235959820)
 
 ---
 

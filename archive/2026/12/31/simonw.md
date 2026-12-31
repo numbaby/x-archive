@@ -2,7 +2,27 @@
 
 ## 📅 December 31, 2026
 
-> 1 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 18:56 UTC · @simonw
+
+> I didn&apos;t do this entirely by voice, but here&apos;s a 3D printed pelican playing a trumpet - design by Claude Opus 5.6, then OpenAI Skydive helped clean it up in Bambu Studio before printing it out
+
+![I didn&apos;t do this entirely by voice, but here&apos;s a 3D printed pelican playing a trumpet - design by Claude Opus 5.6, then OpenAI Skydive helped clean it up in Bambu Studio before printing it o](../../../../assets/images/2026/12/31/2138710960751906900-1.jpg)
+
+🔗 [View original post](https://x.com/simonw/status/2138710960751906900)
+
+---
+
+### 🕐 18:45 UTC · @simonw
+
+> I really did mean &quot;simple&quot; - here&apos;s the result, I was checking that printing in five different colors worked as it should
+
+![I really did mean &quot;simple&quot; - here&apos;s the result, I was checking that printing in five different colors worked as it should](../../../../assets/images/2026/12/31/2138708044620194069-1.jpg)
+
+🔗 [View original post](https://x.com/simonw/status/2138708044620194069)
 
 ---
 
