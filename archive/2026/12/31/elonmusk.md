@@ -2,7 +2,35 @@
 
 ## 📅 December 31, 2026
 
-> 8 post(s) archived.
+> 11 post(s) archived.
+
+---
+
+### 🕐 05:09 UTC · @elonmusk
+
+> Elon Musk has given the world self driving cars, robots, rockets, and free speech. What had the New York Times contributed? Trans dad articles. Lol. Elon Musk calls out The New York Times for spreading “outright lies,” reveals Tesla signed a long-term deal with Anthropic last week Tesla trades higher.
+
+![Elon Musk has given the world self driving cars, robots, rockets, and free speech. What had the New York Times contributed? Trans dad articles. Lol. Elon Musk calls out The New York Times for spreadin](../../../../assets/images/2026/12/31/2138502678187811127-1.jpg)
+
+🔗 [View original post](https://x.com/TheRabbitHole/status/2138502678187811127)
+
+---
+
+### 🕐 04:59 UTC · @elonmusk
+
+> They have done immense damage to our discourse @TheRabbitHole NY Times is a depraved necrosis
+
+![They have done immense damage to our discourse @TheRabbitHole NY Times is a depraved necrosis](../../../../assets/images/2026/12/31/2138500233059512626-1.jpg)
+
+🔗 [View original post](https://x.com/TheRabbitHole/status/2138500233059512626)
+
+---
+
+### 🕐 04:17 UTC · @elonmusk
+
+> @TheRabbitHole NY Times is a depraved necrosis
+
+🔗 [View original post](https://x.com/elonmusk/status/2138489666215305394)
 
 ---
 
