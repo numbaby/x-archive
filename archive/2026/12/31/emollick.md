@@ -2,7 +2,15 @@
 
 ## 📅 December 31, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 09:16 UTC · @emollick
+
+> Now, instead of having an idea in the middle of the night and writing it down to hopefully get to later, I just have the AI make it before I wake up Here is a map of every human who ever lived through all of deep time, based on the latest research. I dreamed it, Claude made it Media
+
+🔗 [View original post](https://x.com/emollick/status/2138565028135735790)
 
 ---
 
