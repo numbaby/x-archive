@@ -2,7 +2,59 @@
 
 ## 📅 December 31, 2026
 
-> 13 post(s) archived.
+> 19 post(s) archived.
+
+---
+
+### 🕐 20:24 UTC · @tunguz
+
+> Stanford in the respectable third place, nice. AI is helping expose fraud at top US universities Harvard and Johns Hopkins have the most flagged papers
+
+🔗 [View original post](https://x.com/tunguz/status/2138732997088272578)
+
+---
+
+### 🕐 20:20 UTC · @tunguz
+
+> How do you rule out infinitely many choices of complex weights? For uniform turns, arithmetic at the prime 3 leaves three cases. I rule them out using terms of arbitrarily high order. Both exclusion theorems are formalized in Lean 4. 9/10
+
+🔗 [View original post](https://x.com/tunguz/status/2138732060059586611)
+
+---
+
+### 🕐 20:20 UTC · @tunguz
+
+> A 3D counterpart to Onsager’s formula remains elusive. Could 24 independent turn matrices work? I used AI on both projects. They share Lean 4 infrastructure. Paper https://doi.org/10.83249/p30n-na63 Proofs https://github.com/tunguz/research/tree/main/physics/Ising3D-Two-State-Determinants Archive https://doi.org/10.5281/zenodo.25842765 10/10
+
+![A 3D counterpart to Onsager’s formula remains elusive. Could 24 independent turn matrices work? I used AI on both projects. They share Lean 4 infrastructure. Paper https://doi.org/10.83249/p30n-na63 P](../../../../assets/images/2026/12/31/2138732061410365530-1.jpg)
+
+🔗 [View original post](https://x.com/tunguz/status/2138732061410365530)
+
+---
+
+### 🕐 20:20 UTC · @tunguz
+
+> A proposed 3D Ising formula gets every term through degree 13 right. Would you trust it at degree 14? For one family, I can prove it has to fail. The number it needs to predict is 319,170. https://www.alphaxiv.org/abs/2612.two-state-determinant-cubic-ising 1/10
+
+![A proposed 3D Ising formula gets every term through degree 13 right. Would you trust it at degree 14? For one family, I can prove it has to fail. The number it needs to predict is 319,170. https://www](../../../../assets/images/2026/12/31/2138732041579716687-1.jpg)
+
+🔗 [View original post](https://x.com/tunguz/status/2138732041579716687)
+
+---
+
+### 🕐 19:39 UTC · @tunguz
+
+> Antihuman
+
+🔗 [View original post](https://x.com/tunguz/status/2138721785638244654)
+
+---
+
+### 🕐 18:59 UTC · @tunguz
+
+> Never taking ownership of your own misbehavior and never questioning your own moral superiority is peak toddler coded.
+
+🔗 [View original post](https://x.com/tunguz/status/2138711589771747562)
 
 ---
 

@@ -2,7 +2,75 @@
 
 ## 📅 December 31, 2026
 
-> 15 post(s) archived.
+> 23 post(s) archived.
+
+---
+
+### 🕐 20:56 UTC · @elonmusk
+
+> Grok 5 will continue to improve rapidly almost every day. There is now a clear path to #1. Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis. This brings SpaceX into the top three Super Intelligence companies.
+
+🔗 [View original post](https://x.com/elonmusk/status/2138741044728733747)
+
+---
+
+### 🕐 20:55 UTC · @elonmusk
+
+> Grok 5 scores 60 on the Artificial Analysis Intelligence Index, in line with Gemini 4 Neon (xhigh) and behind only Anthropic and OpenAI models Grok 5 moves up 25 points on the Intelligence Index from Grok 4.7, with strong performance on agentic knowledge work, coding, and scientific reasoning Congratulations to @SpaceXSI and @ElonMusk on the release! Key takeaways ➤ Grok 5 ranks #1 on AA-Briefcase: Grok 5 (max) scores 1822 Elo on AA-Briefcase, our benchmark for agentic knowledge work, slightly ahead of Claude Sonnet 5.5 (max) ➤ Significantly improved Intelligence per dollar over Grok 4.7: At low, high, and each model’s top effort level, Grok 5 scores 20–26 points higher on the Intelligence Index at a 52–89% lower Cost per Task than Grok 4.7. Grok 5 (high) and (max) both score 60, with high costing 57% less per task ($2.98 vs $6.97) ➤ The biggest gains come in terminal use: Grok 5 (max) scores 79% on Terminal-Bench-Science and 68% on Terminal-Bench 4.1, substantial improvements over 13% and 25% for Grok 4.7 (xhigh) ➤ Grok 5 is transparent and informative: Grok 5 ranks in the 99th percentile for transparency and 82nd for informativeness on AA-PersonalityBench, and achieves one of the lowest hallucination rates on AA-Omniscience at 6% Model details ➤ Context window: 500K tokens ➤ Pricing: Split between standard ($2 input, $0.20 cached, $6 output / 1M tokens) and long context (&gt;256K tokens; $4 input, $0.40 cached, $12 output / 1M tokens) ➤ Cache discount: Increased from 75% for Grok 4.7 to 90% for Grok 5 ➤ Effort levels: low, medium, high, and max ➤ Availability: Grok 5 is currently available upon request on the @SpaceXSI platform
+
+![Grok 5 scores 60 on the Artificial Analysis Intelligence Index, in line with Gemini 4 Neon (xhigh) and behind only Anthropic and OpenAI models Grok 5 moves up 25 points on the Intelligence Index from ](../../../../assets/images/2026/12/31/2138740972381184323-1.jpg)
+
+🔗 [View original post](https://x.com/ArtificialAnlys/status/2138740972381184323)
+
+---
+
+### 🕐 20:43 UTC · @elonmusk
+
+> Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis. This brings SpaceX into the top three Super Intelligence companies.
+
+![Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis. This brings SpaceX into t](../../../../assets/images/2026/12/31/2138737888007487986-1.jpg)
+
+🔗 [View original post](https://x.com/SpaceXSI/status/2138737888007487986)
+
+---
+
+### 🕐 19:52 UTC · @elonmusk
+
+> @GavinSBaker Exactly. This foundation model has a lot of headroom.
+
+🔗 [View original post](https://x.com/elonmusk/status/2138725056922714162)
+
+---
+
+### 🕐 19:48 UTC · @elonmusk
+
+> These are not canned demos. Optimi do these tasks autonomously all day. Optimus Gen 3 Everything you see is autonomous &amp; no teleop, running fully based on the cameras &amp; the AI compute on the bot itself. Join us @Tesla_Optimus!
+
+🔗 [View original post](https://x.com/elonmusk/status/2138723985147982294)
+
+---
+
+### 🕐 19:06 UTC · @elonmusk
+
+> Optimus 3 is a huge step up from every prior generation at Tesla. It has many more degrees of freedom in the torso and hands, which makes it more agile and dexterous. That matters a lot for autonomy. It&apos;s also designed to be manufacturable at a massive scale. We&apos;re just getting started on autonomy. Our goal is an incredibly useful robot that begins with the dangerous, labor-intensive work people do every day. We&apos;ll start with heavy work in industries like manufacturing, construction, and mining, then make our way into people&apos;s homes. As models got better at coding, software is now available on tap for everyone. The same will be true for hard physical labor. Want a shed in your backyard? No problem. With a flick of the wrist, a team of Optimi will build it for you at a fraction of what it costs today. Join us @Tesla_Optimus and let&apos;s usher in the age of abundance. https://x.com/Tesla/status/2138675713834365309/video/1?t=0,47 Media
+
+🔗 [View original post](https://x.com/aelluswamy/status/2138713381699715213)
+
+---
+
+### 🕐 17:05 UTC · @elonmusk
+
+> Grok 5 feels underappreciated by the market. First time Elon has said that any version of Grok is “exceeding all publicly released frontier models” on their proprietary, internal engineering benchmarks and continuing to improve. Means that SpaceX will likely allocate more compute internally so tighter supply/demand for compute overall. This is the most competitive the frontier has ever been. Training spend should stay strong and perhaps even accelerate despite “compute multipliers.” i.e. Google and Meta have spent ~$650 billion on capex since 2023 and they are finally at the frontier (or near it in the case of Meta). And people think they are going to cut training spend and/or capex? Now? Right when they’ve gotten what they were chasing? Stranger things have happened, but I think more likely they put the pedal down and SpaceX has had the pedal down the entire time. Which will make it hard for Anthropic or OpenAI to change course. One lab dominated the frontier for most of 2026 with Neon and Astra entering the chat late in the year. Grok 5 means there will clearly be four labs at the frontier as we enter 2027 and a new version of Muse could make it five. Super different competitive dynamics with important implications for AI infra *and* apps.
+
+🔗 [View original post](https://x.com/GavinSBaker/status/2138682976095392060)
+
+---
+
+### 🕐 16:36 UTC · @elonmusk
+
+> Optimus Gen 3 Everything you see is autonomous &amp; no teleop, running fully based on the cameras &amp; the AI compute on the bot itself. Join us @Tesla_Optimus! Media
+
+🔗 [View original post](https://x.com/Tesla/status/2138675713834365309)
 
 ---
 

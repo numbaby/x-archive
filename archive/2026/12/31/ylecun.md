@@ -2,7 +2,17 @@
 
 ## 📅 December 31, 2026
 
-> 5 post(s) archived.
+> 9 post(s) archived.
+
+---
+
+### 🕐 18:42 UTC · @ylecun
+
+> Thinking about the graph of inter-sample relationship is a great way to design better JEPA prediction losses. We can prove what are the optimal embeddings, how they will solve different downstream tasks, ... here are some references that go as far as connecting SSL to spectral embedding but with a twist (you need to account for the implicit bias of the network etc): - first connection to spectral embedding and how to make the graph explicit in existing losses https://arxiv.org/abs/2205.11508 - how to account for the bias of the data and architecture https://arxiv.org/abs/2302.02774 - understand the impact of graph misspecification https://openreview.net/challenge?redirect=%2Fpdf%3Fid%3DNkbiQOn5SI - the graph for world models https://arxiv.org/abs/2610.15429 - use side information to help design the graph https://arxiv.org/abs/2407.18134 - query entries of the graph as efficiently as possible for active learning https://arxiv.org/abs/2303.15256 - a good overview and connection to harmonic analysis https://signalprocessingsociety.org/publications-resources/ieee-signal-processing-magazine/2026/05/spectral-graph-theory-mathematics-self-supervised-learning-special-issue-mathematics-deep-learning [JEPA basics] JEPA scales along two axes, and we mostly talk about one. Think of training as a graph. Data gives the nodes. Augmentations draw the edges. More nodes: the model sees more. More edges: it ignores more. Connect a green pear to a red one, and color gets pushed out. S…
+
+![Thinking about the graph of inter-sample relationship is a great way to design better JEPA prediction losses. We can prove what are the optimal embeddings, how they will solve different downstream tas](../../../../assets/images/2026/09/16/2100234069543940320-1.jpg)
+
+🔗 [View original post](https://x.com/randall_balestr/status/2138707460286230665)
 
 ---
 
@@ -30,6 +40,22 @@
 
 ---
 
+### 🕐 12:16 UTC · @ylecun
+
+> While we have folks that live to regulate look at AI like a stuffed Turkey, China just moved significantly ahead in open source AI model releases ON THEIR OWN CHIPS. While we have Dario installing malware and nothing will happen. China is giving away significant AI models that can nearly match or surpass Claude. I have been testing these open source models all night. We keep on this path, China will fully surpass the US by late 2027 in AI while everyone but Dario in AI is destroyed by our government. Have your kids learn Mandarin so they can be ready to take orders from the next bosses. The latest AI Signal. Tune in…
+
+🔗 [View original post](https://x.com/BrianRoemmele/status/2138610125506330688)
+
+---
+
+### 🕐 12:10 UTC · @ylecun
+
+> [JEPA basics] JEPA scales along two axes, and we mostly talk about one. Think of training as a graph. Data gives the nodes. Augmentations draw the edges. More nodes: the model sees more. More edges: it ignores more. Connect a green pear to a red one, and color gets pushed out. Stretch a heartbeat in time, and you lose the heart rate. Great if that&apos;s noise for your task. Terrible if it&apos;s the diagnosis. There is no universal lossy compressor. Someone has to decide what to keep and what to throw away, and in JEPA that someone is you. That&apos;s its superpower, and what makes it hard. Media
+
+🔗 [View original post](https://x.com/chemeris/status/2138608749610741854)
+
+---
+
 ### 🕐 01:34 UTC · @ylecun
 
 > Audit Science has scanned over 2 million papers. We&apos;ve found rotated microscopy images, seeded random numbers, formula-generated spreadsheets, and impossible statistics. What makes a paper more likely to have major errors or fabricated data? The answers may not surprise you.
@@ -45,5 +71,15 @@
 > Claude. Such a powerful AI… Media
 
 🔗 [View original post](https://x.com/BrianRoemmele/status/2138447799473799422)
+
+---
+
+### 🕐 01:06 UTC · @ylecun
+
+> Every new Democrat in the House has campaign money from people who work at Anthropic [1]. All 74 [1,2]. EVERY SINGLE ONE. Check this out: none of the new Republicans do. NONE. I had the campaign records of the whole new Congress searched for everybody who lists Anthropic as their employer [1,3]. By Election Day, 50 of them had gotten something from somebody at Anthropic. The election was over, and everybody knew who had won. Ten days later, one AI researcher at Anthropic gave $7,000 to every one of the new House Democrats but one. That&apos;s the most you could give one candidate for 2028 that day [4-6]. They hadn&apos;t even been sworn in yet [2]. With ten others who got the same that day, it comes to 83 House Democrats and $581,000 [5]. From one person, in one day [4]. It went through the PAC of Congresswoman Sara Jacobs. Six days later Jacobs came out with the outline of a big AI bill, together with two other members, and on December 2 with its text. It would put government examiners inside the AI companies [7-9]. And that same week Anthropic&apos;s CEO had asked for a law with evaluators inside the AI companies [10]. Not one of the 33 new Republicans in the House has a gift from anybody at Anthropic [11]. Google has almost forty times as many people, and they only got to 67 of the 74 [12-14]. People at Anthropic reached all 74 before they&apos;d cast a single vote in Congress. You got one vote, for one seat. If somebody at Exxon had given $7,000 to every new Republican in the House ten days after the election, do you think you would&apos;ve heard about it by now? References [1] The 74 new Democrats, each with the gifts of people who list Anthropic as their employer, first and last day, by reports to the Federal Election Commission (FEC) up to Nov. 23, 2026: https://github.com/kevinnbass/anthropic-political-money-and-network/blob/main/figures/every_new_house_democrat_and_anthropic/tables/new_democrats.tsv [2] Clerk of the House, list of the members-elect of the 120th Congress, Dec. 17, 2026: https://clerk.house.gov/xml/lists/unofficial-120-member-elect-data.xml [3] FEC, its own search of gifts by employer Anthropic, 2025 and 2026: https://www.fec.gov/data/receipts/individual-contributions/?contributor_employer=anthropic&amp;two_year_transaction_period=2026 [4] PAC for Good, the PAC of Sara Jacobs, report to the FEC up to Nov. 23, 2026, no. 2053516, with 166 lines of $3,500 on Nov. 13. The first stands on page 62: https://docquery.fec.gov/pdf/221/202612029945827221/202612029945827221.pdf [5] The 83 House Democrats in that report, each with the $7,000 of Nov. 13, 2026: https://github.com/kevinnbass/anthropic-political-money-and-network/blob/main/figures/every_new_house_democrat_and_anthropic/tables/the_83.tsv [6] FEC, contribution limits, $3,500 for each election, so $7,000 for primary and general election: https://www.fec.gov/help-candidates-and-committees/candidate-taking-receipts/contribution-limits/ [7] Don Beyer, Sara Jacobs and Celeste Maloy, release of Nov. 19, 2026, with the outline of the bill: https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9310 [8] Sara Jacobs, Celeste Maloy and Don Beyer, release of Dec. 2, 2026, with the draft text of the SAFE AI Act: https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9319 [9] Draft of the SAFE AI Act, section 402(d)(3): &quot;The Director shall station members of each team on the premises of the covered developer on a continuous basis&quot;: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf [10] Dario Amodei, &quot;We Must Pace the Frontier, Part 2&quot;, Nov. 30, 2026, on &quot;embedded evaluators&quot;: https://darioamodei.com/post/we-must-pace-the-frontier-part-2 [11] The 33 new Republicans, each with the committees searched: https://github.com/kevinnbass/anthropic-political-money-and-network/blob/main/figures/every_new_house_democrat_and_anthropic/tables/new_republicans.tsv [12] Five companies and the new members, each with the gifts of people who list the company as their employer. Google has 67 of the 74: https://github.com/kevinnbass/anthropic-political-money-and-network/blob/main/figures/every_new_house_democrat_and_anthropic/tables/five_companies.tsv [13] Anthropic, prospectus of Nov. 18, 2026 (Form 424B4), &quot;approximately 5,300 employees&quot; on Sept. 30, 2026: https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm [14] Alphabet, Google&apos;s parent, results for the third quarter of 2026, 204,757 employees on Sept. 30, 2026: https://www.jamessharp.co.uk/market-news/alphabet-announces-third-quarter-2026-results/
+
+![Every new Democrat in the House has campaign money from people who work at Anthropic [1]. All 74 [1,2]. EVERY SINGLE ONE. Check this out: none of the new Republicans do. NONE. I had the campaign recor](../../../../assets/images/2026/12/31/2138441516980789734-1.png)
+
+🔗 [View original post](https://x.com/kevinnbass/status/2138441516980789734)
 
 ---
