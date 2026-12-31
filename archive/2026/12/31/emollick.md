@@ -2,7 +2,15 @@
 
 ## 📅 December 31, 2026
 
-> 3 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 11:24 UTC · @emollick
+
+> I asked for a mobile friendly version. Media
+
+🔗 [View original post](https://x.com/emollick/status/2138597062367429015)
 
 ---
 
