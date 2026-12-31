@@ -2,7 +2,17 @@
 
 ## 📅 December 31, 2026
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 06:40 UTC · @swyx
+
+> Great interview of @swyx by @GergelyOrosz: https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech Swyx points out that many huge names in AI eng today came from frontend eng. Why? * we&apos;re comfortable with part of the app being abstracted away * we&apos;ve always cared about UX * we&apos;re used to constant change
+
+![Great interview of @swyx by @GergelyOrosz: https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech Swyx points out that many huge names in AI eng today came from frontend eng. Wh](../../../../assets/images/2026/12/31/2138525778992353366-1.jpg)
+
+🔗 [View original post](https://x.com/pamelafox/status/2138525778992353366)
 
 ---
 
