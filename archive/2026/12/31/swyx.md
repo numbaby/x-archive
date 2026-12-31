@@ -2,7 +2,15 @@
 
 ## 📅 December 31, 2026
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 02:05 UTC · @swyx
+
+> guys, Pangram has a shockingly high false positive rate. They&apos;re advertising sentence level detection!??! do you know how much entropy you need to accumulate to have a &quot;100%&quot; confidence its written by ai*? i can&apos;t believe you guys want to believe so hard that you buy that bullshit and bully this poor man into submission over a faulty** tool. Have you considered that some people write so much that AI SOUNDS LIKE THEM rather than other way around? yes, there&apos;s ways to Write Like A Human, which I have taught in my writing retreat. but many don&apos;t, and thats fine. Back the fuck off and address the actual harms done, don&apos;t nitpick messaging like a bunch of peanut gallerians. *and that&apos;s IF you know the model in advance **it&apos;s probably a good business as a16z thinks, and it may even be SOTA. but you guys are buying the marketing way way too much man @repligate I take full responsibility. I wrote this over the course of a few hours with edits from six other team members. Folks have absolutely zero reason to believe that, but we do have edit history. Feedback taken that any serious tweets should score well on Pangram to remov…
+
+🔗 [View original post](https://x.com/swyx/status/2138456364330443216)
 
 ---
 

@@ -201683,5 +201683,26 @@
         "source_url": "https://pbs.twimg.com/media/Ha07k-ubkAAluvW.jpg?name=orig"
       }
     ]
+  },
+  "2138434457728360870": {
+    "account": "tunguz",
+    "date": "2026-12-31",
+    "file": "data/posts/2026/12/2026-12-31.jsonl",
+    "fingerprint": "0ce759e5dc3a8c72ff66881658e9473f8b1d40f09c6f4b185d5b90e8f46b9288",
+    "media": []
+  },
+  "2138440381725319215": {
+    "account": "elonmusk",
+    "date": "2026-12-31",
+    "file": "data/posts/2026/12/2026-12-31.jsonl",
+    "fingerprint": "633acb9381c09568b7e0091914039b52ff1eff9fdb40d05f166d27bb6ab7c2b8",
+    "media": []
+  },
+  "2138456364330443216": {
+    "account": "swyx",
+    "date": "2026-12-31",
+    "file": "data/posts/2026/12/2026-12-31.jsonl",
+    "fingerprint": "144cc39429ee65ebcbb43fdb8ea986c627c3d7f221863c16a51047d30946b323",
+    "media": []
   }
 }
