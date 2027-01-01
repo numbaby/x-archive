@@ -2,7 +2,15 @@
 
 ## 📅 January 01, 2027
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 12:57 UTC · @AiEvolutio58513
+
+> Sam Altman once interviewed Elon Musk about a tiny new project called OpenAI: &quot;How do you think OpenAI is going as a six month old company?&quot; Musk made one thing clear about what they had built: &quot;OpenAI is structured as a 501c3 nonprofit.&quot; And he explained why it existed: &quot;It&apos;s about minimizing the risk of existential harm in the future.&quot; The team was &quot;up to 40 people.&quot; Two co-founders, one nonprofit, no hard feelings. They ended up in court over it. Interested in AI? Follow @AiEvolutio58513 and never fall behind. I track ChatGPT, Claude, and every tool quietly changing how we work and create, then hand you the tested signals. Media
+
+🔗 [View original post](https://x.com/AiEvolutio58513/status/2138982842017390611)
 
 ---
 
