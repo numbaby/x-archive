@@ -2,7 +2,23 @@
 
 ## 📅 January 01, 2027
 
-> 5 post(s) archived.
+> 7 post(s) archived.
+
+---
+
+### 🕐 21:33 UTC · @swyx
+
+> Grok 5 explains GPUs, brainrot version Media Grok 5 &quot;explain how a GPU works&quot;
+
+🔗 [View original post](https://x.com/swyx/status/2139112765365293434)
+
+---
+
+### 🕐 21:12 UTC · @swyx
+
+> https://x.com/swyx/status/1699971413707571634 ppl in sf are nicknaming the SoMA-Mission-Potrero district &quot;The Arena&quot; because of all the Al engineers and researchers actually trying stuff down here @openai, @notionhq, @replit, @neuralink, @ycombinator, @AdeptAILabs, @replicatehq, @roboflow, @langchain, @trychroma, @newcomput…
+
+🔗 [View original post](https://x.com/swyx/status/2139107492051529793)
 
 ---
 

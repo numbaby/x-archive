@@ -2,7 +2,15 @@
 
 ## 📅 January 01, 2027
 
-> 13 post(s) archived.
+> 14 post(s) archived.
+
+---
+
+### 🕐 21:09 UTC · @tunguz
+
+> WE&apos;VE HIT THE WALL!!!! NO NEW MODELS SINCE 2026!!!! GARY MARCUS WAS RIGHT ALL ALONG!!!!!!! AAARRRRGGHH!!!!!!!!! It’s 2027 and no new model has dropped yet. Wonder what the year ahead will look like. Full of opportunities.
+
+🔗 [View original post](https://x.com/tunguz/status/2139106743057805678)
 
 ---
 
