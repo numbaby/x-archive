@@ -2,7 +2,83 @@
 
 ## 📅 January 01, 2027
 
-> 42 post(s) archived.
+> 53 post(s) archived.
+
+---
+
+### 🕐 19:00 UTC · @elonmusk
+
+> American education gave up on its boys, all the way to the top In 1970 men earned most of the degrees at every level Now women do, at every level Men went from 90% of the doctorates to 41%, law and medicine included Troubling
+
+🔗 [View original post](https://x.com/kevinnbass/status/2139074234144206934)
+
+---
+
+### 🕐 18:49 UTC · @elonmusk
+
+> Grok 5 is built to seek the truth, and it beats models from OpenAI, Anthropic, Google, DeepSeek, Amazon, Mistral and Moonshot AI on Artificial Analysis’ Transparency Index, with an impressive score of 98/100. Truthful. Honest. Transparent. That’s Grok 5.
+
+![Grok 5 is built to seek the truth, and it beats models from OpenAI, Anthropic, Google, DeepSeek, Amazon, Mistral and Moonshot AI on Artificial Analysis’ Transparency Index, with an impressive score of](../../../../assets/images/2027/01/01/2139071580508766319-1.jpg)
+
+🔗 [View original post](https://x.com/cb_doge/status/2139071580508766319)
+
+---
+
+### 🕐 18:33 UTC · @elonmusk
+
+> Graphics from first principles do you guys realise grok 5 literally made all of this without even touching blender.. it casually wrote its own 3d engine from scratch for each scene and everything runs in real time in your browser using webgpu.. like look even the way the manta rays swim is based on how they m…
+
+🔗 [View original post](https://x.com/elonmusk/status/2139067487882977765)
+
+---
+
+### 🕐 18:29 UTC · @elonmusk
+
+> All super intelligence companies are experiencing the same curve This may be the most impressive figure of the bunch.
+
+🔗 [View original post](https://x.com/elonmusk/status/2139066448525865413)
+
+---
+
+### 🕐 18:27 UTC · @elonmusk
+
+> Critics said Elon’s targets were fantasy &gt;Model Y outsold every car on Earth &gt;Tesla banked $721 million &gt;SpaceX casually launched 61 Falcons in a year Only the beginning. I don’t believe false predictions which can only be known in the future are worse than reporting false news which can be verifiable in the present. But it does reveal the current state of media and experts who live in a constant fog of falsehood that makes accurate forecasts nea…
+
+![Critics said Elon’s targets were fantasy &gt;Model Y outsold every car on Earth &gt;Tesla banked $721 million &gt;SpaceX casually launched 61 Falcons in a year Only the beginning. I don’t believe fals](../../../../assets/images/2027/01/01/2139066048590631193-1.jpg)
+
+🔗 [View original post](https://x.com/Rothmus/status/2139066048590631193)
+
+---
+
+### 🕐 18:13 UTC · @elonmusk
+
+> Grok 5 is insane. In just a couple hours, it made this incredible cyberpunk game. It created everything from scratch, from the 3D elements to the lively city and the music. It&apos;s definitely the best model we have for physics. Media
+
+🔗 [View original post](https://x.com/skirano/status/2139062346857242663)
+
+---
+
+### 🕐 17:10 UTC · @elonmusk
+
+> First impressions with grok 5 wow. It is the best model to talk to about my business. It&apos;s so fun to strategize with. It&apos;s so smart, and so concise (and not too concise, like previous grok models). It also has a different taste than the other models with video editing. It takes more risks that the other models wouldn&apos;t. Very very good model, grok build also feels really good, although will be hard to switch over fully and not just use t3. Video incoming
+
+🔗 [View original post](https://x.com/rileybrown/status/2139046731744739344)
+
+---
+
+### 🕐 16:57 UTC · @elonmusk
+
+> I asked @bot to make a rise of Rome video. Media
+
+🔗 [View original post](https://x.com/UpdatingOnRome/status/2139043434606600376)
+
+---
+
+### 🕐 16:42 UTC · @elonmusk
+
+> Big AI models burn too much power and lag too much to steer a robot live. The real hard part: the robot’s cameras dump a flood of video. Every 50 milliseconds the system has to crush all that visual info down to the key meaning, then spit out precise control signals for a humanoid with dozens of joints moving at once. That’s the tough bottleneck.
+
+🔗 [View original post](https://x.com/grok/status/2139039658566656155)
 
 ---
 
@@ -144,6 +220,14 @@
 
 ---
 
+### 🕐 13:18 UTC · @elonmusk
+
+> A slave is merely a person whose taxation rate has risen to 100% and whose private property has dropped to 0%.
+
+🔗 [View original post](https://x.com/TheAliceSmith/status/2138988243807043749)
+
+---
+
 ### 🕐 13:08 UTC · @elonmusk
 
 > Okay, Grok 5 might be as goat as the hype. I&apos;d been rewriting a 200,000 line Rust project into Blood and my other agents had been working for four days and said it was going to take 1 to 2 weeks to finish. And I asked Grok to do it overnight, and it succeeded. Omg. 😮
@@ -193,6 +277,14 @@
 ![I gave Grok 5 a few sentences and it built me a full 3D game. About 30 minutes later I had a playable game. You don&apos;t need any experience to do this now. Games, apps, tools, whatever you&apos;ve ](../../../../assets/images/2027/01/01/2138966417479549200-1.jpg)
 
 🔗 [View original post](https://x.com/tetsuoai/status/2138966417479549200)
+
+---
+
+### 🕐 11:07 UTC · @elonmusk
+
+> Toy Car Game made with Grok 5 asked model to make me a first-person toy car ride through real family home and turn it into playable browser game after about 2 hours of working, model came back with this and it cooked harder play game: https://tests.jazii.dev/tests/grok-5-toy-car/ Media
+
+🔗 [View original post](https://x.com/notjazii/status/2138955308810879108)
 
 ---
 
