@@ -2,7 +2,49 @@
 
 ## 📅 January 01, 2027
 
-> 30 post(s) archived.
+> 42 post(s) archived.
+
+---
+
+### 🕐 16:36 UTC · @elonmusk
+
+> This is the way How to get WAY more out of Grok 5: Send it videos of things that inspire you before you build. It appears Grok 5&apos;s vision is amazing I wanted it to build a Matrix game. So I sent it a trailer of the movie and it recreated it perfectly. 0 slop I wanted it to make a Blade Runner s…
+
+🔗 [View original post](https://x.com/elonmusk/status/2139038028416823437)
+
+---
+
+### 🕐 16:35 UTC · @elonmusk
+
+> Grok 5 Grok 5 built this entire game in a couple hours. live on stream. zero game engine, in the browser, people in chat were getting over 300 fps on discrete graphics cards. i have no words 🤯
+
+🔗 [View original post](https://x.com/elonmusk/status/2139037877510250866)
+
+---
+
+### 🕐 16:33 UTC · @elonmusk
+
+> Far more beautiful and complex audio coming soon Grok 5 built these worlds in code that I can explore live in the browser at 4k 60fps. Sound on.
+
+🔗 [View original post](https://x.com/elonmusk/status/2139037345634472127)
+
+---
+
+### 🕐 16:29 UTC · @elonmusk
+
+> Only by rigorously pursuing the truth can you understand the Universe Grok 5 ranks #1 for truthfulness among the flagship SI models in the world It scored in the 97th percentile on Artificial Analysis’ truthfulness benchmark, ahead of GPT-6.3 Astra, Claude Opus 5.6 and Gemini 4 Neon Maximally truth-seeking, just as Elon set out to build it
+
+🔗 [View original post](https://x.com/elonmusk/status/2139036354637955386)
+
+---
+
+### 🕐 16:17 UTC · @elonmusk
+
+> NEWS: Grok 5 takes the top spot on the FrontierRSI v1.2 Kernels leaderboard with a score of 107.56 out of 150. Claude Opus 5.6 ranks second with 89.45. Gemini 4 Neon follows with 71.80. GPT-6.3 Astra scores 71.48. Grok 5 leads the benchmark by a significant margin, showcasing strong performance in AI kernel development.
+
+![NEWS: Grok 5 takes the top spot on the FrontierRSI v1.2 Kernels leaderboard with a score of 107.56 out of 150. Claude Opus 5.6 ranks second with 89.45. Gemini 4 Neon follows with 71.80. GPT-6.3 Astra ](../../../../assets/images/2027/01/01/2139033279944966372-1.jpg)
+
+🔗 [View original post](https://x.com/teslaownersSV/status/2139033279944966372)
 
 ---
 
@@ -66,6 +108,16 @@
 
 ---
 
+### 🕐 14:04 UTC · @elonmusk
+
+> Grok 5 looks really strong, especially in the external evaluations from Databricks, Semianalysis, Mercor, Harvey and FrontierRSI thus far. We now have the most competitive frontier ever and Grok 5 should improve rapidly given it has likely only had a fraction of the RL that went into Astra 6.3, Opus 5.6 and Neon. A successful 3.6T training run for Grok would be significant as would move rapidly from there to even larger models that can be used as teachers. The fact that Grok 5 looks like the best model for cybersecurity has important commercial implications: cybersecurity and coding are likely now the two biggest verticals with the lowest switching costs. SpaceX will likely allocate less compute externally *and* everyone at the frontier will probably spend more on training than anticipated a few months ago. After spending 6 months discussing compute multipliers and efficiencies, everyone is going to rediscover scaling laws especially as the Rubin clusters come online. Combination of less external compute supply and higher demand should be good for AI infrastructure. Prices for large coherent clusters should go up significantly as a result. Possible that SpaceX compute revenue is similar/higher than expected while dedicating less gigawatts to external customers if prices go up as a result of improving supply/demand. Painful for competitors who are not vertically integrated if it works out this way. More competition at the frontier is also really good for the app layer. We were already seeing significantly more discounting from the frontier labs late in the fourth quarter as a result of the increasing competitiveness of Astra 6.3 and Neon.
+
+![Grok 5 looks really strong, especially in the external evaluations from Databricks, Semianalysis, Mercor, Harvey and FrontierRSI thus far. We now have the most competitive frontier ever and Grok 5 sho](../../../../assets/images/2027/01/01/2138999850565767522-1.jpg)
+
+🔗 [View original post](https://x.com/GavinSBaker/status/2138999850565767522)
+
+---
+
 ### 🕐 13:51 UTC · @elonmusk
 
 > I regret to inform you that Grok 5 is really good 25 3D printable toys - each one run through hundreds to simulations and tests for strength, printability and ease of assembly Then it made this crazy video overnight Solidcraft CAD and 3mf files are up on github. Which one should I print first? Media Got access to grok 5 3D modeling is the benchmark for me right now. Stand by..
@@ -81,6 +133,14 @@
 ![I needed a power bank, so I went to a local store, took a photo of the options and asked Grok Bot which one to buy It picked the best one for my phone and laptop and casually reminded me to pack it in](../../../../assets/images/2027/01/01/2138995483398054125-1.jpg)
 
 🔗 [View original post](https://x.com/XFreeze/status/2138995483398054125)
+
+---
+
+### 🕐 13:37 UTC · @elonmusk
+
+> Grok 5 takes a crack at the Grid explainer video test. For this test, Grok 5 had access to my explainer pipeline with rendering tools, but handled the job completely solo. Writing, animating, etc. Media
+
+🔗 [View original post](https://x.com/mikepat711/status/2138993111816876234)
 
 ---
 
@@ -118,6 +178,32 @@
 
 ---
 
+### 🕐 12:09 UTC · @elonmusk
+
+> The Oskel Drift, a multiplayer space sandbox I&apos;m building with Grok 5 in Unreal Engine 5. Mine it. Haul it. Try not to lose it. Media
+
+🔗 [View original post](https://x.com/tetsuoai/status/2138970942990930046)
+
+---
+
+### 🕐 11:51 UTC · @elonmusk
+
+> I gave Grok 5 a few sentences and it built me a full 3D game. About 30 minutes later I had a playable game. You don&apos;t need any experience to do this now. Games, apps, tools, whatever you&apos;ve been wanting to make. Describe it in Grok Build, then publish it and share the link with anyone. The whole thing is about 23 MB and runs in your browser. It works on your phone too. It has full touch controls, aim assist and a lighter 10 MB mobile version. Link to play in my comments.
+
+![I gave Grok 5 a few sentences and it built me a full 3D game. About 30 minutes later I had a playable game. You don&apos;t need any experience to do this now. Games, apps, tools, whatever you&apos;ve ](../../../../assets/images/2027/01/01/2138966417479549200-1.jpg)
+
+🔗 [View original post](https://x.com/tetsuoai/status/2138966417479549200)
+
+---
+
+### 🕐 09:21 UTC · @elonmusk
+
+> Grok 5 made this video in just over an hour. I gave it a song, a few skills I wrote and almost no instructions. This would’ve taken me two days with any other model. I’m genuinely at a loss for words. Nothing I could say would do this model justice. Media
+
+🔗 [View original post](https://x.com/tetsuoai/status/2138928681829781590)
+
+---
+
 ### 🕐 07:51 UTC · @elonmusk
 
 > GROK 5 IS THE MOST UNIVERSALLY POWERFUL AI I HAVE EVER SEEN AND USED! I don’t need a standard test, I have my own. I ran 1,871 metric benchmarks and it beats overall every AI model. I’ll be running more testing into 2027 tonight. This changes everything!
@@ -125,6 +211,14 @@
 ![GROK 5 IS THE MOST UNIVERSALLY POWERFUL AI I HAVE EVER SEEN AND USED! I don’t need a standard test, I have my own. I ran 1,871 metric benchmarks and it beats overall every AI model. I’ll be running mo](../../../../assets/images/2027/01/01/2138906024186978599-1.jpg)
 
 🔗 [View original post](https://x.com/BrianRoemmele/status/2138906024186978599)
+
+---
+
+### 🕐 07:29 UTC · @elonmusk
+
+> Grok 5 is crazy. After the Mars video, I asked it to show me what a Starship landing on the Moon would look like, and it literally made this entire video with code. I still can’t believe how good it is 🤯 Media Grok 5 literally made this entire 67-second video of a futuristic city on Mars, with Cybertrucks driving through the streets and Optimus robots watching Starship come in for a landing Grok 5 is absolutely insane 🤯
+
+🔗 [View original post](https://x.com/XFreeze/status/2138900396139856233)
 
 ---
 
@@ -157,6 +251,16 @@
 > One developer built a Max Payne-style shooter in the browser with Grok 5 and ThreeJS. He says Grok 5 is &quot;probably the best all-round model I have used&quot; and that its 3D modeling is &quot;probably on par with Opus 5.6 or better&quot;. Doubters said xAI would never catch up in coding, yet Grok 5 designed the whole 20 to 30 minute game, from level design to visual effects and shaders. This is absolutely insane, and it means one independent developer can now build a detailed game that used to need a whole team. @elonmusk Video: @DannyLimanseta Media
 
 🔗 [View original post](https://x.com/teslaownersSV/status/2138890537008587249)
+
+---
+
+### 🕐 06:08 UTC · @elonmusk
+
+> Grok 5 Beta stands out on our @databricks&apos; benchmarks. It excels at the data reasoning and long-horizon tasks for enterprises. • On our OfficeQA Pro V2 benchmark, it now sits at the frontier tier with 6.3 Astra and Gemini Neon. • It achieves the new SOTA score on our LongHorizonBench, demonstrating great performance at the long-running tasks! A truly big leap forward. Congrats to the @SpaceXSI team!
+
+![Grok 5 Beta stands out on our @databricks&apos; benchmarks. It excels at the data reasoning and long-horizon tasks for enterprises. • On our OfficeQA Pro V2 benchmark, it now sits at the frontier tier](../../../../assets/images/2027/01/01/2138879966637154401-1.jpg)
+
+🔗 [View original post](https://x.com/ivanzhouyq/status/2138879966637154401)
 
 ---
 
