@@ -2,7 +2,15 @@
 
 ## 📅 December 31, 2026
 
-> 3 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 23:58 UTC · @swyx
+
+> 🆕 Creating Luck and Latent Space ft. @GergelyOrosz + our 2026 Greatest Hits 📺 Full episode below • https://youtu.be/yqnEXp6Zsi0 In 2023, swyx spent 2 months writing “The Rise of the AI Engineer” and $40K on the domain. Did he spot a new job early or help create it? For our last pod of the year, The Pragmatic Engineer turns the tables on us. Then we look back at 134 episodes and 153 hours of Latent Space. 02:51 Can you engineer your own luck? 06:44 The React writeup Dan Abramov shared 07:54 The $40K bet on AI Engineer 16:06 What AI Engineer borrowed from game devs 18:53 Our 2026 greatest hits 26:31 We hired YouTube consultants, then ignored them 28:16 Which episodes did better on audio? 44:38 Why swyx will never sell Latent Space 46:11 How a finger snap tells our AI editor where to cut 50:29 Reading your Apple Podcasts reviews, including the criticism Which episode changed something you built this year? 🎧 Audio, chapters &amp; show notes https://latent.space/p/2026-recap/ Thanks to @GiveDirectly for sponsoring this episode. Happy New Year! Media
+
+🔗 [View original post](https://x.com/LatentSpace/status/2138786929563086980)
 
 ---
 

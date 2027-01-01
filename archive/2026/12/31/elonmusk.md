@@ -2,7 +2,7 @@
 
 ## 📅 December 31, 2026
 
-> 78 post(s) archived.
+> 81 post(s) archived.
 
 ---
 
@@ -29,6 +29,16 @@
 > Cool Grok 5 has the top score on our leaderboard in Recursive Self-Improvement (39.0%) and Finance (11.1%). It beats GPT-Ada in software engineering (31.1% vs. 28.9%) and Opus 5.6 in quant trading (48.9% vs. 45.6%), ranking third in both. (4/6)
 
 🔗 [View original post](https://x.com/elonmusk/status/2138765033786196038)
+
+---
+
+### 🕐 22:25 UTC · @elonmusk
+
+> How did SpaceX achieve the lowest hallucination rate on AA-Omniscience.
+
+![How did SpaceX achieve the lowest hallucination rate on AA-Omniscience.](../../../../assets/images/2026/12/31/2138763577154502682-1.jpg)
+
+🔗 [View original post](https://x.com/ChrisGPT/status/2138763577154502682)
 
 ---
 
@@ -140,6 +150,14 @@
 > His dad founded Android at Google and was my boss when I was at Microsoft. When a Gundotra talks I listen. Go try it!!! It’s amazing
 
 🔗 [View original post](https://x.com/Scobleizer/status/2138749855925485767)
+
+---
+
+### 🕐 21:26 UTC · @elonmusk
+
+> Grok 5 beta rebuilt Manhattan and you can ride the subway in it. 45,000 buildings from photos, lidar and city data, traffic that stops at lights, one session: 29,000 agents, 4.5M lines of code. it also wrote its own 3D engine for a glass conservatory, no libraries. Media Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis. This brings SpaceX into the top three Super Intelligence companies.
+
+🔗 [View original post](https://x.com/chetaslua/status/2138748676705259546)
 
 ---
 
@@ -390,6 +408,16 @@
 > grok 5 rebuilt the entire island where my great-grandfather grew up it found 14 photos online from old archives and rebuilt the entire island and all the houses in 7 hours Media
 
 🔗 [View original post](https://x.com/fredrikalindh/status/2138740206299681126)
+
+---
+
+### 🕐 20:52 UTC · @elonmusk
+
+> SpaceX has just officially introduced Grok 5, its most powerful AI model to date. Highlights: • Scored 94.8% on SpaceX’s rocket guidance, navigation and control benchmark, up from 33.1% for Grok 4.7 • Set a new record of 85.3% on TeslaBench, which tests Tesla vehicle and Optimus software engineering capabilities • Scored 60 on the Artificial Analysis Intelligence Index, up from 34 for Grok 4.7 • Outperformed GPT-6.3 Astra and Claude Opus 5.6 on CodeBench 4.1’s TeslaBench counterpart, TeslaBench • Recreated over 45,000 Manhattan buildings in a playable 3D world, complete with functioning traffic lights and a rideable subway • Ran 29,000 AI agents and generated 4.5 million lines of code in a single session • Built a San Francisco racing game using over 350 AI agents and data from 11,000 businesses • Reconstructed an entire 3D office from just 82 seconds of smartphone footage • Wrote over 10,000 lines of Python to recreate a photo of a Starship booster in flight, simulating the exhaust from all 33 Raptor engines • Designed for complex engineering, chip design, flight software, vehicle simulation, coding and scientific research Grok Bot improvements with Grok 5: • ~25–40% faster per turn in early testing • ~60% faster initial responses • Improved writing quality and persistence when completing lengthy tasks, according to user feedback • Can delegate work to multiple specialized AI agents, dynamically selecting the appropriate model and reasoning effort for each task • User satisfaction now on par with other leading AI models, according to SpaceX You can apply to join the Grok 5 beta now: https://grok.com/grok-5-beta Grok 5 is priced at $2/M input, $6/M output, and $0.2/M cached tokens. During the beta, API pricing is 50% off and will have substantially higher usage limits. Long context (1M) will be available at 3x the standard price after the beta period. More info: https://spacexsi.com/news/grok-5
+
+![SpaceX has just officially introduced Grok 5, its most powerful AI model to date. Highlights: • Scored 94.8% on SpaceX’s rocket guidance, navigation and control benchmark, up from 33.1% for Grok 4.7 •](../../../../assets/images/2026/12/31/2138739974723813555-1.jpg)
+
+🔗 [View original post](https://x.com/SawyerMerritt/status/2138739974723813555)
 
 ---
 
