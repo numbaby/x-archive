@@ -2,7 +2,129 @@
 
 ## 📅 January 01, 2027
 
-> 14 post(s) archived.
+> 30 post(s) archived.
+
+---
+
+### 🕐 15:37 UTC · @elonmusk
+
+> Troubling If girls were as far behind as boys are, it would be a national emergency. Men are now rarer in college than women were in 1972. That was the year Congress passed Title IX. That fall women were 43.1% of America&apos;s college students [1]. In the fall of 2024 men were 42.3% [2]. In 1…
+
+🔗 [View original post](https://x.com/elonmusk/status/2139023333794455703)
+
+---
+
+### 🕐 15:34 UTC · @elonmusk
+
+> Grok 5 I asked Grok 5 to build me a 3D engine from scratch. A few hours later I was flying a bush plane through the Canadian Rockies. It wrote its own WebGPU engine in plain JavaScript with zero dependencies, shaped the valley from real lidar of Jasper, and built the floatplane, the fl…
+
+🔗 [View original post](https://x.com/elonmusk/status/2139022429091426707)
+
+---
+
+### 🕐 15:34 UTC · @elonmusk
+
+> The Tesla Model Y was the #1 bestselling car across all powertrains in France in December 2026. Tesla just had its best month and best year ever in France, setting new sales records for both December and the full year of 2026. Tesla’s new-car registrations in France rose 608% in December YoY to 13,750 vehicles, above the previous monthly record of 9,572.
+
+![The Tesla Model Y was the #1 bestselling car across all powertrains in France in December 2026. Tesla just had its best month and best year ever in France, setting new sales records for both December ](../../../../assets/images/2027/01/01/2139022399509008493-1.jpg)
+
+🔗 [View original post](https://x.com/SawyerMerritt/status/2139022399509008493)
+
+---
+
+### 🕐 15:18 UTC · @elonmusk
+
+> It is such a joy to use Grok 5, like it genuinely feels like the first model built for actual hard engineering problems. Hard to put into words, but it&apos;s such a work horse. Just so good
+
+🔗 [View original post](https://x.com/JonasBadalic/status/2139018493567582641)
+
+---
+
+### 🕐 15:09 UTC · @elonmusk
+
+> Value for money Grok 5 Beta Medium ranks #1 in Intelligence per dollar
+
+🔗 [View original post](https://x.com/elonmusk/status/2139016067909571067)
+
+---
+
+### 🕐 14:50 UTC · @elonmusk
+
+> I think all things considered, Grok 5 is my favorite model right now
+
+🔗 [View original post](https://x.com/mweinbach/status/2139011428128641040)
+
+---
+
+### 🕐 14:04 UTC · @elonmusk
+
+> Grok 5 is now #1 on threejseval for creating 3D scenes with code, outperforming Claude Opus 5.6 and GPT-6.3 Astra It ranks #1 in 9 of the 16 scenes and in the top 3 in EVERY SINGLE ONE At just $0.69 per scene on average, Grok 5 costs 64% less than Opus and 30% less than Astra Even its most expensive scene, a Falcon 9 lifting off from a coastal launchpad, cost just 97 cents
+
+![Grok 5 is now #1 on threejseval for creating 3D scenes with code, outperforming Claude Opus 5.6 and GPT-6.3 Astra It ranks #1 in 9 of the 16 scenes and in the top 3 in EVERY SINGLE ONE At just $0.69 p](../../../../assets/images/2027/01/01/2138999928743678454-1.jpg)
+
+🔗 [View original post](https://x.com/XFreeze/status/2138999928743678454)
+
+---
+
+### 🕐 13:51 UTC · @elonmusk
+
+> I regret to inform you that Grok 5 is really good 25 3D printable toys - each one run through hundreds to simulations and tests for strength, printability and ease of assembly Then it made this crazy video overnight Solidcraft CAD and 3mf files are up on github. Which one should I print first? Media Got access to grok 5 3D modeling is the benchmark for me right now. Stand by..
+
+🔗 [View original post](https://x.com/wesbos/status/2138996490949242986)
+
+---
+
+### 🕐 13:47 UTC · @elonmusk
+
+> I needed a power bank, so I went to a local store, took a photo of the options and asked Grok Bot which one to buy It picked the best one for my phone and laptop and casually reminded me to pack it in my carry-on for tomorrow’s flight. I didn’t even mention the flight 😂 This is what I absolutely love about Grok Bot. The more you use it, the more it understands you and helps you proactively I’ve lost count of how many times it’s proactively reminded me of something I would’ve forgotten or pointed out something I didn’t even know I needed to ask about
+
+![I needed a power bank, so I went to a local store, took a photo of the options and asked Grok Bot which one to buy It picked the best one for my phone and laptop and casually reminded me to pack it in](../../../../assets/images/2027/01/01/2138995483398054125-1.jpg)
+
+🔗 [View original post](https://x.com/XFreeze/status/2138995483398054125)
+
+---
+
+### 🕐 13:08 UTC · @elonmusk
+
+> Okay, Grok 5 might be as goat as the hype. I&apos;d been rewriting a 200,000 line Rust project into Blood and my other agents had been working for four days and said it was going to take 1 to 2 weeks to finish. And I asked Grok to do it overnight, and it succeeded. Omg. 😮
+
+🔗 [View original post](https://x.com/mvanhorn/status/2138985602351792269)
+
+---
+
+### 🕐 12:50 UTC · @elonmusk
+
+> I&apos;ve had early access to @SpaceXSI&apos;s Grok 5 Beta for a few days. Best model I&apos;ve used: great UX taste, handles hard problems on its own, and for me clearly ahead of Opus and Astra. First project is a Win98 emulator for Mac and iPad to play my childhood games. The first games ran within an hour. Then, It spent the next 3.5 hours alone, play testing 28 games on real iPad and filling in missing APIs and bug fixes. It required 0 intervention. Media
+
+![I&apos;ve had early access to @SpaceXSI&apos;s Grok 5 Beta for a few days. Best model I&apos;ve used: great UX taste, handles hard problems on its own, and for me clearly ahead of Opus and Astra. Firs](../../../../assets/images/2027/01/01/2138981288761540916-1.jpg)
+
+🔗 [View original post](https://x.com/mustafaakin/status/2138981288761540916)
+
+---
+
+### 🕐 12:45 UTC · @elonmusk
+
+> Grok 5 built the 3D engine, built London, and caught the rocket. Simplicity is the ultimate sophistication. Media
+
+🔗 [View original post](https://x.com/arnabgho/status/2138980011101335941)
+
+---
+
+### 🕐 12:12 UTC · @elonmusk
+
+> Grok 5 is absolutely insane The stuff this model is making is genuinely impressive I didn&apos;t expect Grok to be this good lmao This isn&apos;t blender Media
+
+🔗 [View original post](https://x.com/Mr_Salio/status/2138971502942834979)
+
+---
+
+### 🕐 07:51 UTC · @elonmusk
+
+> GROK 5 IS THE MOST UNIVERSALLY POWERFUL AI I HAVE EVER SEEN AND USED! I don’t need a standard test, I have my own. I ran 1,871 metric benchmarks and it beats overall every AI model. I’ll be running more testing into 2027 tonight. This changes everything!
+
+![GROK 5 IS THE MOST UNIVERSALLY POWERFUL AI I HAVE EVER SEEN AND USED! I don’t need a standard test, I have my own. I ran 1,871 metric benchmarks and it beats overall every AI model. I’ll be running mo](../../../../assets/images/2027/01/01/2138906024186978599-1.jpg)
+
+🔗 [View original post](https://x.com/BrianRoemmele/status/2138906024186978599)
 
 ---
 
@@ -11,6 +133,14 @@
 > Happy 2027. This year will be a banger!
 
 🔗 [View original post](https://x.com/elonmusk/status/2138899035448611061)
+
+---
+
+### 🕐 07:15 UTC · @elonmusk
+
+> Grok 5 remastered Quake 3 in the browser - it massively upgraded the graphics - it made it super fast (120fps on my M5 Max) - it&apos;s still surprisingly fun so long after release - it even added serverless multiplayer won&apos;t lie, i spent 30 minutes playing this just now 🤣 http://quake3-grok5.vercel.app Media
+
+🔗 [View original post](https://x.com/robinebers/status/2138896995192619353)
 
 ---
 
@@ -97,6 +227,14 @@
 > Grok is back in the game. I got to play around with Grok 5 for the past 2 days and it&apos;s probably the best all-round model I have used so far and it&apos;s still improving rapidly. Made this Max Payne inspired shooter in Grok 5 in ThreeJS. My early thoughts on Grok 5: - Grok 5 has GOOD visual and design taste now! - It&apos;s so good at creating 3D models with code, probably on par with Opus 5.6 or better - It&apos;s a beast with Visual effects and shaders, and it used them with taste, when applying it to games - It&apos;s actually pretty good at level design too, it designed this entire 20-30min gameplay with great set pieces like chandeliers dropping, crashing through the glass panels to meet the final boss etc I have a few more Grok 5 games cooking and will be sharing more as I build with the model. Media
 
 🔗 [View original post](https://x.com/DannyLimanseta/status/2138811636408529049)
+
+---
+
+### 🕐 01:08 UTC · @elonmusk
+
+> It&apos;s over. Grok 5 is the greatest AI model I&apos;ve ever used This is the best one shot demo I&apos;ve ever made I handed Grok 5 a video I saw of a Blade Runner simulation, and it watched the video and made it 10x better I&apos;m seriously in awe of the results I&apos;m getting Bravo SpaceX Media
+
+🔗 [View original post](https://x.com/AlexFinn/status/2138804479114039735)
 
 ---
 

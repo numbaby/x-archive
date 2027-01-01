@@ -2,7 +2,23 @@
 
 ## 📅 January 01, 2027
 
-> 10 post(s) archived.
+> 12 post(s) archived.
+
+---
+
+### 🕐 16:01 UTC · @tunguz
+
+> Black pill: once humans become economically superfluous, LARP will become the only meaningful activity left.
+
+🔗 [View original post](https://x.com/tunguz/status/2139029234584547689)
+
+---
+
+### 🕐 15:31 UTC · @tunguz
+
+> Major across-the-board speedups and improvements in the latest mlx-learn. Go check it out. mlx-learn 0.1.13 is out. It speeds up scikit-learn workflows on Apple silicon and fixes tree correctness, PCA crashes, and concurrent neighbor queries. Install with python -m pip install -U mlx-learn==0.1.13 https://github.com/tabulai/mlx-learn 1/9
+
+🔗 [View original post](https://x.com/tunguz/status/2139021614826340660)
 
 ---
 
