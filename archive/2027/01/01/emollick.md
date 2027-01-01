@@ -2,7 +2,15 @@
 
 ## 📅 January 01, 2027
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 12:18 UTC · @emollick
+
+> With only a little exaggeration, it may be the best time to be an academic who is interested in understanding the world since The Enlightenment. Suddenly, many questions that were hard to answer are within reach. (What it means for our jobs &amp; future of our fields is less clear) James Frazer was born on this day, January 1st, 1854. Using Claude and ChatGPT, I converted Frazer’s The Golden Bough into a dataset describing 179 customs across over 1300 societies, and had a human coder audit a sample of passages (he confirmed 98% of reports he could decide o…
+
+🔗 [View original post](https://x.com/emollick/status/2138973231491235950)
 
 ---
 
