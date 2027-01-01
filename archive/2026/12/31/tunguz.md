@@ -2,7 +2,33 @@
 
 ## 📅 December 31, 2026
 
-> 19 post(s) archived.
+> 22 post(s) archived.
+
+---
+
+### 🕐 23:46 UTC · @tunguz
+
+> Real Singularity has never been tried.
+
+🔗 [View original post](https://x.com/tunguz/status/2138783988936265887)
+
+---
+
+### 🕐 22:49 UTC · @tunguz
+
+> Aaaaaaaand it’s gone …
+
+![Aaaaaaaand it’s gone …](../../../../assets/images/2026/12/31/2138769476036563277-1.jpg)
+
+🔗 [View original post](https://x.com/tunguz/status/2138769476036563277)
+
+---
+
+### 🕐 22:41 UTC · @tunguz
+
+> It’s happening. 5pm PST
+
+🔗 [View original post](https://x.com/tunguz/status/2138767508991623410)
 
 ---
 

@@ -2,7 +2,17 @@
 
 ## 📅 December 31, 2026
 
-> 9 post(s) archived.
+> 10 post(s) archived.
+
+---
+
+### 🕐 23:09 UTC · @omarsar0
+
+> Thank you for featuring our work, @satyanadella! MAI Cyber 2 Flash is now in MDASH. Our focus is making sure going into 27, we continuously deliver models and model systems to defenders that let them stay ahead on the cost-to-outcome frontier! https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-a…
+
+![Thank you for featuring our work, @satyanadella! MAI Cyber 2 Flash is now in MDASH. Our focus is making sure going into 27, we continuously deliver models and model systems to defenders that let them ](../../../../assets/images/2026/12/31/2138774531061981601-1.jpg)
+
+🔗 [View original post](https://x.com/karinanguyen/status/2138774531061981601)
 
 ---
 

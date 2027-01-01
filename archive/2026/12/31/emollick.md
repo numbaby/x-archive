@@ -2,7 +2,23 @@
 
 ## 📅 December 31, 2026
 
-> 6 post(s) archived.
+> 8 post(s) archived.
+
+---
+
+### 🕐 22:54 UTC · @emollick
+
+> Current AIs can fake this stuff and create (as they might say) meaning-shaped highly metaphorical prose that looks like real writing, but it is not actually very good when you realize there is no actual intention behind it.
+
+🔗 [View original post](https://x.com/emollick/status/2138770736278057254)
+
+---
+
+### 🕐 22:48 UTC · @emollick
+
+> This is the most obvious jagged frontier of current AI systems. They are bad at meaningful long-form writing, original plotting, well-rounded characters that are differentiated from each other, decent story arcs &amp; doing non-trite themes. Solving all these would be a big deal. 9 years ago, during a Reddit AMA, someone asked me what I thought AI wouldn&apos;t be able to do within 10 years. I said writing a prize-winning original, thought-provoking novel. A lot has happened in those 9 years. GPT-1 was created, LLMs solved Millennium Prize Problems, and yet t…
+
+🔗 [View original post](https://x.com/emollick/status/2138769285958815929)
 
 ---
 

@@ -2,7 +2,17 @@
 
 ## 📅 December 31, 2026
 
-> 3 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 23:45 UTC · @dair_ai
+
+> Highly recommended read. As the post notes, there is an emerging economic asymmetry in AI-powered cyber ops. We shed some light on this with CyberWarBench. https://x.com/thoughtfullab/status/2135125705616916819?M5=qzdotl4wIJlSHF59PE4&amp;s=20 Great to see Microsoft recognizing @thoughtfullab&apos;s effort here. But the work is just getting started. Strong evals are crucial for measuring and understanding the economics, and for building intelligence and infrastructure around the capabilities of models and agents to defend. The bigger challenge is how do we equip every company with security capabilities in the age of AI. MAI Cyber 2 Flash is now in MDASH. Our focus is making sure going into 27, we continuously deliver models and model systems to defenders that let them stay ahead on the cost-to-outcome frontier! https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-a…
+
+![Highly recommended read. As the post notes, there is an emerging economic asymmetry in AI-powered cyber ops. We shed some light on this with CyberWarBench. https://x.com/thoughtfullab/status/213512570](../../../../assets/images/2026/12/31/2138783658731266062-1.jpg)
+
+🔗 [View original post](https://x.com/omarsar0/status/2138783658731266062)
 
 ---
 
