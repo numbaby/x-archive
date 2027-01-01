@@ -2,7 +2,15 @@
 
 ## 📅 January 01, 2027
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 10:59 UTC · @AiEvolutio58513
+
+> Elon Musk explains why he wants to build AI computers on the Moon: &quot;The moon has no atmosphere and has one sixth Earth gravity. So you don&apos;t need rockets on the moon.&quot; He&apos;d launch them with an electromagnetic mass driver, built by robots and humans: &quot;You can literally accelerate it to escape velocity from the surface.&quot; The payoff is scale: He says it &quot;enables you to go 1,000 times bigger than a terawatt.&quot; And then he got personal: &quot;I want to just live long enough to see the mass driver on the moon, because that&apos;s gonna be incredibly epic.&quot; Interested in AI? Follow @AiEvolutio58513 and never fall behind. I track ChatGPT, Claude, and every tool quietly changing how we work and create, then hand you the tested signals. Media
+
+🔗 [View original post](https://x.com/AiEvolutio58513/status/2138953160471515428)
 
 ---
 

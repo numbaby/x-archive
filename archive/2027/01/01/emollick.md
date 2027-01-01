@@ -2,7 +2,15 @@
 
 ## 📅 January 01, 2027
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 10:59 UTC · @emollick
+
+> Eh. I think I didn’t hedge this well. Deleting.
+
+🔗 [View original post](https://x.com/emollick/status/2138953244873232812)
 
 ---
 
