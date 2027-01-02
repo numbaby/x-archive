@@ -1,0 +1,27 @@
+# 🐦 @swyx
+
+## 📅 January 02, 2027
+
+> 2 post(s) archived.
+
+---
+
+### 🕐 03:43 UTC · @swyx
+
+> this essay is going to outlive me literally from @felicis i come back to this a few times a year. it’s remarkably easy to forget how much influence you have over your own luck actually https://swyx.io/luck
+
+![this essay is going to outlive me literally from @felicis i come back to this a few times a year. it’s remarkably easy to forget how much influence you have over your own luck actually https://swyx.io](../../../../assets/images/2027/01/02/2139206040801743093-1.jpg)
+
+🔗 [View original post](https://x.com/swyx/status/2139206040801743093)
+
+---
+
+### 🕐 03:33 UTC · @swyx
+
+> I just stumbled upon @swyx&apos;s post about how to create luck, and I think it&apos;s spot on. It put words to something I&apos;ve always tried to do: keep learning so I&apos;m ready when luck shows up. I just learned there&apos;s a name for it, Luck Surface Area. He breaks luck into 4 kinds (from James Austin, later @pmarca and @naval): ▫️ Accidental luck: where you&apos;re born or where you land. Nothing you can do about it. ▫️ Active luck: keep moving and trying things. The more dice you roll, the more 6s you get. ▫️ Prepared luck: noticing the lucky break most people miss. Fleming found penicillin because he was ready to see it. ▫️ Magnetic luck: get so good at something that opportunities come looking for you. The simplest way to grow your Luck Surface Area: do more things, and tell more people about them. Full read here: https://swyx.io/luck
+
+![I just stumbled upon @swyx&apos;s post about how to create luck, and I think it&apos;s spot on. It put words to something I&apos;ve always tried to do: keep learning so I&apos;m ready when luck shows ](../../../../assets/images/2026/12/29/2137938091771883886-1.jpg)
+
+🔗 [View original post](https://x.com/luizamorim/status/2139203502798688290)
+
+---

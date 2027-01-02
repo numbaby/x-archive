@@ -2,7 +2,15 @@
 
 ## 📅 January 02, 2027
 
-> 3 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 04:57 UTC · @simonw
+
+> TIL that What Do People Do All Day? by Richard Scarry (loved that book) was first published in 1968! What Do People Do All Day? https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/
+
+🔗 [View original post](https://x.com/simonw/status/2139224628229033994)
 
 ---
 
