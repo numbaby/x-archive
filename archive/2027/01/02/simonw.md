@@ -2,7 +2,23 @@
 
 ## 📅 January 02, 2027
 
-> 4 post(s) archived.
+> 6 post(s) archived.
+
+---
+
+### 🕐 06:28 UTC · @simonw
+
+> Spending the weekend desperately trying to come up with some credible predictions! (If you&apos;d asked me for 30 days of predictions on December 1st I&apos;m pretty sure I wouldn&apos;t have scored any points at all) It&apos;s the new year, which of course means... predictions! Once again, @ahl and I will be joined by @simonw to review our past predictions (there were some bangers!) -- and to make our predictions for 2027 and beyond. Join us, Monday, 5p Pacific! https://discord.gg/QrcKGTTPrF?even…
+
+🔗 [View original post](https://x.com/simonw/status/2139247469091516709)
+
+---
+
+### 🕐 05:55 UTC · @simonw
+
+> You&apos;ve got to build up antibodies to AI writing The tragedy of literary journals and prize committees falling for slop is that they&apos;ve deliberately avoided the tools, so they have no immune response at all I am more sympathetic to the challenge to editors &amp; prize committees in the AI literature crisis than many others on this site. The first time GPT-5 wrote a coherent version of a challenging story prompt (retell a myth from the point of view of a minor character in a way that ch…
+
+🔗 [View original post](https://x.com/simonw/status/2139239235085619239)
 
 ---
 

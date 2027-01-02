@@ -2,7 +2,17 @@
 
 ## 📅 January 02, 2027
 
-> 2 post(s) archived.
+> 3 post(s) archived.
+
+---
+
+### 🕐 07:10 UTC · @swyx
+
+> still true btw https://learninpublic.org/chapters/principles-clone-open-source-apps.html @simonw @swyx would value your take on this one, if you have a minute.
+
+![still true btw https://learninpublic.org/chapters/principles-clone-open-source-apps.html @simonw @swyx would value your take on this one, if you have a minute.](../../../../assets/images/2027/01/02/2139258105984885021-1.jpg)
+
+🔗 [View original post](https://x.com/swyx/status/2139258105984885021)
 
 ---
 
