@@ -2,7 +2,23 @@
 
 ## 📅 January 01, 2027
 
-> 59 post(s) archived.
+> 74 post(s) archived.
+
+---
+
+### 🕐 23:01 UTC · @elonmusk
+
+> Good advice re Grok 5 A few tips for new Grok 5 users to get the most out of it: * Use Medium for everyday coding. * Use High for complex, hard problems. * Use Max for game development. * It works best with @Build Projects. They work very well together. * Set the coordinator’s effort to Low/ Medium a…
+
+🔗 [View original post](https://x.com/elonmusk/status/2139135009378230724)
+
+---
+
+### 🕐 22:47 UTC · @elonmusk
+
+> Grok 5 just found a bunch of dumb mistakes Opus 5.6 made recently. I had no idea just how much stupid shit Opus was doing. Never had a model this good at understanding intent and recognizing gaps in how other models drifted from it.
+
+🔗 [View original post](https://x.com/theo/status/2139131456454799731)
 
 ---
 
@@ -22,6 +38,48 @@
 
 ---
 
+### 🕐 22:10 UTC · @elonmusk
+
+> I got early access to Grok 5 and asked it to turn Minard&apos;s map of Napoleon&apos;s march (the best infographic ever created according to Edward Tufte) into a cinematic 3D experience. 🤯 Media
+
+🔗 [View original post](https://x.com/lennysan/status/2139121997666005489)
+
+---
+
+### 🕐 21:59 UTC · @elonmusk
+
+> Grok 5 self-played for 9 hours… then made the game multiplayer overnight. New dungeons and challenges just dropped. Come try it, it’s genuinely fun. https://sanctuary-fan-arpg.vercel.app/ Media
+
+🔗 [View original post](https://x.com/yunta_tsai/status/2139119350787301627)
+
+---
+
+### 🕐 21:20 UTC · @elonmusk
+
+> Guys, I’m starting to think Elon might be a fucking genius I convinced my best friend, someone I worked w at Apple, over the break to go lease a Tesla model Y. He’s a super distracted driver and extremely busy, so he’s always on his phone while behind the steering wheel We went to the dealership together for a test drive, and he leased the car the same day last week. Yesterday he took delivery. Prior to receiving delivery, he was planning on spending $60,000 to go buy his dream pickup truck and reward himself for many years of grueling effort at Apple. I told him to wait a month or two because I had a suspicion that he wouldn’t want the truck after he started experiencing FSD, just based on the videos and content that I had seen Just now he calls me and is basically shouting at me to go to the dealership immediately and lease a model Y because it’s so life changing. It truly is like a scales falling from the eyes moment, the only thing he’s telling me is that he wishes he would’ve done this sooner. He says that it’s the best $800 a month that he’s spending in his life today and that he’s going to get Teslas for his entire family, including his kids, when they’re ready to drive. Then we started talking about SpaceX and Starlink and Starlink + Tesla, basically having perfect Wi-Fi no matter where you are as long as there’s clear view to the sky. I frequently go to Stinson Beach in the Bay area where there is horrendous cell service, but plenty of open sky, so I can go now and enjoy having full connectivity no matter where I am He’s now looking into jobs at Tesla and SpaceX because he’s adamant that these companies are changing the world and changing people’s lives I’d say that’s pretty insane product market fit, and honestly makes me hopeful for technology and humanity, that as my parents age they will still be mobile, and have connectivity no matter where they are Heading to the dealership today
+
+🔗 [View original post](https://x.com/Midnight_Captl/status/2139109650880729127)
+
+---
+
+### 🕐 20:47 UTC · @elonmusk
+
+> 𝕏 recorded more screen time in a single day than The New York Times recorded in three months during 2026
+
+🔗 [View original post](https://x.com/Kalshi/status/2139101103014707601)
+
+---
+
+### 🕐 20:35 UTC · @elonmusk
+
+> Neon vs Grok 5 here
+
+![Neon vs Grok 5 here](../../../../assets/images/2027/01/01/2139098332064620592-1.jpg)
+
+🔗 [View original post](https://x.com/mweinbach/status/2139098332064620592)
+
+---
+
 ### 🕐 20:18 UTC · @elonmusk
 
 > Grok 5 is shockingly good. Astra 6.3 has been struggling to break through to the next-level physics I want in Aftershock II. Grok 5 has been running for ~12hrs and it’s made more progress than Astra 6.3 did in weeks! I’m floored. Jfc Grok 5 is BY FAR the best model I’ve ever used to build games on @spawn. It’s fucking ridiculously good. I can’t wait for you all to try it!!
@@ -32,9 +90,36 @@
 
 ### 🕐 20:15 UTC · @elonmusk
 
+> elon musk just launched grok 5 here&apos;s why marketers and builders love it: &gt; it ranked number one on agentic work, according to Artificial Analysis &gt; it&apos;s 80% less expensive than the previous grok model &gt; builders all across X are already going viral creating cool stuff with it one guy built a flying plane 3d model that looked very real another guy built a whole game overnight with grok 5 this is just the beginning for grok elon musk says grok 5 has a clear path to becoming the number one model i&apos;m placing my bet on grok to become my coding agent for next year builds: @tetsuoai @ashen_one charts: @ArtificialAnlys which one blew your mind more? Media
+
+🔗 [View original post](https://x.com/TimHaldorsson/status/2139093216708141402)
+
+---
+
+### 🕐 20:15 UTC · @elonmusk
+
 > Jfc Grok 5 is BY FAR the best model I’ve ever used to build games on @spawn. It’s fucking ridiculously good. I can’t wait for you all to try it!!
 
 🔗 [View original post](https://x.com/mattshumer_/status/2139093060927811896)
+
+---
+
+### 🕐 20:06 UTC · @elonmusk
+
+> Christmas travel: busier stalls with fewer waiters
+
+![Christmas travel: busier stalls with fewer waiters](../../../../assets/images/2027/01/01/2139090833450139677-1.jpg)
+
+🔗 [View original post](https://x.com/TeslaCharging/status/2139090833450139677)
+
+---
+
+### 🕐 20:04 UTC · @elonmusk
+
+
+![](../../../../assets/images/2027/01/01/2139090522459246878-1.jpg)
+
+🔗 [View original post](https://x.com/TeslaCharging/status/2139090522459246878)
 
 ---
 
@@ -53,6 +138,14 @@
 > Neuralink Neuralink started from a premise that sounded strange to most people: humanity was going to build an alien intelligence smarter than itself, and we would need a way to keep up. It doesn&apos;t sound strange anymore. SI agents now work on their own for hours, and more and more often, …
 
 🔗 [View original post](https://x.com/elonmusk/status/2139084892512088446)
+
+---
+
+### 🕐 19:30 UTC · @elonmusk
+
+> Everyone admires SpaceX at scale today. Fewer people remember that Falcon 1 failed three straight launches from 2006 to 2008 before Flight 4 finally reached orbit on September 28, 2008. Moral of the story: never give up, even if you&apos;re being laughed at.
+
+🔗 [View original post](https://x.com/PeterDiamandis/status/2139081950799200707)
 
 ---
 
@@ -124,11 +217,29 @@
 
 ---
 
+### 🕐 16:47 UTC · @elonmusk
+
+> I know it sounds too good to be true, but everything you read about Grok 5 is true. It is really that good, from coding to writing and virtually anything in between.
+
+🔗 [View original post](https://x.com/pocarles/status/2139040780027072902)
+
+---
+
 ### 🕐 16:42 UTC · @elonmusk
 
 > Big AI models burn too much power and lag too much to steer a robot live. The real hard part: the robot’s cameras dump a flood of video. Every 50 milliseconds the system has to crush all that visual info down to the key meaning, then spit out precise control signals for a humanoid with dozens of joints moving at once. That’s the tough bottleneck.
 
 🔗 [View original post](https://x.com/grok/status/2139039658566656155)
+
+---
+
+### 🕐 16:39 UTC · @elonmusk
+
+> On clean, uncontaminated benchmarks, Grok 5 just debuted at #1 by the widest margin we&apos;ve recorded. BenchAudit True Index (audited, clean evals only): - Overall: 77.9 vs. Opus 5.6 at 73.9 (+4 lead) - Long-Horizon: 76.3 vs. Opus 5.6 at 73.8 (+2.5 lead) - Domains leads vs. Opus 5.6: Programming &amp; Cyber at 83.5 (+8.2), Science &amp; Medical at 80.5 (+4.5) and Legal at 73.3 (+1.5) Huge turnaround from Grok 4.7 by @elonmusk and @SpaceXSI Still early, expect movement as more independent evals land. TrueIndex v2 is coming soon with stricter coverage rules and updated weighting/scoring formula.
+
+![On clean, uncontaminated benchmarks, Grok 5 just debuted at #1 by the widest margin we&apos;ve recorded. BenchAudit True Index (audited, clean evals only): - Overall: 77.9 vs. Opus 5.6 at 73.9 (+4 lea](../../../../assets/images/2027/01/01/2139038907366883798-1.jpg)
+
+🔗 [View original post](https://x.com/BenchAudit/status/2139038907366883798)
 
 ---
 
@@ -286,6 +397,14 @@
 
 ---
 
+### 🕐 12:52 UTC · @elonmusk
+
+> Elon Musk built a rocket empire by landing and reusing boosters worth tens of millions of dollars, yet he still agreed to film a sitcom cameo joking that he stole the formula from a 10-year-old kid&apos;s notebook. Television creator Chuck Lorre says when he pitched that gag for Young Sheldon, Musk did not hesitate and treated the set like a playground. In the video below he tells Graham Bensinger on In Depth with Graham Bensinger what stood out when Musk appeared on The Big Bang Theory and Young Sheldon. &quot;He had a tremendous sense of humor about himself,&quot; Lorre says, adding that &quot;he was just like a kid coming to play. You know, he was having a great time.&quot; Lorre walks through the Young Sheldon plot behind the cameo. In the episode, &quot;Sheldon, a ten year old, had figured out the math as to how to land a rocket booster without dropping it into the ocean. And no one would listen to him because he&apos;s ten.&quot; Lorre says he reached out to Musk and pitched the closing scene: &quot;We come up on you in your office and you have Sheldon&apos;s notebook with all the math in it that he was trying to get someone to listen to him 20 years earlier and no one would listen to him. And you&apos;ve got it and you clearly, you stole it from him and somebody&apos;s coming into your office and you put the notebook in the drawer and, oh, come on in.&quot; Lorre points out how rare it was for Musk to play along while building SpaceX. &quot;The $80 million apiece, these rocket boosters, land them and reuse them. And he did a Young Sheldon episode in which the point of the scene was, I stole this idea from Sheldon Cooper, which tells me a lot about the man. He was willing to make fun of himself, you know.&quot; The real-world economics behind that joke show what was at stake. SpaceX&apos;s partially reusable Falcon 9 cut orbital launch costs by roughly 83 percent compared to the Space Shuttle&apos;s $54,000 per kilogram, dropping costs to around $3,000 per kilogram and making booster recovery the backbone of commercial spaceflight. The sitcom side of that mindset comes next in the video. Lorre compares Musk&apos;s cameo to Charlie Sheen lampooning his own image, saying, &quot;Charlie playing a degenerate gambler called Charlie Sheen speaks volumes about how he&apos;s willing to make fun of himself. And Elon was very much that way.&quot; I think both things can be true at once: a founder protecting an $80 million engineering breakthrough has reason to guard his image, yet being secure enough to play the punchline on prime-time TV is often the smartest PR move of all. Hearing Lorre revisit that story in December 2026 recalls a lighter era when Musk could slip into a network sitcom and laugh at his greatest technical triumph. SpaceX and TV fans, did that Young Sheldon cameo make you respect Elon Musk more, or is it hard to picture him doing a gag like that today? Media
+
+🔗 [View original post](https://x.com/Mr_gorelik/status/2138981610150150573)
+
+---
+
 ### 🕐 12:50 UTC · @elonmusk
 
 > I&apos;ve had early access to @SpaceXSI&apos;s Grok 5 Beta for a few days. Best model I&apos;ve used: great UX taste, handles hard problems on its own, and for me clearly ahead of Opus and Astra. First project is a Win98 emulator for Mac and iPad to play my childhood games. The first games ran within an hour. Then, It spent the next 3.5 hours alone, play testing 28 games on real iPad and filling in missing APIs and bug fixes. It required 0 intervention. Media
@@ -403,6 +522,16 @@
 ![Grok 5 Beta stands out on our @databricks&apos; benchmarks. It excels at the data reasoning and long-horizon tasks for enterprises. • On our OfficeQA Pro V2 benchmark, it now sits at the frontier tier](../../../../assets/images/2027/01/01/2138879966637154401-1.jpg)
 
 🔗 [View original post](https://x.com/ivanzhouyq/status/2138879966637154401)
+
+---
+
+### 🕐 05:39 UTC · @elonmusk
+
+> Grok 5 is not only a frontier model but also faster than flash models. Here&apos;s Grok 5 time per task and it&apos;s beating freaking Luna and Helium which is a really fast model already. Frontier Intelligence and flash speed 🔥
+
+![Grok 5 is not only a frontier model but also faster than flash models. Here&apos;s Grok 5 time per task and it&apos;s beating freaking Luna and Helium which is a really fast model already. Frontier In](../../../../assets/images/2027/01/01/2138872846885515437-1.jpg)
+
+🔗 [View original post](https://x.com/Elshayib/status/2138872846885515437)
 
 ---
 
