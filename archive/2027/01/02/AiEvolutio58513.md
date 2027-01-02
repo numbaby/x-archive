@@ -2,7 +2,15 @@
 
 ## 📅 January 02, 2027
 
-> 1 post(s) archived.
+> 2 post(s) archived.
+
+---
+
+### 🕐 10:56 UTC · @AiEvolutio58513
+
+> Elon Musk explains why his Mars rocket is made of stainless steel, the same kind of metal as a kitchen sink: At first, building the rocket was going too slowly: &quot;We&apos;re never going to get to Mars. So we better think of something else.&quot; Then he looked at stainless steel. At the super-cold temperatures of rocket fuel, it&apos;s about as strong for its weight as carbon fiber: &quot;But costs 50 times less in raw material and is very easy to work with.&quot; How easy? &quot;You could smoke a cigar while welding stainless steel.&quot; The cheap material was sitting there the whole time. Interested in AI? Follow @AiEvolutio58513 and never fall behind. I track ChatGPT, Claude, and every tool quietly changing how we work and create, then hand you the tested signals. Media
+
+🔗 [View original post](https://x.com/AiEvolutio58513/status/2139314794784321849)
 
 ---
 

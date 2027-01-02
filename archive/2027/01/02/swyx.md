@@ -2,7 +2,17 @@
 
 ## 📅 January 02, 2027
 
-> 3 post(s) archived.
+> 4 post(s) archived.
+
+---
+
+### 🕐 09:20 UTC · @swyx
+
+> man of culture 7 things I messed about while I was away on pat leave: 1. Formal verification (TLA+, Quint etc) seems fantastic but there are many pitfalls. But there&apos;s a variant of SDD in there I can really get behind. Layer property testing on top to prevent spec drift and you&apos;ve got a stew g…
+
+![man of culture 7 things I messed about while I was away on pat leave: 1. Formal verification (TLA+, Quint etc) seems fantastic but there are many pitfalls. But there&apos;s a variant of SDD in there I](../../../../assets/images/2027/01/02/2139290729155621079-1.jpg)
+
+🔗 [View original post](https://x.com/swyx/status/2139290729155621079)
 
 ---
 
